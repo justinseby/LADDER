@@ -1,0 +1,28 @@
+{
+    "PMC9178829-1": [
+        {
+            "Phenotype": "Cellular Response to Transforming Growth Factor Beta Stimulus",
+            "Genes": "AR,CDKN1A,CDKN2B,CEBPB,FBXO32,FOSB,ITGA6,KLF4,RARA,RARG,RUNX2,SKI,SMAD7,TGFBR2",
+            "Candidate": "AR,ATF3,BMPR2,CDKN1A,CDKN2B,CEBPB,FBXO32,FOSB,ITGA6,KLF4,RARA,RARG,RUNX2,SKI,SMAD7,TGFBR2,TP53",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Transforming Growth Factor Beta Stimulus ",
+                    "Enriched Genes": "SKI,SMAD7,TGFBR2",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "p53 signaling pathway",
+            "Genes": "BBC3,BHLHE40,HMGA2,LMNA,MVP,SIRT5,STK17A,TP53,VEGFA,ZNF385A",
+            "Candidate": "BBC3,BHLHE40,CDKN1A,HMGA2,HSPA1A,LMNA,MVP,PTK2,SIRT5,TP53,VEGFA",
+            "Pathway": [
+                {
+                    "Enriched Term": "p53 signaling pathway Homo sapiens ",
+                    "Enriched Genes": "TP53,BBC3",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        }
+    ]
+}

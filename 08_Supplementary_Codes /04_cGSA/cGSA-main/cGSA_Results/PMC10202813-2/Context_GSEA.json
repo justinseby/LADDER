@@ -1,0 +1,308 @@
+{
+    "UCHL1,TP53,CDKN2A,UBE2T,UBE2K": {
+        "Negative Regulation Of Cell Growth ": {
+            "ID": "GO:0030308 ",
+            "Genes": "CDKN2A,TP53",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0003827627510597186,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein K48-linked Ubiquitination ": {
+            "ID": "GO:0070936 ",
+            "Genes": "UBE2T,UBE2K",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011993218478089633,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Protein Serine/Threonine Kinase Activity ": {
+            "ID": "GO:0071901 ",
+            "Genes": "UCHL1,CDKN2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015677309135435125,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0007264 ",
+            "Genes": "CDKN2A,TP53",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00030740049563306946,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Growth ": {
+            "ID": "GO:0045926 ",
+            "Genes": "CDKN2A,TP53",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00037667628875319285,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ras Protein Signal Transduction ": {
+            "ID": "GO:0007265 ",
+            "Genes": "CDKN2A,TP53",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005075389505379983,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "NRAS,FGF1,SH3BP1,RAC1,MYO9B": {
+        "Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0007264 ",
+            "Genes": "NRAS,RAC1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.00030740049563306946,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ras Protein Signal Transduction ": {
+            "ID": "GO:0007265 ",
+            "Genes": "NRAS,MYO9B,RAC1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 3.61680055013445e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cytoskeleton Organization ": {
+            "ID": "GO:0051493 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00031846364469203213,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Endothelial Cell Migration ": {
+            "ID": "GO:0010594 ",
+            "Genes": "SH3BP1,RAC1,FGF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.178271421907209e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phagocytosis, Engulfment ": {
+            "ID": "GO:0006911 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1689044409521838e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lamellipodium Organization ": {
+            "ID": "GO:0097581 ",
+            "Genes": "MYO9B,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1689044409521838e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Semaphorin-Plexin Signaling Pathway ": {
+            "ID": "GO:0071526 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.796026355283031e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Intracellular Signal Transduction ": {
+            "ID": "GO:1902531 ",
+            "Genes": "SH3BP1,MYO9B,FGF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.170994352977021e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Actin Filament-Based Process ": {
+            "ID": "GO:0032970 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011993218478089633,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Rho Protein Signal Transduction ": {
+            "ID": "GO:0035023 ",
+            "Genes": "MYO9B,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013047092716623584,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Ras Protein Signal Transduction ": {
+            "ID": "GO:0046578 ",
+            "Genes": "SH3BP1,MYO9B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001414500157223739,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Endothelial Cell Migration ": {
+            "ID": "GO:0010595 ",
+            "Genes": "RAC1,FGF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017702535507589228,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Actin Cytoskeleton Organization ": {
+            "ID": "GO:0032956 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020293664218794575,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Epithelial Cell Migration ": {
+            "ID": "GO:0010634 ",
+            "Genes": "RAC1,FGF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002211842446071416,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0051056 ",
+            "Genes": "SH3BP1,MYO9B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003411696763350154,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Motility ": {
+            "ID": "GO:2000145 ",
+            "Genes": "RAC1,FGF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003706380001080789,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Actin Filament Organization ": {
+            "ID": "GO:0007015 ",
+            "Genes": "SH3BP1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005075389505379983,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "SELL,B2M,PTPRC": {
+        "Positive Regulation Of T Cell Activation ": {
+            "ID": "GO:0050870 ",
+            "Genes": "PTPRC,B2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.476791556629031e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Receptor Binding ": {
+            "ID": "GO:1900122 ",
+            "Genes": "B2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Antigen Receptor-Mediated Signaling Pathway ": {
+            "ID": "GO:0050854 ",
+            "Genes": "PTPRC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "BLK,LY9": {
+        "T-helper 17 Cell Lineage Commitment ": {
+            "ID": "GO:0072540 ",
+            "Genes": "LY9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "T-helper 17 Cell Differentiation ": {
+            "ID": "GO:0072539 ",
+            "Genes": "LY9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "T-helper Cell Lineage Commitment ": {
+            "ID": "GO:0002295 ",
+            "Genes": "LY9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "BCL2L11,BRAF": {
+        "Positive Regulation Of IRE1-mediated Unfolded Protein Response ": {
+            "ID": "GO:1903896 ",
+            "Genes": "BCL2L11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ATP6V1H,ATP6AP2": {
+        "Golgi Lumen Acidification ": {
+            "ID": "GO:0061795 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7998829899568792e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endosomal Lumen Acidification ": {
+            "ID": "GO:0048388 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7498382601798786e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lysosomal Lumen Acidification ": {
+            "ID": "GO:0007042 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.649659004283399e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Lysosomal Lumen pH ": {
+            "ID": "GO:0035751 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.499946378857215e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vacuolar Acidification ": {
+            "ID": "GO:0007035 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.029935198701854e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intracellular pH Reduction ": {
+            "ID": "GO:0051452 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.479926993546474e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Proton Transmembrane Transport ": {
+            "ID": "GO:1902600 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.879887297967333e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endosome Organization ": {
+            "ID": "GO:0007032 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.889880401515602e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Monoatomic Cation Transmembrane Transport ": {
+            "ID": "GO:0098655 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019670300466910452,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Inorganic Cation Transmembrane Transport ": {
+            "ID": "GO:0098662 ",
+            "Genes": "ATP6AP2,ATP6V1H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020093310403293676,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Angiotensin Levels In Blood ": {
+            "ID": "GO:0002002 ",
+            "Genes": "ATP6AP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Angiotensin Maturation ": {
+            "ID": "GO:0002003 ",
+            "Genes": "ATP6AP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        }
+    }
+}

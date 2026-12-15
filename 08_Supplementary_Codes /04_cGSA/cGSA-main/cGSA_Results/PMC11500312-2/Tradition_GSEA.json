@@ -1,0 +1,2600 @@
+{
+    "GSN,FBXL7,SNTB2,SORBS2,FHL1,NT5E,VASP,MYOM1,PDLIM3,MICALL1,CALML3,FAT4,HSPB8,SPEG,AK1,APOBEC3F,PLEKHO2,MYH6,DES,GFPT2,ZER1,HK1,SRF,SERPINF1,RND2,FLNC,NOS1,CAP1,AKR1B1,MYL6,MYO3A,MPDZ,DSTN,WDR1,CNN2,ACTC1,MKL1,TPM2,CSRP1,DSCAML1,AMOTL2,SYNPO,GCK,FLNA,EXOC3,ACTA2,RSU1,DUOX1,CDHR1,ANXA6,PPP1R12A,SGCE,EFHD2,MYL9,SVIL,MYLK,FBLIM1,ARL4D,LIMS2,SPTBN1,STARD8,PYGM,COL17A1,FOXF1,ARHGEF17,C1orf106,LDB3,LMO3,ITGB6,PRPH2,SGCB,DUSP19,PAK1,CFL2,PGM5,FAT2,DAAM2,PTGDS,UGP2,TWIST2,KY,CAP2,PYGL,ARHGAP24,DTNA,COX7A1,ILK,CCDC85A,LMOD1,CKM,SMARCD3,ADD1,LGALS3,TAGLN,VCL,MEF2D,SYNE1,TGFB1I1,PPP1R3B,PDLIM1,ACTN3,MEF2A,PTPN14,RHOB,CAPZA2,PGAM1,MRC2,DPYSL3,MYLK4,ESPNL,SCGB1A1,CASQ2,SMTN,DMD,PALLD,CECR1,MSN,PPP1R12B,ADRA1D,GATA5,CORO1C,ANXA4,PCDH11X,CAPZB,ACTG2,DMPK,MCF2,PROM1,XPNPEP2,MYOCD,ACE,HSPB7,PDLIM7,ADRA1B,MYH11,WFDC2,ACTB,CNN1,FBXL22,ACTR1A,PAK3,ARHGAP10,SLC2A9,IQGAP1,DUOXA1,PLEKHG3,NEXN,ARHGAP23,MEF2C,DDB2,FERMT1,MAMSTR,ARHGAP1,ACTN1,DUOX2,TPM1,MYO1C,ABLIM1,ANPEP,ANXA2,AIFM3,EHBP1L1": [
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 8.85915330170603e-12,
+            "overlapping genes": "VASP,PPP1R12A,ACTN3,ACTN1,ILK,ACTB,MYLK,MYLK4,PAK1,FLNA,FLNC,ITGB6,PAK3,PPP1R12B,MYL9,VCL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton Homo sapiens hsa04810",
+            "p-value": 2.1258030504507546e-11,
+            "overlapping genes": "GSN,PPP1R12A,ACTN3,ACTN1,MSN,IQGAP1,ACTB,MYLK,MYLK4,PAK1,CFL2,ITGB6,PAK3,PPP1R12B,MYL9,VCL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Focal adhesion",
+            "p-value": 8.253541856440244e-11,
+            "overlapping genes": "VASP,PPP1R12A,ACTN1,ILK,ACTB,MYLK,MYLK4,PAK1,FLNA,FLNC,ITGB6,PAK3,PPP1R12B,MYL9,VCL",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Vascular smooth muscle contraction Homo sapiens hsa04270",
+            "p-value": 2.6225825449521615e-10,
+            "overlapping genes": "ACTA2,MYL6,PPP1R12A,CALML3,MYH11,ADRA1D,ADRA1B,PPP1R12B,MYL9,ACTG2,MYLK,MYLK4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton",
+            "p-value": 2.7952293359075966e-10,
+            "overlapping genes": "GSN,PPP1R12A,ACTN1,MSN,IQGAP1,ACTB,MYLK,MYLK4,PAK1,CFL2,ITGB6,PAK3,PPP1R12B,MYL9,VCL",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hypertrophic cardiomyopathy (HCM) Homo sapiens hsa05410",
+            "p-value": 1.3455252174669197e-09,
+            "overlapping genes": "ACE,DES,ACTC1,SGCB,TPM2,TPM1,DMD,ITGB6,ACTB,MYH6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Vascular smooth muscle contraction",
+            "p-value": 1.577626312154685e-09,
+            "overlapping genes": "ACTA2,MYL6,PPP1R12A,CALML3,MYH11,ADRA1D,ADRA1B,PPP1R12B,MYL9,ACTG2,MYLK,MYLK4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hypertrophic cardiomyopathy (HCM)",
+            "p-value": 1.9184797447154856e-09,
+            "overlapping genes": "ACE,DES,ACTC1,SGCB,TPM2,TPM1,DMD,ITGB6,ACTB,MYH6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway Homo sapiens hsa04022",
+            "p-value": 1.1760287849854766e-08,
+            "overlapping genes": "VASP,MEF2A,MEF2C,PPP1R12A,SRF,CALML3,ADRA1D,ADRA1B,MYL9,MEF2D,MYLK,MYLK4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway",
+            "p-value": 1.6379229587647514e-08,
+            "overlapping genes": "VASP,MEF2A,MEF2C,PPP1R12A,SRF,CALML3,ADRA1D,ADRA1B,MYL9,MEF2D,MYLK,MYLK4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Dilated cardiomyopathy (DCM)",
+            "p-value": 4.840820019028727e-08,
+            "overlapping genes": "DES,ACTC1,SGCB,TPM2,TPM1,DMD,ITGB6,ACTB,MYH6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Dilated cardiomyopathy Homo sapiens hsa05414",
+            "p-value": 4.840820019028727e-08,
+            "overlapping genes": "DES,ACTC1,SGCB,TPM2,TPM1,DMD,ITGB6,ACTB,MYH6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Tight junction",
+            "p-value": 1.0925291109694445e-06,
+            "overlapping genes": "VASP,MYL6,ACTN1,MSN,AMOTL2,MYH11,SYNPO,MYL9,MPDZ,ACTB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC) Homo sapiens hsa05412",
+            "p-value": 2.292454174567255e-06,
+            "overlapping genes": "DES,ACTN3,SGCB,ACTN1,DMD,ITGB6,ACTB",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Oxytocin signaling pathway",
+            "p-value": 4.666542698215484e-06,
+            "overlapping genes": "MEF2C,MYL6,PPP1R12A,CALML3,PPP1R12B,MYL9,ACTB,MYLK,MYLK4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oxytocin signaling pathway Homo sapiens hsa04921",
+            "p-value": 5.753592619258039e-06,
+            "overlapping genes": "MEF2C,MYL6,PPP1R12A,CALML3,PPP1R12B,MYL9,ACTB,MYLK,MYLK4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Starch and sucrose metabolism",
+            "p-value": 6.475088189961879e-06,
+            "overlapping genes": "UGP2,PYGM,PYGL,GCK,HK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Apelin signaling pathway",
+            "p-value": 1.695178809666286e-05,
+            "overlapping genes": "MEF2A,ACTA2,MEF2C,CALML3,NOS1,MEF2D,MYLK,MYLK4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Tight junction Homo sapiens hsa04530",
+            "p-value": 1.7864643452608016e-05,
+            "overlapping genes": "ACTN3,ACTN1,EXOC3,MYH11,MYL9,MPDZ,ACTB,MYH6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+            "p-value": 2.5859595804775438e-05,
+            "overlapping genes": "DES,ACTN3,SGCB,DMD,ITGB6,ACTB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Proteoglycans in cancer",
+            "p-value": 4.244560035459274e-05,
+            "overlapping genes": "PAK1,PPP1R12A,TWIST2,FLNA,MSN,FLNC,IQGAP1,PPP1R12B,ACTB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Proteoglycans in cancer Homo sapiens hsa05205",
+            "p-value": 4.244560035459274e-05,
+            "overlapping genes": "PAK1,PPP1R12A,TWIST2,FLNA,MSN,FLNC,IQGAP1,PPP1R12B,ACTB",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Leukocyte transendothelial migration Homo sapiens hsa04670",
+            "p-value": 4.9875625438004094e-05,
+            "overlapping genes": "VASP,ACTN3,ACTN1,MSN,MYL9,ACTB,VCL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Starch and sucrose metabolism Homo sapiens hsa00500",
+            "p-value": 8.969105248498967e-05,
+            "overlapping genes": "UGP2,PYGM,PYGL,GCK,HK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Galactose metabolism Homo sapiens hsa00052",
+            "p-value": 9.644487591248115e-05,
+            "overlapping genes": "UGP2,AKR1B1,GCK,HK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes",
+            "p-value": 0.00020648894777377998,
+            "overlapping genes": "ACTC1,TPM2,TPM1,CALML3,ADRA1D,ADRA1B,MYH6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes Homo sapiens hsa04261",
+            "p-value": 0.00020648894777377998,
+            "overlapping genes": "ACTC1,TPM2,TPM1,CALML3,ADRA1D,ADRA1B,MYH6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adherens junction Homo sapiens hsa04520",
+            "p-value": 0.00033645449195173963,
+            "overlapping genes": "ACTN3,ACTN1,IQGAP1,ACTB,VCL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Leukocyte transendothelial migration",
+            "p-value": 0.0003499228433572005,
+            "overlapping genes": "VASP,ACTN1,MSN,MYL9,ACTB,VCL",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cardiac muscle contraction",
+            "p-value": 0.0004296322185358709,
+            "overlapping genes": "ACTC1,TPM2,TPM1,COX7A1,MYH6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cardiac muscle contraction Homo sapiens hsa04260",
+            "p-value": 0.0004296322185358709,
+            "overlapping genes": "ACTC1,TPM2,TPM1,COX7A1,MYH6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amino sugar and nucleotide sugar metabolism Homo sapiens hsa00520",
+            "p-value": 0.0006114730977801706,
+            "overlapping genes": "UGP2,GFPT2,GCK,HK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Neomycin, kanamycin and gentamicin biosynthesis",
+            "p-value": 0.0006416935262749492,
+            "overlapping genes": "GCK,HK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Butirosin and neomycin biosynthesis Homo sapiens hsa00524",
+            "p-value": 0.0006416935262749492,
+            "overlapping genes": "GCK,HK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amino sugar and nucleotide sugar metabolism",
+            "p-value": 0.0006616608072947122,
+            "overlapping genes": "UGP2,GFPT2,GCK,HK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Insulin signaling pathway",
+            "p-value": 0.0009526587894428972,
+            "overlapping genes": "PPP1R3B,CALML3,PYGM,PYGL,GCK,HK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Insulin signaling pathway Homo sapiens hsa04910",
+            "p-value": 0.0009526587894428972,
+            "overlapping genes": "PPP1R3B,CALML3,PYGM,PYGL,GCK,HK1",
+            "database": "KEGG_2016"
+        }
+    ],
+    "PRKG2,PDE7B,RYR2,FAM124A,SLC8A1,PTGER2,AKAP6,KCNJ15,NPFFR2,CLIC4,GNAL,HRH2,EDNRA,RGS9,PDE1C,PPP1R14A,CASQ1,PDE6B,VSNL1,PDE2A,TMTC1,PDE4A,HTR1E,TPCN1,VIPR2,C12orf5,P2RY12,RGS12,PFKFB3,MRVI1,KCNH2,PDE5A,ADRB3,PDE4D,EDN3,CXCR1,GNB5,RGS13,LPIN1,PTGER3,PRKCA,PRKCB,AGPAT4,GNG2,RYR3,NCS1,HTR1B,AGPAT1,SSTR2,INPP5F,GNA14,PTH1R,GNAI2,JPH2,DRD2,GNAZ,PRKCE,SCN7A,PIP5K1B,GNG7,ASB3,GNAO1,SLC8A2,PLA2G4A,NFATC4,TRPC1,ADRA2B,TRPC3,PIK3C2G,TMX4,PLCB1,ADRA1A,ATP2B4,COPS7A,EDNRB,NMT1,SLC18A2,PLCD4,PRKG1,CACNA1C,AVPR1A,LPAR1,ADCYAP1R1,FXYD1,DRD1,KCNJ5,RGS7BP,RGS2,GRK5,GNG12,NPR2,TRPM3,ABCC9,ADCY5,PITPNM2,SLC6A2,PCSK2,GNG11,PLCD1,TRPC6,VILL,PLCD3,TRPC4,CLIC6,RASGRF2,ATP1B2,PLD1,IQCA1,RASD2,LPAR3,PIP5K1C,DRD5,ITPR1": [
+        {
+            "term": "Calcium signaling pathway",
+            "p-value": 5.070807272283902e-29,
+            "overlapping genes": "RYR2,PDE1C,PTGER3,ITPR1,CACNA1C,ADRA1A,RYR3,SLC8A1,SLC8A2,GNA14,EDNRA,EDNRB,HRH2,DRD1,DRD5,PRKCB,ATP2B4,PRKCA,AVPR1A,TPCN1,GNAL,ADRB3,PLCD3,PLCB1,PLCD4,PLCD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Calcium signaling pathway Homo sapiens hsa04020",
+            "p-value": 5.076490129533117e-28,
+            "overlapping genes": "RYR2,PDE1C,PTGER3,ITPR1,CACNA1C,ADRA1A,RYR3,SLC8A1,SLC8A2,GNA14,EDNRA,EDNRB,HRH2,DRD1,DRD5,PRKCB,ATP2B4,PRKCA,AVPR1A,GNAL,ADRB3,PLCD3,PLCB1,PLCD4,PLCD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway Homo sapiens hsa04022",
+            "p-value": 2.7723050900096013e-27,
+            "overlapping genes": "TRPC6,PRKCE,NPR2,PDE2A,ITPR1,ATP2B4,ATP1B2,CACNA1C,ADRA2B,ADRA1A,SLC8A1,ADCY5,NFATC4,SLC8A2,GNAI2,RGS2,EDNRA,EDNRB,ADRB3,PRKG2,MRVI1,PDE5A,PLCB1,PRKG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway",
+            "p-value": 5.807687260612575e-27,
+            "overlapping genes": "TRPC6,PRKCE,NPR2,PDE2A,ITPR1,ATP2B4,ATP1B2,CACNA1C,ADRA2B,ADRA1A,SLC8A1,ADCY5,NFATC4,SLC8A2,GNAI2,RGS2,EDNRA,EDNRB,ADRB3,PRKG2,MRVI1,PDE5A,PLCB1,PRKG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Circadian entrainment Homo sapiens hsa04713",
+            "p-value": 1.262437339718857e-24,
+            "overlapping genes": "RYR2,KCNJ5,ADCYAP1R1,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,RYR3,ADCY5,GNAI2,GNAO1,GNG2,GNG7,PRKG2,GNB5,PLCB1,PRKG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian entrainment",
+            "p-value": 2.9513967922517293e-24,
+            "overlapping genes": "RYR2,KCNJ5,ADCYAP1R1,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,RYR3,ADCY5,GNAI2,GNAO1,GNG2,GNG7,PRKG2,GNB5,PLCB1,PRKG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Morphine addiction Homo sapiens hsa05032",
+            "p-value": 2.816315137086622e-23,
+            "overlapping genes": "KCNJ5,PDE1C,PRKCB,PDE4D,PDE2A,PRKCA,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GRK5,GNG7,PDE4A,DRD1,PDE7B,GNB5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Morphine addiction",
+            "p-value": 3.485590955396042e-23,
+            "overlapping genes": "KCNJ5,PDE1C,PRKCB,PDE4D,PDE2A,PRKCA,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GRK5,GNG7,PDE4A,DRD1,PDE7B,GNB5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Serotonergic synapse Homo sapiens hsa04726",
+            "p-value": 3.6445931695029944e-23,
+            "overlapping genes": "KCNJ5,HTR1E,PRKCB,TRPC1,ITPR1,HTR1B,PLA2G4A,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1,SLC18A2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Dopaminergic synapse Homo sapiens hsa04728",
+            "p-value": 6.196372418719211e-22,
+            "overlapping genes": "KCNJ5,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNAL,GNG7,GNB5,DRD1,DRD2,PLCB1,SLC18A2,DRD5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Dopaminergic synapse",
+            "p-value": 1.5269843369331343e-21,
+            "overlapping genes": "KCNJ5,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNAL,GNG7,GNB5,DRD1,DRD2,PLCB1,SLC18A2,DRD5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "cAMP signaling pathway Homo sapiens hsa04024",
+            "p-value": 4.866384155501449e-21,
+            "overlapping genes": "RYR2,ADCYAP1R1,VIPR2,HTR1E,PDE4D,PTGER2,PTGER3,ATP2B4,HTR1B,ATP1B2,CACNA1C,SSTR2,PLD1,ADCY5,GNAI2,EDNRA,FXYD1,PDE4A,DRD1,DRD2,DRD5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cAMP signaling pathway",
+            "p-value": 1.6829514394092862e-20,
+            "overlapping genes": "RYR2,ADCYAP1R1,VIPR2,EDN3,PDE4D,PTGER2,PTGER3,ATP2B4,HTR1B,ATP1B2,CACNA1C,SSTR2,PLD1,ADCY5,GNAI2,EDNRA,FXYD1,PDE4A,DRD1,DRD2,DRD5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Serotonergic synapse",
+            "p-value": 3.401102804828049e-20,
+            "overlapping genes": "KCNJ5,PRKCB,TRPC1,ITPR1,PLA2G4A,HTR1B,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1,SLC18A2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse",
+            "p-value": 2.9272647225198483e-18,
+            "overlapping genes": "PRKCB,TRPC1,ITPR1,PLA2G4A,PRKCA,CACNA1C,GNG12,PLD1,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse Homo sapiens hsa04724",
+            "p-value": 2.9272647225198483e-18,
+            "overlapping genes": "PRKCB,TRPC1,ITPR1,PLA2G4A,PRKCA,CACNA1C,GNG12,PLD1,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Neuroactive ligand-receptor interaction Homo sapiens hsa04080",
+            "p-value": 4.900400992277262e-18,
+            "overlapping genes": "NPFFR2,ADCYAP1R1,VIPR2,HTR1E,PTGER2,PTGER3,LPAR1,HTR1B,LPAR3,AVPR1A,PTH1R,SSTR2,ADRA2B,ADRA1A,EDNRA,EDNRB,ADRB3,HRH2,DRD1,DRD2,DRD5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Vascular smooth muscle contraction",
+            "p-value": 8.606112880062631e-17,
+            "overlapping genes": "PPP1R14A,EDN3,PRKCB,PRKCE,NPR2,ITPR1,PLA2G4A,PRKCA,AVPR1A,CACNA1C,ADRA1A,ADCY5,EDNRA,MRVI1,PLCB1,PRKG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Vascular smooth muscle contraction Homo sapiens hsa04270",
+            "p-value": 2.1144763937464747e-16,
+            "overlapping genes": "PPP1R14A,PRKCB,PRKCE,NPR2,ITPR1,PLA2G4A,PRKCA,AVPR1A,CACNA1C,ADRA1A,ADCY5,EDNRA,MRVI1,PLCB1,PRKG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Retrograde endocannabinoid signaling Homo sapiens hsa04723",
+            "p-value": 5.019315535787089e-16,
+            "overlapping genes": "KCNJ5,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Neuroactive ligand-receptor interaction",
+            "p-value": 5.062209327624113e-16,
+            "overlapping genes": "NPFFR2,ADCYAP1R1,VIPR2,EDN3,PTGER2,PTGER3,LPAR1,HTR1B,LPAR3,AVPR1A,PTH1R,SSTR2,ADRA2B,ADRA1A,EDNRA,EDNRB,ADRB3,HRH2,DRD1,DRD2,DRD5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oxytocin signaling pathway",
+            "p-value": 9.38680033970065e-15,
+            "overlapping genes": "KCNJ5,RYR2,PRKCB,NPR2,ITPR1,PLA2G4A,PRKCA,CACNA1C,RYR3,ADCY5,NFATC4,GNAI2,GNAO1,RGS2,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Renin secretion",
+            "p-value": 1.3326671036781187e-14,
+            "overlapping genes": "EDNRA,ADCYAP1R1,EDN3,ADRB3,PDE1C,PTGER2,ITPR1,PRKG2,CACNA1C,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oxytocin signaling pathway Homo sapiens hsa04921",
+            "p-value": 1.3788839085601032e-14,
+            "overlapping genes": "KCNJ5,RYR2,PRKCB,NPR2,ITPR1,PLA2G4A,PRKCA,CACNA1C,RYR3,ADCY5,NFATC4,GNAI2,GNAO1,RGS2,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Salivary secretion",
+            "p-value": 1.848367898700749e-14,
+            "overlapping genes": "ADRB3,PRKCB,ITPR1,ATP2B4,PRKG2,PRKCA,ATP1B2,PLCB1,ADRA1A,RYR3,PRKG1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Apelin signaling pathway",
+            "p-value": 4.3414960275395247e-14,
+            "overlapping genes": "RYR2,PRKCE,ITPR1,GNG12,GNG11,RYR3,SLC8A1,ADCY5,SLC8A2,GNAI2,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cholinergic synapse Homo sapiens hsa04725",
+            "p-value": 5.5696350933019316e-14,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Renin secretion Homo sapiens hsa04924",
+            "p-value": 6.586668289004343e-14,
+            "overlapping genes": "EDNRA,ADCYAP1R1,ADRB3,PDE1C,PTGER2,ITPR1,PRKG2,CACNA1C,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cholinergic synapse",
+            "p-value": 7.054032006218644e-14,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Salivary secretion Homo sapiens hsa04970",
+            "p-value": 9.59592631759052e-14,
+            "overlapping genes": "ADRB3,PRKCB,ITPR1,ATP2B4,PRKG2,PRKCA,ATP1B2,PLCB1,ADRA1A,RYR3,PRKG1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Retrograde endocannabinoid signaling",
+            "p-value": 1.395882809308137e-13,
+            "overlapping genes": "KCNJ5,PRKCB,ITPR1,PRKCA,CACNA1C,GNG12,GNG11,ADCY5,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Long-term depression Homo sapiens hsa04730",
+            "p-value": 1.3142049255648949e-12,
+            "overlapping genes": "GNAO1,GNAZ,PRKCB,ITPR1,PRKG2,PLA2G4A,PRKCA,PLCB1,PRKG1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Long-term depression",
+            "p-value": 1.5645340681200074e-12,
+            "overlapping genes": "GNAO1,GNAZ,PRKCB,ITPR1,PRKG2,PLA2G4A,PRKCA,PLCB1,PRKG1,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phospholipase D signaling pathway Homo sapiens hsa04072",
+            "p-value": 1.6727889391970466e-12,
+            "overlapping genes": "LPAR1,PLA2G4A,PRKCA,LPAR3,AVPR1A,AGPAT1,PLD1,ADCY5,AGPAT4,CXCR1,PIP5K1B,PIP5K1C,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Gap junction",
+            "p-value": 1.954656548581256e-12,
+            "overlapping genes": "PRKCB,ITPR1,LPAR1,PRKG2,PRKCA,DRD1,PLCB1,DRD2,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Gap junction Homo sapiens hsa04540",
+            "p-value": 2.533347088463015e-12,
+            "overlapping genes": "PRKCB,ITPR1,LPAR1,PRKG2,PRKCA,DRD1,PLCB1,DRD2,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "GABAergic synapse Homo sapiens hsa04727",
+            "p-value": 2.533347088463015e-12,
+            "overlapping genes": "GNAO1,GNG2,PRKCB,GNG7,PRKCA,CACNA1C,GNB5,GNG12,GNG11,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Phospholipase D signaling pathway",
+            "p-value": 2.5964978216293683e-12,
+            "overlapping genes": "LPAR1,PLA2G4A,PRKCA,LPAR3,AVPR1A,AGPAT1,PLD1,ADCY5,AGPAT4,CXCR1,PIP5K1B,PIP5K1C,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "GABAergic synapse",
+            "p-value": 3.2623605485586577e-12,
+            "overlapping genes": "GNAO1,GNG2,PRKCB,GNG7,PRKCA,CACNA1C,GNB5,GNG12,GNG11,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phosphatidylinositol signaling system",
+            "p-value": 8.462247408847014e-12,
+            "overlapping genes": "INPP5F,PRKCB,ITPR1,PRKCA,PIP5K1B,PIK3C2G,PIP5K1C,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Gastric acid secretion",
+            "p-value": 1.1726377559188184e-11,
+            "overlapping genes": "PRKCB,HRH2,ITPR1,KCNJ15,PRKCA,ATP1B2,SSTR2,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Gastric acid secretion Homo sapiens hsa04971",
+            "p-value": 1.1726377559188184e-11,
+            "overlapping genes": "PRKCB,HRH2,ITPR1,KCNJ15,PRKCA,ATP1B2,SSTR2,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Aldosterone synthesis and secretion",
+            "p-value": 1.3204952543682776e-11,
+            "overlapping genes": "KCNJ5,PRKCB,PRKCE,PDE2A,ITPR1,ATP2B4,PRKCA,ATP1B2,CACNA1C,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Human cytomegalovirus infection",
+            "p-value": 1.5075036193287896e-11,
+            "overlapping genes": "PRKCB,PTGER2,PTGER3,ITPR1,PRKCA,GNG12,GNG11,ADCY5,NFATC4,GNAI2,GNAO1,GNG2,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 9.117266145546609e-11,
+            "overlapping genes": "PRKCB,PTGER2,PTGER3,LPAR1,PRKCA,LPAR3,GNG12,PLD1,GNG11,ADCY5,GNAI2,EDNRA,GNG2,EDNRB,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Phosphatidylinositol signaling system Homo sapiens hsa04070",
+            "p-value": 2.0425152483425962e-10,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,PIP5K1B,PIK3C2G,PIP5K1C,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Relaxin signaling pathway",
+            "p-value": 2.0523980170014792e-10,
+            "overlapping genes": "GNAO1,GNG2,EDNRB,GNG7,PRKCA,GNB5,GNG12,PLCB1,GNG11,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Parathyroid hormone synthesis, secretion and action",
+            "p-value": 4.912243167879637e-10,
+            "overlapping genes": "PRKCB,PDE4D,ITPR1,PDE4A,PRKCA,PTH1R,PLD1,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes",
+            "p-value": 7.630676103857435e-10,
+            "overlapping genes": "RYR2,ATP2B4,SCN7A,PRKCA,ATP1B2,CACNA1C,PLCB1,ADRA1A,SLC8A1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes Homo sapiens hsa04261",
+            "p-value": 7.630676103857435e-10,
+            "overlapping genes": "RYR2,ATP2B4,SCN7A,PRKCA,ATP1B2,CACNA1C,PLCB1,ADRA1A,SLC8A1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pancreatic secretion Homo sapiens hsa04972",
+            "p-value": 3.6531106345515313e-09,
+            "overlapping genes": "RYR2,PRKCB,TRPC1,ITPR1,ATP2B4,PRKCA,ATP1B2,PLCB1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Alcoholism Homo sapiens hsa05034",
+            "p-value": 5.715741142045757e-09,
+            "overlapping genes": "GNAO1,GNG2,GNG7,GNB5,DRD1,GNG12,DRD2,GNG11,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Inositol phosphate metabolism",
+            "p-value": 8.003503109388193e-09,
+            "overlapping genes": "INPP5F,PIK3C2G,PIP5K1B,PIP5K1C,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pancreatic secretion",
+            "p-value": 8.11701513375535e-09,
+            "overlapping genes": "RYR2,PRKCB,TRPC1,ITPR1,ATP2B4,PRKCA,ATP1B2,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Chemokine signaling pathway Homo sapiens hsa04062",
+            "p-value": 9.027483888532597e-09,
+            "overlapping genes": "GNG2,GRK5,CXCR1,PRKCB,GNG7,GNB5,GNG12,PLCB1,GNG11,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemokine signaling pathway",
+            "p-value": 1.5515640100434343e-08,
+            "overlapping genes": "GNG2,GRK5,CXCR1,PRKCB,GNG7,GNB5,GNG12,PLCB1,GNG11,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Alcoholism",
+            "p-value": 1.7226956872096386e-08,
+            "overlapping genes": "GNAO1,GNG2,GNG7,GNB5,DRD1,GNG12,DRD2,GNG11,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Aldosterone synthesis and secretion Homo sapiens hsa04925",
+            "p-value": 1.8448074797716914e-08,
+            "overlapping genes": "PRKCB,PRKCE,PDE2A,ITPR1,PRKCA,CACNA1C,PLCB1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Insulin secretion Homo sapiens hsa04911",
+            "p-value": 2.7091130712156532e-08,
+            "overlapping genes": "RYR2,ADCYAP1R1,PRKCB,PRKCA,ATP1B2,CACNA1C,PLCB1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Insulin secretion",
+            "p-value": 2.973047486223363e-08,
+            "overlapping genes": "RYR2,ADCYAP1R1,PRKCB,PRKCA,ATP1B2,CACNA1C,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "GnRH signaling pathway",
+            "p-value": 4.262889269164297e-08,
+            "overlapping genes": "PRKCB,ITPR1,PLA2G4A,PRKCA,CACNA1C,PLCB1,PLD1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "GnRH signaling pathway Homo sapiens hsa04912",
+            "p-value": 4.6519854257389465e-08,
+            "overlapping genes": "PRKCB,ITPR1,PLA2G4A,PRKCA,CACNA1C,PLCB1,PLD1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pathways in cancer",
+            "p-value": 5.572665884371669e-08,
+            "overlapping genes": "PRKCB,PTGER2,PTGER3,LPAR1,PRKCA,LPAR3,GNG12,GNG11,ADCY5,GNAI2,EDNRA,GNG2,EDNRB,GNG7,GNB5,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Purine metabolism",
+            "p-value": 7.817407951766612e-08,
+            "overlapping genes": "PDE1C,NPR2,PDE4D,PDE2A,PDE4A,PDE5A,PDE6B,PDE7B,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Inflammatory mediator regulation of TRP channels Homo sapiens hsa04750",
+            "p-value": 8.336739847424259e-08,
+            "overlapping genes": "PRKCB,PRKCE,PTGER2,ITPR1,PLA2G4A,PRKCA,PLCB1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Human immunodeficiency virus 1 infection",
+            "p-value": 1.0762803313354084e-07,
+            "overlapping genes": "GNAO1,GNG2,PRKCB,GNG7,ITPR1,PRKCA,GNB5,GNG12,GNG11,NFATC4,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Inositol phosphate metabolism Homo sapiens hsa00562",
+            "p-value": 1.5036226756704896e-07,
+            "overlapping genes": "PIK3C2G,PIP5K1B,PIP5K1C,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Endocrine and other factor-regulated calcium reabsorption Homo sapiens hsa04961",
+            "p-value": 2.529807578968953e-07,
+            "overlapping genes": "PRKCB,PRKCA,PTH1R,ATP1B2,PLCB1,SLC8A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cocaine addiction",
+            "p-value": 2.877981238678551e-07,
+            "overlapping genes": "DRD1,DRD2,RGS9,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cocaine addiction Homo sapiens hsa05030",
+            "p-value": 3.2645565302087e-07,
+            "overlapping genes": "DRD1,DRD2,RGS9,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation Homo sapiens hsa04611",
+            "p-value": 4.560146179486652e-07,
+            "overlapping genes": "P2RY12,ITPR1,PLA2G4A,PRKG2,PLCB1,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation",
+            "p-value": 5.492752495855075e-07,
+            "overlapping genes": "P2RY12,ITPR1,PLA2G4A,PRKG2,PLCB1,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Fc gamma R-mediated phagocytosis",
+            "p-value": 6.134193806718107e-07,
+            "overlapping genes": "PRKCB,PRKCE,PLA2G4A,PRKCA,PIP5K1B,PIP5K1C,PLD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Inflammatory mediator regulation of TRP channels",
+            "p-value": 6.201255260850831e-07,
+            "overlapping genes": "PRKCB,PRKCE,PTGER2,ITPR1,PLA2G4A,PRKCA,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Ras signaling pathway Homo sapiens hsa04014",
+            "p-value": 6.514761646480372e-07,
+            "overlapping genes": "GNG2,PRKCB,GNG7,RASGRF2,PLA2G4A,PRKCA,GNB5,GNG12,PLD1,GNG11",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Endocrine and other factor-regulated calcium reabsorption",
+            "p-value": 6.584085047309117e-07,
+            "overlapping genes": "PRKCB,PRKCA,PTH1R,ATP1B2,PLCB1,SLC8A1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Purine metabolism Homo sapiens hsa00230",
+            "p-value": 7.022788734883354e-07,
+            "overlapping genes": "PDE1C,NPR2,PDE4D,PDE2A,PDE4A,PDE5A,PDE6B,PDE7B,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of lipolysis in adipocytes",
+            "p-value": 7.340450586941263e-07,
+            "overlapping genes": "ADRB3,PTGER3,PRKG2,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Regulation of lipolysis in adipocytes Homo sapiens hsa04923",
+            "p-value": 7.340450586941263e-07,
+            "overlapping genes": "ADRB3,PTGER3,PRKG2,PRKG1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ras signaling pathway",
+            "p-value": 8.264911579532235e-07,
+            "overlapping genes": "GNG2,PRKCB,GNG7,RASGRF2,PLA2G4A,PRKCA,GNB5,GNG12,PLD1,GNG11",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Fc gamma R-mediated phagocytosis Homo sapiens hsa04666",
+            "p-value": 9.67230337723631e-07,
+            "overlapping genes": "PRKCB,PRKCE,PLA2G4A,PRKCA,PIP5K1B,PIP5K1C,PLD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Melanogenesis",
+            "p-value": 1.5821480923974332e-06,
+            "overlapping genes": "GNAO1,EDNRB,PRKCB,PRKCA,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Melanogenesis Homo sapiens hsa04916",
+            "p-value": 1.5821480923974332e-06,
+            "overlapping genes": "GNAO1,EDNRB,PRKCB,PRKCA,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "AGE-RAGE signaling pathway in diabetic complications",
+            "p-value": 1.692106907947677e-06,
+            "overlapping genes": "PRKCB,PRKCE,PRKCA,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "AGE-RAGE signaling pathway in diabetic complications Homo sapiens hsa04933",
+            "p-value": 1.692106907947677e-06,
+            "overlapping genes": "PRKCB,PRKCE,PRKCA,PLCB1,PLCD3,PLCD4,PLCD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amphetamine addiction Homo sapiens hsa05031",
+            "p-value": 2.1452687846081738e-06,
+            "overlapping genes": "PRKCB,PRKCA,CACNA1C,DRD1,SLC18A2,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amphetamine addiction",
+            "p-value": 2.3421215401770225e-06,
+            "overlapping genes": "PRKCB,PRKCA,CACNA1C,DRD1,SLC18A2,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway",
+            "p-value": 2.9207273563087274e-06,
+            "overlapping genes": "GNAO1,PRKCB,LPAR1,PRKCA,LPAR3,DRD2,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Thyroid hormone synthesis Homo sapiens hsa04918",
+            "p-value": 3.0228259725823054e-06,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,ATP1B2,PLCB1,ADCY5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Rap1 signaling pathway Homo sapiens hsa04015",
+            "p-value": 3.1577275238038815e-06,
+            "overlapping genes": "GNAO1,PRKCB,LPAR1,PRKCA,LPAR3,DRD2,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Thyroid hormone synthesis",
+            "p-value": 3.560178033745988e-06,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,ATP1B2,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Thyroid hormone signaling pathway",
+            "p-value": 4.039682828956882e-06,
+            "overlapping genes": "PRKCB,PRKCA,ATP1B2,PLCD3,PLCB1,PLCD4,PLCD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Thyroid hormone signaling pathway Homo sapiens hsa04919",
+            "p-value": 4.7939752915848555e-06,
+            "overlapping genes": "PRKCB,PRKCA,ATP1B2,PLCD3,PLCB1,PLCD4,PLCD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Choline metabolism in cancer",
+            "p-value": 2.0805789423339037e-05,
+            "overlapping genes": "PRKCB,PLA2G4A,PRKCA,PIP5K1B,PIP5K1C,PLD1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Estrogen signaling pathway Homo sapiens hsa04915",
+            "p-value": 2.0805789423339037e-05,
+            "overlapping genes": "GNAO1,KCNJ5,ITPR1,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Choline metabolism in cancer Homo sapiens hsa05231",
+            "p-value": 2.3317528016851695e-05,
+            "overlapping genes": "PRKCB,PLA2G4A,PRKCA,PIP5K1B,PIP5K1C,PLD1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Long-term potentiation Homo sapiens hsa04720",
+            "p-value": 3.576670867262041e-05,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,CACNA1C,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Long-term potentiation",
+            "p-value": 3.847813647284696e-05,
+            "overlapping genes": "PRKCB,ITPR1,PRKCA,CACNA1C,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Sphingolipid signaling pathway Homo sapiens hsa04071",
+            "p-value": 6.161733688799352e-05,
+            "overlapping genes": "PRKCB,PRKCE,PRKCA,PLD1,PLCB1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Axon guidance",
+            "p-value": 7.36747796229431e-05,
+            "overlapping genes": "TRPC6,TRPC3,TRPC4,TRPC1,PRKCA,NFATC4,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Sphingolipid signaling pathway",
+            "p-value": 7.396374260978967e-05,
+            "overlapping genes": "PRKCB,PRKCE,PRKCA,PLD1,PLCB1,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Estrogen signaling pathway",
+            "p-value": 0.0001135877469039468,
+            "overlapping genes": "GNAO1,KCNJ5,ITPR1,PLCB1,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Parkinson's disease Homo sapiens hsa05012",
+            "p-value": 0.00015609842119914476,
+            "overlapping genes": "GNAL,DRD1,DRD2,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Parkinson disease",
+            "p-value": 0.00016847546107089933,
+            "overlapping genes": "GNAL,DRD1,DRD2,SLC18A2,ADCY5,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glycerophospholipid metabolism Homo sapiens hsa00564",
+            "p-value": 0.00020363585296828717,
+            "overlapping genes": "PLA2G4A,AGPAT1,PLD1,LPIN1,AGPAT4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycerophospholipid metabolism",
+            "p-value": 0.0002244827066086528,
+            "overlapping genes": "PLA2G4A,PLD1,AGPAT1,LPIN1,AGPAT4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Kaposi sarcoma-associated herpesvirus infection",
+            "p-value": 0.00022805572611612167,
+            "overlapping genes": "GNG2,GNG7,ITPR1,GNB5,GNG12,GNG11,NFATC4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Amoebiasis Homo sapiens hsa05146",
+            "p-value": 0.0002587519019564365,
+            "overlapping genes": "GNA14,GNAL,PRKCB,PRKCA,PLCB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chagas disease (American trypanosomiasis)",
+            "p-value": 0.0002968580466066142,
+            "overlapping genes": "GNAO1,GNA14,GNAL,PLCB1,GNAI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Chagas disease (American trypanosomiasis) Homo sapiens hsa05142",
+            "p-value": 0.0003104601595134651,
+            "overlapping genes": "GNAO1,GNA14,GNAL,PLCB1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amoebiasis",
+            "p-value": 0.00033907679327739863,
+            "overlapping genes": "GNA14,GNAL,PRKCB,PRKCA,PLCB1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Olfactory transduction Homo sapiens hsa04740",
+            "p-value": 0.0005832458830363022,
+            "overlapping genes": "RGS2,GNAL,PDE1C,GNG7,PDE2A,PRKG2,PRKG1,SLC8A1,SLC8A2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cortisol synthesis and secretion",
+            "p-value": 0.0006294736919521263,
+            "overlapping genes": "ITPR1,CACNA1C,PLCB1,ADCY5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 0.000712892384649052,
+            "overlapping genes": "GNG2,GNG7,LPAR1,PRKCA,LPAR3,GNB5,GNG12,GNG11",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 0.0009587549372234633,
+            "overlapping genes": "GNG2,GNG7,LPAR1,PRKCA,LPAR3,GNB5,GNG12,GNG11",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cardiac muscle contraction",
+            "p-value": 0.0009989754448731243,
+            "overlapping genes": "RYR2,ATP1B2,CACNA1C,SLC8A1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cardiac muscle contraction Homo sapiens hsa04260",
+            "p-value": 0.0009989754448731243,
+            "overlapping genes": "RYR2,ATP1B2,CACNA1C,SLC8A1",
+            "database": "KEGG_2016"
+        }
+    ],
+    "STAT5A,THRA,NTRK2,IRS1,PGRMC1,ITGA3,EPHA4,RTN4,SPHKAP,PPARA,ITGA1,SEMA6D,PRUNE2,KLHDC1,NFE2L2,IL4R,PGF,HLF,NCAM1,STAT5B,SEMA3A,LEPR,EPHB1,EFNA5,EPHB6,FADS2,RRAS,NTN1,PIK3R1,EFNB1,SORBS3,RXRG,CYP11A1,EPHA2,FAS,CHRFAM7A,PLXNA2,NEFH,NMI,SSBP2,SEMA3E,CAV1,CHRNA4,ZFP90,UBQLNL,STAT6,MS4A2,CISH,IQSEC2,PLEKHO1,CRK,CDH8,SEMA3B,SEMA3C,NTRK1,IKBKE,BDNF,MPL,FOSL2,PER1,NR3C1,FEZ2,SDPR,FADS1,TRAF3IP2,NPY1R,EFS,MRAP2,ARNTL,MCHR1,LRRN3,PER2,SOS2,FAIM2,AHR,MMGT1,ZBTB7C,MED21,VPS37A,MAP1B,TRIM6,NELL2,CD40,MFSD2A,SEMA5A,FER,KIRREL3,PDGFRA,SPRED1,RAP1A,EPHA7,LRP1B,HSD11B1,CSNK2A2,GAB1,NPAS4,SEMA3D,USP2,TEF,CRY2,GIPC2,YPEL5,NDN": [
+        {
+            "term": "Axon guidance",
+            "p-value": 1.7877091891760885e-18,
+            "overlapping genes": "SEMA5A,EPHB6,EPHA4,EPHA7,SEMA3C,SEMA3D,SEMA6D,SEMA3A,SEMA3B,SEMA3E,PIK3R1,EFNA5,NTN1,EFNB1,RRAS,PLXNA2,EPHB1,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Axon guidance Homo sapiens hsa04360",
+            "p-value": 3.7285272482468676e-18,
+            "overlapping genes": "SEMA5A,EPHB6,EPHA4,EPHA7,SEMA3C,SEMA3D,SEMA6D,SEMA3A,SEMA3B,SEMA3E,EFNA5,NTN1,EFNB1,PLXNA2,EPHB1,EPHA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ras signaling pathway",
+            "p-value": 2.828224409369491e-09,
+            "overlapping genes": "NTRK1,PDGFRA,NTRK2,RAP1A,RRAS,BDNF,GAB1,PIK3R1,EFNA5,SOS2,PGF,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Neurotrophin signaling pathway Homo sapiens hsa04722",
+            "p-value": 1.1634949610072373e-08,
+            "overlapping genes": "NTRK1,NTRK2,RAP1A,IRS1,BDNF,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Neurotrophin signaling pathway",
+            "p-value": 1.2516718447463888e-08,
+            "overlapping genes": "NTRK1,NTRK2,RAP1A,IRS1,BDNF,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "MAPK signaling pathway",
+            "p-value": 3.7811671405313655e-08,
+            "overlapping genes": "NTRK1,PDGFRA,NTRK2,RAP1A,RRAS,BDNF,FAS,EFNA5,SOS2,CRK,PGF,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Jak-STAT signaling pathway Homo sapiens hsa04630",
+            "p-value": 1.2699147622828698e-07,
+            "overlapping genes": "STAT5A,STAT5B,IL4R,CISH,MPL,LEPR,STAT6,PIK3R1,SOS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "JAK-STAT signaling pathway",
+            "p-value": 1.7464650638425295e-07,
+            "overlapping genes": "STAT5A,PDGFRA,STAT5B,CISH,MPL,LEPR,STAT6,PIK3R1,SOS2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 3.0989555212561864e-07,
+            "overlapping genes": "NTRK1,PDGFRA,NTRK2,IRS1,BDNF,ITGA3,ITGA1,PIK3R1,EFNA5,SOS2,PGF,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion",
+            "p-value": 8.93533737228852e-07,
+            "overlapping genes": "PDGFRA,RAP1A,ITGA3,CAV1,ITGA1,PIK3R1,SOS2,CRK,PGF",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 1.0122149213451262e-06,
+            "overlapping genes": "PDGFRA,RAP1A,ITGA3,CAV1,ITGA1,PIK3R1,SOS2,CRK,PGF",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ras signaling pathway Homo sapiens hsa04014",
+            "p-value": 2.6550427925118034e-06,
+            "overlapping genes": "PDGFRA,RAP1A,RRAS,GAB1,PIK3R1,EFNA5,SOS2,PGF,EPHA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pathways in cancer",
+            "p-value": 3.690188708543725e-06,
+            "overlapping genes": "STAT5A,NTRK1,PDGFRA,STAT5B,ITGA3,PIK3R1,PGF,FAS,STAT6,RXRG,SOS2,CRK,NFE2L2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "ErbB signaling pathway",
+            "p-value": 4.7300156932982425e-06,
+            "overlapping genes": "STAT5A,STAT5B,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "ErbB signaling pathway Homo sapiens hsa04012",
+            "p-value": 5.803486323696584e-06,
+            "overlapping genes": "STAT5A,STAT5B,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 6.383040060653794e-06,
+            "overlapping genes": "STAT5A,NTRK1,PDGFRA,STAT5B,ITGA3,FAS,PIK3R1,RXRG,SOS2,CRK,PGF",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "MAPK signaling pathway Homo sapiens hsa04010",
+            "p-value": 6.8375587222252374e-06,
+            "overlapping genes": "NTRK1,PDGFRA,NTRK2,RAP1A,RRAS,BDNF,FAS,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 1.054574871958279e-05,
+            "overlapping genes": "PDGFRA,IL4R,IRS1,ITGA3,ITGA1,PIK3R1,EFNA5,SOS2,PGF,EPHA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Rap1 signaling pathway",
+            "p-value": 1.26378772288661e-05,
+            "overlapping genes": "PDGFRA,RAP1A,RRAS,PIK3R1,EFNA5,CRK,PGF,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway Homo sapiens hsa04015",
+            "p-value": 1.354134189338773e-05,
+            "overlapping genes": "PDGFRA,RAP1A,RRAS,PIK3R1,EFNA5,CRK,PGF,EPHA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian rhythm",
+            "p-value": 1.639950769981478e-05,
+            "overlapping genes": "PER2,PER1,CRY2,ARNTL",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Circadian rhythm Homo sapiens hsa04710",
+            "p-value": 1.639950769981478e-05,
+            "overlapping genes": "PER2,PER1,CRY2,ARNTL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hepatitis B",
+            "p-value": 2.158270589249584e-05,
+            "overlapping genes": "STAT5A,STAT5B,FAS,STAT6,PIK3R1,SOS2,IKBKE",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Non-small cell lung cancer",
+            "p-value": 2.2879714991013985e-05,
+            "overlapping genes": "STAT5A,STAT5B,PIK3R1,SOS2,RXRG",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Renal cell carcinoma Homo sapiens hsa05211",
+            "p-value": 2.2879714991013985e-05,
+            "overlapping genes": "RAP1A,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Renal cell carcinoma",
+            "p-value": 2.647066866178224e-05,
+            "overlapping genes": "RAP1A,GAB1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Acute myeloid leukemia",
+            "p-value": 2.8422720821613458e-05,
+            "overlapping genes": "STAT5A,PER2,STAT5B,PIK3R1,SOS2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Prolactin signaling pathway",
+            "p-value": 3.495571092383986e-05,
+            "overlapping genes": "STAT5A,STAT5B,CISH,PIK3R1,SOS2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Prolactin signaling pathway Homo sapiens hsa04917",
+            "p-value": 3.495571092383986e-05,
+            "overlapping genes": "STAT5A,STAT5B,CISH,PIK3R1,SOS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chronic myeloid leukemia Homo sapiens hsa05220",
+            "p-value": 3.737354269412793e-05,
+            "overlapping genes": "STAT5A,STAT5B,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chronic myeloid leukemia",
+            "p-value": 4.541117644356603e-05,
+            "overlapping genes": "STAT5A,STAT5B,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Measles Homo sapiens hsa05162",
+            "p-value": 7.371166691636327e-05,
+            "overlapping genes": "STAT5A,STAT5B,CSNK2A2,FAS,PIK3R1,IKBKE",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Measles",
+            "p-value": 0.00010111813889149243,
+            "overlapping genes": "STAT5A,STAT5B,CSNK2A2,FAS,PIK3R1,IKBKE",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phospholipase D signaling pathway Homo sapiens hsa04072",
+            "p-value": 0.00010111813889149243,
+            "overlapping genes": "PDGFRA,RRAS,GAB1,PIK3R1,MS4A2,SOS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hepatitis B Homo sapiens hsa05161",
+            "p-value": 0.00010909696381918046,
+            "overlapping genes": "STAT5A,STAT5B,FAS,STAT6,PIK3R1,IKBKE",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton Homo sapiens hsa04810",
+            "p-value": 0.00012094181160670764,
+            "overlapping genes": "PDGFRA,RRAS,ITGA3,ITGA1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Phospholipase D signaling pathway",
+            "p-value": 0.00012199543944569271,
+            "overlapping genes": "PDGFRA,RRAS,GAB1,PIK3R1,MS4A2,SOS2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton",
+            "p-value": 0.00013184015582006083,
+            "overlapping genes": "PDGFRA,RRAS,ITGA3,ITGA1,PIK3R1,SOS2,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Th17 cell differentiation",
+            "p-value": 0.00018419692362055137,
+            "overlapping genes": "STAT5A,STAT5B,STAT6,AHR,RXRG",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Acute myeloid leukemia Homo sapiens hsa05221",
+            "p-value": 0.0002124784049976673,
+            "overlapping genes": "STAT5A,STAT5B,PIK3R1,SOS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Herpes simplex infection Homo sapiens hsa05168",
+            "p-value": 0.0003929515706359564,
+            "overlapping genes": "PER2,PER1,CSNK2A2,FAS,IKBKE,ARNTL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adipocytokine signaling pathway Homo sapiens hsa04920",
+            "p-value": 0.00046859064714622247,
+            "overlapping genes": "IRS1,LEPR,PPARA,RXRG",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adipocytokine signaling pathway",
+            "p-value": 0.000494616446915787,
+            "overlapping genes": "IRS1,LEPR,PPARA,RXRG",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "cAMP signaling pathway Homo sapiens hsa04024",
+            "p-value": 0.000577909940247362,
+            "overlapping genes": "RAP1A,RRAS,BDNF,NPY1R,PIK3R1,PPARA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Bacterial invasion of epithelial cells",
+            "p-value": 0.0005788621404614867,
+            "overlapping genes": "CAV1,GAB1,PIK3R1,CRK",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Proteoglycans in cancer",
+            "p-value": 0.0006415190837243525,
+            "overlapping genes": "RRAS,CAV1,GAB1,FAS,PIK3R1,SOS2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Proteoglycans in cancer Homo sapiens hsa05205",
+            "p-value": 0.0006415190837243525,
+            "overlapping genes": "RRAS,CAV1,GAB1,FAS,PIK3R1,SOS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Bacterial invasion of epithelial cells Homo sapiens hsa05100",
+            "p-value": 0.000706416066528327,
+            "overlapping genes": "CAV1,GAB1,PIK3R1,CRK",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cAMP signaling pathway",
+            "p-value": 0.0007849487317990075,
+            "overlapping genes": "RAP1A,RRAS,BDNF,NPY1R,PIK3R1,PPARA",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "CNTN1,MTMR9,CDH20,EPB41L3,PCDH7,CALN1,SYT10,SBDS,CAMK2A,RIMS3,GPM6A,SV2B,RBMS1,MTMR8,TRIM9,KIAA1614,GJB3,ARHGEF9,ARL10,VPS39,FTO,STX7,DMC1,LRRTM1,VPS11,ERC1,NRXN3,SCN11A,NLGN3,VAMP3,SCN5A,KCNAB1,IGSF9B,SV2A,PRNP,ZNF157,STX12,SYTL4,NEGR1,CNTNAP4,MTMR7,SYT9,SNAP25,KLF8,KCNG1,MPP2,BIN3,BEGAIN,KCTD17,CAMK2G,GRIA3,ANKRD42,RAB34,IQSEC3,HAPLN2,NRXN1,KCTD11,PBXIP1,RAB40A,MYO16,EMILIN1,NXPH2,SYDE1,SCN2B,COCH,ZDHHC15,TSPAN11,KCNH5,TRAK1,WFS1,EGFLAM,ZC3H12B,SYT15,MAST4,LIX1,KCNA2,CDH23,MAGI2,EPS8,GJC1,SNCG,NAPG,ASB12,CIB2,STXBP5L,LONRF3,MPP1,EPB41L1,CBLN4,GLRB,MYCBP2,VAMP5,CDH18,VAMP4,ASB2,OPTC,KLHL15,OPCML,ZMAT3,USH1G,PARD6G,KCTD2,GRIK5": [
+        {
+            "term": "SNARE interactions in vesicular transport",
+            "p-value": 2.419832539737939e-05,
+            "overlapping genes": "STX7,VAMP4,VAMP5,VAMP3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "SNARE interactions in vesicular transport Homo sapiens hsa04130",
+            "p-value": 2.7316576131704516e-05,
+            "overlapping genes": "STX7,VAMP4,VAMP5,VAMP3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cell adhesion molecules (CAMs) Homo sapiens hsa04514",
+            "p-value": 0.0008425826210029067,
+            "overlapping genes": "NLGN3,NEGR1,NRXN1,CNTN1,NRXN3",
+            "database": "KEGG_2016"
+        }
+    ],
+    "DKK3,EFEMP2,TLE2,FZD7,NHLH2,WNT5B,SIK3,WIF1,DACT3,PKNOX2,YAP1,TEAD3,FZD1,POU2F2,AMOT,CDH17,PRICKLE1,WLS,CAPNS2,ANKRD11,SNX2,NTRK3,SOX13,SORCS2,SNX31,USP44,RSPO3,TFCP2L1,TBX3,KREMEN1,TCF21,PRICKLE2,ZNRF3,SMAD3,PTPRU,NKD1,MAX,C9orf3,MIXL1,EPAS1,FOXO1,PRICKLE3,HCFC2,USP27X,LIX1L,HDAC5,TBL1X,FAT3,CHRNB1,TBX6,RSPO2,DCHS2,SGCA,ROR2,ISL1,FOXO4,ZNF25,WNT2B,ATP11C,NES,RSPO1,LRP4,MEIS2,WWC3,DLG5,ROR1,HOXB2,L1TD1,EMX2,UNC45A,SGCG,PRX,PRRG4,DCHS1,TCF7L2,AXIN2,CHRNA7,LYNX1,WWTR1,TEAD1,FOXP2,EVX1,POU3F1,TCF4,MOCS2,ZEB1,NTSR1,HIF3A,VANGL2,SUPT3H,FRMD6,WNT16,TCF7L1": [
+        {
+            "term": "Wnt signaling pathway",
+            "p-value": 1.2395441794826534e-26,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,PRICKLE2,PRICKLE3,AXIN2,PRICKLE1,WNT16,NKD1,VANGL2,ZNRF3,WIF1,RSPO2,RSPO3,ROR1,ROR2,TBL1X,RSPO1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hippo signaling pathway",
+            "p-value": 8.671154812450622e-19,
+            "overlapping genes": "YAP1,FZD1,WWTR1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16,NKD1,AMOT,FRMD6,DCHS1,TEAD1,TEAD3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hippo signaling pathway Homo sapiens hsa04390",
+            "p-value": 1.4196327089759093e-17,
+            "overlapping genes": "YAP1,FZD1,WWTR1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16,NKD1,AMOT,FRMD6,TEAD1,TEAD3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Wnt signaling pathway Homo sapiens hsa04310",
+            "p-value": 1.3438756045770777e-16,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,PRICKLE2,AXIN2,PRICKLE1,WNT16,NKD1,VANGL2,WIF1,TBL1X",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Basal cell carcinoma Homo sapiens hsa05217",
+            "p-value": 1.6365017663417603e-10,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,AXIN2,WNT16",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Basal cell carcinoma",
+            "p-value": 5.05029148444152e-10,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,AXIN2,WNT16",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Gastric cancer",
+            "p-value": 1.9751840005950967e-09,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16,CDH17",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Signaling pathways regulating pluripotency of stem cells",
+            "p-value": 1.5058095410854174e-08,
+            "overlapping genes": "FZD1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16,ISL1,TBX3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Signaling pathways regulating pluripotency of stem cells Homo sapiens hsa04550",
+            "p-value": 2.0598646327261037e-08,
+            "overlapping genes": "FZD1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16,ISL1,TBX3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hepatocellular carcinoma",
+            "p-value": 1.0276585792701718e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,FZD7,AXIN2,WNT16",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 3.1043067859538203e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,EPAS1,MAX,FZD7,AXIN2,WNT16,FOXO1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Melanogenesis",
+            "p-value": 4.2100426536562096e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,WNT16",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Melanogenesis Homo sapiens hsa04916",
+            "p-value": 4.2100426536562096e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,WNT16",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Breast cancer",
+            "p-value": 4.2277324517343803e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,AXIN2,WNT16",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cushing syndrome",
+            "p-value": 7.682209966743814e-07,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,AXIN2,WNT16",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer",
+            "p-value": 6.901353300803613e-06,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,SMAD3,WNT2B,WNT5B,EPAS1,MAX,FZD7,AXIN2,WNT16,FOXO1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 4.5666480922909114e-05,
+            "overlapping genes": "FZD1,TCF7L2,TCF7L1,WNT2B,WNT5B,FZD7,AXIN2,WNT16,FOXO1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Colorectal cancer Homo sapiens hsa05210",
+            "p-value": 0.0001988353163803604,
+            "overlapping genes": "TCF7L2,TCF7L1,SMAD3,AXIN2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+            "p-value": 0.00035393653858457235,
+            "overlapping genes": "TCF7L2,TCF7L1,SGCA,SGCG",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC) Homo sapiens hsa05412",
+            "p-value": 0.00039305987121728816,
+            "overlapping genes": "TCF7L2,TCF7L1,SGCA,SGCG",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Colorectal cancer",
+            "p-value": 0.000758112649752101,
+            "overlapping genes": "TCF7L2,TCF7L1,SMAD3,AXIN2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "mTOR signaling pathway",
+            "p-value": 0.0007644743645489195,
+            "overlapping genes": "FZD1,WNT2B,WNT5B,FZD7,WNT16",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "GSTM2,GSTP1,ADH5,OAT,HMGCLL1,ILVBL,PNMAL2,LDHAL6A,GSTM5,ADH1B,RPTOR,ANKRD27,AOC3,S100A12,SPG20,NDRG2,MFN2,RAB38,RBP1,PDK2,IGFBP4,CRYZ,RERG,GPD1L,GPX3,LRFN5,IGF2,TACR2,MITF,CDC42EP3,S100A16,PYGB,PAPPA,ANXA1,OGDH,ATCAY,ALDH3A2,MAT1A,DERA,PITPNB,PLP1,GSTM3,IDH3A,ACACB,S100A8,SLC2A4,NRG2,RHBDL3,PAH,RASL10B,ACSS3,S100A14,ALDH1B1,BDH2,LRRK1,SLC16A2,ME1,CYP4F22,PGM1,RASL11B,PCDH10,PDK4,RASL11A,MSRB3,ALDH2,ACSS2,PINK1,ACO1,EIF4EBP2,CMBL,IGFBP6,ESD,SUCLA2,LRRK2,CDC42EP4,RHOQ,TH,FXN,ALDOC,LDHB,CAT,DUSP15,SEPT10,SDHD,ALDH1A2,PFKP,AGL,ALDH3A1": [
+        {
+            "term": "Glycolysis / Gluconeogenesis Homo sapiens hsa00010",
+            "p-value": 1.1900421648445998e-16,
+            "overlapping genes": "ALDH3A2,ALDH3A1,LDHB,ACSS2,ALDH2,ALDH1B1,ADH1B,ALDOC,PGM1,ADH5,LDHAL6A,PFKP",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 4.467663546774075e-16,
+            "overlapping genes": "PYGB,ACSS3,ACSS2,OAT,ADH1B,ACACB,ADH5,LDHB,ALDH2,ALDH1B1,ME1,HMGCLL1,PGM1,IDH3A,AOC3,AGL,SDHD,CMBL,MAT1A,ALDH3A2,ALDH3A1,BDH2,SUCLA2,TH,PAH,ALDH1A2,OGDH,ALDOC,ACO1,LDHAL6A,PFKP",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Carbon metabolism Homo sapiens hsa01200",
+            "p-value": 8.341018425417657e-14,
+            "overlapping genes": "ACSS2,SUCLA2,CAT,ESD,ME1,OGDH,ALDOC,ACO1,SDHD,PFKP,ADH5,IDH3A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycolysis / Gluconeogenesis",
+            "p-value": 3.245142406482369e-13,
+            "overlapping genes": "ALDH3A2,ALDH3A1,LDHB,ACSS2,ALDH2,ALDH1B1,ALDOC,PGM1,ADH5,PFKP",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pyruvate metabolism Homo sapiens hsa00620",
+            "p-value": 6.954051754515574e-12,
+            "overlapping genes": "ALDH3A2,LDHB,ACSS2,ALDH1B1,ALDH2,ME1,ACACB,LDHAL6A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pyruvate metabolism",
+            "p-value": 2.8281429821573927e-10,
+            "overlapping genes": "ALDH3A2,LDHB,ACSS2,ALDH1B1,ALDH2,ME1,ACACB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Propanoate metabolism Homo sapiens hsa00640",
+            "p-value": 5.044492902657699e-09,
+            "overlapping genes": "LDHB,ACSS3,ACSS2,SUCLA2,ACACB,LDHAL6A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Drug metabolism - cytochrome P450 Homo sapiens hsa00982",
+            "p-value": 2.1660371493299792e-08,
+            "overlapping genes": "ALDH3A1,GSTM3,GSTM2,ADH1B,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450 Homo sapiens hsa00980",
+            "p-value": 3.2250668811515534e-08,
+            "overlapping genes": "ALDH3A1,GSTM3,GSTM2,ADH1B,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemical carcinogenesis Homo sapiens hsa05204",
+            "p-value": 7.288650724507705e-08,
+            "overlapping genes": "ALDH3A1,GSTM3,GSTM2,ADH1B,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Citrate cycle (TCA cycle) Homo sapiens hsa00020",
+            "p-value": 1.9206652019721953e-07,
+            "overlapping genes": "SUCLA2,OGDH,ACO1,SDHD,IDH3A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Propanoate metabolism",
+            "p-value": 2.28211931590593e-07,
+            "overlapping genes": "LDHB,ACSS3,ACSS2,SUCLA2,ACACB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "beta-Alanine metabolism Homo sapiens hsa00410",
+            "p-value": 2.28211931590593e-07,
+            "overlapping genes": "AOC3,ALDH3A2,ALDH3A1,ALDH1B1,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Citrate cycle (TCA cycle)",
+            "p-value": 2.6953981925881843e-07,
+            "overlapping genes": "SUCLA2,OGDH,ACO1,SDHD,IDH3A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "beta-Alanine metabolism",
+            "p-value": 2.6953981925881843e-07,
+            "overlapping genes": "AOC3,ALDH3A2,ALDH3A1,ALDH1B1,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Tyrosine metabolism Homo sapiens hsa00350",
+            "p-value": 4.3003314897030115e-07,
+            "overlapping genes": "AOC3,ALDH3A1,TH,ADH1B,ADH5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450",
+            "p-value": 4.4881255563413276e-07,
+            "overlapping genes": "ALDH3A1,GSTM3,GSTM2,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Tryptophan metabolism Homo sapiens hsa00380",
+            "p-value": 8.567126014514641e-07,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2,CAT,OGDH",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Biosynthesis of amino acids Homo sapiens hsa01230",
+            "p-value": 8.897168580683017e-07,
+            "overlapping genes": "PAH,ALDOC,ACO1,MAT1A,PFKP,IDH3A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid degradation Homo sapiens hsa00071",
+            "p-value": 1.3945459217434683e-06,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2,ADH1B,ADH5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glutathione metabolism Homo sapiens hsa00480",
+            "p-value": 3.246342885090023e-06,
+            "overlapping genes": "GSTM3,GSTM2,GPX3,GSTP1,GSTM5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Histidine metabolism",
+            "p-value": 3.475796401601599e-06,
+            "overlapping genes": "ALDH3A2,ALDH3A1,ALDH1B1,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Histidine metabolism Homo sapiens hsa00340",
+            "p-value": 3.475796401601599e-06,
+            "overlapping genes": "ALDH3A2,ALDH3A1,ALDH1B1,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemical carcinogenesis",
+            "p-value": 3.645256924270946e-06,
+            "overlapping genes": "GSTM3,ALDH3A1,GSTM2,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pentose phosphate pathway Homo sapiens hsa00030",
+            "p-value": 7.639704693935274e-06,
+            "overlapping genes": "ALDOC,PGM1,PFKP,DERA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glutathione metabolism",
+            "p-value": 9.137105812737486e-06,
+            "overlapping genes": "GSTM3,GSTM2,GPX3,GSTP1,GSTM5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Drug metabolism",
+            "p-value": 1.1130505483418142e-05,
+            "overlapping genes": "GSTM3,ALDH3A1,GSTM2,GSTP1,ADH5,GSTM5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pentose phosphate pathway",
+            "p-value": 1.145095743329554e-05,
+            "overlapping genes": "ALDOC,PGM1,PFKP,DERA",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Tyrosine metabolism",
+            "p-value": 2.8331279731939242e-05,
+            "overlapping genes": "AOC3,ALDH3A1,TH,ADH5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phenylalanine metabolism Homo sapiens hsa00360",
+            "p-value": 5.35268606531883e-05,
+            "overlapping genes": "AOC3,ALDH3A1,PAH",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Tryptophan metabolism",
+            "p-value": 5.872455948054124e-05,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2,CAT",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Valine, leucine and isoleucine degradation Homo sapiens hsa00280",
+            "p-value": 5.872455948054124e-05,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2,HMGCLL1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid degradation",
+            "p-value": 6.904073911723393e-05,
+            "overlapping genes": "ALDH3A2,ALDH2,ALDH1B1,ADH5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arginine and proline metabolism",
+            "p-value": 6.904073911723393e-05,
+            "overlapping genes": "ALDH3A2,OAT,ALDH2,ALDH1B1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arginine and proline metabolism Homo sapiens hsa00330",
+            "p-value": 6.904073911723393e-05,
+            "overlapping genes": "ALDH3A2,OAT,ALDH2,ALDH1B1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Lysine degradation Homo sapiens hsa00310",
+            "p-value": 8.061769159783546e-05,
+            "overlapping genes": "ALDH3A2,ALDH2,ALDH1B1,OGDH",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Valine, leucine and isoleucine degradation",
+            "p-value": 0.00010791799119814456,
+            "overlapping genes": "ALDH3A2,ALDH2,ALDH1B1,HMGCLL1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phenylalanine metabolism",
+            "p-value": 0.00013676929611674751,
+            "overlapping genes": "AOC3,ALDH3A1,PAH",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Ascorbate and aldarate metabolism",
+            "p-value": 0.00022303428433915657,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Ascorbate and aldarate metabolism Homo sapiens hsa00053",
+            "p-value": 0.00022303428433915657,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glyoxylate and dicarboxylate metabolism",
+            "p-value": 0.000338419029096839,
+            "overlapping genes": "ACSS2,CAT,ACO1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Insulin signaling pathway",
+            "p-value": 0.00037214205051340444,
+            "overlapping genes": "RPTOR,PYGB,SLC2A4,ACACB,RHOQ",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Insulin signaling pathway Homo sapiens hsa04910",
+            "p-value": 0.00037214205051340444,
+            "overlapping genes": "RPTOR,PYGB,SLC2A4,ACACB,RHOQ",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Starch and sucrose metabolism",
+            "p-value": 0.00040816944833198786,
+            "overlapping genes": "PYGB,AGL,PGM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pentose and glucuronate interconversions Homo sapiens hsa00040",
+            "p-value": 0.0005290877366947582,
+            "overlapping genes": "ALDH3A2,ALDH1B1,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Synthesis and degradation of ketone bodies Homo sapiens hsa00072",
+            "p-value": 0.0008417860041969778,
+            "overlapping genes": "BDH2,HMGCLL1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hepatocellular carcinoma",
+            "p-value": 0.0009525326373934213,
+            "overlapping genes": "GSTM3,GSTM2,GSTP1,IGF2,GSTM5",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "RARB,GDF10,GLI3,TBX5,OSR2,SNAI2,RGMA,TSHZ3,BCL11A,EYA1,FGF10,GDF5,FOXN3,MECP2,ZBTB4,ZMYND11,HOXA7,RBPJ,BMP5,VEZF1,EYA4,TGFBR2,APBB1,RBPMS2,EZH1,KAT5,ARHGAP22,CLDN19,PHF19,CBX7,BMPER,PAX6,ASH2L,BMPR1A,HOXD12,CRABP1,GLIS3,PEG3,ATXN1,YAF2,EVX2,RBBP7,PBX1,PRRX1,HFE,NOTCH1,GLI2,ZFPM2,JAM3,HOXD11,MIER1,GATA3,PARD3,SOX7,PSIP1,ZBTB20,WDFY2,TGFB3,ASXL3,TJP2,CCDC88A,FOXC1,FST,HOXD13,DLX3,ZNF804A,TGFBR3,MEIS1,GPR161,BACH2,FOXI2,SOX5,TSHZ2,EBF1,FOXI1,RBPMS,BMP7,SCUBE3,TSC22D3,STAC2,KPNA3,CRB1,NFIA,TP63,HOXA13,NOG,WNT3A": [
+        {
+            "term": "Hippo signaling pathway Homo sapiens hsa04390",
+            "p-value": 6.21076445731723e-11,
+            "overlapping genes": "CRB1,TGFB3,WNT3A,PARD3,SNAI2,BMP7,GDF5,TGFBR2,BMP5,BMPR1A,GLI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hippo signaling pathway",
+            "p-value": 9.417954436613277e-11,
+            "overlapping genes": "CRB1,TGFB3,WNT3A,PARD3,SNAI2,BMP7,GDF5,TGFBR2,BMP5,BMPR1A,GLI2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "TGF-beta signaling pathway",
+            "p-value": 2.1383725841313232e-10,
+            "overlapping genes": "TGFB3,FST,NOG,BMP7,GDF5,RGMA,TGFBR2,BMP5,BMPR1A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "TGF-beta signaling pathway Homo sapiens hsa04350",
+            "p-value": 3.0744544175674774e-09,
+            "overlapping genes": "TGFB3,FST,NOG,BMP7,GDF5,TGFBR2,BMP5,BMPR1A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cytokine-cytokine receptor interaction",
+            "p-value": 0.0002837597186367629,
+            "overlapping genes": "GDF10,TGFB3,BMP7,GDF5,TGFBR2,BMP5,BMPR1A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Gastric cancer",
+            "p-value": 0.0005002873631750459,
+            "overlapping genes": "TGFB3,WNT3A,RARB,TGFBR2,FGF10",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hedgehog signaling pathway",
+            "p-value": 0.0009256120913108769,
+            "overlapping genes": "GPR161,GLI3,GLI2",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "GALNT13,TWSG1,RCBTB2,NEURL1B,PGR,PPARGC1A,COL6A2,FBLN1,PTGIS,JAK1,DYSF,MET,ZNF483,KCNIP3,COL21A1,PRKD3,NTF3,PTCHD1,COL4A6,PTGFRN,TIMP3,PPARD,ZNF185,VWCE,SMTNL2,REV3L,DDR2,SP100,SMAD4,PTEN,PDLIM4,ITGB1,MME,EFEMP1,ITGA7,CD36,RHOBTB2,GSTM4,FREM2,TNS4,PIAS1,CX3CL1,GRASP,VWA1,EHD2,COL4A5,ITGA5,CES2,FES,DLK2,MATN2,IL6ST,CSTA,KRT16,TLN1,PHF11,ZNF114,HELQ,NR1I2,TLL1,CLEC9A,COL13A1,COL3A1,SAMD14,JDP2,NID2,F7,CCND2,CHD9,TNS1,NTF4,COL4A4,TLR4,INSRR,PTGS1,CD81,PPP1R12C,TIMP2,APOB,NGFR,RNF112,CYP3A5,ZEB2,COL19A1,FGF2,DOCK1,ANGPTL4": [
+        {
+            "term": "Focal adhesion",
+            "p-value": 3.3915933804558725e-12,
+            "overlapping genes": "ITGB1,PTEN,CCND2,COL6A2,COL4A4,COL4A6,ITGA7,COL4A5,ITGA5,TLN1,PPP1R12C,DOCK1,MET",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 4.102147538803608e-12,
+            "overlapping genes": "ITGB1,PTEN,CCND2,COL6A2,COL4A4,COL4A6,ITGA7,COL4A5,ITGA5,TLN1,PPP1R12C,DOCK1,MET",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 3.649118905359719e-11,
+            "overlapping genes": "ITGB1,NGFR,PTEN,FGF2,CCND2,COL6A2,COL4A4,NTF3,COL4A6,ITGA7,COL4A5,ITGA5,TLR4,MET,JAK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 2.367194971156461e-10,
+            "overlapping genes": "ITGB1,NGFR,PTEN,FGF2,CCND2,COL6A2,COL4A4,COL4A6,ITGA7,COL4A5,ITGA5,TLR4,MET,JAK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction Homo sapiens hsa04512",
+            "p-value": 2.5312801487659868e-09,
+            "overlapping genes": "ITGB1,COL4A4,COL6A2,COL4A6,ITGA7,COL4A5,CD36,ITGA5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction",
+            "p-value": 2.7914490756823177e-09,
+            "overlapping genes": "ITGB1,COL4A4,COL6A2,COL4A6,ITGA7,COL4A5,CD36,ITGA5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Protein digestion and absorption Homo sapiens hsa04974",
+            "p-value": 5.3524707736148104e-09,
+            "overlapping genes": "COL3A1,MME,COL13A1,COL6A2,COL4A4,COL4A6,COL4A5,COL21A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Protein digestion and absorption",
+            "p-value": 1.2862426863500122e-07,
+            "overlapping genes": "COL3A1,MME,COL13A1,COL6A2,COL4A4,COL4A6,COL4A5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer",
+            "p-value": 5.208201477574918e-07,
+            "overlapping genes": "GSTM4,ITGB1,SMAD4,PTEN,FGF2,CCND2,COL4A4,COL4A6,COL4A5,IL6ST,MET,PPARD,JAK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Proteoglycans in cancer Homo sapiens hsa05205",
+            "p-value": 2.886379366684794e-06,
+            "overlapping genes": "ITGB1,TIMP3,COL21A1,ITGA5,PPP1R12C,TLR4,MET,FGF2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 3.685437606174633e-06,
+            "overlapping genes": "ITGB1,CCND2,COL6A2,COL4A4,COL4A6,PTEN,ITGA7,COL4A5,ITGA5,JAK1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 8.707272711296679e-06,
+            "overlapping genes": "ITGB1,SMAD4,COL4A4,COL4A6,PTEN,COL4A5,MET,FGF2,PPARD,JAK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Proteoglycans in cancer",
+            "p-value": 2.943092834345461e-05,
+            "overlapping genes": "ITGB1,TIMP3,ITGA5,PPP1R12C,TLR4,MET,FGF2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Small cell lung cancer Homo sapiens hsa05222",
+            "p-value": 3.6609687361769094e-05,
+            "overlapping genes": "ITGB1,COL4A4,PTEN,COL4A6,COL4A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton Homo sapiens hsa04810",
+            "p-value": 4.1198947153423184e-05,
+            "overlapping genes": "ITGB1,INSRR,ITGA7,ITGA5,PPP1R12C,DOCK1,FGF2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton",
+            "p-value": 4.50044142205166e-05,
+            "overlapping genes": "ITGB1,INSRR,ITGA7,ITGA5,PPP1R12C,DOCK1,FGF2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Small cell lung cancer",
+            "p-value": 5.064965143771481e-05,
+            "overlapping genes": "ITGB1,COL4A4,COL4A6,PTEN,COL4A5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Malaria",
+            "p-value": 6.0943159347449965e-05,
+            "overlapping genes": "CD81,CD36,TLR4,MET",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Malaria Homo sapiens hsa05144",
+            "p-value": 6.0943159347449965e-05,
+            "overlapping genes": "CD81,CD36,TLR4,MET",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amoebiasis Homo sapiens hsa05146",
+            "p-value": 7.545838704596957e-05,
+            "overlapping genes": "COL3A1,COL4A4,COL4A6,COL4A5,TLR4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "AGE-RAGE signaling pathway in diabetic complications",
+            "p-value": 7.91187599556177e-05,
+            "overlapping genes": "COL3A1,SMAD4,COL4A4,COL4A6,COL4A5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "AGE-RAGE signaling pathway in diabetic complications Homo sapiens hsa04933",
+            "p-value": 7.91187599556177e-05,
+            "overlapping genes": "COL3A1,SMAD4,COL4A4,COL4A6,COL4A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amoebiasis",
+            "p-value": 9.951795468874458e-05,
+            "overlapping genes": "COL3A1,COL4A4,COL4A6,COL4A5,TLR4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway",
+            "p-value": 0.0003028242945464903,
+            "overlapping genes": "ITGB1,NGFR,PRKD3,TLN1,MET,FGF2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Bacterial invasion of epithelial cells",
+            "p-value": 0.0003047034288735685,
+            "overlapping genes": "ITGB1,ITGA5,DOCK1,MET",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway Homo sapiens hsa04015",
+            "p-value": 0.0003186463431099157,
+            "overlapping genes": "ITGB1,NGFR,PRKD3,TLN1,MET,FGF2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Bacterial invasion of epithelial cells Homo sapiens hsa05100",
+            "p-value": 0.00037278346246466364,
+            "overlapping genes": "ITGB1,ITGA5,DOCK1,MET",
+            "database": "KEGG_2016"
+        }
+    ],
+    "CFH,SPRY3,FGF7,ITM2B,PLEKHG5,NFE2L1,RAP1B,FEM1A,RASSF5,SLC25A4,C1orf123,RASGRF1,RAPGEFL1,SFTPC,DDX50,RBM38,LPHN3,TNFRSF1A,TSPYL2,RBBP8,CISD1,KSR1,SH3GL3,RNF152,MYO9B,ZNF853,SOS1,DAB1,RRAGA,JAK2,ARHGEF4,KITLG,RASL12,RASGRP2,DCC,RIN1,ROBO1,FGF23,AQP2,C14orf159,PTX3,FBXW7,NEDD4,GFRA1,PRMT2,MRAS,FGFR2,PAK7,UNC5B,ARHGEF18,RGL1,FLRT3,CDKN1C,DDX24,CD200,NAP1L5,RND3,FGFR1,PLAGL1,DAB2IP,ANGPT1,CA4,MAF,DDX19A,KIT,PARK2,LMO4,MUL1,COQ9,FLRT2,SPRY1": [
+        {
+            "term": "Ras signaling pathway Homo sapiens hsa04014",
+            "p-value": 2.8317745280942214e-18,
+            "overlapping genes": "KSR1,ANGPT1,RASGRF1,RASGRP2,RAP1B,KITLG,FGF7,MRAS,RASSF5,KIT,PAK7,SOS1,RIN1,RGL1,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ras signaling pathway",
+            "p-value": 1.2435388447215683e-16,
+            "overlapping genes": "KSR1,ANGPT1,RASGRF1,RASGRP2,RAP1B,FGF7,MRAS,RASSF5,KIT,PAK7,SOS1,RIN1,RGL1,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway Homo sapiens hsa04015",
+            "p-value": 2.0422905090202183e-10,
+            "overlapping genes": "RAP1B,KITLG,FGF7,MRAS,ANGPT1,RASSF5,KIT,RASGRP2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "MAPK signaling pathway",
+            "p-value": 4.8095845439425e-10,
+            "overlapping genes": "RAP1B,FGF7,MRAS,ANGPT1,RASGRF1,KIT,SOS1,RASGRP2,FGF23,FGFR2,TNFRSF1A,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Rap1 signaling pathway",
+            "p-value": 3.318102341299443e-09,
+            "overlapping genes": "RAP1B,FGF7,MRAS,ANGPT1,RASSF5,KIT,RASGRP2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "MAPK signaling pathway Homo sapiens hsa04010",
+            "p-value": 2.220397698349131e-08,
+            "overlapping genes": "RAP1B,FGF7,MRAS,RASGRF1,SOS1,RASGRP2,FGF23,FGFR2,TNFRSF1A,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 1.4452520622558572e-07,
+            "overlapping genes": "KITLG,FGF7,DCC,PLEKHG5,RASSF5,KIT,SOS1,RASGRP2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton Homo sapiens hsa04810",
+            "p-value": 8.992332076226719e-07,
+            "overlapping genes": "FGF7,MRAS,PAK7,ARHGEF4,SOS1,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton",
+            "p-value": 9.985836039835117e-07,
+            "overlapping genes": "FGF7,MRAS,PAK7,ARHGEF4,SOS1,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pathways in cancer",
+            "p-value": 2.7159208759678738e-06,
+            "overlapping genes": "FGF7,DCC,PLEKHG5,RASSF5,KIT,SOS1,RASGRP2,JAK2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 3.220920821114541e-06,
+            "overlapping genes": "KITLG,FGF7,ANGPT1,KIT,SOS1,JAK2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 3.807046882888625e-05,
+            "overlapping genes": "FGF7,ANGPT1,KIT,SOS1,JAK2,FGF23,FGFR2,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Breast cancer",
+            "p-value": 0.00017660023506857234,
+            "overlapping genes": "FGF7,KIT,SOS1,FGF23,FGFR1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "DDHD2,KLHL25,MAPRE1,MTR,SPOP,KLHL2,KANK1,CETN2,ANKRD45,KLHL3,CYLD,DSC3,SEC23A,SLC22A2,DPYSL2,NDE1,INF2,DCTN1,ARL4A,POLH,TBC1D2,TNIK,LGALS3BP,FAM50B,KLHL13,GPR112,TUBA1A,KATNAL1,LRRC3B,DYNC1I1,CDH3,DYRK4,RAB40AL,ZNF98,PEF1,FMN2,KRT5,DIRAS3,NINL,NR3C2,DST,MBD1,CLASP1,WBP4,KIF6,BTN2A1,ARHGAP20,CLIP3,ANKRD40,ZNF655,SORBS1,PPIC,MACF1,TUBA4A,ITFG2,TUBB6,MAPRE2,PAFAH1B1,ITGA9,FKBP7,TUBE1,CCDC8,KRT14,CLIP4,NUDCD3,CLIP2": [
+        {
+            "term": "Pathogenic Escherichia coli infection",
+            "p-value": 0.0007965654826368659,
+            "overlapping genes": "TUBB6,TUBA1A,TUBA4A",
+            "database": "KEGG_2019_Human"
+        },
+        {
+            "term": "Pathogenic Escherichia coli infection Homo sapiens hsa05130",
+            "p-value": 0.0007965654826368659,
+            "overlapping genes": "TUBB6,TUBA1A,TUBA4A",
+            "database": "KEGG_2016"
+        }
+    ],
+    "PPP1R2,KLHL4,TRPV3,IRAK3,SH3GLB1,TLR3,AFAP1L2,SNX33,PPP2R2B,CES1,FAM46A,PPP3CB,PHYHIP,TRIP10,XPO7,STK40,MSRA,HIF1AN,GPX8,RABGAP1,SH3PXD2A,ZFP36L1,TRIM16,MAP3K14,RCAN2,JAZF1,AOX1,ATOH8,C7,RIN3,PLBD1,LY75,SMG6,HPR,CLU,BIN1,ABCG2,GPX7,SPARCL1,GYG1,APOBEC3G,RNASEL,IRAK4,GPR124,TRIP6,ETV5,SNX9,INPP5D,MYOF,PRRX2,RANBP3,ABCC6,ANKDD1A,PRKAB2,EPM2A,GPX2,PPP1R3C,SLC22A3,NDP,ATG5,PLAG1,SOX15,SYNM": [
+        {
+            "term": "Glutathione metabolism Homo sapiens hsa00480",
+            "p-value": 0.0005896636429107236,
+            "overlapping genes": "GPX2,GPX8,GPX7",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Arachidonic acid metabolism Homo sapiens hsa00590",
+            "p-value": 0.000986757056094704,
+            "overlapping genes": "GPX2,GPX8,GPX7",
+            "database": "KEGG_2016"
+        }
+    ],
+    "KCNMA1,SLC7A4,AHNAK,FOLR1,PNCK,KCNF1,MAP4,GJA1,ANK2,HPCAL4,NACC2,CACNA1H,GJC2,ACER1,CACHD1,CACNB2,L1CAM,SLC1A3,PLD3,PPAP2B,PCP4,CACNB4,GLDN,EIF5B,GRIK2,CAV2,EEF2K,SCN4A,CABP1,ZNF536,KCNS1,KCNJ3,KCNJ8,PLN,ATP1B1,C4orf3,ERC2,KCNQ5,CERK,KDSR,CACNA2D3,LGALS1,CALM1,KCNB2,CAPS2,KCNB1,S100A4,SLC1A6,KCNQ4,S100B,HCN4,KCNS2,AMIGO1,GRIN2A,ZCCHC14,BBX,HIPK4,MAP1A,ITPKA,SPTLC3,S100A6,RPL39L,ATP1A2": [
+        {
+            "term": "Sphingolipid metabolism Homo sapiens hsa00600",
+            "p-value": 3.654042480962021e-07,
+            "overlapping genes": "ACER1,CERK,SPTLC3,PPAP2B,KDSR",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes",
+            "p-value": 4.1220585525131585e-07,
+            "overlapping genes": "CACNB2,CACNB4,PLN,CACNA2D3,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes Homo sapiens hsa04261",
+            "p-value": 4.1220585525131585e-07,
+            "overlapping genes": "CACNB2,CACNB4,PLN,CACNA2D3,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cardiac muscle contraction",
+            "p-value": 4.666146101943408e-06,
+            "overlapping genes": "CACNB2,CACNB4,CACNA2D3,ATP1A2,ATP1B1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cardiac muscle contraction Homo sapiens hsa04260",
+            "p-value": 4.666146101943408e-06,
+            "overlapping genes": "CACNB2,CACNB4,CACNA2D3,ATP1A2,ATP1B1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Oxytocin signaling pathway",
+            "p-value": 8.941996344658175e-06,
+            "overlapping genes": "CACNB2,CACNB4,EEF2K,CACNA2D3,CALM1,KCNJ3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oxytocin signaling pathway Homo sapiens hsa04921",
+            "p-value": 1.0353952432543324e-05,
+            "overlapping genes": "CACNB2,CACNB4,EEF2K,CACNA2D3,CALM1,KCNJ3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway Homo sapiens hsa04022",
+            "p-value": 1.4196758743441786e-05,
+            "overlapping genes": "PLN,KCNJ8,KCNMA1,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Sphingolipid metabolism",
+            "p-value": 1.5674461703877878e-05,
+            "overlapping genes": "ACER1,CERK,SPTLC3,KDSR",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway",
+            "p-value": 1.6784825593670293e-05,
+            "overlapping genes": "PLN,KCNJ8,KCNMA1,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse",
+            "p-value": 2.9747522281288362e-05,
+            "overlapping genes": "GRIN2A,SLC1A3,GRIK2,SLC1A6,KCNJ3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse Homo sapiens hsa04724",
+            "p-value": 2.9747522281288362e-05,
+            "overlapping genes": "GRIN2A,SLC1A3,GRIK2,SLC1A6,KCNJ3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cAMP signaling pathway Homo sapiens hsa04024",
+            "p-value": 3.814830306768538e-05,
+            "overlapping genes": "HCN4,GRIN2A,PLN,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "cAMP signaling pathway",
+            "p-value": 5.287188410997623e-05,
+            "overlapping genes": "HCN4,GRIN2A,PLN,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+            "p-value": 7.832058722716469e-05,
+            "overlapping genes": "CACNB2,GJA1,CACNB4,CACNA2D3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC) Homo sapiens hsa05412",
+            "p-value": 8.718452951565833e-05,
+            "overlapping genes": "CACNB2,GJA1,CACNB4,CACNA2D3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Salivary secretion",
+            "p-value": 0.00010706979934526286,
+            "overlapping genes": "KCNMA1,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Salivary secretion Homo sapiens hsa04970",
+            "p-value": 0.00017859215773081478,
+            "overlapping genes": "KCNMA1,ATP1A2,ATP1B1,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Dilated cardiomyopathy (DCM)",
+            "p-value": 0.0001864599077451434,
+            "overlapping genes": "CACNB2,CACNB4,PLN,CACNA2D3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Dilated cardiomyopathy Homo sapiens hsa05414",
+            "p-value": 0.0001864599077451434,
+            "overlapping genes": "CACNB2,CACNB4,PLN,CACNA2D3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian entrainment Homo sapiens hsa04713",
+            "p-value": 0.000229598636093912,
+            "overlapping genes": "GRIN2A,CALM1,CACNA1H,KCNJ3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Calcium signaling pathway Homo sapiens hsa04020",
+            "p-value": 0.00025733243071926547,
+            "overlapping genes": "GRIN2A,PLN,ITPKA,CALM1,CACNA1H",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian entrainment",
+            "p-value": 0.000268948588922343,
+            "overlapping genes": "GRIN2A,CALM1,CACNA1H,KCNJ3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Aldosterone synthesis and secretion",
+            "p-value": 0.0003014816670480268,
+            "overlapping genes": "ATP1A2,ATP1B1,CALM1,CACNA1H",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Calcium signaling pathway",
+            "p-value": 0.00032225663539221734,
+            "overlapping genes": "GRIN2A,PLN,ITPKA,CALM1,CACNA1H",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "MAP1LC3B,WIPF3,KLHL10,PEX3,TP53INP2,COPS3,PEX19,TECPR2,FYCO1,GABARAPL1,FEM1B,RAB11FIP2,CRYZL1,DUSP3,REC8,WDTC1,PMP22,ATAD1,DCUN1D4,AGPS,BCL2,LPP,CTTNBP2,AMPH,DNM1L,PPP2CB,MTM1,ITSN1,PPP1R3G,DZIP1,FNBP1,BNIP2,STK24,PPP2R3A,PPP2R5A,DNM3,ZFYVE1,SVOP,SPRY2,SLC7A14,BNIP3L,PEX14,SNX7,TRANK1,RNF185,GABRQ,STEAP3,PTP4A2": [
+        {
+            "term": "Peroxisome Homo sapiens hsa04146",
+            "p-value": 4.66855040803684e-05,
+            "overlapping genes": "PEX19,PEX3,AGPS,PEX14",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome",
+            "p-value": 4.893373626092112e-05,
+            "overlapping genes": "PEX19,PEX3,AGPS,PEX14",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Sphingolipid signaling pathway Homo sapiens hsa04071",
+            "p-value": 0.00019556790537922323,
+            "overlapping genes": "PPP2CB,BCL2,PPP2R5A,PPP2R3A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Sphingolipid signaling pathway",
+            "p-value": 0.00022178159540134837,
+            "overlapping genes": "PPP2CB,BCL2,PPP2R5A,PPP2R3A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Autophagy",
+            "p-value": 0.0002657229475828573,
+            "overlapping genes": "PPP2CB,GABARAPL1,BCL2,ZFYVE1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes",
+            "p-value": 0.00043498525081454387,
+            "overlapping genes": "PPP2CB,BCL2,PPP2R5A,PPP2R3A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes Homo sapiens hsa04261",
+            "p-value": 0.00043498525081454387,
+            "overlapping genes": "PPP2CB,BCL2,PPP2R5A,PPP2R3A",
+            "database": "KEGG_2016"
+        }
+    ],
+    "SERPINF2,PON3,SERPINA5,PARVA,TNC,FHL2,ITGB4,SERPINB1,LAMB2,TES,CDH22,MPO,NPTN,STOML1,BCHE,ADAMTS18,DCN,PTN,ITGB3,ELANE,F8,ITGB8,SYNPO2,ITGA2,STOM,SERPING1,PTPRZ1,BCAN,SDC3,ADAMTS5,F10,CLEC3B,LAMB3,CXCR2,B3GALTL,FERMT2,CSPG4,ZYX": [
+        {
+            "term": "Focal adhesion",
+            "p-value": 1.0126476369306639e-10,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,ZYX,TNC,ITGB8,PARVA",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 1.1572642853572791e-10,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,ZYX,TNC,ITGB8,PARVA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction Homo sapiens hsa04512",
+            "p-value": 1.707516884620803e-10,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,TNC,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction",
+            "p-value": 1.862257307984421e-10,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,TNC,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Complement and coagulation cascades Homo sapiens hsa04610",
+            "p-value": 3.8328879534602176e-07,
+            "overlapping genes": "F8,F10,SERPINF2,SERPING1,SERPINA5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Complement and coagulation cascades",
+            "p-value": 6.58051667148081e-07,
+            "overlapping genes": "F8,F10,SERPINF2,SERPING1,SERPINA5",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 3.154885032803743e-06,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,TNC,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 4.2666960544113374e-06,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,TNC,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 4.507805068226577e-06,
+            "overlapping genes": "LAMB3,LAMB2,ITGB4,ITGA2,ITGB3,TNC,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+            "p-value": 1.0386929733959175e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC) Homo sapiens hsa05412",
+            "p-value": 1.1585482400653401e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hypertrophic cardiomyopathy (HCM) Homo sapiens hsa05410",
+            "p-value": 1.8277785627152124e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hypertrophic cardiomyopathy (HCM)",
+            "p-value": 2.103588591270646e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Dilated cardiomyopathy (DCM)",
+            "p-value": 2.5174439988949727e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Dilated cardiomyopathy Homo sapiens hsa05414",
+            "p-value": 2.5174439988949727e-05,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Small cell lung cancer Homo sapiens hsa05222",
+            "p-value": 0.000580820333530246,
+            "overlapping genes": "LAMB3,LAMB2,ITGA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Small cell lung cancer",
+            "p-value": 0.0007071459809171628,
+            "overlapping genes": "LAMB3,LAMB2,ITGA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton Homo sapiens hsa04810",
+            "p-value": 0.0007073430753796233,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation of actin cytoskeleton",
+            "p-value": 0.000745104990582467,
+            "overlapping genes": "ITGB4,ITGA2,ITGB3,ITGB8",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Amoebiasis Homo sapiens hsa05146",
+            "p-value": 0.0009010656627178086,
+            "overlapping genes": "SERPINB1,LAMB3,LAMB2",
+            "database": "KEGG_2016"
+        }
+    ],
+    "SACS,SLC27A3,CYP3A7,PCYT1B,C2orf43,ENPP6,ACAA2,KLF9,ACSBG1,NR1H2,ABCD3,LIPE,PTRF,CYB5R3,ACSL4,LPCAT2,ACOX2,CYP19A1,ECHDC1,METTL7A,NSDHL,ALAD,CYP27A1,ABCD2,FABP7,CYP4B1,LCAT,MAT2B,FABP3": [
+        {
+            "term": "PPAR signaling pathway Homo sapiens hsa03320",
+            "p-value": 6.023146405890814e-10,
+            "overlapping genes": "CYP27A1,FABP3,ACOX2,FABP7,ACSL4,ACSBG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PPAR signaling pathway",
+            "p-value": 2.1630338846443698e-09,
+            "overlapping genes": "CYP27A1,FABP3,ACOX2,FABP7,ACSL4,ACSBG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 5.8650730461807233e-08,
+            "overlapping genes": "CYP27A1,ALAD,PCYT1B,NSDHL,ACAA2,ACOX2,LPCAT2,ACSL4,ACSBG1,MAT2B,CYP19A1,CYP3A7",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome Homo sapiens hsa04146",
+            "p-value": 6.050565565995682e-06,
+            "overlapping genes": "ABCD2,ABCD3,ACOX2,ACSL4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome",
+            "p-value": 6.34674320512908e-06,
+            "overlapping genes": "ABCD2,ABCD3,ACOX2,ACSL4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Fatty acid degradation Homo sapiens hsa00071",
+            "p-value": 3.487616951197042e-05,
+            "overlapping genes": "ACAA2,ACSL4,ACSBG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid metabolism Homo sapiens hsa01212",
+            "p-value": 4.536943632107547e-05,
+            "overlapping genes": "ACAA2,ACSL4,ACSBG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid degradation",
+            "p-value": 5.1313052371625945e-05,
+            "overlapping genes": "ACAA2,ACSL4,ACSBG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Fatty acid biosynthesis Homo sapiens hsa00061",
+            "p-value": 0.0001567819481163321,
+            "overlapping genes": "ACSL4,ACSBG1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid biosynthesis",
+            "p-value": 0.00018274800018765286,
+            "overlapping genes": "ACSL4,ACSBG1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Primary bile acid biosynthesis",
+            "p-value": 0.00024055368393234716,
+            "overlapping genes": "CYP27A1,ACOX2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Primary bile acid biosynthesis Homo sapiens hsa00120",
+            "p-value": 0.00027238264049152136,
+            "overlapping genes": "CYP27A1,ACOX2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycerophospholipid metabolism Homo sapiens hsa00564",
+            "p-value": 0.00034683996824770526,
+            "overlapping genes": "PCYT1B,LPCAT2,LCAT",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycerophospholipid metabolism",
+            "p-value": 0.00036873650696853176,
+            "overlapping genes": "PCYT1B,LPCAT2,LCAT",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "HSPB2,AMFR,TTC28,CD82,ISCU,TTC33,HSPA1L,INSC,HSPA4L,P2RX1,P2RX2,DNAJC18,RNF26,PJA2,BAG2,P2RX6,CRYAB,DNAJB4,MOCOS,DNAJC8,FAM8A1,HSPB3,CRYGD,DNAJB5,HSPB6,HSF2,DNAJC15": [
+        {
+            "term": "Protein processing in endoplasmic reticulum",
+            "p-value": 2.360950184058462e-06,
+            "overlapping genes": "HSPA1L,BAG2,AMFR,HSPA4L,CRYAB",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Protein processing in endoplasmic reticulum Homo sapiens hsa04141",
+            "p-value": 2.8193575888708256e-06,
+            "overlapping genes": "HSPA1L,BAG2,AMFR,HSPA4L,CRYAB",
+            "database": "KEGG_2016"
+        }
+    ],
+    "EBF4,PRDM8,PRDM6,DPCR1,CRABP2,MECOM,NLRP14,ARL3,LRRC8A,NEK7,PRDM11,LCA5,ELF4,ZNF423,CLUAP1,ZNF488,PRDM5,SMYD4,BBS1,ARL2BP,PPM1L,ZNF219,NEK9,SYS1,VSX1,SETBP1": [],
+    "MBNL3,CPEB1,KIAA0430,EIF4ENIF1,MBNL1,CELF2,CSDE1,MBNL2,DCP1B": [],
+    "MOB2,CDC14B,MST4,STK38L,ZRANB1,SLMAP": [],
+    "DDO,PIPOX,AMT,PHYHD1,DMGDH,NUDT7": [
+        {
+            "term": "Glycine, serine and threonine metabolism",
+            "p-value": 1.4758861410674168e-07,
+            "overlapping genes": "DMGDH,AMT,PIPOX",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glycine, serine and threonine metabolism Homo sapiens hsa00260",
+            "p-value": 1.4758861410674168e-07,
+            "overlapping genes": "DMGDH,AMT,PIPOX",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome Homo sapiens hsa04146",
+            "p-value": 1.3659340719248725e-06,
+            "overlapping genes": "NUDT7,PIPOX,DDO",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome",
+            "p-value": 1.416365081463807e-06,
+            "overlapping genes": "NUDT7,PIPOX,DDO",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "DOK4,RPP30,DPH3,HMG20A,ELP3": [],
+    "HS3ST3B1,HS3ST3A1,GLCE,UST": [
+        {
+            "term": "Glycosaminoglycan biosynthesis",
+            "p-value": 4.3925015772430344e-11,
+            "overlapping genes": "HS3ST3B1,HS3ST3A1,GLCE,UST",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glycosaminoglycan biosynthesis - heparan sulfate / heparin Homo sapiens hsa00534",
+            "p-value": 6.0670917271039e-09,
+            "overlapping genes": "HS3ST3B1,HS3ST3A1,GLCE",
+            "database": "KEGG_2016"
+        }
+    ],
+    "THSD4,LARP6,LRRC49,TBC1D19": [],
+    "SLC9A1,AQP5,CHP2,SLC4A11": [
+        {
+            "term": "Salivary secretion",
+            "p-value": 8.963489182967341e-05,
+            "overlapping genes": "AQP5,SLC9A1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Salivary secretion Homo sapiens hsa04970",
+            "p-value": 0.00011680089478327691,
+            "overlapping genes": "AQP5,SLC9A1",
+            "database": "KEGG_2016"
+        }
+    ],
+    "TCEAL1,USP11,TCEAL2": [],
+    "C19orf12,RTN2,REEP1": [],
+    "DPY19L1,WDR7,RAB3GAP1": [],
+    "TMEM107,CC2D2A,TMEM231": [],
+    "EFHC2,ENTPD3,EFCAB1": [],
+    "B3GNT1,LARGE,KIAA1161": [],
+    "ITM2A,CAPN6,CAPN12": [],
+    "TTBK1,CLVS2,CRIP3": [],
+    "SSX2IP,CEP120": [],
+    "ARSK,STS": [],
+    "TRIM23,TRIM29": [],
+    "CYB5R2,TUBG2": [],
+    "DNAJC27,TNNI3K": [],
+    "TINAGL1,CD59": [],
+    "PAM,POMC": [],
+    "GLUL,GGT6": [
+        {
+            "term": "Cyanoamino acid metabolism Homo sapiens hsa00460",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "GGT6",
+            "database": "KEGG_2016"
+        }
+    ],
+    "GPRC6A,OXER1": [],
+    "BAI2,WFIKKN2": [],
+    "ANKRD7,TRIM61": [],
+    "MAGEE1,BCAS3": [],
+    "MAGEE2,EID3": [],
+    "SLC2A5,SLC15A1": [],
+    "FAM127C,PEG10": [],
+    "CHMP7,CHMP1B": [
+        {
+            "term": "Necroptosis",
+            "p-value": 7.700055616667944e-05,
+            "overlapping genes": "CHMP1B,CHMP7",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Endocytosis Homo sapiens hsa04144",
+            "p-value": 0.00016705732760025397,
+            "overlapping genes": "CHMP1B,CHMP7",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Endocytosis",
+            "p-value": 0.0001802326241529625,
+            "overlapping genes": "CHMP1B,CHMP7",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "AEBP2,PCGF5": [],
+    "TMEM51,SFXN3": [],
+    "DPYD,DPYS": [
+        {
+            "term": "Pantothenate and CoA biosynthesis",
+            "p-value": 7.649659004283399e-07,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pantothenate and CoA biosynthesis Homo sapiens hsa00770",
+            "p-value": 7.649659004283399e-07,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "beta-Alanine metabolism Homo sapiens hsa00410",
+            "p-value": 2.3249297048722383e-06,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "beta-Alanine metabolism",
+            "p-value": 2.479926993546474e-06,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Drug metabolism - other enzymes Homo sapiens hsa00983",
+            "p-value": 5.174893179187691e-06,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pyrimidine metabolism",
+            "p-value": 8.264873448882085e-06,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pyrimidine metabolism Homo sapiens hsa00240",
+            "p-value": 2.7299927482639607e-05,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Drug metabolism",
+            "p-value": 3.2204967365990445e-05,
+            "overlapping genes": "DPYS,DPYD",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "MRPL10,MRPS31": [],
+    "GALR1,ZNF516": [],
+    "NRTN,GFRA2": [],
+    "PGAP1,WDR48": [],
+    "ZCCHC12,PNMA1": [],
+    "GLIS1,KLF12": [],
+    "PPFIBP1,KANK2": [],
+    "LEPREL2,CRTAP": [],
+    "KLHL29,LHPP": [],
+    "FAM122A,RCAN1": [],
+    "DIRC3,NACAD": [],
+    "GPRASP2,GPRASP1": [],
+    "PLP2,EMP3": [],
+    "SLC4A3,CA14": [],
+    "GAS1,BOC": [
+        {
+            "term": "Hedgehog signaling pathway",
+            "p-value": 4.729897409788059e-06,
+            "overlapping genes": "BOC,GAS1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "ZNF578,SH3BGR": [],
+    "TAF3,TAF7L": [
+        {
+            "term": "Basal transcription factors",
+            "p-value": 4.514899612186688e-06,
+            "overlapping genes": "TAF7L,TAF3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Basal transcription factors Homo sapiens hsa03022",
+            "p-value": 4.949895264985887e-06,
+            "overlapping genes": "TAF7L,TAF3",
+            "database": "KEGG_2016"
+        }
+    ],
+    "IFIT5,KLHL21": [],
+    "ZNF454": [],
+    "BVES": [],
+    "": []
+}

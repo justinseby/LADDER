@@ -1,0 +1,17 @@
+Gene Set Validation Summary Report
+==================================================
+Total gene sets processed: 1
+
+CONFLICT ANALYSIS:
+  With conflicts:    0 (0.0%)
+  Without conflicts: 1 (100.0%)
+
+PAPER DISCOVERY (all papers are high-quality by construction):
+  Avg papers/set:   19.00
+  Sets with papers: 1 (100.0%)
+
+CONFIDENCE:
+  Avg final confidence: 0.68
+  Range: 0.68 - 0.68
+  Avg enrichment confidence delta: -0.720
+  Avg direct confidence delta:     +0.130

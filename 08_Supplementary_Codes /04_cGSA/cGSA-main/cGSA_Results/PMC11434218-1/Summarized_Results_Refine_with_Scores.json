@@ -1,0 +1,214 @@
+{
+    "PMC11434218-1": [
+        {
+            "Phenotype": "Regulation of Apoptotic Process",
+            "Significant": 7.5,
+            "Genes": "AKT3,APOC3,ARHGAP11B,ASCL2,ASPG,BACH1,BARX2,BATF3,BCL7A,BHLHA15,BOLA2,CALD1,CCNA1,CDX1,CEBPA,CEBPD,CREB5,CSDC2,CXCL8,DLX2,DLX3,DLX4,DLX6,DNMT3L,DPF3,DUSP1,DUSP10,DUSP13,DUSP2,DUSP5,DUSP6,DUX4,EGR1,EGR2,EGR3,ERRFI1,ETS1,ETV1,FOSB,FOSL1,FOXA1,FOXI1,FOXO4,GADD45A,GATA3,GFI1B,HNF4A,HOXA4,ID2,IER3,IKZF2,IL17RB,ISL1,JUN,KLF15,KLF17,KLF2,KLF4,KLF6,KLF7,LMO2,MAF,MAFA,MAFB,MAFF,MAP2K6,MAPK10,MEF2C,MESP1,MSI2,MYB,MYCN,MYT1L,NCCRP1,NFATC1,NKX2-8,NKX3-1,NKX3-2,NKX6-1,NR2F1,NR5A2,NT5E,OVOL1,OVOL2,PDP1,PHC2,PIM1,PMAIP1,POU3F2,PPARGC1A,PPP1R3C,PPP2R2B,PPP2R5B,PTPRE,PTPRR,RORC,RRAD,SALL4,SAMD4A,SATB1,SGK1,SH3RF3,SNAI2,SOX2,SOX4,SOX5,SOX9,SPDEF,TDG,TFF1,TLE1,TLE2,TLE4,TOX,TRANK1,TRIB2,TWIST1,ZBTB32,ZEB1,ZEB2,ZFP36L1,ZFP42",
+            "Candidate": "AKT3,APOC3,ARHGAP11B,ASCL2,ASPG,BACH1,BARX2,BATF3,BCL7A,BHLHA15,BOLA2,CALD1,CCNA1,CDX1,CEBPA,CEBPD,CREB5,CSDC2,CXCL8,DLX2,DLX3,DLX4,DLX6,DNMT3L,DPF3,DUSP1,DUSP10,DUSP13,DUSP2,DUSP5,DUSP6,DUX4,EGR1,EGR2,EGR3,ERRFI1,ETS1,ETV1,FOSB,FOSL1,FOXA1,FOXI1,FOXO4,GADD45A,GATA3,GFI1B,HNF4A,HOXA4,ID2,IER3,IKZF2,IL17RB,ISL1,JUN,KLF15,KLF17,KLF2,KLF4,KLF6,KLF7,LMO2,MAF,MAFA,MAFB,MAFF,MAP2K6,MAPK10,MEF2C,MESP1,MSI2,MYB,MYCN,MYT1L,NCCRP1,NFATC1,NKX2-8,NKX3-1,NKX3-2,NKX6-1,NR2F1,NR5A2,NT5E,OVOL1,OVOL2,PDP1,PHC2,PIM1,PMAIP1,POU3F2,PPARGC1A,PPP1R3C,PPP2R2B,PPP2R5B,PTPRE,PTPRR,RORC,RRAD,SALL4,SAMD4A,SATB1,SGK1,SH3RF3,SNAI2,SOX2,SOX4,SOX5,SOX9,SPDEF,TDG,TFF1,TLE1,TLE2,TLE4,TOX,TRANK1,TRIB2,TWIST1,ZBTB32,ZEB1,ZEB2,ZFP36L1,ZFP42",
+            "Analysis": "The pathway \"Regulation of Apoptotic Process\" is highly relevant to the study of Nasopharyngeal Carcinoma (NPC). Apoptosis, or programmed cell death, is a critical biological process often dysregulated in cancer, including NPC. Aberrant regulation of apoptosis can contribute to tumor progression, resistance to therapy, and immune evasion. Several genes within this pathway, such as AKT3, JUN, FOSB, and BCL7A, are known to play roles in apoptosis and cancer biology. For instance, AKT3 is involved in cell survival signaling and has been implicated in oncogenesis, while JUN and FOSB are components of the AP-1 transcription factor complex, which regulates apoptosis and cellular stress responses. Additionally, genes like BCL7A are associated with apoptotic regulation and may influence tumor suppression mechanisms. Although no specific PubMed articles were provided, the general biological knowledge strongly supports the relevance of this pathway to NPC, as apoptosis is a fundamental process in cancer development and progression. The presence of multiple genes with established roles in apoptosis and cancer biology further strengthens the association.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Apoptotic Process ",
+                    "Enriched Genes": "FOXA1,EGR1,JUN,MEF2C,EGR3,GADD45A,DUSP6,PIM1,PMAIP1,SOX9,SGK1,SOX4,SPDEF,IER3",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Positive Regulation of NF-kappaB Transcription Factor Activity",
+            "Significant": 6.0,
+            "Genes": "ACP5,AIM2,ANGPT4,ARL11,BANK1,BMF,CASP9,CAV1,CD22,CD44,CDH13,CDKN2B,CLEC12A,CNTRL,CRLF2,CSF1R,CSF2,CTRL,DLC1,DUOX1,DUOXA1,FBXO4,FCGR3B,FGF21,FGR,GAS7,GPLD1,HBEGF,HLA-B,HRH1,HRK,IFNE,IGF1R,IGFALS,IGFBP3,IL10RB,IL16,IL20,IL20RA,IL20RB,IL22RA2,IL24,IL2RB,IL34,IL6,IL7R,INPP5D,IRAK2,IRS1,JAK3,KCNJ13,KITLG,KLHL4,KLRK1,KPNA7,KRT19,LACTB,LCK,LDLRAD1,LTK,MALL,MCL1,MYO1F,NLRP1,NOX5,PAG1,PIK3AP1,PIK3C2G,PIK3CD,PLCD4,PLCG2,PLCH1,PLCH2,PLK2,PRKCE,PSTPIP1,PTPRC,PTPRJ,PYCARD,RAB11FIP4,RAET1L,RASGEF1A,RASGRP2,RHOV,S1PR1,SGK3,SH3YL1,SIGLEC6,SLA,SNCA,SOCS3,SP140,SPP1,SRGN,ST6GAL1,STAT4,STAT5A,SYK,TICAM2,TLR4,TMEM168,TMOD2,TNFRSF11A,TNFRSF18,TNFSF10,TNFSF18,TNFSF9,TPO,TRAF1,TRPV6,TYRO3,WIPF1,ZFP90",
+            "Candidate": "AIM2,ANGPT4,APOE,BMF,CASP9,CAV1,CCL5,CD22,CD44,CDH13,CDKN2B,CNTRL,CRLF2,CSF1R,CSF2,CTRL,CXCL10,CXCL2,CXCL8,DLC1,DUOX1,DUOXA1,EGF,FBXO4,FCGR3B,FGF2,FGF21,FGR,HBEGF,HLA-B,HMOX1,HRH1,HRK,IFNL1,IGF1R,IGFALS,IGFBP3,IL10RB,IL16,IL1A,IL1B,IL1RAP,IL20,IL20RA,IL20RB,IL22RA2,IL23A,IL24,IL2RB,IL34,IL6,IL7R,INPP5D,INS,IRAK2,IRS1,ITGA1,ITGAM,ITGB3,ITPKB,JAK3,JUN,KCNJ13,KITLG,KLK6,KLRK1,KPNA7,LCK,LCN2,MCL1,MMP1,MMP14,MMP2,MMP3,MMP9,NLRP1,NOS3,NOX5,NTRK1,PAG1,PECAM1,PIK3CD,PLCG2,PLK2,PMAIP1,PRKCA,PRKCE,PSTPIP1,PTPRC,PTPRJ,PYCARD,RAB11FIP4,RAET1L,RASGRP2,S100A9,S1PR1,SDC2,SLA,SNCA,SOCS3,SPP1,SRGN,ST6GAL1,STAT4,STAT5A,SYK,TICAM2,TIGIT,TLR4,TNFRSF11A,TNFRSF18,TNFSF10,TNFSF18,TNFSF9,TNS1,TRAF1,TRPC1,TRPV6,TYRO3,WIPF1",
+            "Analysis": "The pathway \"Positive Regulation of NF-kappaB Transcription Factor Activity\" is moderately relevant to the background topic of Nasopharyngeal Carcinoma (NPC). NF-kappaB is a well-known transcription factor involved in inflammation, immune response, and cell survival, all of which are critical processes in cancer progression, including NPC. Dysregulation of NF-kappaB activity has been implicated in promoting tumorigenesis, resistance to apoptosis, and metastasis in various cancers, including head and neck cancers.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of NF-kappaB Transcription Factor Activity ",
+                    "Enriched Genes": "PYCARD,TNFSF18,IL6,TICAM2,AIM2,IRAK2,CAV1,PLCG2,TRAF1,TNFRSF11A,TLR4",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Extracellular Matrix Organization",
+            "Significant": 6.0,
+            "Genes": "A2M,ADAMTS16,ADAMTS6,ANGPTL2,ANKLE1,APOD,APOE,BCAR3,C1R,CD177,CD36,CFI,CILP2,CLCA2,COL13A1,COL1A1,COL21A1,COL5A1,COL5A3,COL6A3,CRIP1,CX3CL1,DMBT1,ECM2,EFEMP1,EFEMP2,FBLN2,FBLN5,FBN1,FGL1,FRAS1,GDPD1,HRG,HTRA1,IL18R1,IL1A,IL1B,IL1R2,IL1RAP,IL1RL1,IL33,ITGA1,ITGA11,ITGA2,ITGA6,ITGAM,ITGB2,ITGB3,ITGB4,ITGB7,ITGBL1,ITIH4,KLK11,LAMB2,LAMC2,LAMC3,LCN2,LIMS2,LOX,LOXL2,LRG1,LRP1B,MAPK8IP2,MASP1,MATN2,MFAP4,MFAP5,MMP1,MMP10,MMP12,MMP14,MMP15,MMP2,MMP23B,MMP28,MMP3,MMP8,MMP9,NEDD9,NELL2,NEURL1B,NID1,NID2,NPNT,PARVG,PCDHGA12,PLAU,PRG4,PTGER4,PTP4A3,PXDN,ROS1,SERPINE1,SFTPD,SPOCK1,TCAP,TGFB1I1,TGM2,THBS1,THBS2,TNC,TNS1,TRIM54,VLDLR,VTN,ZBTB38",
+            "Candidate": "A2M,ABCA1,ADRA1B,ANGPTL2,APOC1,APOC3,APOD,APOE,BCAR3,C1R,CAV1,CCL3L3,CCL5,CD177,CD36,CD44,CFI,COL13A1,COL1A1,COL5A1,COL6A3,CSF2,CX3CL1,CXCL10,CXCL2,CXCL8,DLC1,DLL1,DLL4,DMBT1,EFEMP1,EFEMP2,EGF,FBLN2,FBLN5,FBN1,FGF2,GATA3,HRG,IGFBP3,IL18R1,IL1A,IL1B,IL1R2,IL1RAP,IL1RL1,IL33,IL6,IRAK2,ITGA1,ITGA11,ITGA2,ITGA6,ITGAM,ITGB2,ITGB3,ITGB4,ITGB7,ITIH4,JAG1,JUN,KITLG,LAMB2,LAMC2,LAMC3,LCN2,LIMS2,LOX,LOXL2,LRG1,MAPK8IP2,MASP1,MFAP4,MFAP5,MMP1,MMP10,MMP12,MMP14,MMP2,MMP3,MMP8,MMP9,NEDD9,NELL2,NEURL1B,NID1,NID2,NPNT,PARVG,PECAM1,PLAU,PTGER4,PTP4A3,PTPRC,PYCARD,RECK,ROBO3,SDC4,SERPINE1,SFTPD,SNCA,SPP1,SYK,TCAP,TGFB1I1,TGFBR2,TGM2,THBS1,THBS2,TNS1,VLDLR,VTN",
+            "Analysis": "The pathway \"Extracellular Matrix Organization\" is moderately relevant to the study of Nasopharyngeal Carcinoma (NPC). The extracellular matrix (ECM) plays a critical role in tumor progression, including invasion, metastasis, and angiogenesis, which are hallmark processes in NPC. Dysregulation of ECM components, such as collagens (e.g., COL1A1, COL5A1, COL6A3), matrix metalloproteinases (e.g., MMP1, MMP2, MMP9), and integrins (e.g., ITGA1, ITGB3), has been implicated in cancer progression. These genes are involved in remodeling the ECM, facilitating tumor cell migration, and promoting angiogenesis, which are essential for NPC development and metastasis. Additionally, inflammatory mediators like IL1A and IL1B, present in the pathway, are known to contribute to the tumor microenvironment by promoting inflammation, which is a key factor in NPC pathogenesis. However, without specific evidence from PubMed articles directly linking this pathway to NPC, the relevance score remains moderate, reflecting indirect associations based on general biological knowledge.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Extracellular Matrix Organization ",
+                    "Enriched Genes": "ECM2,COL13A1,NID1,NID2,LOXL2,ADAMTS16,MMP28,ADAMTS6,MMP1,MMP2,MMP3,NPNT,MMP8,MMP9,MMP10,COL1A1,MMP12,MMP14,COL5A1,LOX,MMP15,COL5A3,MMP23B,PXDN,MATN2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of MAPK Cascade",
+            "Significant": 6.0,
+            "Genes": "ABLIM3,ACE,ADCY5,ADRA1B,ADRA2B,ADRA2C,ADRB2,AKAP3,ANK2,ANK3,ARG2,ATP1A3,ATP2B2,BDKRB2,CABP1,CACNA1H,CACNA1I,CACNA2D1,CACNB4,CACNG8,CALB1,CALB2,CAMK1,CAMK2A,CAMK2B,CATSPER1,CHRM4,CNGB1,CNIH2,CNTN4,CPS1,CRMP1,DLG2,DLG4,DPYD,DRD2,ENKUR,FOLR1,GFPT2,GLDN,GNA15,GNAO1,GNE,GPR37,GRID1,GRIK2,GRIK5,GRK4,GRM3,GRM4,GUCY2D,HCN4,HMOX1,HOMER2,HSPA2,HTR2C,HTR3A,HTR7,KCNH2,KCNK2,MAP1B,NALCN,NCALD,NFASC,NME7,NOS3,NPR2,OLFM2,PALM2AKAP2,PCLO,PDE1C,PDE2A,PDE4B,PDE7B,PDE9A,PLA2G4F,PLCB1,PLCB4,PPFIA4,PRKAR2B,PRKCA,RAB40B,RGS11,RGS4,RGS6,RGS7,RGS9,RIMBP2,RIMS2,RPS6KA2,RXFP4,RYR3,S1PR5,SCN3A,SCN8A,SERPINB3,SLC1A1,SLC26A9,SLC6A4,SPTB,STMN3,SULT1E1,TRPC1,TRPM2",
+            "Candidate": "ABLIM3,ACE,ADCY5,ADRA1B,ADRA2B,ADRA2C,ADRB2,AKAP3,ANK2,ANK3,ARG2,ATP1A3,ATP2B2,BDKRB2,CABP1,CACNA1H,CACNA1I,CACNA2D1,CACNB4,CACNG8,CALB1,CALB2,CAMK1,CAMK2A,CAMK2B,CATSPER1,CHRM4,CNGB1,CNIH2,CNTN4,CPS1,CRMP1,DLG2,DLG4,DPYD,DRD2,ENKUR,FOLR1,GFPT2,GLDN,GNA15,GNAO1,GNE,GPR37,GRID1,GRIK2,GRIK5,GRK4,GRM3,GRM4,GUCY2D,HCN4,HMOX1,HOMER2,HSPA2,HTR2C,HTR3A,HTR7,KCNH2,KCNK2,MAP1B,NALCN,NCALD,NFASC,NME7,NOS3,NPR2,OLFM2,PALM2AKAP2,PCLO,PDE1C,PDE2A,PDE4B,PDE7B,PDE9A,PLA2G4F,PLCB1,PLCB4,PPFIA4,PRKAR2B,PRKCA,RAB40B,RGS11,RGS4,RGS6,RGS7,RGS9,RIMBP2,RIMS2,RPS6KA2,RXFP4,RYR3,S1PR5,SCN3A,SCN8A,SERPINB3,SLC1A1,SLC26A9,SLC6A4,SPTB,STMN3,SULT1E1,TRPC1,TRPM2",
+            "Analysis": "The pathway \"Regulation of MAPK Cascade\" is moderately relevant to the background topic of enriched biological processes in differentially expressed genes in LV\u2010TMEM52B\u2010P20/LV\u2010oeCtrl HONE\u20101 cells for the study of Nasopharyngeal Carcinoma (NPC). The MAPK cascade is a critical signaling pathway involved in cell proliferation, differentiation, and survival, processes that are often dysregulated in cancer, including NPC. While the pathway contains genes that are broadly implicated in cancer biology, such as those involved in signal transduction and cellular stress responses, there is no direct evidence or specific genes in the pathway that are explicitly linked to NPC in the provided context. Therefore, the relevance is considered moderate, reflecting the general importance of MAPK signaling in oncogenesis but lacking specific evidence for its role in NPC in this case.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of MAPK Cascade ",
+                    "Enriched Genes": "GPR37,GRM4,ADRB2,ADRA2C,ADRA1B,ADRA2B",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Wnt Signaling Pathway",
+            "Significant": 6.0,
+            "Genes": "ADAM12,ADAM19,ADAM22,ADAM28,AMHR2,ANKRD50,APH1B,ARL9,AXIN2,AXL,BMP2,BMP4,BMP5,BMP6,BMPER,BTC,C4BPA,CCBE1,CDH16,CDH2,CERS1,DAB2,DISP2,DKK3,DLL1,DLL4,EGF,EPGN,ERBB3,EREG,FAT4,FGF1,FGF17,FGF19,FGF2,FGFBP1,FGFR2,FOXD1,FOXL1,FOXN1,FRMD6,FST,FSTL1,FUZ,FZD4,GAS1,GDF1,GDF15,GDF6,GLI1,GLI2,GLIS3,HEY1,HHAT,HOXB8,HOXB9,IGSF9B,INHA,INHBA,INHBB,JAG1,LBX2,LGR6,MAGI2,MAML2,MAML3,MEOX1,MGP,MPP3,MUC4,NOTCH4,NOTUM,NRG1,NRG2,PCDHB10,PDZD2,PRICKLE1,PRICKLE2,PTCH1,PTX3,RECK,ROR1,S100A4,SCUBE2,SDC2,SDC4,SHH,SIX2,SLC25A41,SOBP,TGFBR2,TIGIT,TMEFF1,TSPAN12,WLS,WNT11,WNT3A,WNT5B,WNT6,WNT9B,WWTR1",
+            "Candidate": "ADAM12,ADAM22,ADAM28,AMHR2,APH1B,AREG,AXIN2,AXL,BMP2,BMP4,BMP5,BMP6,BMPER,BTC,C4BPA,CAV1,CD44,CDH2,CERS1,CSF2,CXCL10,DAB2,DKK3,DLG4,DLL1,DLL4,EDN1,EGF,EPGN,EPHB2,ERBB3,EREG,F3,FGF1,FGF19,FGF2,FGFBP1,FGFR2,FRMD6,FST,FSTL1,FUZ,FZD4,GAS1,GDF15,GDF6,GLI1,GLI2,HEY1,HHAT,HOXB9,HS3ST1,HS3ST5,IL6,INHBA,INHBB,INPP5D,INS,ITGA6,ITGB3,ITGB4,JAG1,LGI4,LGR6,MAGI2,MAML2,MAML3,MFAP5,MGP,MMP1,MMP2,MMP3,MMP9,MUC13,MUC4,NEURL1B,NOTCH4,NOTUM,NPHS1,NRG1,NRG2,NRG4,NTRK1,PRICKLE1,PRICKLE2,PRKCA,PTCH1,PTX3,RECK,ROR1,S100A4,SCUBE2,SDC2,SDC4,SHH,SIX2,SOX2,SPRY2,TGFBR2,TGM2,THBS1,TIGIT,TSPAN12,WLS,WNT11,WNT3A,WNT5B,WNT6,WNT9B,WWTR1",
+            "Analysis": "The Wnt signaling pathway plays a critical role in various cellular processes, including cell proliferation, differentiation, and migration, which are often dysregulated in cancer, including nasopharyngeal carcinoma (NPC). Aberrant Wnt signaling has been implicated in tumor progression, metastasis, and resistance to therapy in several cancers. While no specific PubMed articles were provided to directly link this pathway to NPC, the pathway's involvement in epithelial-to-mesenchymal transition (EMT), a process frequently associated with NPC progression, suggests moderate relevance. Additionally, genes such as WNT3A, WNT5B, and AXIN2 are known regulators of Wnt signaling and may indirectly contribute to NPC-related mechanisms. However, without direct evidence or specific gene associations to NPC, the relevance score remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of Wnt Signaling Pathway ",
+                    "Enriched Genes": "BMP2,LBX2,WNT5B,EGF,WNT3A,LGR6,FGFR2,WLS",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Actin Filament Organization",
+            "Significant": 6.0,
+            "Genes": "ACTA2,ACTBL2,ACTC1,ACTG2,AGR2,AHNAK,ALPI,ALPP,ANKRD1,ANO2,ANO7,ANXA10,ANXA9,APBB2,APLP1,ARHGAP26,ARHGAP29,ARHGAP8,ARHGEF2,ARHGEF37,ATP8B2,BACE1,CAPSL,CCT6B,CDC42EP2,CECR2,CLIP4,COBL,CORO2B,CPA4,CSMD3,DES,DMPK,DNAAF1,DNAH3,DNAH5,DNMBP,EHBP1L1,ELL3,EPCAM,ESPNL,FAT2,IGFN1,KATNAL1,LCP1,MAP7,MAPK4,MICAL2,MLLT3,MYH14,MYH7B,MYLK,MYLK3,MYO1G,MYO5C,NCF1,NCF2,NCF4,NEXN,PAK6,PDLIM3,PKDCC,PLA2G4A,PRTG,RAB17,RAB19,RAB33A,RAB38,RAB43,RAB7B,RASD1,RASIP1,S100A9,SORCS1,STARD8,STXBP6,SUPT3H,SYNC,SYTL1,TBC1D2,TFRC,TNFRSF21,TNNC1,TNNI2,TNNT3,TOX2,TPSG1,TUBA1A,TUBB1,VASH2,VIM,WSCD1,ZBTB7C,ZNF69,ZNF831",
+            "Candidate": "ACTA2,ACTBL2,ACTC1,ACTG2,AGR2,AHNAK,ALPI,ALPP,ANKRD1,ANO2,ANO7,ANXA10,ANXA9,APBB2,APLP1,ARHGAP26,ARHGAP29,ARHGAP8,ARHGEF2,ARHGEF37,ATP8B2,BACE1,CAPSL,CCT6B,CDC42EP2,CECR2,CLIP4,COBL,CORO2B,CPA4,CSMD3,DES,DMPK,DNAAF1,DNAH3,DNAH5,DNMBP,EHBP1L1,ELL3,EPCAM,ESPNL,FAT2,IGFN1,KATNAL1,LCP1,MAP7,MAPK4,MICAL2,MLLT3,MYH14,MYH7B,MYLK,MYLK3,MYO1G,MYO5C,NCF1,NCF2,NCF4,NEXN,PAK6,PDLIM3,PKDCC,PLA2G4A,PRTG,RAB17,RAB19,RAB33A,RAB38,RAB43,RAB7B,RASD1,RASIP1,S100A9,SORCS1,STARD8,STXBP6,SUPT3H,SYNC,SYTL1,TBC1D2,TFRC,TNFRSF21,TNNC1,TNNI2,TNNT3,TOX2,TPSG1,TUBA1A,TUBB1,VASH2,VIM,WSCD1,ZBTB7C,ZNF69,ZNF831",
+            "Analysis": "Actin filament organization is a fundamental cellular process involved in maintaining cell shape, motility, and intracellular transport. While this pathway is not directly implicated in nasopharyngeal carcinoma (NPC) based on the provided background and the absence of specific PubMed articles, it may have indirect relevance. Actin cytoskeleton remodeling is often associated with cancer cell migration, invasion, and metastasis, which are critical processes in cancer progression, including NPC. Additionally, genes such as CDC42EP2 and ARHGEF2, which are involved in actin filament dynamics, have been linked to cytoskeletal reorganization and could potentially play a role in tumor cell behavior. However, without direct evidence or strong associations specific to NPC, the relevance of this pathway remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Actin Filament Organization ",
+                    "Enriched Genes": "ACTC1,MYO5C,CDC42EP2,COBL,LCP1,ARHGEF2,MYO1G",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cholesterol and Sphingolipid Metabolic Process",
+            "Significant": 6.0,
+            "Genes": "ABAT,ABCA1,ABCG1,ACER3,ACO1,ACOX2,ACSS1,AKR1C1,AKR1C2,AKR1D1,ALDH3A1,ALDH3B1,ANKK1,AOC3,ARID3A,ARL4C,ASAH2,ASB9,BDKRB1,CERKL,CH25H,CHRFAM7A,CHRNA3,CHRNA4,CHRNA9,CHRND,CKMT1A,CPLX1,CPLX3,CPVL,CTSE,CTSF,CTSH,CYP27B1,CYP39A1,CYP4A11,CYP4X1,CYP4Z1,DIRAS1,DOCK11,DOCK2,ELMO1,ELMO3,EPHX1,FA2H,FABP6,FBP1,FMO4,GSTM2,HMGCS1,HSD17B7,HSD3B1,KLF14,KLK6,KLK7,LDHAL6B,LGALS1,LONRF2,LYPD1,NPC1L1,OTUD7A,OXCT2,PGC,PGM5,PITPNM3,PRODH,PZP,SGPP2,SLC2A13,SNTG2,SOAT2,SPRED3,SPTLC3,SQLE,SYT14,SYT16,UGT1A6,UTRN",
+            "Candidate": "ABAT,ABCA1,ABCG1,ACER3,ACO1,ACOX2,ACSS1,AKR1C1,AKR1C2,AKR1D1,ALDH3A1,ALDH3B1,ANKK1,AOC3,ARID3A,ARL4C,ASAH2,ASB9,BDKRB1,CERKL,CH25H,CHRFAM7A,CHRNA3,CHRNA4,CHRNA9,CHRND,CKMT1A,CPLX1,CPLX3,CPVL,CTSE,CTSF,CTSH,CYP27B1,CYP39A1,CYP4A11,CYP4X1,CYP4Z1,DIRAS1,DOCK11,DOCK2,ELMO1,ELMO3,EPHX1,FA2H,FABP6,FBP1,FMO4,GSTM2,HMGCS1,HSD17B7,HSD3B1,KLF14,KLK6,KLK7,LDHAL6B,LGALS1,LONRF2,LYPD1,NPC1L1,OTUD7A,OXCT2,PGC,PGM5,PITPNM3,PRODH,PZP,SGPP2,SLC2A13,SNTG2,SOAT2,SPRED3,SPTLC3,SQLE,SYT14,SYT16,UGT1A6,UTRN",
+            "Analysis": "The pathway \"Cholesterol and Sphingolipid Metabolic Process\" involves genes that regulate lipid metabolism, including cholesterol and sphingolipids. These molecules are critical for maintaining cellular membrane integrity, signaling, and energy homeostasis. Nasopharyngeal carcinoma (NPC) is known to involve alterations in lipid metabolism, which can influence tumor progression, immune evasion, and cellular signaling. For example, dysregulated cholesterol metabolism has been implicated in cancer cell proliferation and metastasis. Sphingolipids, such as ceramides, play roles in apoptosis and cell stress responses, which are relevant to cancer biology. However, without specific evidence linking the genes in this pathway to NPC, the relevance remains moderate. The indirect association of lipid metabolism with NPC supports a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Sphingolipid Metabolic Process ",
+                    "Enriched Genes": "FA2H,CERKL,ASAH2,SPTLC3,ALDH3B1,ACER3,SGPP2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway",
+            "Significant": 6.0,
+            "Genes": "AATK,ABL2,ASIC3,BDNF,BRSK1,BRSK2,CDH8,CDK5R1,CDK5R2,EFNA2,EFNB1,EFNB2,ENPP2,EPHA1,EPHA4,EPHA5,EPHB2,EXOC3L2,GRIP2,IGSF9,KSR2,LPAR1,LRFN3,LRRC17,LRRIQ1,MAG,MYZAP,NGF,NRCAM,NRP1,NTN1,NTNG2,NTRK1,PAK1,PAQR8,PCDHB7,PECAM1,PTPRB,RGS3,RND1,RNF112,ROBO1,ROBO3,ROBO4,RTN4RL1,RTN4RL2,SEMA3A,SEMA3F,SEMA4F,SEMA5A,SEMA6C,SEMA6D,SLIT2,SORBS1,SORCS2,SPRY2,SPRY3,SPRY4,STRADB,TRPV2,VEGFC",
+            "Candidate": "AATK,ABL2,ASIC3,BDNF,BRSK1,BRSK2,CDH8,CDK5R1,CDK5R2,EFNA2,EFNB1,EFNB2,ENPP2,EPHA1,EPHA4,EPHA5,EPHB2,EXOC3L2,GRIP2,IGSF9,KSR2,LPAR1,LRFN3,LRRC17,LRRIQ1,MAG,MYZAP,NGF,NRCAM,NRP1,NTN1,NTNG2,NTRK1,PAK1,PAQR8,PCDHB7,PECAM1,PTPRB,RGS3,RND1,RNF112,ROBO1,ROBO3,ROBO4,RTN4RL1,RTN4RL2,SEMA3A,SEMA3F,SEMA4F,SEMA5A,SEMA6C,SEMA6D,SLIT2,SORBS1,SORCS2,SPRY2,SPRY3,SPRY4,STRADB,TRPV2,VEGFC",
+            "Analysis": "The Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway is involved in various cellular processes, including cell signaling, growth, differentiation, and survival. Nasopharyngeal carcinoma (NPC) is characterized by dysregulated signaling pathways that promote tumor progression, metastasis, and resistance to therapy. While this pathway includes genes such as EPHA1, EPHA4, and VEGFC, which are known to play roles in angiogenesis, cell migration, and tumor microenvironment modulation, there is no direct evidence linking this pathway specifically to TMEM52B or its role in NPC. However, the pathway's general involvement in processes relevant to cancer biology, such as receptor tyrosine kinase signaling, suggests moderate relevance to the background topic. Without specific PubMed articles or strong evidence directly connecting this pathway to NPC, the relevance score remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway ",
+                    "Enriched Genes": "EPHA5,NTRK1,EPHA4,BDNF,VEGFC,SORBS1,NGF,EFNB2,EFNB1,PAK1,EFNA2,EPHA1,EPHB2,CDK5R1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Defense Response to Virus",
+            "Significant": 6.0,
+            "Genes": "ABHD14A-ACY1,BIVM-ERCC5,DDX58,DDX60,DHX58,EIF3CL,GBP1,GBP3,HABP4,HERC5,HERC6,IFIT1,IFIT2,IFIT3,ISG15,KCNF1,KCNS3,KCNV2,MEIOB,MX2,NEDD8-MDP1,OAS2,OASL,OPTN,POLI,PSMB9,RNF144A,RNF144B,RNF152,RPS10-NUDT3,RSAD2,SH3RF2,TPH1,TRIM22,TRIM40,UBA7,UBE2L6,USP2,WDR31,ZC3HAV1,ZDHHC23",
+            "Candidate": "ABHD14A-ACY1,BIVM-ERCC5,DDX58,DDX60,DHX58,EIF3CL,GBP1,GBP3,HABP4,HERC5,HERC6,IFIT1,IFIT2,IFIT3,ISG15,KCNF1,KCNS3,KCNV2,MEIOB,MX2,NEDD8-MDP1,OAS2,OASL,OPTN,POLI,PSMB9,RNF144A,RNF144B,RNF152,RPS10-NUDT3,RSAD2,SH3RF2,TPH1,TRIM22,TRIM40,UBA7,UBE2L6,USP2,WDR31,ZC3HAV1,ZDHHC23",
+            "Analysis": "The pathway \"Defense Response to Virus\" is moderately relevant to the study of Nasopharyngeal Carcinoma (NPC). NPC is often associated with viral infections, particularly Epstein-Barr Virus (EBV), which plays a critical role in the pathogenesis of the disease. The genes in this pathway, such as DDX58, ISG15, and OAS2, are involved in antiviral responses, interferon signaling, and immune modulation, which are mechanisms that could indirectly influence the tumor microenvironment and immune evasion strategies in NPC. However, without specific evidence linking these genes or the pathway directly to NPC in the provided context, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Defense Response To Virus ",
+                    "Enriched Genes": "RSAD2,OAS2,MX2,DHX58,ISG15,IFIT1,DDX60,IFIT3,IFIT2,OASL",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Response to Unfolded Protein",
+            "Significant": 6.0,
+            "Genes": "AREG,CORO7-PAM16,DAW1,DCLK2,DNAJB5,DNAJC12,DNAJC15,HSPA1L,HSPB6,HSPB7,HSPB8,LYST,NWD1,REEP1,S100A1,S100A2,S100A3,S100A5,SNRPN,TXNIP",
+            "Candidate": "AREG,CORO7-PAM16,DAW1,DCLK2,DNAJB5,DNAJC12,DNAJC15,HSPA1L,HSPB6,HSPB7,HSPB8,LYST,NWD1,REEP1,S100A1,S100A2,S100A3,S100A5,SNRPN,TXNIP",
+            "Analysis": "The pathway \"Response to Unfolded Protein\" is primarily associated with cellular stress responses, particularly the unfolded protein response (UPR), which is activated to restore proteostasis when misfolded or unfolded proteins accumulate in the endoplasmic reticulum (ER). Nasopharyngeal carcinoma (NPC) is a malignancy often linked to cellular stress, including ER stress, due to the tumor microenvironment and rapid proliferation of cancer cells. The UPR can influence tumor progression by promoting cell survival under stress or triggering apoptosis if the stress is excessive.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Response To Unfolded Protein ",
+                    "Enriched Genes": "HSPA1L,DNAJB5,HSPB8,HSPB7",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine-mediated signaling pathway",
+            "Significant": 6.0,
+            "Genes": "CCL5,CXCL10,CXCL11,CXCL2,CXCL3",
+            "Candidate": "CCL3L3,CCL5,CD44,CSF2,CXCL10,CXCL11,CXCL2,CXCL3,CXCL8,IL1A,IL1B,IL6,SDC4,TLR4",
+            "Analysis": "The Chemokine-mediated signaling pathway is involved in immune responses, inflammation, and cell migration, which are processes that can play a role in tumor progression and metastasis. Nasopharyngeal carcinoma (NPC) is known to involve immune evasion and inflammatory microenvironments, which are critical for tumor development and progression. Chemokines such as CCL5, CXCL10, CXCL11, CXCL2, and CXCL3 are key mediators in recruiting immune cells to the tumor microenvironment, potentially influencing the immune landscape of NPC. However, without specific evidence from PubMed articles or direct associations between these genes and NPC, the relevance of this pathway to the background topic is considered moderate. Indirect connections, such as the role of chemokines in shaping the tumor microenvironment, support the pathway's involvement but do not strongly establish a direct link to NPC.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine-Mediated Signaling Pathway ",
+                    "Enriched Genes": "CXCL10,CXCL11,CCL5,CXCL3,CXCL2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Cell Migration",
+            "Significant": 6.0,
+            "Genes": "CEACAM1,CEACAM6",
+            "Candidate": "CEACAM1,CEACAM6",
+            "Analysis": "The pathway \"Regulation of Cell Migration\" is moderately relevant to the background topic of \"Enriched biological processes of differentially expressed genes in LV\u2010TMEM52B\u2010P20/LV\u2010oeCtrl HONE\u20101 cells for the study of Nasopharyngeal Carcinoma.\" Cell migration is a critical biological process in cancer progression, including nasopharyngeal carcinoma (NPC), as it is closely associated with tumor invasion and metastasis. However, the genes CEACAM1 and CEACAM6, which are part of this pathway, are not explicitly known to play a significant role in NPC based on the provided information. While the pathway's general function aligns with mechanisms of cancer progression, the lack of direct evidence or strong gene-specific associations with NPC limits the confidence score to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Cell Migration ",
+                    "Enriched Genes": "CEACAM1,CEACAM6",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Positive Regulation of NIK/NF-kappaB Signaling",
+            "Significant": 6.0,
+            "Genes": "IL12B,IL23A",
+            "Candidate": "IL12B,IL23A,IL6",
+            "Analysis": "The pathway \"Positive Regulation of NIK/NF-kappaB Signaling\" is moderately relevant to the background topic of enriched biological processes in differentially expressed genes in LV\u2010TMEM52B\u2010P20/LV\u2010oeCtrl HONE\u20101 cells for the study of Nasopharyngeal Carcinoma (NPC). NF-kappaB signaling is a well-known pathway involved in inflammation, immune response, and cancer progression. Nasopharyngeal carcinoma is associated with chronic inflammation and immune dysregulation, which are processes that can be influenced by NF-kappaB signaling.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of NIK/NF-kappaB Signaling ",
+                    "Enriched Genes": "IL23A,IL12B",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "cytokine-mediated signaling pathway",
+            "Significant": 6.0,
+            "Genes": "IL11,IL11RA",
+            "Candidate": "IL11,IL11RA",
+            "Analysis": "The cytokine-mediated signaling pathway is a critical biological process involved in immune responses, inflammation, and cell communication. Nasopharyngeal carcinoma (NPC) is a malignancy often associated with immune system dysregulation and chronic inflammation, which can contribute to tumor progression and immune evasion. Cytokines, such as interleukins, play a pivotal role in shaping the tumor microenvironment, influencing processes like angiogenesis, immune cell recruitment, and tumor cell survival.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cytokine-Mediated Signaling Pathway ",
+                    "Enriched Genes": "IL11,IL11RA",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of T Cell Proliferation",
+            "Significant": 6.0,
+            "Genes": "CD274,PDCD1LG2",
+            "Candidate": "CD274,PDCD1LG2",
+            "Analysis": "The pathway \"Regulation of T Cell Proliferation\" involves genes CD274 and PDCD1LG2, which are critical regulators of immune responses. Nasopharyngeal carcinoma (NPC) is known to have a strong immune component, as the tumor microenvironment often involves immune evasion mechanisms. CD274 (encoding PD-L1) and PDCD1LG2 (encoding PD-L2) are ligands for PD-1, a key immune checkpoint receptor. These molecules are frequently implicated in immune escape by tumors, including NPC, through the suppression of T cell proliferation and activation. While this pathway is indirectly relevant to the background topic, as immune evasion is a hallmark of many cancers, there is no direct evidence provided here to link this pathway specifically to the differential gene expression in LV\u2010TMEM52B\u2010P20/LV\u2010oeCtrl HONE\u20101 cells. Therefore, the relevance is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of T Cell Proliferation ",
+                    "Enriched Genes": "CD274,PDCD1LG2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

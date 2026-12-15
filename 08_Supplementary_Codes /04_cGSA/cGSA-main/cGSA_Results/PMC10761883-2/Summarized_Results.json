@@ -1,0 +1,81 @@
+{
+    "PMC10761883-2": [
+        {
+            "Phenotype": "MAPK signaling pathway",
+            "Genes": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Candidate": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Pathway": [
+                {
+                    "Enriched Term": "MAPK signaling pathway ",
+                    "Enriched Genes": "JUN,FOS,PGF,VEGFA",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "HIF-1 signaling pathway",
+            "Genes": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Candidate": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Pathway": [
+                {
+                    "Enriched Term": "HIF-1 signaling pathway Homo sapiens ",
+                    "Enriched Genes": "LDHA,SLC2A1,PGK1,ENO2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PPAR signaling pathway",
+            "Genes": "ANGPTL4,CKMT1A,CKMT1B,CRABP2,CYP1A1,DKK1,HK2,MB,NR3C2,PPARD,PPARG,RXRG,SERPINE1,SFRP2,TRIB3,ZNF467",
+            "Candidate": "ANGPTL4,CKMT1A,CKMT1B,CYP1A1,DKK1,FOS,HK2,JUN,MB,PPARD,PPARG,RXRG,SERPINE1,SFRP2,TRIB3",
+            "Pathway": [
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "PPARG,ANGPTL4",
+                    "Enriched Term": "PPAR signaling pathway "
+                },
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "RXRG,PPARD",
+                    "Enriched Term": "PPAR signaling pathway "
+                }
+            ]
+        },
+        {
+            "Phenotype": "AMPK signaling pathway",
+            "Genes": "PFKFB3,PFKFB4,PNCK",
+            "Candidate": "PFKFB3,PFKFB4,PNCK",
+            "Pathway": [
+                {
+                    "Enriched Term": "AMPK signaling pathway ",
+                    "Enriched Genes": "PFKFB4,PFKFB3",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Glycolysis/Gluconeogenesis",
+            "Genes": "ACSS1,ALDH3B2",
+            "Candidate": "ACSS1,ALDH3B2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Glycolysis / Gluconeogenesis ",
+                    "Enriched Genes": "ALDH3B2,ACSS1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Focal adhesion",
+            "Genes": "COL9A2,THBS4",
+            "Candidate": "COL9A2,THBS4",
+            "Pathway": [
+                {
+                    "Enriched Term": "Focal adhesion ",
+                    "Enriched Genes": "COL9A2,THBS4",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

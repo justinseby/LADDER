@@ -1,0 +1,28 @@
+{
+    "PMC11500312-3": [
+        {
+            "Phenotype": "Pyruvate metabolic process",
+            "Genes": "ADH1C,ALDH2,ALDH3A2,ATAD1,BDH2,C2orf43,CMBL,CYB5R2,CYP1B1,CYP2U1,GALM,PRPS2,PYGL,RDH5,WFS1",
+            "Candidate": "ADH1C,ALDH2,ALDH3A2,ATAD1,BDH2,C2orf43,CMBL,CYB5R2,CYP1B1,CYP2U1,GALM,PRPS2,PYGL,RDH5,WFS1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Pyruvate metabolism ",
+                    "Enriched Genes": "ALDH3A2,ALDH2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cytokine-mediated signaling pathway",
+            "Genes": "IKBKE,IL17RE,TNFRSF19",
+            "Candidate": "IKBKE,IL17RE,TNFRSF19",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "IL17RE,IKBKE",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

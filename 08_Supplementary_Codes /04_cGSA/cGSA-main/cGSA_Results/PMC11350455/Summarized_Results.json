@@ -1,0 +1,16 @@
+{
+    "PMC11350455": [
+        {
+            "Phenotype": "Oxidative Phosphorylation",
+            "Genes": "CYCS,SLC25A6",
+            "Candidate": "CYCS,SLC25A6",
+            "Pathway": [
+                {
+                    "Enriched Term": "Oxidative Phosphorylation ",
+                    "Enriched Genes": "CYCS,SLC25A6",
+                    "Database": "MSigDB_Hallmark_2020"
+                }
+            ]
+        }
+    ]
+}

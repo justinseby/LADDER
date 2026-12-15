@@ -1,0 +1,407 @@
+{
+    "HIST1H3A,SAMD14,HIST1H2BH,GP1BA,ITGA2B,BMP6,PPEF2,MYO16,ITGA9,NOG,COL4A2,BMP2,NRXN1,PARVB,VWF,VWCE,FSTL1,GP9": {
+        "Focal adhesion ": {
+            "ID": "N/A ",
+            "Genes": "VWF,COL4A2,ITGA2B,PARVB,ITGA9",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 7.151522786434082e-07,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PI3K-Akt signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0002505559471721714,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "TGF-beta signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "BMP2,NOG,BMP6",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 7.076377456637316e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "ECM-receptor interaction ": {
+            "ID": "hsa04512 ",
+            "Genes": "GP9,VWF,COL4A2,ITGA2B,GP1BA,ITGA9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.035578212231269e-11,
+            "Source": "KEGG_2016"
+        },
+        "Platelet activation ": {
+            "ID": "hsa04611 ",
+            "Genes": "GP9,VWF,ITGA2B,GP1BA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.774243281451781e-06,
+            "Source": "KEGG_2016"
+        },
+        "TGF-beta signaling pathway Homo sapiens ": {
+            "ID": "hsa04350 ",
+            "Genes": "BMP2,NOG,BMP6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.5720941574446146e-05,
+            "Source": "KEGG_2016"
+        },
+        "Hematopoietic cell lineage ": {
+            "ID": "hsa04640 ",
+            "Genes": "GP9,ITGA2B,GP1BA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.402806649405614e-05,
+            "Source": "KEGG_2016"
+        },
+        "PI3K-Akt signaling pathway Homo sapiens ": {
+            "ID": "hsa04151 ",
+            "Genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021029099936442817,
+            "Source": "KEGG_2016"
+        },
+        "Human papillomavirus infection ": {
+            "ID": "N/A ",
+            "Genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025868347624529743,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "MEIS1,ALAS2,HEMGN,AHSP,HBA2,HBD,GATA1,HBQ1,HBA1,KLF1,TRIM10,POU5F1B,TAL1,DYRK3,HBB,NENF,HBM": {
+        "African trypanosomiasis Homo sapiens ": {
+            "ID": "hsa05143 ",
+            "Genes": "HBB,HBA2,HBA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2825551383464033e-06,
+            "Source": "KEGG_2016"
+        },
+        "African trypanosomiasis ": {
+            "ID": "N/A ",
+            "Genes": "HBB,HBA2,HBA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.892853014069904e-06,
+            "Source": "KEGG_2019_Human"
+        },
+        "Malaria ": {
+            "ID": "N/A ",
+            "Genes": "HBB,HBA2,HBA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.172705093959606e-06,
+            "Source": "KEGG_2019_Human"
+        },
+        "Malaria Homo sapiens ": {
+            "ID": "hsa05144 ",
+            "Genes": "HBB,HBA2,HBA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.172705093959606e-06,
+            "Source": "KEGG_2016"
+        }
+    },
+    "MYL4,FLNC,TGFB1I1,F13A1,TNS1,HRK,TMOD1,SNCA,COL25A1,MYL9,HSPB1,DLC1,CORO2B,BCL2L1,GAS2L1,TPM2": {},
+    "BATF3,FOXQ1,CXCL8,GPR3,FOSL1,MAPK10,KLC3,CYP2E1,GSTM4,JUN,SYNE4,CYP1B1,NR4A3,SPIB,TCL1A,HSD17B6": {
+        "IL-17 signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "FOSL1,MAPK10,JUN",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 4.8884574766446685e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Toll-like receptor signaling pathway ": {
+            "ID": "hsa04620 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 7.706355543179465e-05,
+            "Source": "KEGG_2016"
+        },
+        "Osteoclast differentiation ": {
+            "ID": "N/A ",
+            "Genes": "FOSL1,MAPK10,JUN",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0001349097900093693,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Wnt signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "FOSL1,MAPK10,JUN",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00026064618905925036,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "AGE-RAGE signaling pathway in diabetic complications ": {
+            "ID": "hsa04933 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 6.673233398331893e-05,
+            "Source": "KEGG_2016"
+        },
+        "Wnt signaling pathway Homo sapiens ": {
+            "ID": "hsa04310 ",
+            "Genes": "FOSL1,MAPK10,JUN",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.00018336981245399282,
+            "Source": "KEGG_2016"
+        },
+        "Metabolism of xenobiotics by cytochrome P450 ": {
+            "ID": "N/A ",
+            "Genes": "GSTM4,CYP1B1,CYP2E1",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 1.863927541222082e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Chemical Carcinogenesis ": {
+            "ID": "N/A ",
+            "Genes": "GSTM4,CYP1B1,CYP2E1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 5.3859354046357384e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Salmonella infection Homo sapiens ": {
+            "ID": "hsa05132 ",
+            "Genes": "MAPK10,JUN,KLC3,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.574383323290405e-07,
+            "Source": "KEGG_2016"
+        },
+        "Non-alcoholic fatty liver disease (NAFLD) ": {
+            "ID": "hsa04932 ",
+            "Genes": "MAPK10,JUN,CXCL8,CYP2E1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.294943430324493e-06,
+            "Source": "KEGG_2016"
+        },
+        "Steroid hormone biosynthesis ": {
+            "ID": "hsa00140 ",
+            "Genes": "CYP1B1,HSD17B6,CYP2E1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2617578205007283e-05,
+            "Source": "KEGG_2016"
+        },
+        "Epithelial cell signaling in Helicobacter pylori infection ": {
+            "ID": "N/A ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0393699200298096e-05,
+            "Source": "KEGG_2019_Human"
+        },
+        "Metabolism of xenobiotics by cytochrome P450 Homo sapiens ": {
+            "ID": "hsa00980 ",
+            "Genes": "GSTM4,CYP1B1,CYP2E1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5247795920511977e-05,
+            "Source": "KEGG_2016"
+        },
+        "Pertussis Homo sapiens ": {
+            "ID": "hsa05133 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7384331177608104e-05,
+            "Source": "KEGG_2016"
+        },
+        "Salmonella infection ": {
+            "ID": "N/A ",
+            "Genes": "MAPK10,JUN,KLC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.080704022356698e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Chemical carcinogenesis ": {
+            "ID": "hsa05204 ",
+            "Genes": "GSTM4,CYP1B1,CYP2E1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.579256879776807e-05,
+            "Source": "KEGG_2016"
+        },
+        "Chagas disease (American trypanosomiasis) ": {
+            "ID": "hsa05142 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.281401281950036e-05,
+            "Source": "KEGG_2016"
+        },
+        "Fluid shear stress and atherosclerosis ": {
+            "ID": "N/A ",
+            "Genes": "GSTM4,MAPK10,JUN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018720778562133052,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hepatitis B Homo sapiens ": {
+            "ID": "hsa05161 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019903430674096906,
+            "Source": "KEGG_2016"
+        },
+        "Influenza A Homo sapiens ": {
+            "ID": "hsa05164 ",
+            "Genes": "MAPK10,JUN,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033910235896514323,
+            "Source": "KEGG_2016"
+        },
+        "Human T-cell leukemia virus 1 infection ": {
+            "ID": "N/A ",
+            "Genes": "FOSL1,MAPK10,JUN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009036821141702741,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "NOD-like receptor signaling pathway Homo sapiens ": {
+            "ID": "hsa04621 ",
+            "Genes": "MAPK10,CXCL8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009333644713220405,
+            "Source": "KEGG_2016"
+        }
+    },
+    "PLAT,B3GNT3,KIF1A,CD79B,DAB2,CD19,CD79A,FN1,FBN2,PDGFA": {
+        "B cell receptor signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "CD79B,CD79A,CD19",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 5.2715714896058275e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Primary immunodeficiency ": {
+            "ID": "N/A ",
+            "Genes": "CD79A,CD19",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00014047193487328206,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PI3K-Akt signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "CD19,FN1,PDGFA",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0006165434653891474,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PI3K-Akt signaling pathway Homo sapiens ": {
+            "ID": "hsa04151 ",
+            "Genes": "CD19,FN1,PDGFA",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0005393719035964306,
+            "Source": "KEGG_2016"
+        }
+    },
+    "HEYL,TEK,DTX1,TAX1BP3,NOTCH3,HEY1,PTCRA,EGFL7,RTKN": {
+        "Notch signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PTCRA,NOTCH3,DTX1",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.1488202286317837e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Notch signaling pathway Homo sapiens ": {
+            "ID": "hsa04330 ",
+            "Genes": "PTCRA,NOTCH3,DTX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.078726436801208e-06,
+            "Source": "KEGG_2016"
+        },
+        "Breast cancer ": {
+            "ID": "N/A ",
+            "Genes": "NOTCH3,HEYL,HEY1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.163516650539713e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Human papillomavirus infection ": {
+            "ID": "N/A ",
+            "Genes": "NOTCH3,HEYL,HEY1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004482009878058298,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "DMTN,ANK1,SLC4A1,EPB42,AQP1,CLDN5,CA1,SPTB": {},
+    "RGS1,GNB5,TBXA2R,PTGS1,GNAZ,OPRD1": {
+        "Serotonergic synapse ": {
+            "ID": "hsa04726 ",
+            "Genes": "GNB5,PTGS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00045941337405240465,
+            "Source": "KEGG_2016"
+        },
+        "Platelet activation ": {
+            "ID": "hsa04611 ",
+            "Genes": "TBXA2R,PTGS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000544788366532271,
+            "Source": "KEGG_2016"
+        }
+    },
+    "CTSE,PTPRF,NAPSA,CTSV": {
+        "Lysosome ": {
+            "ID": "hsa04142 ",
+            "Genes": "NAPSA,CTSV,CTSE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.038289507704537e-07,
+            "Source": "KEGG_2016"
+        }
+    },
+    "PRTN3,PRSS57,MPO": {},
+    "NGFR,NDN": {},
+    "PDE6H,PDE9A": {
+        "Purine metabolism ": {
+            "ID": "N/A ",
+            "Genes": "PDE6H,PDE9A",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 4.5900111177504293e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Purine metabolism Homo sapiens ": {
+            "ID": "hsa00230 ",
+            "Genes": "PDE6H,PDE9A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.700055616667944e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "CETP,LPL": {},
+    "RGPD1,RANGRF": {},
+    "PYCR1,ARG2": {
+        "Arginine and proline metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ARG2,PYCR1",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 6.124885469014406e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Arginine and proline metabolism Homo sapiens ": {
+            "ID": "hsa00330 ",
+            "Genes": "ARG2,PYCR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.124885469014406e-06,
+            "Source": "KEGG_2016"
+        },
+        "Biosynthesis of amino acids ": {
+            "ID": "hsa01230 ",
+            "Genes": "ARG2,PYCR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.350486567764394e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "MYZAP,RND1": {},
+    "ABCC4,CYP7A1": {
+        "Bile secretion ": {
+            "ID": "hsa04976 ",
+            "Genes": "ABCC4,CYP7A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2424865305354247e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "CNTNAP2,OXTR": {},
+    "RHOBTB1,KLHL13": {
+        "Ubiquitin mediated proteolysis ": {
+            "ID": "hsa04120 ",
+            "Genes": "KLHL13,RHOBTB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.6580119344254854e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "GRAP2,GRB10": {},
+    "STON2,SYT3": {},
+    "DDN,MAGIX": {},
+    "TMEM176A,TMEM176B": {}
+}

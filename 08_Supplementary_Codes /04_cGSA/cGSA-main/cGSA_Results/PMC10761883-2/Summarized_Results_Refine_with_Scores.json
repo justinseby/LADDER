@@ -1,0 +1,93 @@
+{
+    "PMC10761883-2": [
+        {
+            "Phenotype": "MAPK signaling pathway",
+            "Significant": 7.5,
+            "Genes": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Candidate": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Analysis": "The MAPK signaling pathway plays a critical role in various cellular processes, including inflammation, apoptosis, and stress responses, which are highly relevant to the pathophysiology of diabetic complications such as diabetic cardiomyopathy (DCM) and diabetic foot ulcers (DFU). In the context of DCM, the MAPK pathway is known to mediate cardiac hypertrophy, fibrosis, and apoptosis, which are key features of the disease. Similarly, in DFU, the pathway is implicated in impaired wound healing due to its role in regulating inflammation and angiogenesis. Several genes in the pathway, such as VEGFA, JUN, and FOS, are directly involved in processes like angiogenesis, oxidative stress response, and inflammation, which are critical in both DCM and DFU. VEGFA, for instance, is a well-known regulator of angiogenesis and vascular repair, processes that are often dysregulated in diabetic complications. The presence of these genes within the pathway strengthens its relevance to the background topic. Additionally, the MAPK pathway's involvement in cellular stress responses and its crosstalk with other signaling pathways further underscore its importance in the shared mechanisms underlying DCM and DFU. Therefore, the pathway demonstrates a strong relevance to the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "MAPK signaling pathway ",
+                    "Enriched Genes": "JUN,FOS,PGF,VEGFA",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PPAR signaling pathway",
+            "Significant": 7.5,
+            "Genes": "ANGPTL4,CKMT1A,CKMT1B,CRABP2,CYP1A1,DKK1,HK2,MB,NR3C2,PPARD,PPARG,RXRG,SERPINE1,SFRP2,TRIB3,ZNF467",
+            "Candidate": "ANGPTL4,CKMT1A,CKMT1B,CYP1A1,DKK1,FOS,HK2,JUN,MB,PPARD,PPARG,RXRG,SERPINE1,SFRP2,TRIB3",
+            "Analysis": "The PPAR signaling pathway plays a critical role in lipid metabolism, glucose homeostasis, and inflammation, which are central mechanisms in the pathophysiology of diabetic complications such as diabetic cardiomyopathy and diabetic foot ulcers. PPARs (peroxisome proliferator-activated receptors) are nuclear receptors that regulate the expression of genes involved in energy metabolism, oxidative stress, and inflammation. Specifically, PPARD and PPARG, key genes in this pathway, are known to influence insulin sensitivity and lipid metabolism, which are directly relevant to diabetes-related complications.",
+            "Pathway": [
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "PPARG,ANGPTL4",
+                    "Enriched Term": "PPAR signaling pathway "
+                },
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "RXRG,PPARD",
+                    "Enriched Term": "PPAR signaling pathway "
+                }
+            ]
+        },
+        {
+            "Phenotype": "HIF-1 signaling pathway",
+            "Significant": 6.0,
+            "Genes": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Candidate": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Analysis": "The HIF-1 signaling pathway plays a critical role in cellular responses to hypoxia, which is a common feature in diabetic complications such as diabetic cardiomyopathy and diabetic foot ulcers. Hypoxia-inducible factor 1 (HIF-1) regulates the expression of genes involved in glycolysis, angiogenesis, and cellular adaptation to low oxygen levels. In diabetic cardiomyopathy, hypoxia and oxidative stress contribute to myocardial dysfunction, and HIF-1-mediated pathways may influence metabolic reprogramming and angiogenesis to mitigate damage. Similarly, in diabetic foot ulcers, impaired wound healing is often associated with hypoxia, and HIF-1 signaling could play a role in promoting vascularization and tissue repair.",
+            "Pathway": [
+                {
+                    "Enriched Term": "HIF-1 signaling pathway Homo sapiens ",
+                    "Enriched Genes": "LDHA,SLC2A1,PGK1,ENO2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "AMPK signaling pathway",
+            "Significant": 6.0,
+            "Genes": "PFKFB3,PFKFB4,PNCK",
+            "Candidate": "PFKFB3,PFKFB4,PNCK",
+            "Analysis": "The AMPK signaling pathway plays a central role in cellular energy homeostasis by regulating glucose uptake, lipid metabolism, and mitochondrial biogenesis. Diabetic cardiomyopathy and diabetic foot ulcers are both complications of diabetes characterized by impaired glucose metabolism, oxidative stress, and inflammation. AMPK activation has been shown to mitigate these pathological processes by enhancing glucose utilization, reducing oxidative stress, and improving mitochondrial function. However, the genes listed in the pathway (PFKFB3, PFKFB4, PNCK) are not directly implicated in diabetic cardiomyopathy or diabetic foot ulcers based on current knowledge. While AMPK signaling is indirectly relevant to the background topic due to its role in metabolic regulation and potential therapeutic implications, the absence of direct evidence linking the specific genes to the conditions suggests a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "AMPK signaling pathway ",
+                    "Enriched Genes": "PFKFB4,PFKFB3",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Glycolysis/Gluconeogenesis",
+            "Significant": 6.0,
+            "Genes": "ACSS1,ALDH3B2",
+            "Candidate": "ACSS1,ALDH3B2",
+            "Analysis": "Glycolysis and gluconeogenesis are central metabolic pathways involved in energy production and glucose homeostasis. Diabetic cardiomyopathy and diabetic foot ulcers are both complications of diabetes, which is characterized by impaired glucose metabolism and chronic hyperglycemia. Dysregulation of glycolysis and gluconeogenesis can contribute to the metabolic disturbances observed in diabetes, including altered energy production and increased oxidative stress. These pathways may indirectly influence the progression of diabetic complications by modulating cellular energy balance and metabolic stress. However, the genes ACSS1 and ALDH3B2, while involved in these pathways, are not directly implicated in the pathophysiology of diabetic cardiomyopathy or diabetic foot ulcers based on current knowledge. Therefore, the relevance of this pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Glycolysis / Gluconeogenesis ",
+                    "Enriched Genes": "ALDH3B2,ACSS1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Focal adhesion",
+            "Significant": 6.0,
+            "Genes": "COL9A2,THBS4",
+            "Candidate": "COL9A2,THBS4",
+            "Analysis": "Focal adhesion is a critical pathway involved in cell adhesion, migration, and communication with the extracellular matrix (ECM). In the context of diabetic cardiomyopathy (DCM) and diabetic foot ulcers (DFU), ECM remodeling and cellular interactions with the ECM are key processes. Dysregulation of focal adhesion components can contribute to impaired wound healing in DFU and fibrosis or structural remodeling in DCM. The genes COL9A2 and THBS4, part of the focal adhesion pathway, are associated with ECM structure and interactions. However, without specific evidence linking these genes directly to DCM or DFU, the pathway's relevance is considered moderate, as it indirectly aligns with the biological mechanisms of the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Focal adhesion ",
+                    "Enriched Genes": "COL9A2,THBS4",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

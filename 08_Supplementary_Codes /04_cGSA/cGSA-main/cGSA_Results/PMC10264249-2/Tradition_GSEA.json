@@ -1,0 +1,2197 @@
+{
+    "GNAI2,DRD4,NFATC1,RASAL1,RASAL2,SYK,PPP2R1B,SYT5,ST6GAL1,FCRL3,ATF7,CD22,OPRD1,RAP1A,TRAF1,PTPRJ,BATF3,MAPK1,BTK,PIK3AP1,MAP3K2,TFEB,FGFR1,GYS1,PTPN22,SH3BP2,GAB1,ULK2,PRKACA,SGSM3,STRN3,SIK2": [
+        {
+            "term": "B Cell Receptor Signaling Pathway Homo sapiens WP23",
+            "p-value": 1.54383593306486e-10,
+            "overlapping genes": "SYK,SH3BP2,GAB1,BTK,MAPK1,PIK3AP1,CD22",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "B cell activation Homo sapiens P00010",
+            "p-value": 3.4966463812806685e-10,
+            "overlapping genes": "MAP3K2,SYK,BTK,MAPK1,NFATC1,CD22",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "B cell receptor signaling pathway Homo sapiens hsa04662",
+            "p-value": 1.611303725378434e-09,
+            "overlapping genes": "SYK,BTK,MAPK1,NFATC1,PIK3AP1,CD22",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation Homo sapiens hsa04611",
+            "p-value": 3.622399374672318e-08,
+            "overlapping genes": "RAP1A,SYK,BTK,MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Heterotrimeric G-protein signaling pathway-Gi alpha and Gs alpha mediated pathway Homo sapiens P00026",
+            "p-value": 4.606808544273693e-08,
+            "overlapping genes": "OPRD1,GYS1,RAP1A,PRKACA,DRD4,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Ras signaling pathway Homo sapiens hsa04014",
+            "p-value": 5.8478310186866005e-08,
+            "overlapping genes": "RAP1A,GAB1,MAPK1,RASAL1,RASAL2,PRKACA,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Antigen Activates B Cell Receptor Leading To Second Messenger Generation R-HSA-983695",
+            "p-value": 1.646933111950772e-07,
+            "overlapping genes": "SYK,BTK,PIK3AP1,CD22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK Signaling Pathway Homo sapiens WP382",
+            "p-value": 2.4287073328476656e-07,
+            "overlapping genes": "MAP3K2,RAP1A,MAPK1,NFATC1,PRKACA,FGFR1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "IL-3 Signaling Pathway Mus musculus WP373",
+            "p-value": 4.3893475934371224e-07,
+            "overlapping genes": "RAP1A,SYK,GAB1,MAPK1,PRKACA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Signaling By B Cell Receptor (BCR) R-HSA-983705",
+            "p-value": 7.850216889143682e-07,
+            "overlapping genes": "SYK,BTK,NFATC1,PIK3AP1,CD22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adaptive Immune System R-HSA-1280218",
+            "p-value": 1.4929479834723098e-06,
+            "overlapping genes": "RAP1A,SYK,PPP2R1B,BTK,NFATC1,PTPN22,PTPRJ,PIK3AP1,CD22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 1.5869439803636082e-06,
+            "overlapping genes": "OPRD1,SYK,NFATC1,RASAL1,PTPRJ,TRAF1,RASAL2,GNAI2,RAP1A,PPP2R1B,BTK,MAPK1,PIK3AP1,DRD4,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RANKL/RANK Signaling Pathway Homo sapiens WP2018",
+            "p-value": 1.7378260884648926e-06,
+            "overlapping genes": "SYK,MAPK1,NFATC1,TRAF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Enkephalin release Homo sapiens P05913",
+            "p-value": 2.4915350814739284e-06,
+            "overlapping genes": "OPRD1,PRKACA,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "MAPK signaling pathway Homo sapiens hsa04010",
+            "p-value": 2.77932523702635e-06,
+            "overlapping genes": "MAP3K2,RAP1A,MAPK1,NFATC1,PRKACA,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "RAF/MAP Kinase Cascade R-HSA-5673001",
+            "p-value": 3.946907288536841e-06,
+            "overlapping genes": "RAP1A,PPP2R1B,MAPK1,RASAL1,RASAL2,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK1/MAPK3 Signaling R-HSA-5684996",
+            "p-value": 4.476379236929806e-06,
+            "overlapping genes": "RAP1A,PPP2R1B,MAPK1,RASAL1,RASAL2,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TNF-alpha NF-kB Signaling Pathway Mus musculus WP246",
+            "p-value": 8.988491003038887e-06,
+            "overlapping genes": "MAP3K2,GAB1,TRAF1,RASAL2,PRKACA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "MAPK Family Signaling Cascades R-HSA-5683057",
+            "p-value": 9.856302651779582e-06,
+            "overlapping genes": "RAP1A,PPP2R1B,MAPK1,RASAL1,RASAL2,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gap junction Homo sapiens hsa04540",
+            "p-value": 1.145095743329554e-05,
+            "overlapping genes": "MAP3K2,MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "FCERI Mediated Ca+2 Mobilization R-HSA-2871809",
+            "p-value": 1.3214996204188234e-05,
+            "overlapping genes": "SYK,BTK,NFATC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 1.4650987930682958e-05,
+            "overlapping genes": "GYS1,SYK,PPP2R1B,MAPK1,PIK3AP1,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hypothetical Network for Drug Addiction Mus musculus WP1246",
+            "p-value": 1.4667388373374561e-05,
+            "overlapping genes": "MAPK1,PRKACA,DRD4",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "cAMP signaling pathway Homo sapiens hsa04024",
+            "p-value": 1.5009644297664242e-05,
+            "overlapping genes": "RAP1A,MAPK1,NFATC1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "IL-6 signaling Pathway Mus musculus WP387",
+            "p-value": 1.6843793841099e-05,
+            "overlapping genes": "PPP2R1B,GAB1,BTK,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Hypothetical Network for Drug Addiction Homo sapiens WP666",
+            "p-value": 1.7879893931326975e-05,
+            "overlapping genes": "MAPK1,PRKACA,DRD4",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "FGF signaling pathway Homo sapiens P00021",
+            "p-value": 1.8259003214366218e-05,
+            "overlapping genes": "MAP3K2,PPP2R1B,MAPK1,FGFR1",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Signaling of Hepatocyte Growth Factor Receptor Homo sapiens WP313",
+            "p-value": 2.1524414246277267e-05,
+            "overlapping genes": "RAP1A,GAB1,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Signaling of Hepatocyte Growth Factor Receptor Mus musculus WP193",
+            "p-value": 2.1524414246277267e-05,
+            "overlapping genes": "RAP1A,GAB1,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Integration Of Energy Metabolism R-HSA-163685",
+            "p-value": 2.3031111182068245e-05,
+            "overlapping genes": "SYT5,RAP1A,PPP2R1B,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PI5P, PP2A And IER3 Regulate PI3K/AKT Signaling R-HSA-6811558",
+            "p-value": 2.3907505294769896e-05,
+            "overlapping genes": "PPP2R1B,MAPK1,PIK3AP1,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "EGF receptor signaling pathway Homo sapiens P00018",
+            "p-value": 2.6683909659180516e-05,
+            "overlapping genes": "MAP3K2,GAB1,MAPK1,RASAL2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Negative Regulation Of PI3K/AKT Network R-HSA-199418",
+            "p-value": 3.074513648432383e-05,
+            "overlapping genes": "PPP2R1B,MAPK1,PIK3AP1,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "IL-5 Signaling Pathway Homo sapiens WP127",
+            "p-value": 3.530743947937635e-05,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Sphingolipid signaling pathway Homo sapiens hsa04071",
+            "p-value": 3.891851050311683e-05,
+            "overlapping genes": "OPRD1,PPP2R1B,MAPK1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Dopaminergic synapse Homo sapiens hsa04728",
+            "p-value": 5.1636576041169624e-05,
+            "overlapping genes": "PPP2R1B,PRKACA,DRD4,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202",
+            "p-value": 5.321621240955441e-05,
+            "overlapping genes": "SYK,BTK,MAPK1,NFATC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Osteoclast differentiation Homo sapiens hsa04380",
+            "p-value": 5.648107287315896e-05,
+            "overlapping genes": "SYK,BTK,MAPK1,NFATC1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Natural killer cell mediated cytotoxicity Homo sapiens hsa04650",
+            "p-value": 6.164955769253594e-05,
+            "overlapping genes": "SYK,SH3BP2,MAPK1,NFATC1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "IL-3 Signaling Pathway Homo sapiens WP286",
+            "p-value": 6.520004054248621e-05,
+            "overlapping genes": "SYK,MAPK1,PRKACA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Dopamine receptor mediated signaling pathway Homo sapiens P05912",
+            "p-value": 7.795451173260682e-05,
+            "overlapping genes": "PRKACA,DRD4,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "PluriNetWork Mus musculus WP1763",
+            "p-value": 8.197202152714746e-05,
+            "overlapping genes": "TFEB,GAB1,MAPK1,PRKACA,FGFR1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Adrenergic signaling in cardiomyocytes Homo sapiens hsa04261",
+            "p-value": 8.811390116795241e-05,
+            "overlapping genes": "PPP2R1B,MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Insulin Signaling Mus musculus WP65",
+            "p-value": 0.00010276845706564507,
+            "overlapping genes": "MAP3K2,GYS1,GAB1,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Oxytocin signaling pathway Homo sapiens hsa04921",
+            "p-value": 0.00011347372921528642,
+            "overlapping genes": "MAPK1,NFATC1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Insulin Signaling Homo sapiens WP481",
+            "p-value": 0.0001191197373983435,
+            "overlapping genes": "MAP3K2,GYS1,GAB1,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "FCGR3A-mediated Phagocytosis R-HSA-9664422",
+            "p-value": 0.0001196619928211259,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Long-term depression Homo sapiens hsa04730",
+            "p-value": 0.0001196619928211259,
+            "overlapping genes": "PPP2R1B,MAPK1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "G Alpha (I) Signaling Events R-HSA-418594",
+            "p-value": 0.00012749916975883234,
+            "overlapping genes": "OPRD1,PPP2R1B,MAPK1,DRD4,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "EGF/EGFR Signaling Pathway Homo sapiens WP437",
+            "p-value": 0.00012796752339093063,
+            "overlapping genes": "MAP3K2,RAP1A,GAB1,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Regulation Of Actin Dynamics For Phagocytic Cup Formation R-HSA-2029482",
+            "p-value": 0.00013196375883050329,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Immune System R-HSA-168256",
+            "p-value": 0.00013226527700522535,
+            "overlapping genes": "OPRD1,RAP1A,SYK,PPP2R1B,BTK,MAPK1,NFATC1,PTPN22,PTPRJ,PIK3AP1,CD22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chemokine signaling pathway Mus musculus WP2292",
+            "p-value": 0.0001341248712546957,
+            "overlapping genes": "RAP1A,MAPK1,PRKACA,GNAI2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "cGMP-PKG signaling pathway Homo sapiens hsa04022",
+            "p-value": 0.0001404943600409877,
+            "overlapping genes": "OPRD1,MAPK1,NFATC1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "TSH signaling pathway Homo sapiens WP2032",
+            "p-value": 0.00015897658786747938,
+            "overlapping genes": "RAP1A,MAPK1,GNAI2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Long-term potentiation Homo sapiens hsa04720",
+            "p-value": 0.00015897658786747938,
+            "overlapping genes": "RAP1A,MAPK1,PRKACA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Renal cell carcinoma Homo sapiens hsa05211",
+            "p-value": 0.00015897658786747938,
+            "overlapping genes": "RAP1A,GAB1,MAPK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Frs2-mediated Activation R-HSA-170968",
+            "p-value": 0.0001620531878416101,
+            "overlapping genes": "RAP1A,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "IL-5 Signaling Pathway Mus musculus WP151",
+            "p-value": 0.00017373232605679561,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Fc epsilon RI signaling pathway Homo sapiens hsa04664",
+            "p-value": 0.00017373232605679561,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ERKs Are Inactivated R-HSA-202670",
+            "p-value": 0.00019132629346345234,
+            "overlapping genes": "PPP2R1B,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chemokine signaling pathway Homo sapiens hsa04062",
+            "p-value": 0.00021683415057581967,
+            "overlapping genes": "RAP1A,MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Inflammation mediated by chemokine and cytokine signaling pathway Homo sapiens P00031",
+            "p-value": 0.00022130009339528856,
+            "overlapping genes": "MAPK1,NFATC1,PRKACA,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Prolonged ERK Activation Events R-HSA-169893",
+            "p-value": 0.00022299126039333032,
+            "overlapping genes": "RAP1A,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adherens junction Homo sapiens hsa04520",
+            "p-value": 0.0002232603561645472,
+            "overlapping genes": "MAPK1,PTPRJ,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation Of Insulin Secretion R-HSA-422356",
+            "p-value": 0.0002511169797782165,
+            "overlapping genes": "SYT5,RAP1A,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disease R-HSA-1643685",
+            "p-value": 0.0002568470833465104,
+            "overlapping genes": "GYS1,ST6GAL1,RAP1A,SYK,PPP2R1B,BTK,MAPK1,PIK3AP1,FGFR1,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Proteoglycans in cancer Homo sapiens hsa05205",
+            "p-value": 0.0002965375412774371,
+            "overlapping genes": "GAB1,MAPK1,PRKACA,FGFR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Viral carcinogenesis Homo sapiens hsa05203",
+            "p-value": 0.0003077978305776085,
+            "overlapping genes": "SYK,MAPK1,TRAF1,PRKACA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Signaling Pathways in Glioblastoma Homo sapiens WP2261",
+            "p-value": 0.00031337169526749213,
+            "overlapping genes": "GAB1,MAPK1,FGFR1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Rap1 signaling pathway Homo sapiens hsa04015",
+            "p-value": 0.00034342291633700277,
+            "overlapping genes": "RAP1A,MAPK1,FGFR1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fcgamma Receptor (FCGR) Dependent Phagocytosis R-HSA-2029480",
+            "p-value": 0.0003599437129100828,
+            "overlapping genes": "SYK,BTK,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Opioid Signaling R-HSA-111885",
+            "p-value": 0.0003722435361919255,
+            "overlapping genes": "PPP2R1B,MAPK1,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Opioid proenkephalin pathway Homo sapiens P05915",
+            "p-value": 0.0003734250375722719,
+            "overlapping genes": "OPRD1,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Opioid proopiomelanocortin pathway Homo sapiens P05917",
+            "p-value": 0.0003734250375722719,
+            "overlapping genes": "OPRD1,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 0.0003890520260182769,
+            "overlapping genes": "MAPK1,TRAF1,PRKACA,FGFR1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "GPCR Downstream Signaling R-HSA-388396",
+            "p-value": 0.0003911126383977517,
+            "overlapping genes": "OPRD1,PPP2R1B,BTK,MAPK1,DRD4,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GnRH signaling pathway Homo sapiens hsa04912",
+            "p-value": 0.0004107591691476826,
+            "overlapping genes": "MAP3K2,MAPK1,PRKACA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Serotonin Receptor 4/6/7 and NR3C Signaling Homo sapiens WP734",
+            "p-value": 0.00041694092006807905,
+            "overlapping genes": "RAP1A,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "NF-kappa B signaling pathway Homo sapiens hsa04064",
+            "p-value": 0.0004378076180593081,
+            "overlapping genes": "SYK,BTK,TRAF1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "EBV LMP1 signaling Mus musculus WP1243",
+            "p-value": 0.0004628054168177868,
+            "overlapping genes": "MAPK1,TRAF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Phosphorylation Of CD3 And TCR Zeta Chains R-HSA-202427",
+            "p-value": 0.0004628054168177868,
+            "overlapping genes": "PTPN22,PTPRJ",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signal Transduction By L1 R-HSA-445144",
+            "p-value": 0.0004628054168177868,
+            "overlapping genes": "MAPK1,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Circadian entrainment Homo sapiens hsa04713",
+            "p-value": 0.00046597584184951434,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Progesterone-mediated oocyte maturation Homo sapiens hsa04914",
+            "p-value": 0.0005103697478646543,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202",
+            "p-value": 0.0005252185103387461,
+            "overlapping genes": "RAP1A,PPP2R1B,MAPK1,PIK3AP1,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Estrogen signaling pathway Homo sapiens hsa04915",
+            "p-value": 0.0005257483012116406,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Melanogenesis Homo sapiens hsa04916",
+            "p-value": 0.0005414210691078273,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Retrograde endocannabinoid signaling Homo sapiens hsa04723",
+            "p-value": 0.0005573903863740034,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glucagon signaling pathway Homo sapiens hsa04922",
+            "p-value": 0.0005573903863740034,
+            "overlapping genes": "GYS1,SIK2,PRKACA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Signal Transduction of S1P Receptor Mus musculus WP57",
+            "p-value": 0.0005615516558705586,
+            "overlapping genes": "MAPK1,GNAI2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Nicotine Activity on Dopaminergic Neurons Homo sapiens WP1602",
+            "p-value": 0.0005615516558705586,
+            "overlapping genes": "PRKACA,DRD4",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "ERK/MAPK Targets R-HSA-198753",
+            "p-value": 0.0005615516558705586,
+            "overlapping genes": "PPP2R1B,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chagas disease (American trypanosomiasis) Homo sapiens hsa05142",
+            "p-value": 0.0006071008005452947,
+            "overlapping genes": "PPP2R1B,MAPK1,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Estrogen signaling pathway Homo sapiens WP712",
+            "p-value": 0.0006144191384293792,
+            "overlapping genes": "MAPK1,PRKACA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "EBV LMP1 signaling Homo sapiens WP262",
+            "p-value": 0.0006144191384293792,
+            "overlapping genes": "MAPK1,TRAF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Leishmania Infection R-HSA-9658195",
+            "p-value": 0.0006220303979196143,
+            "overlapping genes": "SYK,BTK,MAPK1,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Heterotrimeric G-protein signaling pathway-Gq alpha and Go alpha mediated pathway Homo sapiens P00027",
+            "p-value": 0.0006417660827575905,
+            "overlapping genes": "OPRD1,RAP1A,DRD4",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Signaling By GPCR R-HSA-372790",
+            "p-value": 0.0006890439513635418,
+            "overlapping genes": "OPRD1,PPP2R1B,BTK,MAPK1,DRD4,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Platelet Activation, Signaling And Aggregation R-HSA-76002",
+            "p-value": 0.0006906390233401791,
+            "overlapping genes": "RAP1A,SYK,MAPK1,GNAI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signal Transduction of S1P Receptor Homo sapiens WP26",
+            "p-value": 0.0007271072968375054,
+            "overlapping genes": "MAPK1,GNAI2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Cholinergic synapse Homo sapiens hsa04725",
+            "p-value": 0.0007338987763574515,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "MyD88:MAL(TIRAP) Cascade Initiated On Plasma Membrane R-HSA-166058",
+            "p-value": 0.0007532807768702958,
+            "overlapping genes": "PPP2R1B,BTK,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Serotonergic synapse Homo sapiens hsa04726",
+            "p-value": 0.0007532807768702958,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Signaling By NTRK1 (TRKA) R-HSA-187037",
+            "p-value": 0.0007930178376073408,
+            "overlapping genes": "RAP1A,PPP2R1B,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glutamatergic synapse Homo sapiens hsa04724",
+            "p-value": 0.0007930178376073408,
+            "overlapping genes": "MAPK1,PRKACA,GNAI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PIP3 Activates AKT Signaling R-HSA-1257604",
+            "p-value": 0.0008437130956995195,
+            "overlapping genes": "PPP2R1B,MAPK1,PIK3AP1,FGFR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "FSH signaling pathway Homo sapiens WP2035",
+            "p-value": 0.0008490191830924593,
+            "overlapping genes": "MAPK1,PRKACA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Integrin Signaling R-HSA-354192",
+            "p-value": 0.0008490191830924593,
+            "overlapping genes": "RAP1A,SYK",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ESC Pluripotency Pathways Mus musculus WP339",
+            "p-value": 0.0008550885890363881,
+            "overlapping genes": "GAB1,MAPK1,FGFR1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "DAP12 Signaling R-HSA-2424491",
+            "p-value": 0.0009134163835824553,
+            "overlapping genes": "SYK,BTK",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nicotine pharmacodynamics pathway Homo sapiens P06587",
+            "p-value": 0.0009134163835824553,
+            "overlapping genes": "PRKACA,DRD4",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Neurotrophin signaling pathway Homo sapiens hsa04722",
+            "p-value": 0.0009201689193737392,
+            "overlapping genes": "RAP1A,GAB1,MAPK1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "MAPK Cascade Mus musculus WP251",
+            "p-value": 0.0009800983780770412,
+            "overlapping genes": "MAP3K2,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "MAPK Cascade Homo sapiens WP422",
+            "p-value": 0.0009800983780770412,
+            "overlapping genes": "MAP3K2,MAPK1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "FCERI Mediated MAPK Activation R-HSA-2871796",
+            "p-value": 0.0009800983780770412,
+            "overlapping genes": "SYK,MAPK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "5HT1 type receptor mediated signaling pathway Homo sapiens P04373",
+            "p-value": 0.0009800983780770412,
+            "overlapping genes": "PRKACA,GNAI2",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Oocyte meiosis Homo sapiens hsa04114",
+            "p-value": 0.000988315778464413,
+            "overlapping genes": "PPP2R1B,MAPK1,PRKACA",
+            "database": "KEGG_2016"
+        }
+    ],
+    "PPA1,EPRS,LUC7L,GTPBP4,DHX34,ILF3,C9orf114,NSUN3,AAR2,MRPL43,AGO4,ANAPC10,ZBTB10,ACBD3,CEBPZ,YARS,DDX23,MAK16,ESF1,CDC23,EFTUD2,MRRF,DDX47,CDK5RAP1,CIAPIN1,RPL22,TRMT1L": [
+        {
+            "term": "Transcriptional Regulation By VENTX R-HSA-8853884",
+            "p-value": 1.9411168418672713e-05,
+            "overlapping genes": "CDC23,AGO4,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA processing Mus musculus WP310",
+            "p-value": 0.00017119867004554946,
+            "overlapping genes": "EFTUD2,ILF3,RPL22,MAK16,TRMT1L",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Aberrant Regulation Of Mitotic Exit In Cancer Due To RB1 Defects R-HSA-9687136",
+            "p-value": 0.0003284920428102522,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Conversion From APC/C:Cdc20 To APC/C:Cdh1 In Late Anaphase R-HSA-176407",
+            "p-value": 0.0003284920428102522,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Phosphorylation Of APC/C R-HSA-176412",
+            "p-value": 0.0003284920428102522,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Inactivation Of APC/C Via Direct Inhibition Of APC/C Complex R-HSA-141430",
+            "p-value": 0.0003627681976372873,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC/C:Cdc20 Mediated Degradation Of Cyclin B R-HSA-174048",
+            "p-value": 0.0004755925151574023,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translation R-HSA-72766",
+            "p-value": 0.0005188079506300879,
+            "overlapping genes": "PPA1,RPL22,MRRF,MRPL43",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC-Cdc20 Mediated Degradation Of Nek2A R-HSA-179409",
+            "p-value": 0.0005590963824391395,
+            "overlapping genes": "CDC23,ANAPC10",
+            "database": "Reactome_2022"
+        }
+    ],
+    "GDF15,TCF3,ETV4,PPP6R3,ZBTB16,STK40,NCOR2,YAP1,ANKRD52,RUNX3,SMAD7,ADIPOR1,LEF1,TAB1,SMAD4,TGFBR1,DUSP14,WNT5A,NR4A1,ZKSCAN7,SKIL,LHX2,HOXB7,WNT9A,NLRP7,SLC9A3R2,WNT7B": [
+        {
+            "term": "Hippo signaling pathway Homo sapiens hsa04390",
+            "p-value": 1.9141562653111547e-11,
+            "overlapping genes": "YAP1,SMAD4,WNT7B,WNT5A,LEF1,WNT9A,TGFBR1,SMAD7",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "TGF Beta Signaling Pathway Mus musculus WP113",
+            "p-value": 6.507483905943294e-11,
+            "overlapping genes": "SMAD4,LEF1,RUNX3,SKIL,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "TGF-beta Receptor Signaling Homo sapiens WP560",
+            "p-value": 1.0341087581776378e-10,
+            "overlapping genes": "SMAD4,LEF1,RUNX3,SKIL,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "TGF-beta signaling pathway Homo sapiens P00052",
+            "p-value": 1.6770126470473745e-09,
+            "overlapping genes": "SMAD4,GDF15,TAB1,SKIL,TGFBR1,SMAD7",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "TGF-beta Signaling Pathway Homo sapiens WP366",
+            "p-value": 1.9472226023775695e-08,
+            "overlapping genes": "YAP1,SMAD4,TAB1,SKIL,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Signaling pathways regulating pluripotency of stem cells Homo sapiens hsa04550",
+            "p-value": 3.0154525154711645e-08,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,WNT9A,TCF3,SKIL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Downregulation Of SMAD2/3:SMAD4 Transcriptional Activity R-HSA-2173795",
+            "p-value": 8.081192307870402e-08,
+            "overlapping genes": "NCOR2,SMAD4,SKIL,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By TGF-beta Receptor Complex R-HSA-170834",
+            "p-value": 1.30148812164528e-07,
+            "overlapping genes": "NCOR2,SMAD4,SKIL,TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By TGFB Family Members R-HSA-9006936",
+            "p-value": 4.981618916903729e-07,
+            "overlapping genes": "NCOR2,SMAD4,SKIL,TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793",
+            "p-value": 6.301293007550514e-07,
+            "overlapping genes": "NCOR2,SMAD4,SKIL,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Pathways in cancer Homo sapiens hsa05200",
+            "p-value": 7.258882717336294e-07,
+            "overlapping genes": "SMAD4,ZBTB16,WNT7B,WNT5A,LEF1,WNT9A,TGFBR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 7.504948698307693e-07,
+            "overlapping genes": "YAP1,SMAD4,WNT7B,WNT5A,LEF1,WNT9A,ETV4,RUNX3,TGFBR1,SMAD7,NCOR2,NR4A1,TAB1,SKIL",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TGF-beta Signaling",
+            "p-value": 7.95237880320795e-07,
+            "overlapping genes": "NCOR2,SKIL,TGFBR1,SMAD7",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Basal cell carcinoma Homo sapiens hsa05217",
+            "p-value": 8.568210468704861e-07,
+            "overlapping genes": "WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "HTLV-I infection Homo sapiens hsa05166",
+            "p-value": 1.0252308518275977e-06,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,WNT9A,TCF3,TGFBR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Wnt signaling pathway Homo sapiens hsa04310",
+            "p-value": 1.1966105775786968e-06,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PluriNetWork Mus musculus WP1763",
+            "p-value": 1.791117065668208e-06,
+            "overlapping genes": "SMAD4,WNT5A,LEF1,TGFBR1,STK40,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Delta-Notch Signaling Pathway Mus musculus WP265",
+            "p-value": 4.080961374267138e-06,
+            "overlapping genes": "NCOR2,SMAD4,LEF1,TCF3",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "WNT Ligand Biogenesis And Trafficking R-HSA-3238698",
+            "p-value": 5.587297516623054e-06,
+            "overlapping genes": "WNT7B,WNT5A,WNT9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "XPodNet - protein-protein interactions in the podocyte expanded by STRING Mus musculus WP2309",
+            "p-value": 7.677671598466248e-06,
+            "overlapping genes": "SLC9A3R2,SMAD4,LEF1,TAB1,TCF3,ADIPOR1,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Transcriptional Regulation By RUNX3 R-HSA-8878159",
+            "p-value": 7.708900683696716e-06,
+            "overlapping genes": "YAP1,SMAD4,LEF1,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Extracellular vesicle-mediated signaling in recipient cells Homo sapiens WP2870",
+            "p-value": 8.693467051855666e-06,
+            "overlapping genes": "SMAD4,WNT5A,TGFBR1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Alzheimer disease-presenilin pathway Homo sapiens P00004",
+            "p-value": 9.081876088944903e-06,
+            "overlapping genes": "WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Melanogenesis Homo sapiens hsa04916",
+            "p-value": 9.451584250126313e-06,
+            "overlapping genes": "WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Wnt Signaling Pathway NetPath Mus musculus WP539",
+            "p-value": 1.1908001700208346e-05,
+            "overlapping genes": "SMAD4,WNT5A,LEF1,TCF3",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "DNA Damage Response (only ATM dependent) Homo sapiens WP710",
+            "p-value": 1.4290265138989916e-05,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,LEF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Generic Transcription Pathway R-HSA-212436",
+            "p-value": 1.5998102625035065e-05,
+            "overlapping genes": "NCOR2,YAP1,NR4A1,SMAD4,ZKSCAN7,LEF1,RUNX3,SKIL,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX3 Regulates BCL2L11 (BIM) Transcription R-HSA-8952158",
+            "p-value": 1.750603176699575e-05,
+            "overlapping genes": "SMAD4,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ESC Pluripotency Pathways Mus musculus WP339",
+            "p-value": 1.759228574784555e-05,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "TGF-beta Receptor Signaling Activates SMADs R-HSA-2173789",
+            "p-value": 2.800398196337928e-05,
+            "overlapping genes": "SMAD4,TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Wnt signaling pathway Homo sapiens P00057",
+            "p-value": 3.144849856750857e-05,
+            "overlapping genes": "SMAD4,WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Ectoderm Differentiation Homo sapiens WP2858",
+            "p-value": 3.4628472851505565e-05,
+            "overlapping genes": "SMAD4,ZBTB16,TCF3,SKIL",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "RNA Polymerase II Transcription R-HSA-73857",
+            "p-value": 3.4818463513678676e-05,
+            "overlapping genes": "NCOR2,YAP1,NR4A1,SMAD4,ZKSCAN7,LEF1,RUNX3,SKIL,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Loss Of Function Of SMAD2/3 In Cancer R-HSA-3304349",
+            "p-value": 3.6701701451511106e-05,
+            "overlapping genes": "SMAD4,TGFBR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX3 Regulates CDKN1A Transcription R-HSA-8941855",
+            "p-value": 3.6701701451511106e-05,
+            "overlapping genes": "SMAD4,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By WNT R-HSA-195721",
+            "p-value": 4.107435973629218e-05,
+            "overlapping genes": "WNT7B,WNT5A,LEF1,WNT9A,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hedgehog signaling pathway Homo sapiens hsa04340",
+            "p-value": 4.122055222407173e-05,
+            "overlapping genes": "WNT7B,WNT5A,WNT9A",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cadherin signaling pathway Homo sapiens P00012",
+            "p-value": 4.663782862002e-05,
+            "overlapping genes": "WNT7B,WNT5A,LEF1,WNT9A",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Binding Of TCF/LEF:CTNNB1 To Target Gene Promoters R-HSA-4411364",
+            "p-value": 4.889496527853119e-05,
+            "overlapping genes": "LEF1,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By TGF-beta Receptor Complex In Cancer R-HSA-3304351",
+            "p-value": 4.889496527853119e-05,
+            "overlapping genes": "SMAD4,TGFBR1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX3 Regulates WNT Signaling R-HSA-8951430",
+            "p-value": 4.889496527853119e-05,
+            "overlapping genes": "LEF1,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX3 Regulates YAP1-mediated Transcription R-HSA-8951671",
+            "p-value": 4.889496527853119e-05,
+            "overlapping genes": "YAP1,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PodNet: protein-protein interactions in the podocyte Mus musculus WP2310",
+            "p-value": 4.8918136639922516e-05,
+            "overlapping genes": "SLC9A3R2,TCF3,ADIPOR1,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Integrated Breast Cancer Pathway Homo sapiens WP1984",
+            "p-value": 5.29992739175143e-05,
+            "overlapping genes": "SMAD4,TAB1,TGFBR1,SMAD7",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 7.593042714330644e-05,
+            "overlapping genes": "NCOR2,YAP1,NR4A1,SMAD4,ZKSCAN7,LEF1,RUNX3,SKIL,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Colorectal cancer Homo sapiens hsa05210",
+            "p-value": 7.868531923192397e-05,
+            "overlapping genes": "SMAD4,LEF1,TGFBR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adherens junction Homo sapiens hsa04520",
+            "p-value": 0.00013342065307354783,
+            "overlapping genes": "SMAD4,LEF1,TGFBR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "TCF Dependent Signaling In Response To WNT R-HSA-201681",
+            "p-value": 0.00013680740129395734,
+            "overlapping genes": "WNT5A,LEF1,WNT9A,RUNX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mesodermal Commitment Pathway Homo sapiens WP2857",
+            "p-value": 0.00014443146324560004,
+            "overlapping genes": "YAP1,SMAD4,LEF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Ub-specific Processing Proteases R-HSA-5689880",
+            "p-value": 0.0001449546301155859,
+            "overlapping genes": "SMAD4,TAB1,TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Negative Regulation Of TCF-dependent Signaling By WNT Ligand Antagonists R-HSA-3772470",
+            "p-value": 0.00018229184189191621,
+            "overlapping genes": "WNT5A,WNT9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TGF-beta signaling pathway Homo sapiens hsa04350",
+            "p-value": 0.0001943585757270174,
+            "overlapping genes": "SMAD4,TGFBR1,SMAD7",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Gastrulation R-HSA-9758941",
+            "p-value": 0.0002357187816910066,
+            "overlapping genes": "SMAD4,LEF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Class B/2 (Secretin Family Receptors) R-HSA-373080",
+            "p-value": 0.00025432078848330956,
+            "overlapping genes": "WNT7B,WNT5A,WNT9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Wnt Signaling Pathway and Pluripotency Mus musculus WP723",
+            "p-value": 0.00027097438782167977,
+            "overlapping genes": "WNT7B,WNT5A,LEF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Wnt Signaling Pathway and Pluripotency Homo sapiens WP399",
+            "p-value": 0.00034461118774964963,
+            "overlapping genes": "WNT7B,WNT5A,LEF1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Deubiquitination R-HSA-5688426",
+            "p-value": 0.0005050460881922587,
+            "overlapping genes": "SMAD4,TAB1,TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Downregulation Of TGF-beta Receptor Signaling R-HSA-2173788",
+            "p-value": 0.0005590963824391395,
+            "overlapping genes": "TGFBR1,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By BMP R-HSA-201451",
+            "p-value": 0.0006033219861613851,
+            "overlapping genes": "SMAD4,SMAD7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX2 Regulates Bone Development R-HSA-8941326",
+            "p-value": 0.0007966177692185978,
+            "overlapping genes": "YAP1,SMAD4",
+            "database": "Reactome_2022"
+        }
+    ],
+    "PMS2,CTR9,RAD50,MCM3,GTF2E1,RMDN3,TCEANC2,NAP1L1,RPA1,RAD51,GINS2,XRCC1,ZKSCAN2,YWHAG,RAD9A,CSNK2A1,DNAJC9,PMS1,CSNK1G2,TCEANC,PTGES3L-AARSD1,MCM2,RTF1,TCEA2": [
+        {
+            "term": "E2F Targets",
+            "p-value": 1.0745241901338021e-07,
+            "overlapping genes": "RAD50,RPA1,MCM3,PMS2,NAP1L1,MCM2",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Diseases Of DNA Repair R-HSA-9675135",
+            "p-value": 3.836804823671186e-07,
+            "overlapping genes": "RAD50,RAD51,PMS2,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Homologous recombination Mus musculus WP1258",
+            "p-value": 4.3076121493342537e-07,
+            "overlapping genes": "RAD50,RAD51,RPA1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Homologous recombination Homo sapiens WP186",
+            "p-value": 4.3076121493342537e-07,
+            "overlapping genes": "RAD50,RAD51,RPA1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Homologous recombination Homo sapiens hsa03440",
+            "p-value": 5.434745095891566e-06,
+            "overlapping genes": "RAD50,RAD51,RPA1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Impaired BRCA2 Binding To RAD51 R-HSA-9709570",
+            "p-value": 9.688815339849341e-06,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA replication Homo sapiens hsa03030",
+            "p-value": 1.0561305190162971e-05,
+            "overlapping genes": "RPA1,MCM3,MCM2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "HDR Thru Single Strand Annealing (SSA) R-HSA-5685938",
+            "p-value": 1.148414698957588e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Homology Directed Repair R-HSA-5693538",
+            "p-value": 1.154591558255146e-05,
+            "overlapping genes": "RAD50,RAD51,XRCC1,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Replication Mus musculus WP150",
+            "p-value": 1.4568325796714109e-05,
+            "overlapping genes": "RPA1,MCM3,MCM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "ATM Signaling Pathway Homo sapiens WP2516",
+            "p-value": 1.4568325796714109e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Presynaptic Phase Of Homologous DNA Pairing And Strand Exchange R-HSA-5693616",
+            "p-value": 1.4568325796714109e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective Homologous Recombination Repair (HRR) Due To BRCA2 Loss Of Function R-HSA-9701190",
+            "p-value": 1.570609485653805e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Replication Homo sapiens WP466",
+            "p-value": 1.6900953383655097e-05,
+            "overlapping genes": "RPA1,MCM3,MCM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Homologous DNA Pairing And Strand Exchange R-HSA-5693579",
+            "p-value": 1.8154235584669403e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Checkpoints R-HSA-69481",
+            "p-value": 2.7262620747636403e-05,
+            "overlapping genes": "RAD50,MCM3,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Double-Strand Break Repair R-HSA-5693532",
+            "p-value": 2.7992259462848995e-05,
+            "overlapping genes": "RAD50,RAD51,XRCC1,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Repair R-HSA-73894",
+            "p-value": 2.8903997420332692e-05,
+            "overlapping genes": "RAD50,RAD51,XRCC1,PMS2,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Fanconi anemia pathway Homo sapiens hsa03460",
+            "p-value": 3.419074218146609e-05,
+            "overlapping genes": "RAD51,RPA1,PMS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "G1 to S cell cycle control Mus musculus WP413",
+            "p-value": 4.96704652216321e-05,
+            "overlapping genes": "RPA1,MCM3,MCM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "miRNA regulation of DNA Damage Response Mus musculus WP2087",
+            "p-value": 6.028541151003668e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "HDR Thru Homologous Recombination (HRR) R-HSA-5685942",
+            "p-value": 6.915234345700029e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1 to S cell cycle control Homo sapiens WP45",
+            "p-value": 7.228708696448823e-05,
+            "overlapping genes": "RPA1,MCM3,MCM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "DNA Damage Response Homo sapiens WP707",
+            "p-value": 7.228708696448823e-05,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Unwinding Of DNA R-HSA-176974",
+            "p-value": 7.540109655030562e-05,
+            "overlapping genes": "GINS2,MCM3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HDR Thru MMEJ (alt-NHEJ) R-HSA-5685939",
+            "p-value": 9.041513427391057e-05,
+            "overlapping genes": "RAD50,XRCC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription R-HSA-73857",
+            "p-value": 9.561199018443754e-05,
+            "overlapping genes": "RAD50,RAD51,CTR9,PMS2,RTF1,GTF2E1,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 9.715864736062181e-05,
+            "overlapping genes": "GINS2,RAD50,RAD51,MCM3,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M DNA Damage Checkpoint R-HSA-69473",
+            "p-value": 0.00010476666355344596,
+            "overlapping genes": "RAD50,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Pre-transcription Events R-HSA-674695",
+            "p-value": 0.00011739350481991087,
+            "overlapping genes": "CTR9,RTF1,GTF2E1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "miRNA Regulation of DNA Damage Response Homo sapiens WP1530",
+            "p-value": 0.0001506180773374903,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 0.00019142843407471551,
+            "overlapping genes": "RAD50,RAD51,CTR9,PMS2,RTF1,GTF2E1,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle Homo sapiens WP179",
+            "p-value": 0.000248160437794501,
+            "overlapping genes": "MCM3,YWHAG,MCM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Cell Cycle Checkpoints R-HSA-69620",
+            "p-value": 0.0002829257501974813,
+            "overlapping genes": "RAD50,MCM3,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HDR Thru Homologous Recombination (HRR) Or Single Strand Annealing (SSA) R-HSA-5693567",
+            "p-value": 0.00033451627935222807,
+            "overlapping genes": "RAD50,RAD51,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mismatch repair Homo sapiens hsa03430",
+            "p-value": 0.00034381145881898543,
+            "overlapping genes": "RPA1,PMS2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Impaired BRCA2 Binding To PALB2 R-HSA-9709603",
+            "p-value": 0.0003747925243021608,
+            "overlapping genes": "RAD50,RAD51",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective HDR Thru Homologous Recombination (HRR) Due To BRCA1 Loss-Of-Function R-HSA-9701192",
+            "p-value": 0.0004070850063970531,
+            "overlapping genes": "RAD50,RAD51",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell cycle Homo sapiens hsa04110",
+            "p-value": 0.0004280423693735877,
+            "overlapping genes": "MCM3,YWHAG,MCM2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Resolution Of D-loop Structures Thru Synthesis-Dependent Strand Annealing (SDSA) R-HSA-5693554",
+            "p-value": 0.0004755925151574023,
+            "overlapping genes": "RAD50,RAD51",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Strand Elongation R-HSA-69190",
+            "p-value": 0.000628216029972281,
+            "overlapping genes": "GINS2,MCM3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Resolution Of D-loop Structures Thru Holliday Junction Intermediates R-HSA-5693568",
+            "p-value": 0.0007122855268112139,
+            "overlapping genes": "RAD50,RAD51",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Resolution Of D-Loop Structures R-HSA-5693537",
+            "p-value": 0.000756249572304744,
+            "overlapping genes": "RAD50,RAD51",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Regulation By TP53 R-HSA-3700989",
+            "p-value": 0.0007747619076066085,
+            "overlapping genes": "RAD50,PMS2,YWHAG,RAD9A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of ATR In Response To Replication Stress R-HSA-176187",
+            "p-value": 0.0008480218264323183,
+            "overlapping genes": "MCM3,RAD9A",
+            "database": "Reactome_2022"
+        }
+    ],
+    "MXD3,L3MBTL2,RAB23,ARFGAP3,TBC1D24,ARF4,PGR,E2F5,MYBL2,SAP130,RABEP1,MACROD2,ISY1,ERGIC3,ISY1-RAB43,SURF4,MYB,TFDP1,FAT1,RERE,MGA,CCND2,CCDC12,CDKN2A": [
+        {
+            "term": "Cyclin D Associated Events In G1 R-HSA-69231",
+            "p-value": 2.7472749067566894e-07,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1 to S cell cycle control Mus musculus WP413",
+            "p-value": 7.433137252448266e-07,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,E2F5",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Mitotic G1 Phase And G1/S Transition R-HSA-453279",
+            "p-value": 7.607983046563514e-07,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300",
+            "p-value": 8.414650796656112e-07,
+            "overlapping genes": "TFDP1,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1 to S cell cycle control Homo sapiens WP45",
+            "p-value": 1.2334667346738818e-06,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,E2F5",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 2.953835095645837e-06,
+            "overlapping genes": "TFDP1,L3MBTL2,CCND2,CDKN2A,MGA,SAP130,MYB,PGR,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G0 And Early G1 R-HSA-1538133",
+            "p-value": 4.357321158465187e-06,
+            "overlapping genes": "TFDP1,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Generic Transcription Pathway R-HSA-212436",
+            "p-value": 5.249943201180864e-06,
+            "overlapping genes": "TFDP1,L3MBTL2,CCND2,CDKN2A,MGA,MYB,PGR,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle Homo sapiens WP179",
+            "p-value": 6.511462400991237e-06,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,E2F5",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Transcriptional Regulation By E2F6 R-HSA-8953750",
+            "p-value": 8.865316575125813e-06,
+            "overlapping genes": "TFDP1,L3MBTL2,MGA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription R-HSA-73857",
+            "p-value": 1.1622827981912362e-05,
+            "overlapping genes": "TFDP1,L3MBTL2,CCND2,CDKN2A,MGA,MYB,PGR,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell cycle Homo sapiens hsa04110",
+            "p-value": 1.3585902879682703e-05,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,E2F5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "COPI-dependent Golgi-to-ER Retrograde Traffic R-HSA-6811434",
+            "p-value": 0.00010887163260959316,
+            "overlapping genes": "ARF4,SURF4,ARFGAP3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Aberrant Regulation Of Mitotic G1/S Transition In Cancer Due To RB1 Defects R-HSA-9659787",
+            "p-value": 0.00018562933966781003,
+            "overlapping genes": "CCND2,TFDP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcription Of E2F Targets Under Negative Control By DREAM Complex R-HSA-1362277",
+            "p-value": 0.00023306007599526184,
+            "overlapping genes": "TFDP1,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HTLV-I infection Homo sapiens hsa05166",
+            "p-value": 0.0002345915485476442,
+            "overlapping genes": "CCND2,CDKN2A,MYB,MYBL2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Golgi-to-ER Retrograde Transport R-HSA-8856688",
+            "p-value": 0.00031756514969554097,
+            "overlapping genes": "ARF4,SURF4,ARFGAP3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle, Mitotic R-HSA-69278",
+            "p-value": 0.0003377233712357986,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Spliceosome Homo sapiens hsa03040",
+            "p-value": 0.0005369268312394726,
+            "overlapping genes": "ISY1-RAB43,ISY1,CCDC12",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "G1/S-Specific Transcription R-HSA-69205",
+            "p-value": 0.0005493106201692561,
+            "overlapping genes": "TFDP1,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Membrane Trafficking R-HSA-199991",
+            "p-value": 0.0006278113440448724,
+            "overlapping genes": "ARF4,RABEP1,SURF4,TBC1D24,ARFGAP3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ovarian Infertility Genes Mus musculus WP273",
+            "p-value": 0.000628216029972281,
+            "overlapping genes": "CCND2,PGR",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Ovarian Infertility Genes Homo sapiens WP34",
+            "p-value": 0.0006696067158070427,
+            "overlapping genes": "CCND2,PGR",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Oncogene Induced Senescence R-HSA-2559585",
+            "p-value": 0.0007122855268112139,
+            "overlapping genes": "TFDP1,CDKN2A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Vesicle-mediated Transport R-HSA-5653656",
+            "p-value": 0.0008290975628961374,
+            "overlapping genes": "ARF4,RABEP1,SURF4,TBC1D24,ARFGAP3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Aberrant Regulation Of Mitotic Cell Cycle Due To RB1 Defects R-HSA-9687139",
+            "p-value": 0.0008480218264323183,
+            "overlapping genes": "TFDP1,CCND2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SMAD2/SMAD3:SMAD4 Heterotrimer Regulates Transcription R-HSA-2173796",
+            "p-value": 0.0008480218264323183,
+            "overlapping genes": "TFDP1,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 0.0009333785627368018,
+            "overlapping genes": "TFDP1,CCND2,CDKN2A,MYBL2,E2F5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Diseases Of Mitotic Cell Cycle R-HSA-9675126",
+            "p-value": 0.0009449004432908564,
+            "overlapping genes": "TFDP1,CCND2",
+            "database": "Reactome_2022"
+        }
+    ],
+    "UNC45A,MYO18A,RHOQ,PLS3,MED12,THRA,BRD1,POTEE,TRRAP,INO80,PBRM1,ARHGAP4,CHP1,CYFIP2,ACTR2,CORO1C,MED1": [
+        {
+            "term": "Thyroid hormone signaling pathway Homo sapiens hsa04919",
+            "p-value": 0.0001281605919368552,
+            "overlapping genes": "MED12,MED1,THRA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Signaling By Rho GTPases R-HSA-194315",
+            "p-value": 0.00015282280975983055,
+            "overlapping genes": "CYFIP2,ACTR2,POTEE,RHOQ,ARHGAP4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542",
+            "p-value": 0.00017143664494426956,
+            "overlapping genes": "CYFIP2,ACTR2,POTEE,RHOQ,ARHGAP4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate WASPs And WAVEs R-HSA-5663213",
+            "p-value": 0.00042118795951153783,
+            "overlapping genes": "CYFIP2,ACTR2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPase Cycle R-HSA-9012999",
+            "p-value": 0.00044182527164941273,
+            "overlapping genes": "CYFIP2,POTEE,RHOQ,ARHGAP4",
+            "database": "Reactome_2022"
+        }
+    ],
+    "PBXIP1,GANC,ATP2A1,RAB28,FARSA,DENND5A,MYH13,CCDC53,MORC2,ATP2A2,FAM21C,SPNS1,CDR2L,LRSAM1,PIEZO1": [
+        {
+            "term": "Reduction Of Cytosolic Ca++ Levels R-HSA-418359",
+            "p-value": 2.8762512286659284e-05,
+            "overlapping genes": "ATP2A2,ATP2A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Pre-NOTCH Processing In Golgi R-HSA-1912420",
+            "p-value": 7.977048122143578e-05,
+            "overlapping genes": "ATP2A2,ATP2A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Platelet Calcium Homeostasis R-HSA-418360",
+            "p-value": 0.00016886178864621807,
+            "overlapping genes": "ATP2A2,ATP2A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ion Homeostasis R-HSA-5578775",
+            "p-value": 0.0006299020654549659,
+            "overlapping genes": "ATP2A2,ATP2A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ion Transport By P-type ATPases R-HSA-936837",
+            "p-value": 0.0007076560338338472,
+            "overlapping genes": "ATP2A2,ATP2A1",
+            "database": "Reactome_2022"
+        }
+    ],
+    "C1orf106,KIF18B,KIF19,PTK2B,MAPRE1,DNAH17,MACF1,KIF3B,FKBPL,TUBB8,PTGES3,DCTN2": [
+        {
+            "term": "Golgi-to-ER Retrograde Transport R-HSA-8856688",
+            "p-value": 4.4554716444508913e-07,
+            "overlapping genes": "KIF19,KIF18B,DCTN2,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Kinesins R-HSA-983189",
+            "p-value": 1.8695395169197152e-06,
+            "overlapping genes": "KIF19,KIF18B,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442",
+            "p-value": 3.034849153444438e-06,
+            "overlapping genes": "KIF19,KIF18B,DCTN2,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "COPI-dependent Golgi-to-ER Retrograde Traffic R-HSA-6811434",
+            "p-value": 1.2239574559565255e-05,
+            "overlapping genes": "KIF19,KIF18B,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231",
+            "p-value": 6.46893387290065e-05,
+            "overlapping genes": "KIF19,KIF18B,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Transition R-HSA-69275",
+            "p-value": 0.00015350349167524363,
+            "overlapping genes": "FKBPL,DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic G2-G2/M Phases R-HSA-453274",
+            "p-value": 0.0001585411692607595,
+            "overlapping genes": "FKBPL,DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cilium Assembly R-HSA-5617833",
+            "p-value": 0.00016368549855848825,
+            "overlapping genes": "DCTN2,KIF3B,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle, Mitotic R-HSA-69278",
+            "p-value": 0.00019361125367367058,
+            "overlapping genes": "TUBB8,FKBPL,DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand R-HSA-3371497",
+            "p-value": 0.00022922592789026422,
+            "overlapping genes": "DCTN2,PTGES3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Membrane Trafficking R-HSA-199991",
+            "p-value": 0.0003254885472027339,
+            "overlapping genes": "KIF19,KIF18B,DCTN2,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Vesicle-mediated Transport R-HSA-5653656",
+            "p-value": 0.000411408199343833,
+            "overlapping genes": "KIF19,KIF18B,DCTN2,KIF3B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 0.0004547021967128648,
+            "overlapping genes": "TUBB8,FKBPL,DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Organelle Biogenesis And Maintenance R-HSA-1852241",
+            "p-value": 0.0005160090167675397,
+            "overlapping genes": "DCTN2,KIF3B,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Role Of GTSE1 In G2/M Progression After G2 Checkpoint R-HSA-8852276",
+            "p-value": 0.0005540143472810427,
+            "overlapping genes": "FKBPL,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Loss Of Nlp From Mitotic Centrosomes R-HSA-380259",
+            "p-value": 0.0007570983460178036,
+            "overlapping genes": "DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "AURKA Activation By TPX2 R-HSA-8854518",
+            "p-value": 0.0008240453340764276,
+            "overlapping genes": "DCTN2,MAPRE1",
+            "database": "Reactome_2022"
+        }
+    ],
+    "NAPA,RAB9B,STX16,VPS33B,HEXA,STX7,EHD1,BET1L,HEXB,LAMP2": [
+        {
+            "term": "Protein Secretion",
+            "p-value": 1.023705923885498e-07,
+            "overlapping genes": "NAPA,STX16,LAMP2,STX7",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "SNARE interactions in vesicular transport Homo sapiens hsa04130",
+            "p-value": 5.34219400663596e-07,
+            "overlapping genes": "STX16,STX7,BET1L",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Keratan Sulfate Degradation R-HSA-2022857",
+            "p-value": 1.4810308032958316e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hyaluronan Uptake And Degradation R-HSA-2160916",
+            "p-value": 1.4810308032958316e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CS/DS Degradation R-HSA-2024101",
+            "p-value": 2.0409450302584202e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycosphingolipid biosynthesis - globo series Homo sapiens hsa00603",
+            "p-value": 2.0409450302584202e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycosphingolipid biosynthesis - ganglio series Homo sapiens hsa00604",
+            "p-value": 2.354311916028365e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Lysosome Homo sapiens hsa04142",
+            "p-value": 2.6392528093451947e-05,
+            "overlapping genes": "HEXB,HEXA,LAMP2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hyaluronan Metabolism R-HSA-2142845",
+            "p-value": 2.6899281719267998e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Other glycan degradation Homo sapiens hsa00511",
+            "p-value": 3.427837406961788e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycosaminoglycan degradation Homo sapiens hsa00531",
+            "p-value": 3.830094710119993e-05,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442",
+            "p-value": 8.34840423347246e-05,
+            "overlapping genes": "STX16,RAB9B,BET1L",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Keratan Sulfate/Keratin Metabolism R-HSA-1638074",
+            "p-value": 0.00011782293987729035,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Diseases Associated With Glycosaminoglycan Metabolism R-HSA-3560782",
+            "p-value": 0.00017373245503849396,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intra-Golgi Traffic R-HSA-6811438",
+            "p-value": 0.00019167176285246338,
+            "overlapping genes": "STX16,BET1L",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycosphingolipid Metabolism R-HSA-1660662",
+            "p-value": 0.00022021306777319987,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Retrograde Transport At Trans-Golgi-Network R-HSA-6811440",
+            "p-value": 0.0002507089602670998,
+            "overlapping genes": "STX16,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Amino sugar and nucleotide sugar metabolism Homo sapiens hsa00520",
+            "p-value": 0.0002507089602670998,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chondroitin Sulfate/Dermatan Sulfate Metabolism R-HSA-1793185",
+            "p-value": 0.00027212309342677823,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sphingolipid Metabolism R-HSA-428157",
+            "p-value": 0.000860907796340742,
+            "overlapping genes": "HEXB,HEXA",
+            "database": "Reactome_2022"
+        }
+    ],
+    "IVD,COQ6,ETFDH,IDH1,ACADSB,GATC,ME1,POLG,CS,CRAT": [
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 8.538284155882052e-09,
+            "overlapping genes": "CS,IDH1,IVD,GATC,ME1,ACADSB,COQ6,POLG",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty Acid Metabolism",
+            "p-value": 7.58761950680512e-07,
+            "overlapping genes": "IDH1,ETFDH,ME1,CRAT",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Oxidative Phosphorylation",
+            "p-value": 1.9440565830475138e-06,
+            "overlapping genes": "CS,IDH1,ETFDH,ACADSB",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Adipogenesis",
+            "p-value": 1.9440565830475138e-06,
+            "overlapping genes": "CS,IDH1,ME1,CRAT",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Pyruvate metabolism Homo sapiens P02772",
+            "p-value": 6.2898093131455335e-06,
+            "overlapping genes": "CS,ME1",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Metabolism R-HSA-1430728",
+            "p-value": 1.0640436951722961e-05,
+            "overlapping genes": "CS,IDH1,IVD,ETFDH,ACADSB,CRAT,COQ6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Carbon metabolism Homo sapiens hsa01200",
+            "p-value": 2.0473509290569846e-05,
+            "overlapping genes": "CS,IDH1,ME1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "TCA Cycle and PDHc Homo sapiens WP2453",
+            "p-value": 2.6899281719267998e-05,
+            "overlapping genes": "CS,IDH1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "2-Oxocarboxylic acid metabolism Homo sapiens hsa01210",
+            "p-value": 3.047775949307404e-05,
+            "overlapping genes": "CS,IDH1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism Of Cofactors R-HSA-8978934",
+            "p-value": 3.830094710119993e-05,
+            "overlapping genes": "IDH1,COQ6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Branched-chain Amino Acid Catabolism R-HSA-70895",
+            "p-value": 4.701125562718392e-05,
+            "overlapping genes": "IVD,ACADSB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Localization R-HSA-9609507",
+            "p-value": 6.227168380012185e-05,
+            "overlapping genes": "CS,IDH1,CRAT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Citrate cycle (TCA cycle) Homo sapiens hsa00020",
+            "p-value": 9.714758850353401e-05,
+            "overlapping genes": "CS,IDH1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Valine, leucine and isoleucine degradation Homo sapiens hsa00280",
+            "p-value": 0.0002507089602670998,
+            "overlapping genes": "IVD,ACADSB",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisomal Protein Import R-HSA-9033241",
+            "p-value": 0.0004323414002614042,
+            "overlapping genes": "IDH1,CRAT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Biosynthesis of amino acids Homo sapiens hsa01230",
+            "p-value": 0.0005961775138681929,
+            "overlapping genes": "CS,IDH1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Peroxisome Homo sapiens hsa04146",
+            "p-value": 0.000749325943468871,
+            "overlapping genes": "IDH1,CRAT",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amino Acid metabolism Mus musculus WP662",
+            "p-value": 0.0009195296371531131,
+            "overlapping genes": "CS,IDH1",
+            "database": "WikiPathways_2016"
+        }
+    ],
+    "ZC3H4,MSI2,EXOSC7,CPSF1,ZFC3H1,RBM26,SRSF4,CPSF7": [
+        {
+            "term": "mRNA processing Mus musculus WP310",
+            "p-value": 1.6194027567520351e-09,
+            "overlapping genes": "EXOSC7,CPSF7,RBM26,CPSF1,SRSF4,MSI2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "mRNA 3-End Processing R-HSA-72187",
+            "p-value": 1.2827225069693618e-06,
+            "overlapping genes": "CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription Termination R-HSA-73856",
+            "p-value": 1.9881177381481777e-06,
+            "overlapping genes": "CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA surveillance pathway Homo sapiens hsa03015",
+            "p-value": 5.019146500191843e-06,
+            "overlapping genes": "CPSF7,CPSF1,MSI2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Processing Of Intronless Pre-mRNAs R-HSA-77595",
+            "p-value": 2.650430025143172e-05,
+            "overlapping genes": "CPSF7,CPSF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Splicing - Major Pathway R-HSA-72163",
+            "p-value": 3.948319369309681e-05,
+            "overlapping genes": "CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Splicing R-HSA-72172",
+            "p-value": 4.491745046863417e-05,
+            "overlapping genes": "CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Processing Of Capped Intronless Pre-mRNA R-HSA-75067",
+            "p-value": 5.653401620655799e-05,
+            "overlapping genes": "CPSF7,CPSF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of RNA R-HSA-8953854",
+            "p-value": 7.665040752079164e-05,
+            "overlapping genes": "EXOSC7,CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOBTB GTPase Cycle R-HSA-9706574",
+            "p-value": 8.27524426363012e-05,
+            "overlapping genes": "CPSF7,MSI2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203",
+            "p-value": 9.368246859546818e-05,
+            "overlapping genes": "CPSF7,CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transport Of Mature Transcript To Cytoplasm R-HSA-72202",
+            "p-value": 0.00046876897992289884,
+            "overlapping genes": "CPSF1,SRSF4",
+            "database": "Reactome_2022"
+        }
+    ],
+    "SERPINE2,HAL,COL6A2,SERPINH1,MFI2,PLAU": [
+        {
+            "term": "Dissolution Of Fibrin Clot R-HSA-75205",
+            "p-value": 5.841311052696361e-06,
+            "overlapping genes": "SERPINE2,PLAU",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Epithelial Mesenchymal Transition",
+            "p-value": 1.9269523068842994e-05,
+            "overlapping genes": "SERPINE2,COL6A2,SERPINH1",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Endochondral Ossification Mus musculus WP1270",
+            "p-value": 0.00012735414959412687,
+            "overlapping genes": "PLAU,SERPINH1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Endochondral Ossification Homo sapiens WP474",
+            "p-value": 0.0001499561493036203,
+            "overlapping genes": "PLAU,SERPINH1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Collagen Biosynthesis And Modifying Enzymes R-HSA-1650814",
+            "p-value": 0.00016439509275837475,
+            "overlapping genes": "COL6A2,SERPINH1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Collagen Formation R-HSA-1474290",
+            "p-value": 0.0002968728596410649,
+            "overlapping genes": "COL6A2,SERPINH1",
+            "database": "Reactome_2022"
+        }
+    ],
+    "TIMM23,TIMM17A,TOMM70A,TAZ": [
+        {
+            "term": "Mitochondrial Protein Import R-HSA-1268020",
+            "p-value": 6.213851458725652e-05,
+            "overlapping genes": "TIMM17A,TIMM23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Localization R-HSA-9609507",
+            "p-value": 0.0003966701612490872,
+            "overlapping genes": "TIMM17A,TIMM23",
+            "database": "Reactome_2022"
+        }
+    ],
+    "PPAT,ADA,CECR1": [
+        {
+            "term": "Purine metabolism Homo sapiens hsa00230",
+            "p-value": 6.699359339281899e-07,
+            "overlapping genes": "CECR1,PPAT,ADA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Purine metabolism Mus musculus WP2185",
+            "p-value": 0.00018508016859738511,
+            "overlapping genes": "PPAT,ADA",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 0.00023720420505670165,
+            "overlapping genes": "CECR1,PPAT,ADA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adenine and hypoxanthine salvage pathway Homo sapiens P02723",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "ADA",
+            "database": "Panther_2016"
+        }
+    ],
+    "PON2,ARSK": [
+        {
+            "term": "Phase I biotransformations, non P450 Homo sapiens WP136",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "PON2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Synthesis Of 5-Eicosatetraenoic Acids R-HSA-2142688",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "PON2",
+            "database": "Reactome_2022"
+        }
+    ],
+    "SLC22A5,SLC7A5": [
+        {
+            "term": "Estrogen Response Early",
+            "p-value": 9.950094596471051e-05,
+            "overlapping genes": "SLC7A5,SLC22A5",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Estrogen Response Late",
+            "p-value": 9.950094596471051e-05,
+            "overlapping genes": "SLC7A5,SLC22A5",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "SLC-mediated Transmembrane Transport R-HSA-425407",
+            "p-value": 0.00015190699606607502,
+            "overlapping genes": "SLC7A5,SLC22A5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Organic Cation Transport R-HSA-549127",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "SLC22A5",
+            "database": "Reactome_2022"
+        }
+    ],
+    "TRDMT1,MBD2": [],
+    "TSPAN3,IGSF8": [],
+    "HMOX2,PALM": [],
+    "FAR1,ZNF197": [
+        {
+            "term": "Wax And Plasmalogen Biosynthesis R-HSA-8848584",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "FAR1",
+            "database": "Reactome_2022"
+        }
+    ],
+    "METTL21A,METTL22": [
+        {
+            "term": "Protein Methylation R-HSA-8876725",
+            "p-value": 6.799686090340634e-07,
+            "overlapping genes": "METTL22,METTL21A",
+            "database": "Reactome_2022"
+        }
+    ],
+    "AGPAT3,ELOVL6": [
+        {
+            "term": "Adipogenesis",
+            "p-value": 9.950094596471051e-05,
+            "overlapping genes": "ELOVL6,AGPAT3",
+            "database": "MSigDB_Hallmark_2020"
+        }
+    ]
+}

@@ -1,0 +1,102 @@
+{
+    "PMID30017245": [
+        {
+            "Phenotype": "Regulation of MAPK Cascade",
+            "Significant": 8.5,
+            "Genes": "A2M,ABCB5,ADAMTS16,ADAMTS4,ADM,AEBP1,ANGPTL4,ANKS1A,ANXA1,ANXA5,APOD,APOE,AXL,BGN,BRAF,C1S,CADM1,CAV1,CCL2,CD4,CD44,CD59,CD63,CDH1,CDH13,CDH2,CDH3,CNKSR2,COL1A1,COL1A2,COL20A1,COL24A1,COL28A1,COL3A1,COL4A1,COL4A2,COL5A2,CPA4,CTSK,CTSL,DLC1,EDNRA,EDNRB,ERBB3,FBXO2,FCGR2A,FGF1,FGF13,FGFR1,FGL2,FKBP10,FSTL1,GJB1,GJB2,GJC3,GNAI1,GNAS,GPC3,GZMM,HIF3A,IGF1,IGFBP5,IGFBP6,IGFBP7,IL13RA2,ISLR,ITGA1,ITGA6,ITGAM,KCNAB2,L1CAM,LAMC1,LGALS3,LOX,LOXL2,LRRC7,LYST,MATN2,MEST,MMP2,MRC2,MXRA8,NFAT5,NKD2,PCSK2,PDGFA,PDGFB,PDGFRB,PLA2G4A,PLAT,PRELP,PTGER4,RASL12,RGS16,RGS5,RSPO3,S100A4,S100A6,S100B,SDCBP,SERPINF1,SH2B3,SLC29A1,SNAI2,SOX4,SPARC,SPRY1,SPRY2,STARD13,TGFBI,TGM2,THBS2,TIMP1,TIMP3,TIMP4,TNC,TNFRSF10B,VCAN,VEGFA,VSNL1,WNT4,ZNF749",
+            "Candidate": "A2M,ABCB5,ADAMTS16,ADAMTS4,ADM,AEBP1,ANGPTL4,ANKS1A,ANXA1,ANXA5,APOD,APOE,AXL,BGN,BRAF,C1S,CADM1,CAV1,CCL2,CD4,CD44,CD59,CD63,CDH1,CDH13,CDH2,CDH3,CNKSR2,COL1A1,COL1A2,COL20A1,COL24A1,COL28A1,COL3A1,COL4A1,COL4A2,COL5A2,CPA4,CTSK,CTSL,DLC1,EDNRA,EDNRB,ERBB3,FBXO2,FCGR2A,FGF1,FGF13,FGFR1,FGL2,FKBP10,FSTL1,GJB1,GJB2,GJC3,GNAI1,GNAS,GPC3,GZMM,HIF3A,IGF1,IGFBP5,IGFBP6,IGFBP7,IL13RA2,ISLR,ITGA1,ITGA6,ITGAM,KCNAB2,L1CAM,LAMC1,LGALS3,LOX,LOXL2,LRRC7,LYST,MATN2,MEST,MMP2,MRC2,MXRA8,NFAT5,NKD2,PCSK2,PDGFA,PDGFB,PDGFRB,PLA2G4A,PLAT,PRELP,PTGER4,RASL12,RGS16,RGS5,RSPO3,S100A4,S100A6,S100B,SDCBP,SERPINF1,SH2B3,SLC29A1,SNAI2,SOX4,SPARC,SPRY1,SPRY2,STARD13,TGFBI,TGM2,THBS2,TIMP1,TIMP3,TIMP4,TNC,TNFRSF10B,VCAN,VEGFA,VSNL1,WNT4,ZNF749",
+            "Analysis": "The \"Regulation of MAPK Cascade\" pathway is highly relevant to the background topic of transcriptional states in melanoma research analyzed through single-cell RNA-seq (scRNA-seq). The MAPK signaling pathway is a well-established regulator of cell proliferation, differentiation, and survival, processes that are critical in cancer biology, including melanoma. Dysregulation of the MAPK cascade is a hallmark of melanoma, often driven by mutations in key genes such as BRAF, which is included in the pathway. BRAF mutations, particularly the V600E mutation, are among the most common genetic alterations in melanoma and are directly linked to aberrant MAPK signaling, leading to uncontrolled cell growth and tumor progression.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of MAPK Cascade ",
+                    "Enriched Genes": "PDGFRB,PDGFB,PDGFA,BRAF,IGF1,FGF1,VEGFA,CD4,SPRY2,CCL2,IGFBP6,APOE,CD44,FGFR1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Type I Interferon Signaling Pathway",
+            "Significant": 7.5,
+            "Genes": "ARPC1B,BCL2A1,BCL3,BIRC3,BMF,CAPZA2,CEBPD,DDX60L,DTX3L,EEF1A1,FOSL2,GBP2,GBP4,HERC6,IER3,IFI35,IFIH1,IFIT1,IFIT2,IFIT3,IFIT5,IRF4,IRF7,ISG15,LGALS3BP,MX1,NFKBIZ,OAS2,OAS3,OASL,PARP14,PARP9,PIR,PLSCR1,PPARGC1A,PSMB8,PSMB9,RCSD1,RPL13,RPL18A,RPL7,RPS19,RPS27,RSAD2,SLC25A5,SP110,STAT1,STAT2,TMEM147,TPPP3,TRIM22,TSPAN6,UBE2L6,USP18,WIPF3,XAF1",
+            "Candidate": "ARPC1B,BCL2A1,BCL3,BIRC3,BMF,BST2,CAPZA2,CEBPD,CMPK2,DTX3L,EEF1A1,FABP4,FOSL2,GBP2,HLA-A,HLA-B,HLA-C,IFI27,IFI35,IFI44,IFI44L,IFI6,IFIH1,IFIT1,IFIT2,IFIT3,IFIT5,IFITM1,IFITM3,IRF4,IRF7,ISG15,LGALS3,LGALS3BP,MX1,NFKBIZ,OAS1,OAS2,OAS3,OASL,PARP14,PARP9,PDGFRB,PPARGC1A,PSMB8,PSMB9,RCSD1,RPL13,RPL18A,RPL7,RPS19,RPS27,RSAD2,SLC25A5,STAT1,STAT2,TAP1,TMEM147,UBE2L6,USP18,WIPF3,XAF1",
+            "Analysis": "The Type I Interferon Signaling Pathway is highly relevant to the background topic of transcriptional states in melanoma research analyzed through single-cell RNA-seq (scRNA-seq). Type I interferons (IFNs) are well-known for their role in immune responses, particularly in antiviral defense, but they also play a significant role in tumor immunology. In the context of melanoma, Type I IFNs have been implicated in modulating the tumor microenvironment, enhancing antigen presentation, and promoting anti-tumor immunity.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Type I Interferon-Mediated Signaling Pathway ",
+                    "Enriched Genes": "STAT1,OAS2,STAT2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of G2/M Transition of Mitotic Cell Cycle",
+            "Significant": 7.5,
+            "Genes": "ANP32E,ASF1B,CCNA2,CCNB1,CCNB2,CDC20,CDC25B,CDC25C,CDCA2,CDK1,CDKN3,CKAP2,CKS1B,CKS2,CMPK2,DDAH1,DDAH2,DEPDC1,DIAPH3,DTYMK,E2F7,EXO1,FANCD2,FBXO43,FOXM1,GINS1,GMNN,HMGB2,HMGB3,HMGN2,IQGAP3,KPNA2,MELK,MRPS33,MYBL2,PARPBP,PIF1,PRDX1,PTTG1,PTTG1IP,RAD51,RAN,RFC3,RRM2,SSBP1,TCEA3,TK1,TOP2A,TRIP13,TYMS,UBE2C,UBE2T,WDR25",
+            "Candidate": "ANLN,ANP32E,ASF1B,ASPM,AURKB,BIRC5,BUB1,BUB1B,CCNA2,CCNB1,CCNB2,CDC20,CDC25B,CDC25C,CDCA2,CDCA3,CDCA5,CDCA8,CDK1,CDKN3,CENPE,CENPF,CEP55,CKAP2,CKS1B,CKS2,CMPK2,DIAPH3,DLGAP5,DTYMK,E2F7,EEF1A1,EXO1,FANCD2,FBXO43,FOXM1,GINS1,GMNN,GTSE1,HMGB2,HMGN2,IQGAP3,KIF11,KIF15,KIF20A,KIF23,KIF2C,KIF4A,KPNA2,MAD2L1,MELK,MKI67,MRPS33,MYBL2,NCAPD2,NCAPG,NCAPH,NDC80,NEK2,NUSAP1,PARPBP,PBK,PIF1,PLK1,PRC1,PRDX1,PTTG1,RAD51,RAN,RFC3,RRM2,RSAD2,SMC2,SMC4,SPAG5,SSBP1,TK1,TOP2A,TPX2,TRIP13,TROAP,TTK,TYMP,TYMS,UBE2C,UBE2T",
+            "Analysis": "The pathway \"Regulation of G2/M Transition of Mitotic Cell Cycle\" is highly relevant to the background topic of transcriptional states in melanoma research analyzed through single-cell RNA-seq (scRNA-seq). The G2/M transition is a critical checkpoint in the cell cycle, ensuring proper DNA replication and mitotic entry. Dysregulation of this process is a hallmark of cancer, including melanoma, as it can lead to uncontrolled cell proliferation and genomic instability. Several genes in this pathway, such as CCNB1, CCNB2, CDC20, CDK1, and FOXM1, are well-documented to play pivotal roles in cell cycle regulation and are frequently implicated in cancer progression. For instance, FOXM1 is a transcription factor that regulates genes essential for mitosis and is often overexpressed in melanoma, contributing to tumor growth and metastasis. Additionally, CDK1 and cyclins (e.g., CCNB1 and CCNB2) are central to the G2/M transition and are known to be hyperactivated in various cancers, including melanoma.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of G2/M Transition Of Mitotic Cell Cycle ",
+                    "Enriched Genes": "CCNB1,CDK1,CDC25C,CDC25B",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Melanosome Organization",
+            "Significant": 7.5,
+            "Genes": "DCT,FLRT1,GPR143,MLANA,MLPH,NLGN3,NRXN1,RAB27A,RAB3B,SLIT2,SYT11,TYR,TYRP1,UNC5B",
+            "Candidate": "DCT,FLRT1,GPR143,MLANA,MLPH,NLGN3,NRXN1,RAB27A,RAB3B,SLIT2,SYT11,TYR,TYRP1,UNC5B",
+            "Analysis": "The pathway \"Melanosome Organization\" is highly relevant to the background topic of melanoma research, particularly in the context of transcriptional states analyzed from single-cell RNA-seq data. Melanosomes are specialized organelles involved in the synthesis, storage, and transport of melanin, a pigment critical for skin, hair, and eye coloration. Dysregulation of melanosome organization and associated genes has been implicated in melanoma progression and metastasis.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Melanosome Organization ",
+                    "Enriched Genes": "GPR143,TYRP1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Mitotic Spindle Organization",
+            "Significant": 6.0,
+            "Genes": "ANLN,APOBEC3B,ARHGAP11A,ASPM,AURKB,BIRC5,BUB1,BUB1B,CDCA5,CDCA8,CENPA,CENPE,CENPF,CENPK,CENPU,CENPW,CEP55,DLGAP5,ESCO2,FAM83D,GTSE1,HJURP,HMMR,KIF11,KIF14,KIF15,KIF18B,KIF20A,KIF20B,KIF23,KIF24,KIF2C,KIF4A,KIFC1,KNSTRN,LMNB1,MAD2L1,MKI67,NCAPD2,NCAPG,NCAPG2,NCAPH,NDC80,NEK2,NES,NUF2,NUSAP1,PBK,PLK1,PLK4,PRC1,SHCBP1,SKA1,SKA3,SMC2,SMC4,SPAG5,SPC24,SPC25,STMN1,TACC3,TPRN,TPX2,TROAP,TTK,TUBA1B,TUBB,TUBB4A,TUBB4B,ZWINT",
+            "Candidate": "ANLN,APOBEC3B,ASPM,AURKB,BIRC5,BUB1,BUB1B,CCNA2,CCNB1,CCNB2,CD44,CDC20,CDC25C,CDCA3,CDCA5,CDCA8,CDK1,CENPA,CENPE,CENPF,CENPK,CENPU,CENPW,CEP55,CKAP2,CKS1B,CKS2,DIAPH3,DLGAP5,ESCO2,FOXM1,GTSE1,HJURP,HMMR,KIF11,KIF14,KIF15,KIF18B,KIF20A,KIF20B,KIF23,KIF24,KIF2C,KIF4A,KIFC1,KNSTRN,KPNA2,LMNB1,MAD2L1,MELK,MKI67,MYBL2,NCAPD2,NCAPG,NCAPG2,NCAPH,NDC80,NEK2,NES,NUF2,NUSAP1,PBK,PLK1,PLK4,PRC1,PTTG1,RAN,RFC3,RRM2,SHCBP1,SKA1,SKA3,SMC2,SMC4,SPAG5,SPC24,SPC25,STMN1,TACC3,TOP2A,TPRN,TPX2,TRIP13,TROAP,TTK,TUBA1B,TUBB,TUBB4B,TYMS,UBE2C,ZWINT",
+            "Analysis": "The pathway \"Mitotic Spindle Organization\" is primarily involved in the regulation of mitosis, ensuring proper chromosome segregation and cell division. While the background topic focuses on transcriptional states derived from single-cell RNA-seq data in melanoma research, the direct relevance of mitotic spindle organization to transcriptional regulation in melanoma is limited. However, indirect relevance exists as dysregulation of mitotic spindle organization can contribute to genomic instability, a hallmark of cancer, including melanoma. Genomic instability can influence transcriptional states by altering gene expression patterns and cellular phenotypes. Additionally, some genes in the pathway, such as AURKB, PLK1, and BIRC5, are known to play roles in cancer progression and may indirectly impact transcriptional states through their involvement in cell cycle regulation and tumorigenesis. Without specific PubMed articles to provide strong evidence linking this pathway to the transcriptional states in melanoma, the relevance is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Mitotic Spindle Organization ",
+                    "Enriched Genes": "PLK1,CDCA8,KIF23,TTK,KIF11,AURKB,NDC80,CENPE,TPX2,PRC1,KIFC1,KIF4A,NUF2,STMN1,BIRC5,DLGAP5,SPC25",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Antigen Processing and Presentation via MHC Class I",
+            "Significant": 6.0,
+            "Genes": "B2M,GYPC,HLA-A,HLA-B,HLA-C,HLA-E,HLA-F,TAP1",
+            "Candidate": "B2M,GYPC,HLA-A,HLA-B,HLA-C,HLA-E,HLA-F,PSMB8,PSMB9,TAP1",
+            "Analysis": "The pathway \"Antigen Processing and Presentation via MHC Class I\" is primarily involved in the presentation of intracellular antigens to cytotoxic T cells via MHC class I molecules. This process is critical for immune surveillance and the detection of abnormal or infected cells. In the context of melanoma research, immune evasion is a hallmark of cancer, and alterations in antigen presentation pathways are often observed in tumors to escape immune detection. The genes in this pathway, such as HLA-A, HLA-B, and HLA-C, encode MHC class I molecules, which are directly involved in presenting tumor-associated antigens to CD8+ T cells. Additionally, TAP1 plays a role in peptide transport into the endoplasmic reticulum, a key step in antigen processing. While this pathway is relevant to the immune response against melanoma, the provided background topic does not explicitly focus on immune evasion or antigen presentation but rather on transcriptional states derived from scRNA-seq data. Therefore, the relevance of this pathway to the background topic is moderate, as it indirectly relates to potential immune mechanisms that may be inferred from the transcriptional states.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Antigen Processing And Presentation Of Peptide Antigen Via MHC Class I ",
+                    "Enriched Genes": "TAP1,HLA-A,B2M",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Apoptotic Process",
+            "Significant": 6.0,
+            "Genes": "NLRP1,PYCARD",
+            "Candidate": "NLRP1,PYCARD",
+            "Analysis": "The pathway \"Regulation of Apoptotic Process\" is moderately relevant to the background topic of melanoma research using single-cell RNA-seq (scRNA-seq) data. Apoptosis plays a critical role in cancer biology, including melanoma, as it is a mechanism through which cells undergo programmed cell death, which can be disrupted in cancer to promote survival and proliferation. Dysregulation of apoptotic processes is a hallmark of cancer, and understanding these pathways can provide insights into tumor progression and resistance to therapy.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Apoptotic Process ",
+                    "Enriched Genes": "PYCARD,NLRP1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

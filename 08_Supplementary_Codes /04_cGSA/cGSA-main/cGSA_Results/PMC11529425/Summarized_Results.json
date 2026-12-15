@@ -1,0 +1,76 @@
+{
+    "PMC11529425": [
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Genes": "BMP2,BMP6,COL4A2,FSTL1,GP1BA,GP9,HIST1H2BH,HIST1H3A,ITGA2B,ITGA9,MYO16,NOG,NRXN1,PARVB,PPEF2,SAMD14,VWCE,VWF",
+            "Candidate": "BMP2,BMP6,COL4A2,FSTL1,GP1BA,GP9,HIST1H2BH,HIST1H3A,ITGA2B,ITGA9,MYO16,NOG,NRXN1,PARVB,PPEF2,SAMD14,VWCE,VWF",
+            "Pathway": [
+                {
+                    "Enriched Term": "TGF-beta signaling pathway ",
+                    "Enriched Genes": "BMP2,NOG,BMP6",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "IL-17 signaling pathway",
+            "Genes": "BATF3,CXCL8,CYP1B1,CYP2E1,FOSL1,FOXQ1,GPR3,GSTM4,HSD17B6,JUN,KLC3,MAPK10,NR4A3,SPIB,SYNE4,TCL1A",
+            "Candidate": "BATF3,CXCL8,CYP1B1,CYP2E1,FOSL1,FOXQ1,GPR3,GSTM4,HSD17B6,JUN,KLC3,MAPK10,NR4A3,SPIB,SYNE4,TCL1A",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "FOSL1,MAPK10,JUN",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "B cell receptor signaling pathway",
+            "Genes": "B3GNT3,CD19,CD79A,CD79B,DAB2,FBN2,FN1,KIF1A,PDGFA,PLAT",
+            "Candidate": "B3GNT3,CD19,CD72,CD79A,CD79B,DAB2,FBN2,FN1,ITGA2B,ITGA9,PDGFA,PLAT,VWF",
+            "Pathway": [
+                {
+                    "Enriched Term": "B cell receptor signaling pathway ",
+                    "Enriched Genes": "CD79B,CD79A,CD19",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Notch signaling pathway",
+            "Genes": "DTX1,EGFL7,HEY1,HEYL,NOTCH3,PTCRA,RTKN,TAX1BP3,TEK",
+            "Candidate": "DTX1,EGFL7,HEY1,HEYL,NOTCH3,PTCRA,RTKN,TAX1BP3,TEK",
+            "Pathway": [
+                {
+                    "Enriched Term": "Notch signaling pathway ",
+                    "Enriched Genes": "PTCRA,NOTCH3,DTX1",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Purine nucleotide metabolic process",
+            "Genes": "PDE6H,PDE9A",
+            "Candidate": "GNB5,PDE6H",
+            "Pathway": [
+                {
+                    "Enriched Term": "Purine metabolism ",
+                    "Enriched Genes": "PDE6H,PDE9A",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Arginine and proline metabolism",
+            "Genes": "ARG2,PYCR1",
+            "Candidate": "ARG2,PYCR1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Arginine and proline metabolism ",
+                    "Enriched Genes": "ARG2,PYCR1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

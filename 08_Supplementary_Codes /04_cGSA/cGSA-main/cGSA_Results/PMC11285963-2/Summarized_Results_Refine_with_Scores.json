@@ -1,0 +1,46 @@
+{
+    "PMC11285963-2": [
+        {
+            "Phenotype": "ECM-receptor interaction",
+            "Significant": 6.0,
+            "Genes": "B3GNT3,B3GNT7,COL14A1,COL17A1,EPHA2,ITGB4,ITGB6,LAD1,LAMB3,LAMC2,OGN,SDC1",
+            "Candidate": "B3GNT3,B3GNT7,COL17A1,EPHA2,FUT3,ITGB4,ITGB6,LAMB3,LAMC2,MMP7,OGN,PLEC,SDC1",
+            "Analysis": "The ECM-receptor interaction pathway plays a critical role in cell adhesion, migration, differentiation, and survival, which are essential processes in cancer progression, including pancreatic cancer. Dysregulation of ECM components and their receptors can contribute to tumor invasion, metastasis, and resistance to therapy. For example, integrins (e.g., ITGB4 and ITGB6) are known to mediate cell-ECM interactions and are implicated in cancer cell migration and invasion. Laminins (e.g., LAMB3 and LAMC2) are key components of the basement membrane and are often altered in cancer, influencing tumor cell behavior. Additionally, EPHA2, a receptor tyrosine kinase, is involved in cell signaling pathways that regulate cell morphology and motility, which are relevant to cancer metastasis. While these functions are indirectly related to the background topic of SPOP and pancreatic cancer, there is no direct evidence linking the ECM-receptor interaction pathway to SPOP-mediated mechanisms. Therefore, the pathway's relevance to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "ECM-receptor interaction ",
+                    "Enriched Genes": "LAMB3,ITGB4,SDC1,LAMC2,ITGB6",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PPAR signaling pathway",
+            "Significant": 6.0,
+            "Genes": "FABP4,HMGA1,LGALS3,LGALS4,MMP7,MUC1,MUC5AC,PDK4,PPARG,SERPINB5,SLC2A1",
+            "Candidate": "FABP4,HMGA1,LGALS3,LGALS4,MMP7,MUC1,MUC4,MUC5AC,PDK4,PPARG,SDC1,SERPINB5,SLC2A1,TFF1",
+            "Analysis": "The PPAR signaling pathway is primarily involved in lipid metabolism, adipogenesis, and energy homeostasis, which are critical processes in various cancers, including pancreatic cancer. PPAR\u03b3, a key gene in this pathway, has been implicated in tumorigenesis and cancer progression through its role in regulating cell proliferation, differentiation, and apoptosis. Additionally, genes such as FABP4 and SLC2A1 are associated with metabolic reprogramming, a hallmark of cancer. While the pathway does not directly link to SPOP, which is the focus of the background topic, its indirect relevance through metabolic and signaling alterations in pancreatic cancer suggests moderate relevance.",
+            "Pathway": [
+                {
+                    "Enriched Term": "PPAR signaling pathway ",
+                    "Enriched Genes": "FABP4,PPARG",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine signaling pathway",
+            "Significant": 6.0,
+            "Genes": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Candidate": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Analysis": "The Chemokine signaling pathway is involved in various biological processes, including immune cell trafficking, inflammation, and tumor microenvironment modulation. In the context of pancreatic cancer, chemokines and their receptors can influence tumor progression, metastasis, and immune evasion. However, the direct connection between the Chemokine signaling pathway and SPOP-related mechanisms in pancreatic cancer is not well-established. SPOP is known to function as a tumor suppressor and is involved in ubiquitination and degradation of oncogenic proteins, but its interaction with chemokine signaling is not explicitly documented. Given the lack of direct evidence and the potential for indirect relevance through tumor microenvironment interactions, the pathway is assigned a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine signaling pathway ",
+                    "Enriched Genes": "CXCL12,CCL19,CXCL13",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

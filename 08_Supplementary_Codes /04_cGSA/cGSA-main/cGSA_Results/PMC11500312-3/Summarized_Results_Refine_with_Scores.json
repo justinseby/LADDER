@@ -1,0 +1,32 @@
+{
+    "PMC11500312-3": [
+        {
+            "Phenotype": "Pyruvate metabolic process",
+            "Significant": 6.0,
+            "Genes": "ADH1C,ALDH2,ALDH3A2,ATAD1,BDH2,C2orf43,CMBL,CYB5R2,CYP1B1,CYP2U1,GALM,PRPS2,PYGL,RDH5,WFS1",
+            "Candidate": "ADH1C,ALDH2,ALDH3A2,ATAD1,BDH2,C2orf43,CMBL,CYB5R2,CYP1B1,CYP2U1,GALM,PRPS2,PYGL,RDH5,WFS1",
+            "Analysis": "The pyruvate metabolic process is a fundamental pathway involved in cellular energy production and metabolic regulation. Pyruvate serves as a key intermediate in glycolysis and links to the tricarboxylic acid (TCA) cycle, which is crucial for energy generation. In the context of prostate cancer, metabolic reprogramming is a hallmark of cancer cells, including alterations in glycolysis and mitochondrial metabolism. While the pyruvate metabolic process is indirectly relevant to prostate cancer through its role in energy metabolism, there is no direct evidence or strong association provided in the background topic or retrieved articles to suggest a specific link between this pathway and the ERG fusion-positive or ERG fusion-negative prostate cancer subtypes. Therefore, the relevance of this pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Pyruvate metabolism ",
+                    "Enriched Genes": "ALDH3A2,ALDH2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cytokine-mediated signaling pathway",
+            "Significant": 6.0,
+            "Genes": "IKBKE,IL17RE,TNFRSF19",
+            "Candidate": "IKBKE,IL17RE,TNFRSF19",
+            "Analysis": "The \"Cytokine-mediated signaling pathway\" is moderately relevant to the background topic of prostate cancer, particularly in the context of ERG fusion-negative and ERG fusion-positive pathways. Cytokines are known to play critical roles in inflammation, immune responses, and tumor microenvironment modulation, which are all relevant to cancer progression. However, the direct involvement of the genes IKBKE, IL17RE, and TNFRSF19 in prostate cancer mechanisms is not strongly established based on the provided information. While cytokine signaling can influence tumor growth and immune evasion, the lack of specific evidence connecting this pathway to the ERG fusion status in prostate cancer limits its relevance to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "IL17RE,IKBKE",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

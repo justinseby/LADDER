@@ -1,0 +1,1709 @@
+{
+    "TNNT3,FOXS1,TNNC2,ACTC1,TNNC1,CSRP3,MYL1,MYH8,LMOD2,CMYA5,CASQ1,MB,MYOM2,PPP1R3A,ANKRD23,MYLPF,MYH1,KY,LRRC39,MYOT,MYLK2,ACTA2,CKMT2,PVALB,CHODL,ANKRD1,MYH2,IGFN1,SMTNL2,DTNA,TNNT1,TCAP,MYOZ1,LMOD3,DRP2,S100A1,KLHL40": {
+        "Inflammation mediated by chemokine and cytokine signaling pathway Homo sapiens ": {
+            "ID": "P00031 ",
+            "Genes": "ACTA2,MYH1,MYLK2,MYH2,ACTC1,MYH8",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.1619322101596975e-06,
+            "Source": "Panther_2016"
+        },
+        "Actin Cytoskeleton ": {
+            "ID": "GO:0015629 ",
+            "Genes": "ACTC1,MYOT,ANKRD23,MYOZ1,LMOD2",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0003214501467302849,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cytoskeletal regulation by Rho GTPase Homo sapiens ": {
+            "ID": "P00016 ",
+            "Genes": "ACTA2,MYH1,MYLK2,MYH2,ACTC1,MYH8",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 3.15104758588525e-09,
+            "Source": "Panther_2016"
+        },
+        "Actin Binding ": {
+            "ID": "GO:0003779 ",
+            "Genes": "TNNC2,TNNT3,MYOZ1,LMOD3,LMOD2",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 2.0871359351627296e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Myogenesis ": {
+            "ID": "N/A ",
+            "Genes": "DTNA,TNNC1,TNNC2,MYOM2,MYLPF,CKMT2,MYH1,MYH2,CSRP3,ACTC1,MYL1,TNNT1,MB,TNNT3,MYH8,TCAP,CASQ1,MYOZ1,PVALB",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 6.298405948365133e-29,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Actinin Binding ": {
+            "ID": "GO:0042805 ",
+            "Genes": "CSRP3,MYOT",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0006195695304718364,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Actin Monomer Binding ": {
+            "ID": "GO:0003785 ",
+            "Genes": "LMOD3,LMOD2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0008221288393654596,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Skeletal Muscle Tissue Development ": {
+            "ID": "GO:0007519 ",
+            "Genes": "MYLK2,CSRP3,MYOZ1,KLHL40,LMOD3",
+            "Significant Score (Context)": "0.50",
+            "P-value (Enrichment)": 1.3239671028496742e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Contraction Mus musculus ": {
+            "ID": "WP216 ",
+            "Genes": "ACTA2,MYH1,ACTC1,MYL1,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP,MYOM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.087974011256718e-22,
+            "Source": "WikiPathways_2016"
+        },
+        "Myofibril Assembly ": {
+            "ID": "GO:0030239 ",
+            "Genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.820729546095077e-19,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sarcomere Organization ": {
+            "ID": "GO:0045214 ",
+            "Genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.618684754297302e-19,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Contraction ": {
+            "ID": "GO:0006941 ",
+            "Genes": "MYLK2,CSRP3,DTNA,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP,LMOD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.03867024683235e-18,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Muscle Contraction ": {
+            "ID": "GO:0006936 ",
+            "Genes": "CKMT2,MYH1,MYLK2,MYH2,DTNA,MYL1,MYOT,MYH8,MYOM2,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0440202582013985e-17,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Contraction Homo sapiens ": {
+            "ID": "WP383 ",
+            "Genes": "ACTA2,ACTC1,MYL1,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3871406945617017e-17,
+            "Source": "WikiPathways_2016"
+        },
+        "Actomyosin Structure Organization ": {
+            "ID": "GO:0031032 ",
+            "Genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2490053439908988e-16,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Muscle Contraction ": {
+            "ID": "GO:0003009 ",
+            "Genes": "TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.977042049044661e-13,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Tropomyosin Binding ": {
+            "ID": "GO:0005523 ",
+            "Genes": "TNNT1,TNNT3,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.898779874133833e-10,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Muscle Contraction ": {
+            "ID": "GO:0006937 ",
+            "Genes": "MYLK2,TNNT1,TNNC1,TNNC2,TNNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8805693305901135e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heart Contraction ": {
+            "ID": "GO:0060047 ",
+            "Genes": "MYLK2,CSRP3,ACTC1,TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.167907299907474e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Muscle Thin Filament Assembly ": {
+            "ID": "GO:0030240 ",
+            "Genes": "ACTC1,TCAP,LMOD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1610799625188442e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nicotinic acetylcholine receptor signaling pathway ": {
+            "ID": "P00044 ",
+            "Genes": "ACTA2,MYH1,MYH2,ACTC1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5671168828450983e-07,
+            "Source": "Panther_2016"
+        },
+        "Myofibril ": {
+            "ID": "GO:0030016 ",
+            "Genes": "MYH2,MYL1,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2769468550059647e-07,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cardiac Muscle Tissue Morphogenesis ": {
+            "ID": "GO:0055008 ",
+            "Genes": "MYLK2,TNNC1,ANKRD1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.008523030083533e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Myofibril Assembly ": {
+            "ID": "GO:0014866 ",
+            "Genes": "ACTC1,TCAP,LMOD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2427879682455133e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Contraction ": {
+            "ID": "GO:0060048 ",
+            "Genes": "MYLK2,CSRP3,TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.902255728421028e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Actin-Myosin Filament Sliding ": {
+            "ID": "GO:0033275 ",
+            "Genes": "MYH2,MYL1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2674919418847194e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Titin Binding ": {
+            "ID": "GO:0031432 ",
+            "Genes": "ANKRD23,ANKRD1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2674919418847194e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Muscle Myosin Complex ": {
+            "ID": "GO:0005859 ",
+            "Genes": "MYH2,MYL1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0917934803415043e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Striated Muscle Cell Development ": {
+            "ID": "GO:0055002 ",
+            "Genes": "MYOZ1,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0917934803415043e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Tissue Development ": {
+            "ID": "GO:0048738 ",
+            "Genes": "MYLK2,CSRP3,ANKRD1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5178119191205836e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Myosin Filament ": {
+            "ID": "GO:0032982 ",
+            "Genes": "MYH1,MYH2,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6114163150401846e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Muscle Tissue Morphogenesis ": {
+            "ID": "GO:0060415 ",
+            "Genes": "MYLK2,ANKRD1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.892853014069904e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Myosin Light Chain Binding ": {
+            "ID": "GO:0032027 ",
+            "Genes": "MYLK2,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.318355775015145e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Supramolecular Fiber ": {
+            "ID": "GO:0099512 ",
+            "Genes": "MYH1,MYH2,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.989789745274057e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Detection Of Muscle Stretch ": {
+            "ID": "GO:0035995 ",
+            "Genes": "CSRP3,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.9717470517636224e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Muscle Cell Differentiation ": {
+            "ID": "GO:0035914 ",
+            "Genes": "MYLK2,KLHL40",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.9717470517636224e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Telethonin Binding ": {
+            "ID": "GO:0031433 ",
+            "Genes": "CSRP3,MYOZ1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.9717470517636224e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cardiac Muscle Hypertrophy ": {
+            "ID": "GO:0003300 ",
+            "Genes": "CSRP3,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.952349496042318e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sarcoplasmic Reticulum ": {
+            "ID": "GO:0016529 ",
+            "Genes": "S100A1,CMYA5,CASQ1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.838949822515351e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Tight junction ": {
+            "ID": "hsa04530 ",
+            "Genes": "MYLPF,MYH1,MYH2,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001234819277273799,
+            "Source": "KEGG_2016"
+        },
+        "Myosin Binding ": {
+            "ID": "GO:0017022 ",
+            "Genes": "MYLK2,ACTC1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001354635173682446,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Actin Filament Organization ": {
+            "ID": "GO:0007015 ",
+            "Genes": "ACTC1,TCAP,LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014151211934777287,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Muscle Filament Sliding ": {
+            "ID": "GO:0030049 ",
+            "Genes": "MYL1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001484593618046431,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Wnt signaling pathway Homo sapiens ": {
+            "ID": "P00057 ",
+            "Genes": "ACTA2,MYH1,MYH2,ACTC1,MYH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015158336815570926,
+            "Source": "Panther_2016"
+        },
+        "Heart Morphogenesis ": {
+            "ID": "GO:0003007 ",
+            "Genes": "MYLK2,ANKRD1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017641728800310054,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Muscle System Process ": {
+            "ID": "GO:0090257 ",
+            "Genes": "TNNC1,TNNC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018123909805951383,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Muscle Fiber Development ": {
+            "ID": "GO:0048741 ",
+            "Genes": "KLHL40,LMOD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018123909805951383,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Myotube Cell Development ": {
+            "ID": "GO:0014904 ",
+            "Genes": "KLHL40,LMOD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002988222171700243,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Muscle Stretch ": {
+            "ID": "GO:0035994 ",
+            "Genes": "CSRP3,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002988222171700243,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Myofibril Assembly ": {
+            "ID": "GO:0055003 ",
+            "Genes": "CSRP3,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034439345847537867,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Detection Of Mechanical Stimulus ": {
+            "ID": "GO:0050982 ",
+            "Genes": "CSRP3,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005000799632796284,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Actin Nucleation ": {
+            "ID": "GO:0045010 ",
+            "Genes": "LMOD3,LMOD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008221288393654596,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "HSPB3,ASB12,TNFRSF17,KIR2DL1,IP6K3,ASB10,EEF1A2,FBXO40,GPRIN2,GALR1,SLAMF1,ANKRD55,FBXL22,CLEC1B,LGR5,ASB15,NNAT,MUC5B,BIRC7,ACHE,CIDEC,RSAD2,ASB5,CIDEA,EFNA3,HCN1,ASB2": {
+        "Immune System ": {
+            "ID": "R-HSA-168256 ",
+            "Genes": "FBXO40,RSAD2,ASB10,TNFRSF17,ASB5,ASB12,MUC5B,ASB2,CLEC1B,ASB15,FBXL22",
+            "Significant Score (Context)": "8.75",
+            "P-value (Enrichment)": 2.112085948880581e-05,
+            "Source": "Reactome_2022"
+        },
+        "Adaptive Immune System ": {
+            "ID": "R-HSA-1280218 ",
+            "Genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,CLEC1B,ASB15,FBXL22",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 3.7451243831884546e-06,
+            "Source": "Reactome_2022"
+        },
+        "Class I MHC Mediated Antigen Processing And Presentation ": {
+            "ID": "R-HSA-983169 ",
+            "Genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 5.222975867083018e-07,
+            "Source": "Reactome_2022"
+        },
+        "Antigen Processing: Ubiquitination And Proteasome Degradation ": {
+            "ID": "R-HSA-983168 ",
+            "Genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 1.2795545063411475e-07,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of Lipid Metabolic Process ": {
+            "ID": "GO:0045833 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0005590963824391395,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquitin Protein Ligase Activity ": {
+            "ID": "GO:0061630 ",
+            "Genes": "BIRC7,ASB12,ASB2,FBXL22",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0007587980291269656,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Negative Regulation Of Lipid Catabolic Process ": {
+            "ID": "GO:0050995 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.0002649630840801269,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Lipid Catabolic Process ": {
+            "ID": "GO:0050994 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.0004363226617166182,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Metabolism Of Proteins ": {
+            "ID": "R-HSA-392499 ",
+            "Genes": "ACHE,FBXO40,ASB10,EEF1A2,ASB5,ASB12,MUC5B,ASB2,ASB15,FBXL22",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00010364784400067769,
+            "Source": "Reactome_2022"
+        },
+        "Lipid Droplet ": {
+            "ID": "GO:0005811 ",
+            "Genes": "RSAD2,CIDEA,CIDEC",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00018096808365390533,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Ubiquitin-Like Protein Ligase Activity ": {
+            "ID": "GO:0061659 ",
+            "Genes": "BIRC7,ASB12,ASB2,FBXL22",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0008341794909715051,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Neddylation ": {
+            "ID": "R-HSA-8951664 ",
+            "Genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1788761727623752e-08,
+            "Source": "Reactome_2022"
+        },
+        "Lipid Particle Organization ": {
+            "ID": "R-HSA-8964572 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6237275376282452e-05,
+            "Source": "Reactome_2022"
+        },
+        "Phosphatidic Acid Binding ": {
+            "ID": "GO:0070300 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003284920428102522,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Post-translational Protein Modification ": {
+            "ID": "R-HSA-597592 ",
+            "Genes": "FBXO40,ASB10,ASB5,ASB12,MUC5B,ASB2,ASB15,FBXL22",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003466639879462896,
+            "Source": "Reactome_2022"
+        },
+        "Organelle Fusion ": {
+            "ID": "GO:0048284 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005590963824391395,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lipid Droplet Organization ": {
+            "ID": "GO:0034389 ",
+            "Genes": "CIDEA,CIDEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006966995649997684,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "RIPPLY2,RBM24,LEFTY1,MYOD1,HOXD10,SOSTDC1,LOXHD1,NR0B1,CA9,CIPC,ETV4,LGALS7,CA3,DLX1,RORC,CA8,FABP7,NR2E3,RRAD,LGALS7B,FOXD3,PEG10,TBX4": {
+        "Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0006357 ",
+            "Genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,MYOD1,RORC,NR0B1,NR2E3,ETV4,HOXD10,TBX4",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 4.819531163582714e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Receptor Transcription Pathway ": {
+            "ID": "R-HSA-383280 ",
+            "Genes": "RORC,NR0B1,NR2E3",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 2.9972972295988117e-05,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase II Transcription Regulatory Region Sequence-Specific DNA Binding ": {
+            "ID": "GO:0000977 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 4.14374246720631e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0006355 ",
+            "Genes": "FOXD3,CIPC,MYOD1,RORC,NR0B1,ETV4,HOXD10,TBX4",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.000937982970804469,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sequence-Specific DNA Binding ": {
+            "ID": "GO:0043565 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 1.0964568584944274e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Negative Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0000122 ",
+            "Genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,RORC,NR0B1,NR2E3",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 1.6423564869086248e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cis-Regulatory Region Sequence-Specific DNA Binding ": {
+            "ID": "GO:0000987 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 1.8808031497711137e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "RNA Polymerase II Cis-Regulatory Region Sequence-Specific DNA Binding ": {
+            "ID": "GO:0000978 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 2.2002257950548515e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Myoblast Differentiation ": {
+            "ID": "GO:0045661 ",
+            "Genes": "MYOD1,SOSTDC1,RBM24",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.1712312522348865e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nitrogen metabolism Homo sapiens ": {
+            "ID": "hsa00910 ",
+            "Genes": "CA3,CA9,CA8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.938226733599011e-07,
+            "Source": "KEGG_2016"
+        },
+        "Negative Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045892 ",
+            "Genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,CIPC,RORC,NR0B1,NR2E3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1389390244383118e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Double-Stranded DNA Binding ": {
+            "ID": "GO:0003690 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,ETV4,HOXD10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.242629101386253e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Reversible Hydration Of Carbon Dioxide ": {
+            "ID": "R-HSA-1475029 ",
+            "Genes": "CA3,CA9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.290811266862965e-05,
+            "Source": "Reactome_2022"
+        },
+        "Carbonate Dehydratase Activity ": {
+            "ID": "GO:0004089 ",
+            "Genes": "CA3,CA9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.791389793376443e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Sequence-Specific Double-Stranded DNA Binding ": {
+            "ID": "GO:1990837 ",
+            "Genes": "DLX1,FOXD3,MYOD1,RORC,ETV4,HOXD10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012251855460827175,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Negative Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway ": {
+            "ID": "GO:0090101 ",
+            "Genes": "DLX1,PEG10,SOSTDC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002717346449509861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "PluriNetWork Mus musculus ": {
+            "ID": "WP1763 ",
+            "Genes": "FOXD3,LEFTY1,MYOD1,NR0B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002848751469089931,
+            "Source": "WikiPathways_2016"
+        },
+        "Positive Regulation Of Striated Muscle Cell Differentiation ": {
+            "ID": "GO:0051155 ",
+            "Genes": "MYOD1,RBM24",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00037344700460227045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Receptors Mus musculus ": {
+            "ID": "N/A ",
+            "Genes": "RORC,NR0B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008221288393654596,
+            "Source": "WikiPathways_2016"
+        },
+        "Nuclear Receptors Homo sapiens ": {
+            "ID": "WP170 ",
+            "Genes": "RORC,NR0B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008671965195517725,
+            "Source": "WikiPathways_2016"
+        },
+        "Positive Regulation Of Myoblast Differentiation ": {
+            "ID": "GO:0045663 ",
+            "Genes": "MYOD1,RBM24",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008671965195517725,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ENTPD2,ST6GALNAC5,TMPRSS13,SLC27A6,TECRL,FMO1,PYGM,NMRK2,PAQR6,BBOX1,GYG2,RDH12,PEBP4,FBP2,LHX8,HMX1,ALX1,PMP2,CYP2C8,GPD1L": {
+        "Metabolism ": {
+            "ID": "R-HSA-1430728 ",
+            "Genes": "CYP2C8,ENTPD2,NMRK2,BBOX1,FMO1,PYGM,GPD1L,TECRL,GYG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.164502298543369e-05,
+            "Source": "Reactome_2022"
+        },
+        "Glycogen Breakdown (Glycogenolysis) ": {
+            "ID": "R-HSA-70221 ",
+            "Genes": "PYGM,GYG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.583035665856277e-05,
+            "Source": "Reactome_2022"
+        },
+        "Nicotinamide Nucleotide Metabolic Process ": {
+            "ID": "GO:0046496 ",
+            "Genes": "NMRK2,GPD1L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001280437171265482,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycogen Metabolic Process ": {
+            "ID": "GO:0005977 ",
+            "Genes": "PYGM,GYG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001608034054265043,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Tamoxifen metabolism Homo sapiens ": {
+            "ID": "WP691 ",
+            "Genes": "CYP2C8,FMO1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019724142352188197,
+            "Source": "WikiPathways_2016"
+        },
+        "NAD Metabolic Process ": {
+            "ID": "GO:0019674 ",
+            "Genes": "NMRK2,GPD1L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021683563043902658,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycogen Metabolism ": {
+            "ID": "R-HSA-8982491 ",
+            "Genes": "PYGM,GYG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025876610708752327,
+            "Source": "Reactome_2022"
+        },
+        "Very Long-Chain Fatty Acid Metabolic Process ": {
+            "ID": "GO:0000038 ",
+            "Genes": "SLC27A6,TECRL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004628054168177868,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Purine Nucleotide Metabolic Process ": {
+            "ID": "GO:0006163 ",
+            "Genes": "NMRK2,GPD1L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005228284778315545,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycogen Metabolism Homo sapiens ": {
+            "ID": "WP500 ",
+            "Genes": "PYGM,GYG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000586430503116779,
+            "Source": "WikiPathways_2016"
+        },
+        "Fatty Acid Transport ": {
+            "ID": "GO:0015908 ",
+            "Genes": "SLC27A6,PMP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006535983868982156,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CNTN3,PTPRQ,KCNIP2,CACNG1,DDN,LTK,CHRNA4,ARG1,NTS,PPP1R27,MAFA,HPCAL4,KCNAB1,GRIN3A,CAV3,ARX,PCDH7,CNTNAP4": {
+        "Regulation Of Potassium Ion Transmembrane Transport ": {
+            "ID": "GO:1901379 ",
+            "Genes": "CAV3,KCNIP2,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.283413386010621e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Potassium Channel Regulator Activity ": {
+            "ID": "GO:0015459 ",
+            "Genes": "CAV3,KCNIP2,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.482137967085975e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Metal Ion Transport ": {
+            "ID": "GO:0030001 ",
+            "Genes": "GRIN3A,CHRNA4,KCNIP2,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4376417786583406e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Potassium Ion Transmembrane Transporter Activity ": {
+            "ID": "GO:1901017 ",
+            "Genes": "CAV3,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7437270887714988e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Transport ": {
+            "ID": "GO:0006816 ",
+            "Genes": "GRIN3A,CHRNA4,CACNG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001312017854446831,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Calcium Ion Transmembrane Transport ": {
+            "ID": "GO:1903169 ",
+            "Genes": "CAV3,CACNG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014396293387323563,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Potassium Ion Transmembrane Transporter Activity ": {
+            "ID": "GO:1901016 ",
+            "Genes": "CAV3,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024546687981125164,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Potassium Ion Transport ": {
+            "ID": "GO:0043266 ",
+            "Genes": "KCNIP2,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00032784881716921787,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Blood Circulation ": {
+            "ID": "GO:1903522 ",
+            "Genes": "CAV3,KCNIP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004219121242602919,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Transmitter-Gated Monoatomic Ion Channel Activity Involved In Regulation Of Postsynaptic Membrane Potential ": {
+            "ID": "GO:1904315 ",
+            "Genes": "GRIN3A,CHRNA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004219121242602919,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Calcium Channel Regulator Activity ": {
+            "ID": "GO:0005246 ",
+            "Genes": "CAV3,CACNG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005000799632796284,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Monoatomic Cation Transmembrane Transport ": {
+            "ID": "GO:1904062 ",
+            "Genes": "KCNIP2,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005558029199639917,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nicotine addiction Homo sapiens ": {
+            "ID": "hsa05033 ",
+            "Genes": "GRIN3A,CHRNA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005847441918510701,
+            "Source": "KEGG_2016"
+        },
+        "Sarcolemma ": {
+            "ID": "GO:0042383 ",
+            "Genes": "CAV3,CACNG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009877327017010398,
+            "Source": "GO_Cellular_Component_2023"
+        }
+    },
+    "SERPINA12,IL36RN,HBG1,COL2A1,APOD,COL7A1,HP,KLK7,KLK11,SERPINB7,MMP10,ACAN,CRISP3,SAA2,FLRT3,IL36B,SERPINB2": {
+        "Degradation Of Extracellular Matrix ": {
+            "ID": "R-HSA-1474228 ",
+            "Genes": "ACAN,KLK7,MMP10",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0001012781420617614,
+            "Source": "Reactome_2022"
+        },
+        "Extracellular Matrix Organization ": {
+            "ID": "R-HSA-1474244 ",
+            "Genes": "ACAN,COL2A1,COL7A1,KLK7,MMP10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.378000122047627e-06,
+            "Source": "Reactome_2022"
+        },
+        "Serine-Type Peptidase Activity ": {
+            "ID": "GO:0008236 ",
+            "Genes": "HP,KLK11,KLK7,MMP10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.394918574087982e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Serine-Type Endopeptidase Inhibitor Activity ": {
+            "ID": "GO:0004867 ",
+            "Genes": "SERPINA12,SERPINB2,SERPINB7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1638584417883093e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Interleukin-36 Pathway ": {
+            "ID": "R-HSA-9014826 ",
+            "Genes": "IL36B,IL36RN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4244198490555207e-05,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of Peptidase Activity ": {
+            "ID": "GO:0010466 ",
+            "Genes": "SERPINA12,SERPINB2,SERPINB7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.693895628023485e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Endopeptidase Activity ": {
+            "ID": "GO:0010951 ",
+            "Genes": "SERPINA12,SERPINB2,SERPINB7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2580052737559447e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Endopeptidase Activity ": {
+            "ID": "GO:0052548 ",
+            "Genes": "SERPINA12,SERPINB2,SERPINB7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5812886349118805e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endopeptidase Inhibitor Activity ": {
+            "ID": "GO:0004866 ",
+            "Genes": "SERPINA12,SERPINB2,SERPINB7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010978197783324695,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Interleukin-1 Family Signaling ": {
+            "ID": "R-HSA-446652 ",
+            "Genes": "IL36B,SAA2,IL36RN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00027063448488720565,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By Interleukins ": {
+            "ID": "R-HSA-449147 ",
+            "Genes": "SERPINB2,IL36B,SAA2,IL36RN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004890040100122828,
+            "Source": "Reactome_2022"
+        },
+        "Intracellular Organelle Lumen ": {
+            "ID": "GO:0070013 ",
+            "Genes": "ACAN,COL2A1,CRISP3,COL7A1,HP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005711965835294138,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "KRAS Signaling Dn ": {
+            "ID": "N/A ",
+            "Genes": "SERPINB2,COL2A1,KLK7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006040394207294829,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Collagen Chain Trimerization ": {
+            "ID": "R-HSA-8948216 ",
+            "Genes": "COL2A1,COL7A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006299290459948651,
+            "Source": "Reactome_2022"
+        },
+        "Extracellular Matrix Disassembly ": {
+            "ID": "GO:0022617 ",
+            "Genes": "KLK7,MMP10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006299290459948651,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Component Disassembly ": {
+            "ID": "GO:0022411 ",
+            "Genes": "KLK7,MMP10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006885050542203426,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Death ": {
+            "ID": "GO:0010942 ",
+            "Genes": "HBG1,HP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008132713373134499,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Tertiary Granule Lumen ": {
+            "ID": "GO:1904724 ",
+            "Genes": "CRISP3,HP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009134779480079395,
+            "Source": "GO_Cellular_Component_2023"
+        }
+    },
+    "KRT14,CDSN,KRT80,CASP14,KRT75,CDH19,DSG1,KRT5,KRT9,CD207,DSC3,IVL,KRT77,PKP3": {
+        "Keratinization ": {
+            "ID": "R-HSA-6805567 ",
+            "Genes": "CASP14,KRT80,CDSN,KRT14,DSG1,KRT77,KRT5,PKP3,KRT75,IVL,KRT9,DSC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0375977430279531e-22,
+            "Source": "Reactome_2022"
+        },
+        "Developmental Biology ": {
+            "ID": "R-HSA-1266738 ",
+            "Genes": "CASP14,KRT80,CDSN,KRT14,DSG1,KRT77,KRT5,PKP3,KRT75,IVL,KRT9,DSC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.412389580762364e-14,
+            "Source": "Reactome_2022"
+        },
+        "Keratin Filament ": {
+            "ID": "GO:0045095 ",
+            "Genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0901767045469507e-13,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Intermediate Filament Organization ": {
+            "ID": "GO:0045109 ",
+            "Genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.6213633068997652e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intermediate Filament ": {
+            "ID": "GO:0005882 ",
+            "Genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.964900676936107e-12,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Formation Of Cornified Envelope ": {
+            "ID": "R-HSA-6809371 ",
+            "Genes": "CASP14,CDSN,DSG1,PKP3,IVL,DSC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.116638655020123e-12,
+            "Source": "Reactome_2022"
+        },
+        "Supramolecular Fiber Organization ": {
+            "ID": "GO:0097435 ",
+            "Genes": "KRT80,CDSN,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.179235625081858e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epidermis Development ": {
+            "ID": "GO:0008544 ",
+            "Genes": "CASP14,CDSN,KRT14,KRT5,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3904154508796444e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cornified Envelope ": {
+            "ID": "GO:0001533 ",
+            "Genes": "CDSN,DSG1,PKP3,IVL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4984284000146806e-08,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Intermediate Filament Cytoskeleton ": {
+            "ID": "GO:0045111 ",
+            "Genes": "KRT80,KRT14,KRT5,KRT75",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.422693045089942e-07,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Skin Development ": {
+            "ID": "GO:0043588 ",
+            "Genes": "CDSN,IVL,KRT9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3320622626610035e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Desmosome ": {
+            "ID": "GO:0030057 ",
+            "Genes": "CDSN,DSG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.15100567126949e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Keratinocyte Differentiation ": {
+            "ID": "GO:0030216 ",
+            "Genes": "CDSN,IVL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003855442169962099,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epidermal Cell Differentiation ": {
+            "ID": "GO:0009913 ",
+            "Genes": "CDSN,IVL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006377173030824915,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Polymeric Cytoskeletal Fiber ": {
+            "ID": "GO:0099513 ",
+            "Genes": "KRT14,KRT5,KRT75",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000751352477477142,
+            "Source": "GO_Cellular_Component_2023"
+        }
+    },
+    "RAMP1,CXCL11,PCSK2,PKIA,CHRM2,GLP1R,CCL19,TAC1,CXCL13,ADRA2C,PIP": {
+        "Lymphocyte Chemotaxis ": {
+            "ID": "GO:0048247 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.6190004743883632e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemokine Receptor Binding ": {
+            "ID": "GO:0042379 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 2.3916814733302466e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chemokine Receptors Bind Chemokines ": {
+            "ID": "R-HSA-380108 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 3.3764441182127443e-06,
+            "Source": "Reactome_2022"
+        },
+        "Cytokine Activity ": {
+            "ID": "GO:0005125 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00010851771306630506,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chemokine signaling pathway Homo sapiens ": {
+            "ID": "hsa04062 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00012558691889375074,
+            "Source": "KEGG_2016"
+        },
+        "CCR Chemokine Receptor Binding ": {
+            "ID": "GO:0048020 ",
+            "Genes": "CCL19,CXCL13",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0002568962468343873,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chemokine Activity ": {
+            "ID": "GO:0008009 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 1.8545538388357956e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chemokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0070098 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 3.562956126502991e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Inflammatory Response ": {
+            "ID": "GO:0006954 ",
+            "Genes": "CXCL11,CCL19,CXCL13,TAC1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 5.844213672420929e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0019221 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.00032060648238056363,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine-cytokine receptor interaction Homo sapiens ": {
+            "ID": "hsa04060 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.00035076556638942956,
+            "Source": "KEGG_2016"
+        },
+        "GPCR Ligand Binding ": {
+            "ID": "R-HSA-500792 ",
+            "Genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1056556634769402e-11,
+            "Source": "Reactome_2022"
+        },
+        "GPCR Downstream Signaling ": {
+            "ID": "R-HSA-388396 ",
+            "Genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2236880445916464e-10,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By GPCR ": {
+            "ID": "R-HSA-372790 ",
+            "Genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.869105421493735e-10,
+            "Source": "Reactome_2022"
+        },
+        "Class A/1 (Rhodopsin-like Receptors) ": {
+            "ID": "R-HSA-373076 ",
+            "Genes": "CHRM2,CXCL11,CCL19,CXCL13,TAC1,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.868510002676532e-09,
+            "Source": "Reactome_2022"
+        },
+        "Adenylate Cyclase-Activating G Protein-Coupled Receptor Signaling Pathway ": {
+            "ID": "GO:0007189 ",
+            "Genes": "GLP1R,CXCL11,ADRA2C,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7745265641658715e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "G Alpha (I) Signaling Events ": {
+            "ID": "R-HSA-418594 ",
+            "Genes": "CHRM2,CXCL11,CCL19,CXCL13,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.8275552824201007e-07,
+            "Source": "Reactome_2022"
+        },
+        "Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway ": {
+            "ID": "GO:0007188 ",
+            "Genes": "CHRM2,GLP1R,CXCL11,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3419836709679436e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptide Ligand-Binding Receptors ": {
+            "ID": "R-HSA-375276 ",
+            "Genes": "CXCL11,CCL19,CXCL13,TAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7971585784439837e-06,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Chemokine ": {
+            "ID": "GO:1990869 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.956210234653257e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Signal Transduction ": {
+            "ID": "R-HSA-162582 ",
+            "Genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.150841620308557e-06,
+            "Source": "Reactome_2022"
+        },
+        "Neutrophil Chemotaxis ": {
+            "ID": "GO:0030593 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.639689759524489e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Granulocyte Chemotaxis ": {
+            "ID": "GO:0071621 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.537278341820425e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neutrophil Migration ": {
+            "ID": "GO:1990266 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.854114822628033e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Allograft Rejection Homo sapiens ": {
+            "ID": "WP2328 ",
+            "Genes": "CXCL11,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.205516370396433e-06,
+            "Source": "WikiPathways_2016"
+        },
+        "Positive Regulation Of Glycoprotein Biosynthetic Process ": {
+            "ID": "GO:0010560 ",
+            "Genes": "CCL19,RAMP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.137920088451626e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "CXCR Chemokine Receptor Binding ": {
+            "ID": "GO:0045236 ",
+            "Genes": "CXCL11,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.286162327694617e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Monoamine GPCRs Mus musculus WP570 ": {
+            "ID": "WP570 ",
+            "Genes": "CHRM2,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013517920606612052,
+            "Source": "WikiPathways_2016"
+        },
+        "Monoamine GPCRs Homo sapiens ": {
+            "ID": "WP58 ",
+            "Genes": "CHRM2,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014385734571119708,
+            "Source": "WikiPathways_2016"
+        },
+        "Amine Ligand-Binding Receptors ": {
+            "ID": "R-HSA-375280 ",
+            "Genes": "CHRM2,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000212071277436947,
+            "Source": "Reactome_2022"
+        },
+        "Non-odorant GPCRs Mus musculus ": {
+            "ID": "WP1396 ",
+            "Genes": "CHRM2,GLP1R,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00031695954398523485,
+            "Source": "WikiPathways_2016"
+        },
+        "Neuroactive ligand-receptor interaction Homo sapiens ": {
+            "ID": "hsa04080 ",
+            "Genes": "CHRM2,GLP1R,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00039935689178160756,
+            "Source": "KEGG_2016"
+        },
+        "Antimicrobial Humoral Immune Response Mediated By Antimicrobial Peptide ": {
+            "ID": "GO:0061844 ",
+            "Genes": "CXCL11,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005613009114282874,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Insulin Secretion ": {
+            "ID": "R-HSA-422356 ",
+            "Genes": "GLP1R,ADRA2C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000786762964181551,
+            "Source": "Reactome_2022"
+        }
+    },
+    "AQP5,CNTF,SORCS1,SYT4,SYT8": {
+        "Calcium Ion-Regulated Exocytosis Of Neurotransmitter ": {
+            "ID": "GO:0048791 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.54444066889218e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Dense Core Granule ": {
+            "ID": "GO:0031045 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.9914892032562716e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Axon ": {
+            "ID": "GO:0030424 ",
+            "Genes": "SYT4,CNTF,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0452586223690968e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Regulation Of Dopamine Secretion ": {
+            "ID": "GO:0014059 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1526778589426107e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium-Ion Regulated Exocytosis ": {
+            "ID": "GO:0017156 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.621089789622037e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Catecholamine Secretion ": {
+            "ID": "GO:0050433 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.750603176699575e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Calcium Ion-Dependent Exocytosis ": {
+            "ID": "GO:0017158 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8850777419928716e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Regulated Secretory Pathway ": {
+            "ID": "GO:1903305 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.965187409973277e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Synaptic Vesicle Exocytosis ": {
+            "ID": "GO:0016079 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.084035796971542e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium-Dependent Phospholipid Binding ": {
+            "ID": "GO:0005544 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.380735278485345e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Exocytic Vesicle Membrane ": {
+            "ID": "GO:0099501 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.854964198711411e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Synaptic Vesicle Membrane ": {
+            "ID": "GO:0030672 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.117906252798429e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cellular Response To Calcium Ion ": {
+            "ID": "GO:0071277 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011651719460226656,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neuron Projection ": {
+            "ID": "GO:0043005 ",
+            "Genes": "SYT4,CNTF,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002060429624145211,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Response To Calcium Ion ": {
+            "ID": "GO:0051592 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002753719313903778,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Salt ": {
+            "ID": "GO:1902075 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029116843732961665,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Metal Ion ": {
+            "ID": "GO:0071248 ",
+            "Genes": "SYT4,SYT8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004462736840000329,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "NPY5R,IGFBP1,PRKAA2,IRGM": {
+        "Regulation Of Autophagy ": {
+            "ID": "GO:0010506 ",
+            "Genes": "PRKAA2,IRGM",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0008538585815566471,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Lysosome Organization ": {
+            "ID": "GO:1905671 ",
+            "Genes": "IRGM",
+            "Significant Score (Context)": "0.50",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Macroautophagy ": {
+            "ID": "GO:0016239 ",
+            "Genes": "PRKAA2,IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.023056607590156e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Autophagy ": {
+            "ID": "GO:0010508 ",
+            "Genes": "PRKAA2,IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016894362153708182,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cellular Catabolic Process ": {
+            "ID": "GO:0031331 ",
+            "Genes": "PRKAA2,IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003145152687044494,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Intracellular Signal Transduction ": {
+            "ID": "GO:1902532 ",
+            "Genes": "PRKAA2,IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007848538389440871,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "C-terminal Protein Lipidation ": {
+            "ID": "GO:0006501 ",
+            "Genes": "IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Targeting To Vacuole Involved In Autophagy ": {
+            "ID": "GO:0071211 ",
+            "Genes": "IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lipid Droplet Disassembly ": {
+            "ID": "GO:1905691 ",
+            "Genes": "PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "BH Domain Binding ": {
+            "ID": "GO:0051400 ",
+            "Genes": "IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "BH3 Domain Binding ": {
+            "ID": "GO:0051434 ",
+            "Genes": "IRGM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Neuropeptide Y Receptor Activity ": {
+            "ID": "GO:0004983 ",
+            "Genes": "NPY5R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "CERS3,ASAH2": {
+        "Sphingolipid Metabolism Homo sapiens ": {
+            "ID": "WP1422 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.499603962554258e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Ceramide Biosynthetic Process ": {
+            "ID": "GO:0046513 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.304901870261312e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sphingolipid metabolism ": {
+            "ID": "hsa00600 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.404891154935645e-06,
+            "Source": "KEGG_2016"
+        },
+        "Amide Biosynthetic Process ": {
+            "ID": "GO:0043604 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.374883709031937e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ceramide Metabolic Process ": {
+            "ID": "GO:0006672 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.424877388961081e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sphingolipid Biosynthetic Process ": {
+            "ID": "GO:0030148 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4629866961219494e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sphingolipid Metabolism ": {
+            "ID": "R-HSA-428157 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.957988173794021e-05,
+            "Source": "Reactome_2022"
+        },
+        "Sphingolipid Metabolic Process ": {
+            "ID": "GO:0006665 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.185489270892562e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sphingolipid signaling pathway Homo sapiens ": {
+            "ID": "hsa04071 ",
+            "Genes": "CERS3,ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5699999924798227e-05,
+            "Source": "KEGG_2016"
+        },
+        "N-acylsphingosine Amidohydrolase Activity ": {
+            "ID": "GO:0017040 ",
+            "Genes": "ASAH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Sphingosine N-acyltransferase Activity ": {
+            "ID": "GO:0050291 ",
+            "Genes": "CERS3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "LCE1C,CRCT1": {},
+    "GPC5": {
+        "Release Of Hh-Np From Secreting Cell ": {
+            "ID": "R-HSA-5362798 ",
+            "Genes": "GPC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003999883241497325,
+            "Source": "Reactome_2022"
+        },
+        "Defective EXT1 Causes Exostoses 1, TRPS2 And CHDS ": {
+            "ID": "R-HSA-3656253 ",
+            "Genes": "GPC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006499833083207112,
+            "Source": "Reactome_2022"
+        },
+        "Defective B3GALT6 Causes EDSP2 And SEMDJL1 ": {
+            "ID": "R-HSA-4420332 ",
+            "Genes": "GPC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "Reactome_2022"
+        },
+        "Defective B3GAT3 Causes JDSSDHD ": {
+            "ID": "R-HSA-3560801 ",
+            "Genes": "GPC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "Reactome_2022"
+        },
+        "Defective B4GALT7 Causes EDS, Progeroid Type ": {
+            "ID": "R-HSA-3560783 ",
+            "Genes": "GPC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "Reactome_2022"
+        }
+    },
+    "IL20RB": {},
+    "DEFA3": {
+        "Intracellular Estrogen Receptor Signaling Pathway ": {
+            "ID": "GO:0030520 ",
+            "Genes": "DEFA3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "APOBEC2": {
+        "Formation Of Editosome ": {
+            "ID": "R-HSA-75094 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003999883241497325,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Editing ": {
+            "ID": "R-HSA-75072 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999862257578379,
+            "Source": "Reactome_2022"
+        },
+        "Cytidine To Uridine Editing ": {
+            "ID": "GO:0016554 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytidine Deaminase Activity ": {
+            "ID": "GO:0004126 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Base Conversion Or Substitution Editing ": {
+            "ID": "GO:0016553 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hydrolase Activity, Acting On Carbon-Nitrogen (But Not Peptide) Bonds, In Cyclic Amidines ": {
+            "ID": "GO:0016814 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Deaminase Activity ": {
+            "ID": "GO:0019239 ",
+            "Genes": "APOBEC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "LRRC6": {},
+    "S100A14": {
+        "Cell Surface Toll-Like Receptor Signaling Pathway ": {
+            "ID": "GO:0140895 ",
+            "Genes": "S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007999806025552998,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Toll-Like Receptor 4 Signaling Pathway ": {
+            "ID": "GO:0034142 ",
+            "Genes": "S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Monocyte Chemotaxis ": {
+            "ID": "GO:0090026 ",
+            "Genes": "S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008999788927950273,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Granulocyte Chemotaxis ": {
+            "ID": "GO:0071622 ",
+            "Genes": "S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00094997806231055,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "": {}
+}

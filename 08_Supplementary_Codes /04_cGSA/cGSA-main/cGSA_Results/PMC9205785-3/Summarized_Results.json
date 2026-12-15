@@ -1,0 +1,40 @@
+{
+    "PMC9205785-3": [
+        {
+            "Phenotype": "Cytokine-cytokine receptor interaction",
+            "Genes": "CD177,CNTF,HBQ1,IL17RB,LTA,NOS2,PLP1,PRND,RNF112",
+            "Candidate": "CD177,CNTF,HBQ1,IL17RB,LTA,NOS2,PLP1,PRND,RNF112",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cytokine-cytokine receptor interaction Homo sapiens ",
+                    "Enriched Genes": "CNTF,LTA,IL17RB",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Fatty acid metabolic process",
+            "Genes": "ADH1C,CYP1A1,TTPA,UGT3A2",
+            "Candidate": "ADH1C,CYP1A1,TTPA,UGT3A2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Fatty Acid Metabolism ",
+                    "Enriched Genes": "ADH1C,CYP1A1",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Myogenesis",
+            "Genes": "MYBPH,TCAP,TNNC1",
+            "Candidate": "MYBPH,TCAP,TNNC1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Myogenesis ",
+                    "Enriched Genes": "TNNC1,MYBPH,TCAP",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

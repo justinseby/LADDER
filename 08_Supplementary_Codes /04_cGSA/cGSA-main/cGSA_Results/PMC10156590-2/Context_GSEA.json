@@ -1,0 +1,2577 @@
+{
+    "PHKG2,EEF1G,HSPA9,PSMD12,RTN4,TPD52L1,AMOT,SARS,HSPA1B,MARCKS,MDH2,KARS,ADRM1,TXN,RAF1,CCT7,VAT1,PSMC4,FLNA,BASP1,TKT,PPP2R1A,TMX1,PGK1,OTUB1,P4HB,TBCA,PSMD3,KIF5B,CAPNS1,HSPD1,HSP90B1,TUBA4A,PFKM,PPP2R2A,CCT8,NME1-NME2,PLBD2,SH3GLB1,PSMD6,BRAF,DYNC1LI1,PSMB5,CDK5,ATP5A1,WARS,DARS,PSMD7,YWHAH,PSMB4,IMPDH2,JUP,DPYSL3,HSPA4,DIAPH1,CAPZA1,PLS3,DNAJB11,TRAP1,DNAJA2,ATP2A2,OPA1,GANAB,PSMB2,MAP1B,PHKA2,ALDOA,PEBP1,IDH2,G6PD,PPIA,FASN,C4A,ACTR1A,EZR,RARS,GAPDH,YWHAG,LSS,PPP1CC,PSMB6,PFKP,HSPA6,TXNDC12,PRDX6,RPN2,PPM1G,FKBP4,GLO1,AK2,NUDC,PSAT1,MTHFD1,FAF2,CAD,RCN2,CS,ETFB,GARS,PHGDH,UGGT1,UBE2N,PHKA1,PSMC2,PPP6C,GSTO1,PSMA5,PPP1CA,DSTN,NAMPT,MAP4,AIP,TARS,VCP,PFKFB3,ACSL4,STMN1,TUBB4A,TAGLN2,PSMA3,TIMM44,IARS,PAICS,PSMB1,CALD1,DCTN2,MYH9,HSPA8,ALDH3A2,CAMSAP3,PSMD1,SERPINH1,TUBB2B,ABCD1,CCT2,AHSA1,PYGL,HSP90AA1,CALM3,HAX1,PLG,PTGES3,CCT5,DYNC1H1,TUBA1B,CALM1,CANX,PSMA7,PSMA6,DNAJC7,ARHGEF2,PRDX1,CAPZB,ADCK3,PSMD11,UCHL1,DYNC1I2,TPI1,CAND1,UBA1,GNB1,HSD17B10,LDHA,CDC42EP4,PSMB3,RHOG,ATXN10,CALM2,PSMC3,ANXA2,TUBB8,RCN1,CDC37,GSTM2,PDCD5,OAT,ARAF,GPI,YWHAE,IRS4,HSPA5,PRPS1,ALDH1L1,PRDX2,TCEB2,SPG20,PARK7,TPM3,HSPE1,GLUD2,CKB,PPM1B,MYL6,ATIC,AHCY,ANXA6,AARS,UBE2M,CCT6A,PPP1CB,HSD17B4,RHOA,TUBB6,CRMP1,TXNDC5,PDIA4,FARSA,ATP2A3,CTTN,ACLY,PSMA4,STIP1,PFN1,SNCA,ENO1,HSPB1,PSMD8,CALU,ST13,PGAM1,TUBB4B,PFAS,CFL1,CACYBP,ACSL3,TCP1,ACTB,NME1,GART,PSMD4,HMGB1,TPD52L2,GSTP1,MOGS,HSP90AB1,ACO2,CLTC,ACTR1B,ABCD3,HSPA1A,PHKB,NME2,DNAJA1,TUBA1A,PSMA1,PKN2,BAG6,MPRIP,AKR1B1,HPRT1,PRPSAP2,HADHA,PPA1,ACAT1,DDOST,PPP1R12A,AGPS,YWHAZ,PSMD2,DNAJB1,PSMD13,RNF126,DSP,DPYS,USP9X,CRKL,PDIA3,YWHAQ,SYAP1,CKAP5,DLD,DNAJC10,TRIM4,SCP2,TLN1,MYH10,RUVBL2,CCDC88A,GLUD1,PDIA6,CCT3,ANXA5,PFKL,CBR1,RNF219,NDRG1,CKAP4,YWHAB,MDH1,CCT4,PSMC6,DYNLL2,NPEPPS,APRT,PKN3,CDC42,HSDL2,MARCKSL1,PRKCSH,PSMA2,CLPB,LDHB,PGAM2,CNN3,PFN2,CALR,PCMT1,DYNLL1,TUBB,S100A11,C4B,ARHGDIA": {
+        "Signaling By Rho GTPases ": {
+            "ID": "R-HSA-194315 ",
+            "Genes": "YWHAE,ABCD3,HSP90AB1,YWHAB,PRKCSH,CLTC,FAF2,PPP1CB,PPP1CC,TUBA1B,CAPZB,YWHAQ,PPP2R1A,BASP1,KIF5B,ARHGDIA,YWHAG,YWHAH,CCT2,NUDC,HSP90AA1,PPP1R12A,TPM3,RHOG,DYNLL1,DYNLL2,CKAP5,YWHAZ,RHOA,CKAP4,ALDH3A2,DYNC1LI1,MYL6,CTTN,CDC42EP4,CDC37,MYH9,ARHGEF2,PFN1,PFN2,DYNC1I2,VCP,PKN3,CDC42,STIP1,FLNA,CKB,CCT7,MYH10,DYNC1H1,JUP,USP9X,HSPE1,CCT6A,CCDC88A,DIAPH1,PKN2,CALM1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 8.393884823244797e-28,
+            "Source": "Reactome_2022"
+        },
+        "G2/M Transition ": {
+            "ID": "R-HSA-69275 ",
+            "Genes": "YWHAE,DYNC1I2,PSMD12,PSMD11,HSP90AB1,DCTN2,PSMD13,PPP2R2A,PSMA7,PPP1CB,PSMD8,PSMB6,PSMD6,ACTR1A,PSMB4,PSMD7,TUBA1A,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,DYNC1H1,HSP90AA1,PPP1R12A,TUBB,DYNLL1,TUBB4B,CKAP5,TUBB4A,TUBA4A,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2978665513733735e-41,
+            "Source": "Reactome_2022"
+        },
+        "Mitotic G2-G2/M Phases ": {
+            "ID": "R-HSA-453274 ",
+            "Genes": "YWHAE,DYNC1I2,PSMD12,PSMD11,HSP90AB1,DCTN2,PSMD13,PPP2R2A,PSMA7,PPP1CB,PSMD8,PSMB6,PSMD6,ACTR1A,PSMB4,PSMD7,TUBA1A,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,DYNC1H1,HSP90AA1,PPP1R12A,TUBB,DYNLL1,TUBB4B,CKAP5,TUBB4A,TUBA4A,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.637892673928525e-41,
+            "Source": "Reactome_2022"
+        },
+        "AUF1 (hnRNP D0) Binds And Destabilizes mRNA ": {
+            "ID": "R-HSA-450408 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,HSPB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,HSPA8,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2618132258602214e-38,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Activated PAK-2p34 By Proteasome Mediated Degradation ": {
+            "ID": "R-HSA-211733 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.911997660723522e-36,
+            "Source": "Reactome_2022"
+        },
+        "Mitotic Anaphase ": {
+            "ID": "R-HSA-68882 ",
+            "Genes": "DYNC1I2,PSMD12,PSMD11,PSMD13,PPP2R2A,PSMA7,PSMD8,PSMB6,TUBB8,PPP1CC,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,TUBA1A,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,DYNC1H1,NUDC,TUBB,DYNLL1,TUBB4B,DYNLL2,TUBB4A,CKAP5,TUBA4A,PSMA5,DYNC1LI1,PSMA6,PSMA3,TUBB2B,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.735027809941338e-36,
+            "Source": "Reactome_2022"
+        },
+        "Mitotic Metaphase And Anaphase ": {
+            "ID": "R-HSA-2555396 ",
+            "Genes": "DYNC1I2,PSMD12,PSMD11,PSMD13,PPP2R2A,PSMA7,PSMD8,PSMB6,TUBB8,PPP1CC,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,TUBA1A,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,DYNC1H1,NUDC,TUBB,DYNLL1,TUBB4B,DYNLL2,TUBB4A,CKAP5,TUBA4A,PSMA5,DYNC1LI1,PSMA6,PSMA3,TUBB2B,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.568047204338851e-36,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Apoptosis ": {
+            "ID": "R-HSA-169911 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7626329502170406e-35,
+            "Source": "Reactome_2022"
+        },
+        "Role Of GTSE1 In G2/M Progression After G2 Checkpoint ": {
+            "ID": "R-HSA-8852276 ",
+            "Genes": "PSMD12,HSP90AB1,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,HSP90AA1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6834375318348646e-35,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of NOTCH4 Signaling ": {
+            "ID": "R-HSA-9604323 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.543770372029605e-35,
+            "Source": "Reactome_2022"
+        },
+        "Cross-presentation Of Soluble Exogenous Antigens (Endosomes) ": {
+            "ID": "R-HSA-1236978 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMB6,PSMD8,PSMB4,PSMD6,PSMB5,PSMD7,PSMB2,PSMD4,PSMB3,PSMD2,PSMB1,PSMD3,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.355294550247438e-35,
+            "Source": "Reactome_2022"
+        },
+        "Hh Mutants Are Degraded By ERAD ": {
+            "ID": "R-HSA-5362768 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3542523555517203e-34,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Ornithine Decarboxylase (ODC) ": {
+            "ID": "R-HSA-350562 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1754592783750295e-34,
+            "Source": "Reactome_2022"
+        },
+        "Hedgehog Ligand Biogenesis ": {
+            "ID": "R-HSA-5358346 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,P4HB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.065412450601354e-34,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements ": {
+            "ID": "R-HSA-450531 ",
+            "Genes": "PSMD12,PSMD11,YWHAB,PSMD13,HSPB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,HSPA8,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.391595427919408e-34,
+            "Source": "Reactome_2022"
+        },
+        "Autodegradation Of E3 Ubiquitin Ligase COP1 ": {
+            "ID": "R-HSA-349425 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.38888162370479e-34,
+            "Source": "Reactome_2022"
+        },
+        "GSK3B And BTRC:CUL1-mediated-degradation Of NFE2L2 ": {
+            "ID": "R-HSA-9762114 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.38888162370479e-34,
+            "Source": "Reactome_2022"
+        },
+        "Ubiquitin Mediated Degradation Of Phosphorylated Cdc25A ": {
+            "ID": "R-HSA-69601 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.38888162370479e-34,
+            "Source": "Reactome_2022"
+        },
+        "Ubiquitin-dependent Degradation Of Cyclin D ": {
+            "ID": "R-HSA-75815 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.38888162370479e-34,
+            "Source": "Reactome_2022"
+        },
+        "Vpu Mediated Degradation Of CD4 ": {
+            "ID": "R-HSA-180534 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.38888162370479e-34,
+            "Source": "Reactome_2022"
+        },
+        "Hh Mutants Abrogate Ligand Secretion ": {
+            "ID": "R-HSA-5387390 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.918706392654803e-34,
+            "Source": "Reactome_2022"
+        },
+        "NIK To Noncanonical NF-kB Signaling ": {
+            "ID": "R-HSA-5676590 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.918706392654803e-34,
+            "Source": "Reactome_2022"
+        },
+        "Vif-mediated Degradation Of APOBEC3G ": {
+            "ID": "R-HSA-180585 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4397215277491362e-33,
+            "Source": "Reactome_2022"
+        },
+        "Defective CFTR Causes Cystic Fibrosis ": {
+            "ID": "R-HSA-5678895 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.908252216191768e-33,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of AXIN ": {
+            "ID": "R-HSA-4641257 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.640462576794873e-33,
+            "Source": "Reactome_2022"
+        },
+        "FBXL7 Down-Regulates AURKA During Mitotic Entry And In Early Mitosis ": {
+            "ID": "R-HSA-8854050 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.640462576794873e-33,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of RUNX3 Expression And Activity ": {
+            "ID": "R-HSA-8941858 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.640462576794873e-33,
+            "Source": "Reactome_2022"
+        },
+        "SCF-beta-TrCP Mediated Degradation Of Emi1 ": {
+            "ID": "R-HSA-174113 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.640462576794873e-33,
+            "Source": "Reactome_2022"
+        },
+        "Dectin-1 Mediated Noncanonical NF-kB Signaling ": {
+            "ID": "R-HSA-5607761 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.1460890960674785e-33,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of DVL ": {
+            "ID": "R-HSA-4641258 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.679813602638999e-33,
+            "Source": "Reactome_2022"
+        },
+        "Nuclear Events Mediated By NFE2L2 ": {
+            "ID": "R-HSA-9759194 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,PHGDH,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,TKT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1343491703867019e-32,
+            "Source": "Reactome_2022"
+        },
+        "Stabilization Of P53 ": {
+            "ID": "R-HSA-69541 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.59794117593992e-32,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Responses To Stress ": {
+            "ID": "R-HSA-2262752 ",
+            "Genes": "YWHAE,HSP90AB1,PSMD8,PSMD6,ACTR1A,PSMD7,PSMD4,CAPZB,PSMD2,PSMD3,PHGDH,HSP90AA1,DYNLL1,DYNLL2,PDIA6,PSMA5,DYNC1LI1,PSMA6,PSMA3,PSMA4,PSMA1,DNAJC7,PSMA2,DNAJB11,TLN1,TKT,FKBP4,DYNC1I2,VCP,PSMD12,PSMD11,DCTN2,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PRDX2,STIP1,DNAJB1,PSMB4,PSMB5,PSMB2,PSMB3,PRDX1,PSMB1,SERPINH1,HSPA9,DYNC1H1,HSPA8,HSPA5,ST13,HSPA4,PTGES3,HSPA6,DNAJA1,PSMC6,PSMC3,PSMC4,CAPZA1,PSMC2,DNAJA2,CALR,P4HB,HSPA1B,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.259854206683881e-32,
+            "Source": "Reactome_2022"
+        },
+        "MAPK6/MAPK4 Signaling ": {
+            "ID": "R-HSA-5687128 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,HSPB1,PSMA7,PSMD8,CDC42,PSMB6,DNAJB1,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4233141031661624e-32,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Polyamines ": {
+            "ID": "R-HSA-351202 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.179846516105271e-32,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of GLI1 By Proteasome ": {
+            "ID": "R-HSA-5610780 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.133481143897751e-32,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of GLI2 By Proteasome ": {
+            "ID": "R-HSA-5610783 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.133481143897751e-32,
+            "Source": "Reactome_2022"
+        },
+        "GLI3 Is Processed To GLI3R By Proteasome ": {
+            "ID": "R-HSA-5610785 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.133481143897751e-32,
+            "Source": "Reactome_2022"
+        },
+        "SCF(Skp2)-mediated Degradation Of P27/P21 ": {
+            "ID": "R-HSA-187577 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.133481143897751e-32,
+            "Source": "Reactome_2022"
+        },
+        "M Phase ": {
+            "ID": "R-HSA-68886 ",
+            "Genes": "YWHAE,PPP2R2A,PSMD8,TUBB8,PPP1CC,PSMD6,ACTR1A,TUBA1B,TUBB6,PSMD7,TUBA1A,PSMD4,PPP2R1A,PSMD2,PSMD3,YWHAG,NUDC,HSP90AA1,TUBB,DYNLL1,DYNLL2,CKAP5,TUBA4A,PSMA5,DYNC1LI1,PSMA6,TUBB2B,PSMA3,PSMA4,PSMA1,PSMA2,DYNC1I2,PSMD12,PSMD11,DCTN2,PSMD13,PSMA7,PSMB6,PSMB4,PSMB5,PSMB2,PSMB3,PSMB1,DYNC1H1,TUBB4B,TUBB4A,PSMC6,PSMC3,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.118642500538952e-31,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Responses To Stimuli ": {
+            "ID": "R-HSA-8953897 ",
+            "Genes": "YWHAE,HSP90AB1,PSMD8,PSMD6,ACTR1A,PSMD7,PSMD4,CAPZB,PSMD2,PSMD3,PHGDH,HSP90AA1,DYNLL1,DYNLL2,PDIA6,PSMA5,DYNC1LI1,PSMA6,PSMA3,PSMA4,PSMA1,DNAJC7,PSMA2,DNAJB11,TLN1,TKT,FKBP4,DYNC1I2,VCP,PSMD12,PSMD11,DCTN2,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PRDX2,STIP1,DNAJB1,PSMB4,PSMB5,PSMB2,PSMB3,PRDX1,PSMB1,SERPINH1,HSPA9,DYNC1H1,HSPA8,HSPA5,ST13,HSPA4,PTGES3,HSPA6,DNAJA1,PSMC6,PSMC3,PSMC4,CAPZA1,PSMC2,DNAJA2,CALR,P4HB,HSPA1B,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3467922657574205e-31,
+            "Source": "Reactome_2022"
+        },
+        "ABC Transporter Disorders ": {
+            "ID": "R-HSA-5619084 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,ABCD1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.961977757217204e-31,
+            "Source": "Reactome_2022"
+        },
+        "Asymmetric Localization Of PCP Proteins ": {
+            "ID": "R-HSA-4608870 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.6408736410430805e-31,
+            "Source": "Reactome_2022"
+        },
+        "Apoptosis ": {
+            "ID": "R-HSA-109581 ",
+            "Genes": "YWHAE,PSMD12,PSMD11,PSMD13,YWHAB,HMGB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,YWHAQ,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,YWHAH,DYNLL1,DYNLL2,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,FASN,PSMC2,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.523071650705166e-31,
+            "Source": "Reactome_2022"
+        },
+        "Downstream Signaling Events Of B Cell Receptor (BCR) ": {
+            "ID": "R-HSA-1168372 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,CALM1,PPIA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.9624352822602095e-31,
+            "Source": "Reactome_2022"
+        },
+        "PCP/CE Pathway ": {
+            "ID": "R-HSA-4086400 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,CLTC,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,RHOA,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,PFN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.099630064018705e-31,
+            "Source": "Reactome_2022"
+        },
+        "Autodegradation Of Cdh1 By Cdh1:APC/C ": {
+            "ID": "R-HSA-174084 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.79322724591826e-31,
+            "Source": "Reactome_2022"
+        },
+        "Programmed Cell Death ": {
+            "ID": "R-HSA-5357801 ",
+            "Genes": "YWHAE,PSMD12,PSMD11,PSMD13,YWHAB,HMGB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,YWHAQ,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,YWHAH,HSP90AA1,DYNLL1,DYNLL2,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,CDC37,FASN,PSMC2,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.3927621720791e-31,
+            "Source": "Reactome_2022"
+        },
+        "ER-Phagosome Pathway ": {
+            "ID": "R-HSA-1236974 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,HMGB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PDIA3,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,CALR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0386843242831864e-30,
+            "Source": "Reactome_2022"
+        },
+        "Oxygen-dependent Proline Hydroxylation Of Hypoxia-inducible Factor Alpha ": {
+            "ID": "R-HSA-1234176 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2944697159740506e-30,
+            "Source": "Reactome_2022"
+        },
+        "KEAP1-NFE2L2 Pathway ": {
+            "ID": "R-HSA-9755511 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,PHGDH,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,TKT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.681907019773083e-30,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of RAS By GAPs ": {
+            "ID": "R-HSA-5658442 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1277384762847166e-30,
+            "Source": "Reactome_2022"
+        },
+        "p53-Dependent G1 DNA Damage Response ": {
+            "ID": "R-HSA-69563 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1277384762847166e-30,
+            "Source": "Reactome_2022"
+        },
+        "Activation Of NF-kappaB In B Cells ": {
+            "ID": "R-HSA-1169091 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.4624159383403475e-30,
+            "Source": "Reactome_2022"
+        },
+        "APC/C:Cdc20 Mediated Degradation Of Securin ": {
+            "ID": "R-HSA-174154 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.5801605280342415e-30,
+            "Source": "Reactome_2022"
+        },
+        "G1/S DNA Damage Checkpoints ": {
+            "ID": "R-HSA-69615 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.5801605280342415e-30,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of PTEN Stability And Activity ": {
+            "ID": "R-HSA-8948751 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.5801605280342415e-30,
+            "Source": "Reactome_2022"
+        },
+        "Innate Immune System ": {
+            "ID": "R-HSA-168249 ",
+            "Genes": "HSP90AB1,PRKCSH,FAF2,PYGL,HMGB1,C4B,PSMD8,C4A,PSMD6,PSMD7,ACTR1B,PSMD4,TRIM4,PPP2R1A,PSMD2,PSMD3,CCT2,HSP90AA1,ANXA2,TUBB,RHOG,NME2,DYNLL1,RHOA,CKAP4,DDOST,APRT,PSMA5,DYNC1LI1,PSMA6,ACLY,PSMA3,PSMA4,PSMA1,PSMA2,MYH9,PPIA,VCP,PSMD12,PSMD11,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,CDC42,PSMB4,PSMB5,CAND1,PSMB2,PSMB3,PSMB1,CCT8,S100A11,TXNDC5,VAT1,DYNC1H1,HSPA8,JUP,HSPA6,TUBB4B,DIAPH1,PFKL,PSMC6,PSMC3,PSMC4,CAPZA1,IMPDH2,PSMC2,UBE2N,PKN2,CALM1,HSPA1B,HSPA1A,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.67991388933778e-30,
+            "Source": "Reactome_2022"
+        },
+        "Cell Cycle Checkpoints ": {
+            "ID": "R-HSA-69620 ",
+            "Genes": "YWHAE,DYNC1I2,PSMD12,PSMD11,PSMD13,YWHAB,PSMA7,PSMD8,PSMB6,PPP1CC,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,YWHAQ,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,YWHAH,DYNC1H1,NUDC,DYNLL1,DYNLL2,CKAP5,YWHAZ,PSMA5,DYNC1LI1,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.334051627696142e-29,
+            "Source": "Reactome_2022"
+        },
+        "Orc1 Removal From Chromatin ": {
+            "ID": "R-HSA-68949 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4100626684663536e-29,
+            "Source": "Reactome_2022"
+        },
+        "FCERI Mediated NF-kB Activation ": {
+            "ID": "R-HSA-2871837 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7270904586304832e-29,
+            "Source": "Reactome_2022"
+        },
+        "Cell Cycle ": {
+            "ID": "R-HSA-1640170 ",
+            "Genes": "YWHAE,HSP90AB1,YWHAB,PPP2R2A,PSMD8,PPP1CB,TUBB8,PPP1CC,PPP6C,PSMD6,ACTR1A,TUBA1B,TUBB6,PSMD7,TUBA1A,PSMD4,YWHAQ,PPP2R1A,PSMD2,RUVBL2,PSMD3,YWHAG,YWHAH,NUDC,HSP90AA1,PPP1R12A,TUBB,DYNLL1,DYNLL2,CKAP5,YWHAZ,TUBA4A,PSMA5,DYNC1LI1,PSMA6,TUBB2B,PSMA3,PSMA4,PSMA1,PSMA2,DYNC1I2,PSMD12,PSMD11,DCTN2,PSMD13,PSMA7,PSMB6,PSMB4,PSMB5,PSMB2,PSMB3,PSMB1,DYNC1H1,TUBB4B,TUBB4A,PSMC6,PSMC3,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.295613210765963e-29,
+            "Source": "Reactome_2022"
+        },
+        "Separation Of Sister Chromatids ": {
+            "ID": "R-HSA-2467813 ",
+            "Genes": "DYNC1I2,PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PPP1CC,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,DYNC1H1,NUDC,DYNLL1,CKAP5,DYNLL2,PSMA5,DYNC1LI1,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3828939557051516e-29,
+            "Source": "Reactome_2022"
+        },
+        "CLEC7A (Dectin-1) Signaling ": {
+            "ID": "R-HSA-5607764 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N,CALM1,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.553312949391397e-29,
+            "Source": "Reactome_2022"
+        },
+        "CDK-mediated Phosphorylation And Removal Of Cdc6 ": {
+            "ID": "R-HSA-69017 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.314076575221108e-29,
+            "Source": "Reactome_2022"
+        },
+        "Cdc20:Phospho-APC/C Mediated Degradation Of Cyclin A ": {
+            "ID": "R-HSA-174184 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.314076575221108e-29,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of RUNX2 Expression And Activity ": {
+            "ID": "R-HSA-8939902 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.314076575221108e-29,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By NOTCH4 ": {
+            "ID": "R-HSA-9013694 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.698970915552084e-29,
+            "Source": "Reactome_2022"
+        },
+        "APC/C:Cdh1 Mediated Degradation Of Cdc20 And APC/C:Cdh1 Targets In Late Mitosis/Early G1 ": {
+            "ID": "R-HSA-174178 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.14003728433612e-29,
+            "Source": "Reactome_2022"
+        },
+        "APC:Cdc20 Mediated Degradation Of Cell Cycle Proteins Before Cycle Checkpoint Satisfied ": {
+            "ID": "R-HSA-179419 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.14003728433612e-29,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Hypoxia ": {
+            "ID": "R-HSA-1234174 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.14003728433612e-29,
+            "Source": "Reactome_2022"
+        },
+        "G2/M Checkpoints ": {
+            "ID": "R-HSA-69481 ",
+            "Genes": "YWHAE,PSMD12,PSMD11,PSMD13,YWHAB,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,YWHAQ,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,YWHAG,YWHAH,YWHAZ,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.733785753496116e-29,
+            "Source": "Reactome_2022"
+        },
+        "ABC-family Proteins Mediated Transport ": {
+            "ID": "R-HSA-382556 ",
+            "Genes": "PSMD12,VCP,PSMD11,ABCD3,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,ABCD1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.411419734715589e-29,
+            "Source": "Reactome_2022"
+        },
+        "Antigen processing-Cross Presentation ": {
+            "ID": "R-HSA-1236975 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,HMGB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PDIA3,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,CALR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7670150841492055e-28,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of Beta-Catenin By Destruction Complex ": {
+            "ID": "R-HSA-195253 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PPP2R1A,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.780289713588755e-28,
+            "Source": "Reactome_2022"
+        },
+        "APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins ": {
+            "ID": "R-HSA-176409 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.868219522897133e-28,
+            "Source": "Reactome_2022"
+        },
+        "UCH Proteinases ": {
+            "ID": "R-HSA-5689603 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,UCHL1,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,ADRM1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.740574011042482e-28,
+            "Source": "Reactome_2022"
+        },
+        "Activation Of APC/C And APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins ": {
+            "ID": "R-HSA-176814 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8005528794470804e-28,
+            "Source": "Reactome_2022"
+        },
+        "Cell Cycle, Mitotic ": {
+            "ID": "R-HSA-69278 ",
+            "Genes": "YWHAE,HSP90AB1,PPP2R2A,PSMD8,PPP1CB,TUBB8,PPP1CC,PSMD6,ACTR1A,TUBA1B,TUBB6,PSMD7,TUBA1A,PSMD4,PPP2R1A,PSMD2,PSMD3,YWHAG,NUDC,HSP90AA1,PPP1R12A,TUBB,DYNLL1,DYNLL2,CKAP5,TUBA4A,PSMA5,DYNC1LI1,PSMA6,TUBB2B,PSMA3,PSMA4,PSMA1,PSMA2,DYNC1I2,PSMD12,PSMD11,DCTN2,PSMD13,PSMA7,PSMB6,PSMB4,PSMB5,PSMB2,PSMB3,PSMB1,DYNC1H1,TUBB4B,TUBB4A,PSMC6,PSMC3,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.0500733192969415e-28,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of APC/C Activators Between G1/S And Early Anaphase ": {
+            "ID": "R-HSA-176408 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3249153113547653e-27,
+            "Source": "Reactome_2022"
+        },
+        "Cyclin E Associated Events During G1/S Transition ": {
+            "ID": "R-HSA-69202 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7789229327400394e-27,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 ": {
+            "ID": "R-HSA-9716542 ",
+            "Genes": "YWHAE,ABCD3,HSP90AB1,YWHAB,PRKCSH,CLTC,FAF2,PPP1CB,PPP1CC,TUBA1B,CAPZB,YWHAQ,PPP2R1A,BASP1,KIF5B,ARHGDIA,YWHAG,YWHAH,CCT2,NUDC,HSP90AA1,PPP1R12A,TPM3,RHOG,DYNLL1,DYNLL2,CKAP5,YWHAZ,RHOA,CKAP4,ALDH3A2,DYNC1LI1,MYL6,CTTN,CDC42EP4,CDC37,MYH9,ARHGEF2,PFN1,PFN2,DYNC1I2,VCP,PKN3,CDC42,STIP1,FLNA,CKB,CCT7,MYH10,DYNC1H1,JUP,USP9X,HSPE1,CCT6A,CCDC88A,DIAPH1,PKN2,CALM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.026332680734887e-27,
+            "Source": "Reactome_2022"
+        },
+        "Downstream TCR Signaling ": {
+            "ID": "R-HSA-202424 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.65043385112391e-27,
+            "Source": "Reactome_2022"
+        },
+        "Cyclin A:Cdk2-associated Events At S Phase Entry ": {
+            "ID": "R-HSA-69656 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.69993361508305e-27,
+            "Source": "Reactome_2022"
+        },
+        "Immune System ": {
+            "ID": "R-HSA-168256 ",
+            "Genes": "CRKL,C4B,PSMD8,C4A,NPEPPS,PSMD6,PSMD7,PSMD4,PPP2R1A,PSMD2,KIF5B,PSMD3,PDIA3,DYNC1LI1,ACLY,RNF126,PPIA,VCP,PSMD12,PSMD11,PSMD13,HSP90B1,S100A11,TXNDC5,VAT1,HSPA9,HSPA8,JUP,HSPA5,HSPA6,DIAPH1,UBE2N,UBA1,CALR,CALM1,UBE2M,HSP90AB1,YWHAB,PRKCSH,CLTC,FAF2,PYGL,HMGB1,ACTR1A,ACTR1B,TRIM4,CAPZB,CCT2,HSP90AA1,ANXA2,GSTO1,TUBB,RHOG,NME2,DYNLL1,DYNLL2,YWHAZ,RHOA,CKAP4,DDOST,APRT,PSMA5,PSMA6,PSMA3,PPM1B,PSMA4,PSMA1,PSMA2,TCP1,CANX,MYH9,DYNC1I2,DCTN2,GSTP1,PSMA7,PSMB6,CDC42,PSMB4,PSMB5,CAND1,PSMB2,PSMB3,PSMB1,FLNA,CCT8,DYNC1H1,TUBB4B,PFKL,PSMC6,PSMC3,PSMC4,CAPZA1,IMPDH2,PSMC2,PKN2,P4HB,HSPA1B,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.638202123137223e-27,
+            "Source": "Reactome_2022"
+        },
+        "Hedgehog On State ": {
+            "ID": "R-HSA-5632684 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.098518196058704e-27,
+            "Source": "Reactome_2022"
+        },
+        "Beta-catenin Independent WNT Signaling ": {
+            "ID": "R-HSA-3858494 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,CLTC,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,RHOA,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,GNB1,PSMC2,PFN1,CALM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.573715739485893e-27,
+            "Source": "Reactome_2022"
+        },
+        "HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand ": {
+            "ID": "R-HSA-3371497 ",
+            "Genes": "DYNC1I2,DYNC1H1,HSPA8,HSP90AA1,HSP90AB1,DCTN2,PTGES3,DYNLL1,DYNLL2,DNAJA1,DNAJB1,STIP1,DYNC1LI1,ACTR1A,CAPZB,CAPZA1,DNAJA2,FKBP4,HSPA1B,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0284483203137237e-26,
+            "Source": "Reactome_2022"
+        },
+        "APC/C-mediated Degradation Of Cell Cycle Proteins ": {
+            "ID": "R-HSA-174143 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6101963876194433e-26,
+            "Source": "Reactome_2022"
+        },
+        "Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers ": {
+            "ID": "R-HSA-5663202 ",
+            "Genes": "VCP,PSMD12,PSMD11,PSMD13,YWHAB,CLTC,ARAF,PEBP1,PSMA7,PSMD8,PSMB6,PPP1CB,PPP1CC,PSMD6,PSMB4,PSMD7,ATIC,PSMB5,PSMD4,MPRIP,PSMB2,PPP2R1A,PSMB3,PSMD2,KIF5B,PSMD3,PSMB1,HSP90AA1,TPM3,RHOG,BRAF,PSMA5,EEF1G,PSMA6,PSMA3,PPM1B,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,CDC37,PSMC2,MYH9,TLN1,CALM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8909569963476698e-26,
+            "Source": "Reactome_2022"
+        },
+        "Neutrophil Degranulation ": {
+            "ID": "R-HSA-6798695 ",
+            "Genes": "HSP90AB1,PRKCSH,FAF2,PYGL,HMGB1,PSMD6,PSMD7,ACTR1B,PSMD2,PSMD3,CCT2,HSP90AA1,ANXA2,TUBB,RHOG,NME2,DYNLL1,RHOA,CKAP4,DDOST,APRT,PSMA5,DYNC1LI1,ACLY,PSMA2,PPIA,VCP,PSMD12,PSMD11,PSMD13,GSTP1,CAND1,PSMB1,CCT8,S100A11,TXNDC5,VAT1,DYNC1H1,HSPA8,JUP,HSPA6,TUBB4B,DIAPH1,PFKL,PSMC3,IMPDH2,PSMC2,HSPA1B,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9848977385824303e-26,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By B Cell Receptor (BCR) ": {
+            "ID": "R-HSA-983705 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,CALM1,PPIA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9854614903028478e-26,
+            "Source": "Reactome_2022"
+        },
+        "TNFR2 Non-Canonical NF-kB Pathway ": {
+            "ID": "R-HSA-5668541 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.6408825450362447e-26,
+            "Source": "Reactome_2022"
+        },
+        "Switching Of Origins To A Post-Replicative State ": {
+            "ID": "R-HSA-69052 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.354961528289143e-26,
+            "Source": "Reactome_2022"
+        },
+        "Interleukin-1 Signaling ": {
+            "ID": "R-HSA-9020702 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,HMGB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.809526972317462e-26,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Chemical Stress ": {
+            "ID": "R-HSA-9711123 ",
+            "Genes": "PSMD12,VCP,PSMD11,PSMD13,GSTP1,PSMA7,PSMD8,PSMB6,PRDX2,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,PHGDH,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,P4HB,TKT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0895090006145228e-25,
+            "Source": "Reactome_2022"
+        },
+        "C-type Lectin Receptors (CLRs) ": {
+            "ID": "R-HSA-5621481 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N,PKN2,CALM1,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3207802916790592e-25,
+            "Source": "Reactome_2022"
+        },
+        "TCR Signaling ": {
+            "ID": "R-HSA-202403 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N,PKN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3235812396440679e-25,
+            "Source": "Reactome_2022"
+        },
+        "Fc Epsilon Receptor (FCERI) Signaling ": {
+            "ID": "R-HSA-2454202 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2,UBE2N,PKN2,CALM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0389703614214874e-25,
+            "Source": "Reactome_2022"
+        },
+        "Transcriptional Regulation By RUNX3 ": {
+            "ID": "R-HSA-8878159 ",
+            "Genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0945416966574475e-25,
+            "Source": "Reactome_2022"
+        }
+    },
+    "EEF1A1,RPS25,RPL3,EIF3CL,RPS9,PLIN2,RPL23A,RPL8,RPL14,RPS7,PA2G4,SRP68,SRPRB,YARS,RPL36A-HNRNPH2,EIF3I,RPL6,OLA1,EEF2,PSMC1,PKM,RPS27L,RPL11,RPL5,RPL22,RPL10A,RPL13A,RPL18A,RPLP0,RPS24,EIF3A,RPL26,RPS15,RPL35A,RPL12,RPL36AL,SRP54,RPLP1,RPL28,RPL15,RPS28,RPL29,ABCF1,RPL27A,RPL7,GSPT1,RPL32,RPL22L1,RPL18,EIF3E,CTPS1,RPS11,RPL37A,RPL23,SRP9,EIF2S3L,RPN1,TUFM,RPL9,RPS6,RPL17,RPL27,RPS5,RPL26L1,RPS14,RPS27,RPSA,RIOK1,RPL13,EXOSC8,EDF1,RPS13,RPS19,MARS,EIF2S3,EXOSC6,RPL36A,RPS8,APOL2,SRM,EIF2S1,RPL38,LARS,RPL21,RPS3A,SRP72,RPS10-NUDT3,RPS3,PSMC5,RPL31,EIF3L,UBL4A,GSPT2,SRP14,EPRS,RPS15A,RPLP2,RPS20,RPS18,RPL10,UBC,SSBP1,EIF5AL1,RPS12,RPS10,RPS29,GNB2L1,RPS27A,EIF3C,RPL35,RPL17-C18orf32,RPS23,EIF5A2,RPL4,RPS4X,UBB,RPL30,GCN1L1,RPS26,EIF3D,RPS16,RPS2,RPL34,EEF1D,RPS17,UBA52,RPL19,RPL36,RPL24,AGL,EIF5A,RPL7A": {
+        "Formation Of A Pool Of Free 40S Subunits ": {
+            "ID": "R-HSA-72689 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.652224137250764e-163,
+            "Source": "Reactome_2022"
+        },
+        "L13a-mediated Translational Silencing Of Ceruloplasmin Expression ": {
+            "ID": "R-HSA-156827 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.098250069790213e-163,
+            "Source": "Reactome_2022"
+        },
+        "GTP Hydrolysis And Joining Of 60S Ribosomal Subunit ": {
+            "ID": "R-HSA-72706 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.662325109789665e-162,
+            "Source": "Reactome_2022"
+        },
+        "Eukaryotic Translation Elongation ": {
+            "ID": "R-HSA-156842 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,EEF1A1,EEF1D,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.457104773285488e-159,
+            "Source": "Reactome_2022"
+        },
+        "Peptide Chain Elongation ": {
+            "ID": "R-HSA-156902 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.997112709770846e-159,
+            "Source": "Reactome_2022"
+        },
+        "Cap-dependent Translation Initiation ": {
+            "ID": "R-HSA-72737 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4648342476496584e-158,
+            "Source": "Reactome_2022"
+        },
+        "SRP-dependent Cotranslational Protein Targeting To Membrane ": {
+            "ID": "R-HSA-1799339 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,SRP54,RPL10A,RPL8,SRP14,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPN1,RPL11,RPL36A,RPS27L,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,RPS25,RPS28,RPS27,RPS29,RPL27A,SRPRB,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.126781363053855e-157,
+            "Source": "Reactome_2022"
+        },
+        "Eukaryotic Translation Termination ": {
+            "ID": "R-HSA-72764 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.561357203951821e-156,
+            "Source": "Reactome_2022"
+        },
+        "Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex ": {
+            "ID": "R-HSA-975956 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5145208563162097e-154,
+            "Source": "Reactome_2022"
+        },
+        "Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency ": {
+            "ID": "R-HSA-9633012 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1676374241112499e-150,
+            "Source": "Reactome_2022"
+        },
+        "Selenocysteine Synthesis ": {
+            "ID": "R-HSA-2408557 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0983802881136603e-149,
+            "Source": "Reactome_2022"
+        },
+        "Viral mRNA Translation ": {
+            "ID": "R-HSA-192823 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0983802881136603e-149,
+            "Source": "Reactome_2022"
+        },
+        "Translation ": {
+            "ID": "R-HSA-72766 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,SRP54,SRP14,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,EEF1A1,EEF1D,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,EEF2,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,SRPRB,RPL22L1,RPS20,EIF3E,EIF3C,EIF3D,RPL26L1,RPS24,EIF3A,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.651170974653797e-144,
+            "Source": "Reactome_2022"
+        },
+        "Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) ": {
+            "ID": "R-HSA-975957 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8018145313855816e-143,
+            "Source": "Reactome_2022"
+        },
+        "Selenoamino Acid Metabolism ": {
+            "ID": "R-HSA-2408522 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.051995493692562e-137,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Expression Of SLITs And ROBOs ": {
+            "ID": "R-HSA-9010553 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1274577481797735e-134,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Starvation ": {
+            "ID": "R-HSA-9711097 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4937602749426586e-128,
+            "Source": "Reactome_2022"
+        },
+        "Influenza Viral RNA Transcription And Replication ": {
+            "ID": "R-HSA-168273 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5384760144485976e-128,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By ROBO Receptors ": {
+            "ID": "R-HSA-376176 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.617234282833643e-125,
+            "Source": "Reactome_2022"
+        },
+        "Major Pathway Of rRNA Processing In Nucleolus And Cytosol ": {
+            "ID": "R-HSA-6791226 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.626554612439145e-124,
+            "Source": "Reactome_2022"
+        },
+        "Influenza Infection ": {
+            "ID": "R-HSA-168255 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6442138865001514e-122,
+            "Source": "Reactome_2022"
+        },
+        "rRNA Processing In Nucleus And Cytosol ": {
+            "ID": "R-HSA-8868773 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.725416103116804e-122,
+            "Source": "Reactome_2022"
+        },
+        "rRNA Processing ": {
+            "ID": "R-HSA-72312 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.010967973062744e-120,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Amino Acids And Derivatives ": {
+            "ID": "R-HSA-71291 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.194987413253002e-95,
+            "Source": "Reactome_2022"
+        },
+        "Axon Guidance ": {
+            "ID": "R-HSA-422475 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.658220315525154e-90,
+            "Source": "Reactome_2022"
+        },
+        "Nervous System Development ": {
+            "ID": "R-HSA-9675108 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.815882178670243e-88,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Responses To Stress ": {
+            "ID": "R-HSA-2262752 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,UBB,EXOSC8,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,RPL35A,RPL23A,EIF2S1,RPS25,PSMC5,RPS28,EIF2S3,RPS27,RPS29,PSMC1,RPL27A,SRPRB,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5535694269907114e-86,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of RNA ": {
+            "ID": "R-HSA-8953854 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,EXOSC6,RPS15A,UBB,EXOSC8,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.157490214010638e-86,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Responses To Stimuli ": {
+            "ID": "R-HSA-8953897 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,UBB,EXOSC8,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,RPL35A,RPL23A,EIF2S1,RPS25,PSMC5,RPS28,EIF2S3,RPS27,RPS29,PSMC1,RPL27A,SRPRB,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.139557660740415e-86,
+            "Source": "Reactome_2022"
+        },
+        "Formation Of Ternary Complex, And Subsequently, 43S Complex ": {
+            "ID": "R-HSA-72695 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.685372558402906e-72,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Proteins ": {
+            "ID": "R-HSA-392499 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,SRP14,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS14,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPSA,TUFM,EEF1A1,RPL27,RPL26,RPL29,RPL28,UBA52,EIF5A2,RPN1,GSPT2,GSPT1,UBB,UBC,EEF2,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,SRPRB,RPS20,RPS24,RPS23,RPLP1,RPLP0,SRP54,RPS4X,RPL7A,RPLP2,EIF5AL1,RPL13A,RPS3A,EEF1D,RPL37A,RPL12,RPL11,RPL36A,RPS27L,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,PSMC5,EIF3L,PSMC1,EIF3I,RPL22L1,EIF3E,EIF3C,EIF3D,RPL26L1,EIF3A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.356557754896645e-72,
+            "Source": "Reactome_2022"
+        },
+        "Infectious Disease ": {
+            "ID": "R-HSA-5663205 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.306312134410114e-70,
+            "Source": "Reactome_2022"
+        },
+        "Ribosomal Scanning And Start Codon Recognition ": {
+            "ID": "R-HSA-72702 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.87643750240088e-69,
+            "Source": "Reactome_2022"
+        },
+        "Translation Initiation Complex Formation ": {
+            "ID": "R-HSA-72649 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.87643750240088e-69,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S ": {
+            "ID": "R-HSA-72662 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4405849274888445e-68,
+            "Source": "Reactome_2022"
+        },
+        "Developmental Biology ": {
+            "ID": "R-HSA-1266738 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4633451033481243e-64,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2 Modulates Host Translation Machinery ": {
+            "ID": "R-HSA-9754678 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS15A,RPS16,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,RPS25,RPS28,RPS27,RPS29,RPS20,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.90129423241119e-53,
+            "Source": "Reactome_2022"
+        },
+        "Disease ": {
+            "ID": "R-HSA-1643685 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.241650981383811e-50,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism ": {
+            "ID": "R-HSA-1430728 ",
+            "Genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,CTPS1,RPS3A,PKM,RPL37A,RPL27,PLIN2,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,UBB,UBC,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,AGL,RPL35A,RPL23A,RPS25,PSMC5,RPS28,RPS27,RPS29,PSMC1,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1012136411963155e-46,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2 Infection ": {
+            "ID": "R-HSA-9694516 ",
+            "Genes": "RPN1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,UBB,UBC,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,UBA52,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.108342346494232e-33,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2-host Interactions ": {
+            "ID": "R-HSA-9705683 ",
+            "Genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0287634836651462e-32,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV Infections ": {
+            "ID": "R-HSA-9679506 ",
+            "Genes": "RPN1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,UBB,UBC,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,UBA52,RPS24,RPS23",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8938253312689302e-29,
+            "Source": "Reactome_2022"
+        },
+        "Chaperone Mediated Autophagy ": {
+            "ID": "R-HSA-9613829 ",
+            "Genes": "EEF1A1,UBB,UBC,PLIN2,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6480343793797925e-09,
+            "Source": "Reactome_2022"
+        },
+        "ABC-family Proteins Mediated Transport ": {
+            "ID": "R-HSA-382556 ",
+            "Genes": "PSMC5,EIF2S3,UBB,PSMC1,UBC,RPS27A,UBA52,EIF2S1,ABCF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4621095264771114e-08,
+            "Source": "Reactome_2022"
+        },
+        "FLT3 Signaling By CBL Mutants ": {
+            "ID": "R-HSA-9706377 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.24757361233758e-08,
+            "Source": "Reactome_2022"
+        },
+        "Modulation By Mtb Of Host Immune System ": {
+            "ID": "R-HSA-9637628 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.24757361233758e-08,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements ": {
+            "ID": "R-HSA-450531 ",
+            "Genes": "EXOSC6,PSMC5,UBB,PSMC1,EXOSC8,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1999391599693329e-07,
+            "Source": "Reactome_2022"
+        },
+        "InlA-mediated Entry Of Listeria Monocytogenes Into Host Cells ": {
+            "ID": "R-HSA-8876493 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2431323754393472e-07,
+            "Source": "Reactome_2022"
+        },
+        "Myoclonic Epilepsy Of Lafora ": {
+            "ID": "R-HSA-3785653 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2431323754393472e-07,
+            "Source": "Reactome_2022"
+        },
+        "PTK6 Regulates RTKs And Their Effectors AKT1 And DOK1 ": {
+            "ID": "R-HSA-8849469 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.226206326394437e-07,
+            "Source": "Reactome_2022"
+        },
+        "Prevention Of Phagosomal-Lysosomal Fusion ": {
+            "ID": "R-HSA-9636383 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.226206326394437e-07,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of PTEN Localization ": {
+            "ID": "R-HSA-8948747 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.226206326394437e-07,
+            "Source": "Reactome_2022"
+        },
+        "Downregulation Of ERBB4 Signaling ": {
+            "ID": "R-HSA-1253288 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.226206326394437e-07,
+            "Source": "Reactome_2022"
+        },
+        "IRAK2 Mediated Activation Of TAK1 Complex ": {
+            "ID": "R-HSA-937042 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.6913861094841196e-07,
+            "Source": "Reactome_2022"
+        },
+        "Glycogen Metabolism ": {
+            "ID": "R-HSA-8982491 ",
+            "Genes": "UBB,AGL,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4595626622106973e-07,
+            "Source": "Reactome_2022"
+        },
+        "Pexophagy ": {
+            "ID": "R-HSA-9664873 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.771110202022292e-07,
+            "Source": "Reactome_2022"
+        },
+        "Alpha-protein Kinase 1 Signaling Pathway ": {
+            "ID": "R-HSA-9645460 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.771110202022292e-07,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of BACH1 Activity ": {
+            "ID": "R-HSA-9708530 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.771110202022292e-07,
+            "Source": "Reactome_2022"
+        },
+        "TICAM1,TRAF6-dependent Induction Of TAK1 Complex ": {
+            "ID": "R-HSA-9014325 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.771110202022292e-07,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Activated PAK-2p34 By Proteasome Mediated Degradation ": {
+            "ID": "R-HSA-211733 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.168206009764135e-07,
+            "Source": "Reactome_2022"
+        },
+        "Nuclear Events Mediated By NFE2L2 ": {
+            "ID": "R-HSA-9759194 ",
+            "Genes": "UBL4A,PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.317660933643064e-07,
+            "Source": "Reactome_2022"
+        },
+        "TICAM1-dependent Activation Of IRF3/IRF7 ": {
+            "ID": "R-HSA-9013973 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.61243419275125e-07,
+            "Source": "Reactome_2022"
+        },
+        "Josephin Domain DUBs ": {
+            "ID": "R-HSA-5689877 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.61243419275125e-07,
+            "Source": "Reactome_2022"
+        },
+        "Autodegradation Of E3 Ubiquitin Ligase COP1 ": {
+            "ID": "R-HSA-349425 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0406708495951968e-06,
+            "Source": "Reactome_2022"
+        },
+        "GSK3B And BTRC:CUL1-mediated-degradation Of NFE2L2 ": {
+            "ID": "R-HSA-9762114 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0406708495951968e-06,
+            "Source": "Reactome_2022"
+        },
+        "Ubiquitin Mediated Degradation Of Phosphorylated Cdc25A ": {
+            "ID": "R-HSA-69601 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0406708495951968e-06,
+            "Source": "Reactome_2022"
+        },
+        "Ubiquitin-dependent Degradation Of Cyclin D ": {
+            "ID": "R-HSA-75815 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0406708495951968e-06,
+            "Source": "Reactome_2022"
+        },
+        "Vpu Mediated Degradation Of CD4 ": {
+            "ID": "R-HSA-180534 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0406708495951968e-06,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Apoptosis ": {
+            "ID": "R-HSA-169911 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1700784920529736e-06,
+            "Source": "Reactome_2022"
+        },
+        "Downregulation Of ERBB2:ERBB3 Signaling ": {
+            "ID": "R-HSA-1358803 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.237662303470552e-06,
+            "Source": "Reactome_2022"
+        },
+        "Suppression Of Phagosomal Maturation ": {
+            "ID": "R-HSA-9637687 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.237662303470552e-06,
+            "Source": "Reactome_2022"
+        },
+        "Glycogen Synthesis ": {
+            "ID": "R-HSA-3322077 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.237662303470552e-06,
+            "Source": "Reactome_2022"
+        },
+        "p75NTR Recruits Signaling Complexes ": {
+            "ID": "R-HSA-209543 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.237662303470552e-06,
+            "Source": "Reactome_2022"
+        },
+        "NF-kB Is Activated And Signals Survival ": {
+            "ID": "R-HSA-209560 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.237662303470552e-06,
+            "Source": "Reactome_2022"
+        },
+        "Vif-mediated Degradation Of APOBEC3G ": {
+            "ID": "R-HSA-180585 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3123487510668394e-06,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of NOTCH4 Signaling ": {
+            "ID": "R-HSA-9604323 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3123487510668394e-06,
+            "Source": "Reactome_2022"
+        },
+        "AUF1 (hnRNP D0) Binds And Destabilizes mRNA ": {
+            "ID": "R-HSA-450408 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4684467400273131e-06,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of RUNX3 Expression And Activity ": {
+            "ID": "R-HSA-8941858 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4684467400273131e-06,
+            "Source": "Reactome_2022"
+        },
+        "SCF-beta-TrCP Mediated Degradation Of Emi1 ": {
+            "ID": "R-HSA-174113 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4684467400273131e-06,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of AXIN ": {
+            "ID": "R-HSA-4641257 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4684467400273131e-06,
+            "Source": "Reactome_2022"
+        },
+        "FBXL7 Down-Regulates AURKA During Mitotic Entry And In Early Mitosis ": {
+            "ID": "R-HSA-8854050 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4684467400273131e-06,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of DVL ": {
+            "ID": "R-HSA-4641258 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6393866166968081e-06,
+            "Source": "Reactome_2022"
+        },
+        "Hh Mutants Are Degraded By ERAD ": {
+            "ID": "R-HSA-5362768 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6393866166968081e-06,
+            "Source": "Reactome_2022"
+        },
+        "Late Endosomal Microautophagy ": {
+            "ID": "R-HSA-9615710 ",
+            "Genes": "UBB,UBC,PLIN2,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7178984393902934e-06,
+            "Source": "Reactome_2022"
+        },
+        "Stabilization Of P53 ": {
+            "ID": "R-HSA-69541 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.826232836351383e-06,
+            "Source": "Reactome_2022"
+        },
+        "Hh Mutants Abrogate Ligand Secretion ": {
+            "ID": "R-HSA-5387390 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.252161074658717e-06,
+            "Source": "Reactome_2022"
+        },
+        "NIK To Noncanonical NF-kB Signaling ": {
+            "ID": "R-HSA-5676590 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.252161074658717e-06,
+            "Source": "Reactome_2022"
+        },
+        "Constitutive Signaling By NOTCH1 HD Domain Mutants ": {
+            "ID": "R-HSA-2691232 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Innate Immune Responses To Cytosolic DNA ": {
+            "ID": "R-HSA-3134975 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "Glycogen Storage Diseases ": {
+            "ID": "R-HSA-3229121 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "IRAK2 Mediated Activation Of TAK1 Complex Upon TLR7/8 Or 9 Stimulation ": {
+            "ID": "R-HSA-975163 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "InlB-mediated Entry Of Listeria Monocytogenes Into Host Cell ": {
+            "ID": "R-HSA-8875360 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "Membrane Binding And Targetting Of GAG Proteins ": {
+            "ID": "R-HSA-174490 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of FLT3 ": {
+            "ID": "R-HSA-9706369 ",
+            "Genes": "UBB,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.338730193687317e-06,
+            "Source": "Reactome_2022"
+        },
+        "SCF(Skp2)-mediated Degradation Of P27/P21 ": {
+            "ID": "R-HSA-187577 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.493634650462905e-06,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of GLI1 By Proteasome ": {
+            "ID": "R-HSA-5610780 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.493634650462905e-06,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of GLI2 By Proteasome ": {
+            "ID": "R-HSA-5610783 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.493634650462905e-06,
+            "Source": "Reactome_2022"
+        },
+        "GLI3 Is Processed To GLI3R By Proteasome ": {
+            "ID": "R-HSA-5610785 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.493634650462905e-06,
+            "Source": "Reactome_2022"
+        },
+        "Role Of GTSE1 In G2/M Progression After G2 Checkpoint ": {
+            "ID": "R-HSA-8852276 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.493634650462905e-06,
+            "Source": "Reactome_2022"
+        },
+        "Defective CFTR Causes Cystic Fibrosis ": {
+            "ID": "R-HSA-5678895 ",
+            "Genes": "PSMC5,UBB,PSMC1,UBC,RPS27A,UBA52",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7558001251182563e-06,
+            "Source": "Reactome_2022"
+        }
+    },
+    "SNRNP70,PRPF19,CNBP,HNRNPM,HNRNPA1,DHX9,RAN,ZRANB2,C1QBP,GEMIN6,ERH,CLNS1A,PRPF31,PTBP1,EWSR1,IGF2BP1,SRRM2,DDX20,ZC3HAV1,SF1,SNRPN,PHF5A,EIF4A1,LUC7L2,TMPO,IGF2BP3,TNPO1,GEMIN4,DDX39A,SF3B1,SNRPF,NKAP,HNRNPC,RAVER1,EMD,YBX1,THRAP3,SF3B6,DDX39B,TARDBP,DDX3X,DDX1,FUBP1,GIGYF2,KHSRP,EIF4A3,PABPC1,DDX5,TRIM21,SFPQ,HNRNPU,STRAP,UBAP2L,SNRPD2,HNRNPH1,YBX3,EIF4G1,LSM14A,DDX17,DDX41,PABPC4,SNRPE,SNRPG,POLDIP3,C14orf166,KPNB1,NCL,SMN1,SNRPD1,QKI,ILF3,LARP1,HNRNPD,SNRPB,MOV10,SARNP,RANBP1,HNRNPF,SF3B3,DIS3,GEMIN5,RBM39,EIF4A2,IGF2BP2,RTCB,SMN2,PCBP1,ILF2,FXR1,SYNCRIP,FUS,HNRNPA1L2,STAU1,HNRNPAB,PCBP2,NONO,PTMA,GEMIN8,XPO1,ALYREF,GEMIN2,HNRNPK,PRMT8,RBM10,SNRPD3,TPR,LUC7L3,CSE1L,CHERP,UPF1,PRMT5,EDC4,EIF4G2,KPNA2,G3BP1,PRMT1,GEMIN7,WDR77,TAF15,DHX15,HNRNPA2B1,SSB,SF3B2,EIF4B": {
+        "mRNA Splicing ": {
+            "ID": "R-HSA-72172 ",
+            "Genes": "SF3B2,DDX5,SF3B3,DHX9,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPH1,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 7.891577828676127e-46,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Splicing - Major Pathway ": {
+            "ID": "R-HSA-72163 ",
+            "Genes": "SF3B2,DDX5,SF3B3,DHX9,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPH1,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 1.3768131120695902e-46,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of RNA ": {
+            "ID": "R-HSA-8953854 ",
+            "Genes": "EIF4A2,EIF4A1,GEMIN2,RTCB,EIF4A3,HNRNPU,YBX1,PRPF19,EDC4,PTBP1,XPO1,SNRPD2,SNRNP70,KHSRP,DHX15,SNRPD3,TNPO1,SRRM2,UPF1,PRMT5,SNRPN,DIS3,WDR77,DDX39A,DDX39B,HNRNPH1,CLNS1A,SARNP,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,PABPC1,GEMIN8,SNRPB,SF1,SF3B2,DDX5,SF3B3,DHX9,POLDIP3,SF3B6,DDX1,DDX20,PCBP1,TPR,PCBP2,IGF2BP1,IGF2BP3,SMN1,IGF2BP2,HNRNPA1,SF3B1,EIF4B,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPF,HNRNPA2B1,HNRNPD,PRPF31,HNRNPC,RAN,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.044862990741791e-70,
+            "Source": "Reactome_2022"
+        },
+        "Processing Of Capped Intron-Containing Pre-mRNA ": {
+            "ID": "R-HSA-72203 ",
+            "Genes": "SF3B2,DDX5,SF3B3,DHX9,POLDIP3,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,TPR,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,DDX39A,HNRNPK,DDX39B,HNRNPH1,SARNP,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.134371355412806e-50,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Non-Coding RNA ": {
+            "ID": "R-HSA-194441 ",
+            "Genes": "PRMT5,GEMIN2,DDX20,WDR77,SNRPD2,CLNS1A,TPR,GEMIN4,SNRPG,GEMIN5,GEMIN6,SNRPE,SNRPD3,GEMIN7,SNRPF,SMN1,GEMIN8,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.812502177687188e-27,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2 Modulates Host Translation Machinery ": {
+            "ID": "R-HSA-9754678 ",
+            "Genes": "GEMIN2,DDX20,SNRPD2,GEMIN4,SNRPG,GEMIN5,GEMIN6,SNRPE,SMN1,SNRPD3,GEMIN7,SNRPF,GEMIN8,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6742053982912694e-20,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2-host Interactions ": {
+            "ID": "R-HSA-9705683 ",
+            "Genes": "CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3127008726777241e-17,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2 Infection ": {
+            "ID": "R-HSA-9694516 ",
+            "Genes": "DDX5,PRMT1,CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.616861770914684e-17,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Splicing - Minor Pathway ": {
+            "ID": "R-HSA-72165 ",
+            "Genes": "SF3B2,SF3B3,SNRPD2,SF3B6,SNRPG,SNRPE,YBX1,SNRPD3,SNRPF,SF3B1,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.90033094130801e-15,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV Infections ": {
+            "ID": "R-HSA-9679506 ",
+            "Genes": "DDX5,PRMT1,CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1527607671586949e-14,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase II Transcription Termination ": {
+            "ID": "R-HSA-73856 ",
+            "Genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.17362704758368e-13,
+            "Source": "Reactome_2022"
+        },
+        "Infectious Disease ": {
+            "ID": "R-HSA-5663205 ",
+            "Genes": "DDX5,GEMIN2,DDX20,LARP1,XPO1,SNRPD2,TPR,G3BP1,SNRPD3,SMN1,KPNA2,RANBP1,TAF15,PRMT1,CNBP,HNRNPK,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,GEMIN8,RAN,KPNB1,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9436858431126664e-11,
+            "Source": "Reactome_2022"
+        },
+        "Deadenylation-dependent mRNA Decay ": {
+            "ID": "R-HSA-429914 ",
+            "Genes": "EIF4A2,EDC4,EIF4A1,DIS3,EIF4A3,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9241955674148533e-09,
+            "Source": "Reactome_2022"
+        },
+        "SLBP Independent Processing Of Histone Pre-mRNAs ": {
+            "ID": "R-HSA-111367 ",
+            "Genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0760781258078924e-09,
+            "Source": "Reactome_2022"
+        },
+        "SLBP Dependent Processing Of Replication-Dependent Histone Pre-mRNAs ": {
+            "ID": "R-HSA-77588 ",
+            "Genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.787318244470461e-09,
+            "Source": "Reactome_2022"
+        },
+        "Deadenylation Of mRNA ": {
+            "ID": "R-HSA-429947 ",
+            "Genes": "EIF4A2,EIF4A1,EIF4A3,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.084771077676765e-09,
+            "Source": "Reactome_2022"
+        },
+        "ISG15 Antiviral Mechanism ": {
+            "ID": "R-HSA-1169408 ",
+            "Genes": "EIF4A2,EIF4A1,EIF4A3,TPR,KPNA2,KPNB1,EIF4G2,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.071832227756758e-08,
+            "Source": "Reactome_2022"
+        },
+        "Antiviral Mechanism By IFN-stimulated Genes ": {
+            "ID": "R-HSA-1169410 ",
+            "Genes": "EIF4A2,EIF4A1,EIF4A3,TPR,KPNA2,KPNB1,EIF4G2,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.647858365592694e-08,
+            "Source": "Reactome_2022"
+        },
+        "Disease ": {
+            "ID": "R-HSA-1643685 ",
+            "Genes": "DDX5,GEMIN2,DDX20,ZC3HAV1,FXR1,LARP1,XPO1,SNRPD2,C1QBP,TPR,G3BP1,SNRPD3,SMN1,KPNA2,RANBP1,TAF15,PRMT1,CNBP,QKI,HNRNPK,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,GEMIN8,RAN,KPNB1,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.119165996379584e-08,
+            "Source": "Reactome_2022"
+        },
+        "Transport Of Mature mRNA Derived From An Intron-Containing Transcript ": {
+            "ID": "R-HSA-159236 ",
+            "Genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,TPR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.786756737335657e-07,
+            "Source": "Reactome_2022"
+        },
+        "FGFR2 Alternative Splicing ": {
+            "ID": "R-HSA-6803529 ",
+            "Genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.00577151940476e-07,
+            "Source": "Reactome_2022"
+        },
+        "Transport Of Mature Transcript To Cytoplasm ": {
+            "ID": "R-HSA-72202 ",
+            "Genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,TPR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.343376970342887e-07,
+            "Source": "Reactome_2022"
+        },
+        "Processing Of Capped Intronless Pre-mRNA ": {
+            "ID": "R-HSA-75067 ",
+            "Genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.903670146415666e-07,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements ": {
+            "ID": "R-HSA-450531 ",
+            "Genes": "XPO1,DIS3,KHSRP,HNRNPD,PABPC1,TNPO1,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2434923476180786e-06,
+            "Source": "Reactome_2022"
+        },
+        "mRNA 3-End Processing ": {
+            "ID": "R-HSA-72187 ",
+            "Genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5637069205693602e-06,
+            "Source": "Reactome_2022"
+        },
+        "Interactions Of Rev With Host Cellular Proteins ": {
+            "ID": "R-HSA-177243 ",
+            "Genes": "RANBP1,XPO1,TPR,KPNB1,RAN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.141103123518517e-06,
+            "Source": "Reactome_2022"
+        },
+        "Interferon Signaling ": {
+            "ID": "R-HSA-913531 ",
+            "Genes": "EIF4A2,EIF4A1,TPR,EIF4A3,KPNA2,TRIM21,EIF4G2,KPNB1,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.398023171046389e-06,
+            "Source": "Reactome_2022"
+        },
+        "Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) Bind RNA ": {
+            "ID": "R-HSA-428359 ",
+            "Genes": "IGF2BP1,IGF2BP3,IGF2BP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.994708981565176e-06,
+            "Source": "Reactome_2022"
+        },
+        "Translation Initiation Complex Formation ": {
+            "ID": "R-HSA-72649 ",
+            "Genes": "EIF4A2,EIF4A1,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7328909142868972e-05,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S ": {
+            "ID": "R-HSA-72662 ",
+            "Genes": "EIF4A2,EIF4A1,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.975960855669364e-05,
+            "Source": "Reactome_2022"
+        },
+        "Rev-mediated Nuclear Export Of HIV RNA ": {
+            "ID": "R-HSA-165054 ",
+            "Genes": "RANBP1,XPO1,TPR,RAN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.350791614915917e-05,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By FGFR2 ": {
+            "ID": "R-HSA-5654738 ",
+            "Genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.479883838023469e-05,
+            "Source": "Reactome_2022"
+        },
+        "Nuclear Envelope (NE) Reassembly ": {
+            "ID": "R-HSA-2995410 ",
+            "Genes": "TNPO1,EMD,KPNB1,RAN,TMPO",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010306688816414751,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By FGFR ": {
+            "ID": "R-HSA-190236 ",
+            "Genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001969884585451805,
+            "Source": "Reactome_2022"
+        },
+        "Initiation Of Nuclear Envelope (NE) Reformation ": {
+            "ID": "R-HSA-2995383 ",
+            "Genes": "EMD,KPNB1,TMPO",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020961727220472853,
+            "Source": "Reactome_2022"
+        },
+        "tRNA Processing In Nucleus ": {
+            "ID": "R-HSA-6784531 ",
+            "Genes": "DDX1,RTCB,TPR,RAN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004312972441811364,
+            "Source": "Reactome_2022"
+        },
+        "Ribosomal Scanning And Start Codon Recognition ": {
+            "ID": "R-HSA-72702 ",
+            "Genes": "EIF4A2,EIF4A1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004312972441811364,
+            "Source": "Reactome_2022"
+        },
+        "L13a-mediated Translational Silencing Of Ceruloplasmin Expression ": {
+            "ID": "R-HSA-156827 ",
+            "Genes": "EIF4A2,EIF4A1,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005657913582508232,
+            "Source": "Reactome_2022"
+        },
+        "Gene Expression (Transcription) ": {
+            "ID": "R-HSA-74160 ",
+            "Genes": "PRMT5,SSB,TAF15,PRMT1,POLDIP3,ALYREF,EIF4A3,YBX1,MOV10,DDX39A,DDX39B,SARNP,TPR,SNRPG,SNRPE,SNRPF,SNRPD3,SF3B1,RAN,SNRPB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005861217951050152,
+            "Source": "Reactome_2022"
+        },
+        "Postmitotic Nuclear Pore Complex (NPC) Reformation ": {
+            "ID": "R-HSA-9615933 ",
+            "Genes": "TNPO1,KPNB1,RAN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006102559456655346,
+            "Source": "Reactome_2022"
+        },
+        "Cap-dependent Translation Initiation ": {
+            "ID": "R-HSA-72737 ",
+            "Genes": "EIF4A2,EIF4A1,PABPC1,EIF4B,EIF4G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007827174554930646,
+            "Source": "Reactome_2022"
+        },
+        "SARS-CoV-2 Activates/Modulates Innate And Adaptive Immune Responses ": {
+            "ID": "R-HSA-9705671 ",
+            "Genes": "LARP1,CNBP,G3BP1,TPR,KPNA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009466019536737765,
+            "Source": "Reactome_2022"
+        }
+    },
+    "HIST1H3A,HIST1H4A,YY1,NPM1,MCM3,CBX3,ANP32B,SMC4,H3F3C,KIF11,BOLA2,SUPT16H,MTDH,HIST2H2BF,CDK1,MCM5,MCM6,ANP32A,KIF2C,H3F3B,LRRC59,HIST2H3A,SET,CDKN2B,HIST1H2BC,CSNK2A3,SUB1,TRIM28,NAP1L1,HIST1H2BN,HDAC1,CSNK2B,HIST1H1C,MCM7,H1FX,HIST1H2BL,NTPCR,ILKAP,SPIN1,CARM1,CLASP2,HIST1H2BK,C11orf84,CEP170,MAGED2,RCC2,SETSIP,YY2,CSNK2A1,H2BFS,DCTPP1,HDAC2,MMS19,PCNA,HIST3H3,RBBP4,DDB1,HIST1H2BH,RFC2,HIST1H2BD,NAP1L4,SMC1A,PARP1,RUVBL1,XRCC5,H3F3A,HIST2H3PS2,KCTD12,XRCC6,CDKN2A,TOP1,PRKDC,HIST1H2BM,RFC3,E2F7,MAGED1": {
+        "Cell Cycle ": {
+            "ID": "R-HSA-1640170 ",
+            "Genes": "RFC3,NPM1,CDKN2B,PCNA,SET,MCM7,RFC2,CDKN2A,HDAC1,RCC2,SMC1A,SMC4,RBBP4,RUVBL1,CSNK2B,CDK1,MCM3,MCM5,KIF2C,MCM6,CLASP2",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 2.5071753705294803e-14,
+            "Source": "Reactome_2022"
+        },
+        "Cell Cycle, Mitotic ": {
+            "ID": "R-HSA-69278 ",
+            "Genes": "RFC3,CDKN2B,PCNA,SET,MCM7,RFC2,CDKN2A,HDAC1,RCC2,SMC1A,SMC4,RBBP4,CSNK2B,CDK1,MCM3,MCM5,KIF2C,MCM6,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.946122908946977e-14,
+            "Source": "Reactome_2022"
+        },
+        "DNA Strand Elongation ": {
+            "ID": "R-HSA-69190 ",
+            "Genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.106698160089776e-11,
+            "Source": "Reactome_2022"
+        },
+        "Mitotic G1 Phase And G1/S Transition ": {
+            "ID": "R-HSA-453279 ",
+            "Genes": "CDKN2B,PCNA,MCM7,RBBP4,CDKN2A,HDAC1,CDK1,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1307305199022919e-10,
+            "Source": "Reactome_2022"
+        },
+        "Transcriptional Regulation By TP53 ": {
+            "ID": "R-HSA-3700989 ",
+            "Genes": "SUPT16H,RFC3,NPM1,HDAC2,PCNA,RFC2,CDKN2A,HDAC1,RBBP4,CARM1,CSNK2B,CDK1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.515075644522766e-10,
+            "Source": "Reactome_2022"
+        },
+        "Activation Of ATR In Response To Replication Stress ": {
+            "ID": "R-HSA-176187 ",
+            "Genes": "RFC3,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.3801123565372154e-09,
+            "Source": "Reactome_2022"
+        },
+        "Cell Cycle Checkpoints ": {
+            "ID": "R-HSA-69620 ",
+            "Genes": "RFC3,MCM7,RFC2,CDKN2A,RCC2,CDK1,MCM3,MCM5,KIF2C,MCM6,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.066458675454941e-09,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of TP53 Activity ": {
+            "ID": "R-HSA-5633007 ",
+            "Genes": "SUPT16H,RFC3,HDAC2,RBBP4,RFC2,CDKN2A,HDAC1,CSNK2B,CDK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.174214523689384e-09,
+            "Source": "Reactome_2022"
+        },
+        "S Phase ": {
+            "ID": "R-HSA-69242 ",
+            "Genes": "RFC3,PCNA,MCM7,RBBP4,RFC2,MCM3,MCM5,MCM6,SMC1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.01880526315043e-08,
+            "Source": "Reactome_2022"
+        },
+        "SUMO E3 Ligases SUMOylate Target Proteins ": {
+            "ID": "R-HSA-3108232 ",
+            "Genes": "NPM1,HDAC2,PCNA,PARP1,TRIM28,CDKN2A,HDAC1,TOP1,SMC1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4771780787715525e-08,
+            "Source": "Reactome_2022"
+        },
+        "SUMOylation ": {
+            "ID": "R-HSA-2990846 ",
+            "Genes": "NPM1,HDAC2,PCNA,PARP1,TRIM28,CDKN2A,HDAC1,TOP1,SMC1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0045893604634748e-08,
+            "Source": "Reactome_2022"
+        },
+        "Global Genome Nucleotide Excision Repair (GG-NER) ": {
+            "ID": "R-HSA-5696399 ",
+            "Genes": "YY1,DDB1,RFC3,PCNA,PARP1,RFC2,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.610901134865352e-08,
+            "Source": "Reactome_2022"
+        },
+        "G1/S Transition ": {
+            "ID": "R-HSA-69206 ",
+            "Genes": "PCNA,MCM7,RBBP4,HDAC1,CDK1,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1415408167165974e-08,
+            "Source": "Reactome_2022"
+        },
+        "Unwinding Of DNA ": {
+            "ID": "R-HSA-176974 ",
+            "Genes": "MCM7,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.224847874724103e-08,
+            "Source": "Reactome_2022"
+        },
+        "Nucleotide Excision Repair ": {
+            "ID": "R-HSA-5696398 ",
+            "Genes": "YY1,DDB1,RFC3,PCNA,PARP1,RFC2,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7702187355375692e-07,
+            "Source": "Reactome_2022"
+        },
+        "DNA Repair ": {
+            "ID": "R-HSA-73894 ",
+            "Genes": "YY1,DDB1,RFC3,XRCC6,PCNA,PARP1,RFC2,XRCC5,PRKDC,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6763854611499404e-07,
+            "Source": "Reactome_2022"
+        },
+        "Synthesis Of DNA ": {
+            "ID": "R-HSA-69239 ",
+            "Genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.440104979391334e-07,
+            "Source": "Reactome_2022"
+        },
+        "Generic Transcription Pathway ": {
+            "ID": "R-HSA-212436 ",
+            "Genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5647362370134574e-07,
+            "Source": "Reactome_2022"
+        },
+        "Dual Incision In GG-NER ": {
+            "ID": "R-HSA-5696400 ",
+            "Genes": "DDB1,RFC3,PCNA,PARP1,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.668733646812454e-07,
+            "Source": "Reactome_2022"
+        },
+        "TP53 Regulates Transcription Of Cell Cycle Genes ": {
+            "ID": "R-HSA-6791312 ",
+            "Genes": "NPM1,PCNA,CARM1,CDK1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1602126293792663e-06,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase II Transcription ": {
+            "ID": "R-HSA-73857 ",
+            "Genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4695747652807545e-06,
+            "Source": "Reactome_2022"
+        },
+        "G2/M Checkpoints ": {
+            "ID": "R-HSA-69481 ",
+            "Genes": "RFC3,MCM7,RFC2,CDK1,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5033152411632753e-06,
+            "Source": "Reactome_2022"
+        },
+        "DNA Double-Strand Break Repair ": {
+            "ID": "R-HSA-5693532 ",
+            "Genes": "RFC3,XRCC6,PCNA,PARP1,RFC2,XRCC5,PRKDC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5726637433286677e-06,
+            "Source": "Reactome_2022"
+        },
+        "DNA Replication ": {
+            "ID": "R-HSA-69306 ",
+            "Genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0474844091306595e-06,
+            "Source": "Reactome_2022"
+        },
+        "Resolution Of AP Sites Via Multiple-Nucleotide Patch Replacement Pathway ": {
+            "ID": "R-HSA-110373 ",
+            "Genes": "RFC3,PCNA,PARP1,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2919570454399648e-06,
+            "Source": "Reactome_2022"
+        },
+        "G0 And Early G1 ": {
+            "ID": "R-HSA-1538133 ",
+            "Genes": "PCNA,RBBP4,HDAC1,CDK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1615016072193165e-06,
+            "Source": "Reactome_2022"
+        },
+        "G1/S-Specific Transcription ": {
+            "ID": "R-HSA-69205 ",
+            "Genes": "PCNA,RBBP4,HDAC1,CDK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.254012489256639e-06,
+            "Source": "Reactome_2022"
+        },
+        "Recognition Of DNA Damage By PCNA-containing Replication Complex ": {
+            "ID": "R-HSA-110314 ",
+            "Genes": "DDB1,RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.894372873939752e-06,
+            "Source": "Reactome_2022"
+        },
+        "Chromosome Maintenance ": {
+            "ID": "R-HSA-73886 ",
+            "Genes": "RFC3,NPM1,PCNA,RBBP4,RFC2,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.794166951998824e-06,
+            "Source": "Reactome_2022"
+        },
+        "Gene Expression (Transcription) ": {
+            "ID": "R-HSA-74160 ",
+            "Genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.967072585020152e-06,
+            "Source": "Reactome_2022"
+        },
+        "Condensation Of Prometaphase Chromosomes ": {
+            "ID": "R-HSA-2514853 ",
+            "Genes": "CSNK2B,CDK1,SMC4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.2072857775514416e-06,
+            "Source": "Reactome_2022"
+        },
+        "Activation Of Pre-Replicative Complex ": {
+            "ID": "R-HSA-68962 ",
+            "Genes": "MCM7,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.3853970919554265e-06,
+            "Source": "Reactome_2022"
+        },
+        "Mitotic Prometaphase ": {
+            "ID": "R-HSA-68877 ",
+            "Genes": "RCC2,CSNK2B,CDK1,KIF2C,SMC1A,SMC4,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.837319393865586e-06,
+            "Source": "Reactome_2022"
+        },
+        "DNA Damage Recognition In GG-NER ": {
+            "ID": "R-HSA-5696394 ",
+            "Genes": "YY1,DDB1,PARP1,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1560109659106947e-05,
+            "Source": "Reactome_2022"
+        },
+        "Resolution Of Abasic Sites (AP Sites) ": {
+            "ID": "R-HSA-73933 ",
+            "Genes": "RFC3,PCNA,PARP1,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2883018553222867e-05,
+            "Source": "Reactome_2022"
+        },
+        "IRF3-mediated Induction Of Type I IFN ": {
+            "ID": "R-HSA-3270619 ",
+            "Genes": "XRCC6,PRKDC,XRCC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.467312533389882e-05,
+            "Source": "Reactome_2022"
+        },
+        "Leading Strand Synthesis ": {
+            "ID": "R-HSA-69109 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.862387600487297e-05,
+            "Source": "Reactome_2022"
+        },
+        "ERCC6 (CSB) And EHMT2 (G9a) Positively Regulate rRNA Expression ": {
+            "ID": "R-HSA-427389 ",
+            "Genes": "HDAC2,RBBP4,HDAC1,CBX3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5486143099690348e-05,
+            "Source": "Reactome_2022"
+        },
+        "Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 ": {
+            "ID": "R-HSA-1362300 ",
+            "Genes": "RBBP4,HDAC1,CDK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.849581800417708e-05,
+            "Source": "Reactome_2022"
+        },
+        "Translesion Synthesis By REV1 ": {
+            "ID": "R-HSA-110312 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.849581800417708e-05,
+            "Source": "Reactome_2022"
+        },
+        "STING Mediated Induction Of Host Immune Responses ": {
+            "ID": "R-HSA-1834941 ",
+            "Genes": "XRCC6,PRKDC,XRCC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.849581800417708e-05,
+            "Source": "Reactome_2022"
+        },
+        "DNA Damage Bypass ": {
+            "ID": "R-HSA-73893 ",
+            "Genes": "DDB1,RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2997877612449146e-05,
+            "Source": "Reactome_2022"
+        },
+        "Translesion Synthesis By POLI ": {
+            "ID": "R-HSA-5656121 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.450756879106439e-05,
+            "Source": "Reactome_2022"
+        },
+        "Translesion Synthesis By POLK ": {
+            "ID": "R-HSA-5655862 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.450756879106439e-05,
+            "Source": "Reactome_2022"
+        },
+        "Extension Of Telomeres ": {
+            "ID": "R-HSA-180786 ",
+            "Genes": "RFC3,PCNA,RFC2,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.88316462511635e-05,
+            "Source": "Reactome_2022"
+        },
+        "TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest ": {
+            "ID": "R-HSA-6804114 ",
+            "Genes": "PCNA,CARM1,CDK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.12960074597834e-05,
+            "Source": "Reactome_2022"
+        },
+        "Transcription Of E2F Targets Under Negative Control By DREAM Complex ": {
+            "ID": "R-HSA-1362277 ",
+            "Genes": "PCNA,RBBP4,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.8905112061063594e-05,
+            "Source": "Reactome_2022"
+        },
+        "Translesion Synthesis By POLH ": {
+            "ID": "R-HSA-110320 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.8905112061063594e-05,
+            "Source": "Reactome_2022"
+        },
+        "Resolution Of Sister Chromatid Cohesion ": {
+            "ID": "R-HSA-2500257 ",
+            "Genes": "RCC2,CDK1,KIF2C,SMC1A,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.210645420888899e-05,
+            "Source": "Reactome_2022"
+        },
+        "Lagging Strand Synthesis ": {
+            "ID": "R-HSA-69186 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.737834681405649e-05,
+            "Source": "Reactome_2022"
+        },
+        "PCNA-Dependent Long Patch Base Excision Repair ": {
+            "ID": "R-HSA-5651801 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.67586659039983e-05,
+            "Source": "Reactome_2022"
+        },
+        "M Phase ": {
+            "ID": "R-HSA-68886 ",
+            "Genes": "SET,RCC2,CSNK2B,CDK1,KIF2C,SMC1A,SMC4,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.644796033510559e-05,
+            "Source": "Reactome_2022"
+        },
+        "Gap-filling DNA Repair Synthesis And Ligation In TC-NER ": {
+            "ID": "R-HSA-6782210 ",
+            "Genes": "DDB1,RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010291102114390536,
+            "Source": "Reactome_2022"
+        },
+        "Dual Incision In TC-NER ": {
+            "ID": "R-HSA-6782135 ",
+            "Genes": "DDB1,RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010934500620563817,
+            "Source": "Reactome_2022"
+        },
+        "Gap-filling DNA Repair Synthesis And Ligation In GG-NER ": {
+            "ID": "R-HSA-5696397 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011419222790172148,
+            "Source": "Reactome_2022"
+        },
+        "Polymerase Switching On C-strand Of Telomere ": {
+            "ID": "R-HSA-174411 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011419222790172148,
+            "Source": "Reactome_2022"
+        },
+        "Orc1 Removal From Chromatin ": {
+            "ID": "R-HSA-68949 ",
+            "Genes": "MCM7,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013802740288528358,
+            "Source": "Reactome_2022"
+        },
+        "Base Excision Repair ": {
+            "ID": "R-HSA-73884 ",
+            "Genes": "RFC3,PCNA,PARP1,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016285046980214136,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of TP53 Activity Thru Acetylation ": {
+            "ID": "R-HSA-6804758 ",
+            "Genes": "HDAC2,RBBP4,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017944539884950534,
+            "Source": "Reactome_2022"
+        },
+        "Positive Epigenetic Regulation Of rRNA Expression ": {
+            "ID": "R-HSA-5250913 ",
+            "Genes": "HDAC2,RBBP4,HDAC1,CBX3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001810945121286145,
+            "Source": "Reactome_2022"
+        },
+        "Transcription-Coupled Nucleotide Excision Repair (TC-NER) ": {
+            "ID": "R-HSA-6781827 ",
+            "Genes": "DDB1,RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021116463189535558,
+            "Source": "Reactome_2022"
+        },
+        "p75NTR Negatively Regulates Cell Cycle Via SC1 ": {
+            "ID": "R-HSA-193670 ",
+            "Genes": "HDAC2,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002116527257361983,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase I Promoter Clearance ": {
+            "ID": "R-HSA-73854 ",
+            "Genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002219417173990583,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase I Transcription ": {
+            "ID": "R-HSA-73864 ",
+            "Genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023310938272209984,
+            "Source": "Reactome_2022"
+        },
+        "Termination Of Translesion DNA Synthesis ": {
+            "ID": "R-HSA-5656169 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024159525821412903,
+            "Source": "Reactome_2022"
+        },
+        "Telomere C-strand (Lagging Strand) Synthesis ": {
+            "ID": "R-HSA-174417 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00026503042143807295,
+            "Source": "Reactome_2022"
+        },
+        "Switching Of Origins To A Post-Replicative State ": {
+            "ID": "R-HSA-69052 ",
+            "Genes": "MCM7,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00038413154095148344,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of TP53 Activity Thru Phosphorylation ": {
+            "ID": "R-HSA-6804756 ",
+            "Genes": "SUPT16H,RFC3,RFC2,CSNK2B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00038413154095148344,
+            "Source": "Reactome_2022"
+        },
+        "2-LTR Circle Formation ": {
+            "ID": "R-HSA-164843 ",
+            "Genes": "XRCC6,XRCC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003931424461075261,
+            "Source": "Reactome_2022"
+        },
+        "Telomere Maintenance ": {
+            "ID": "R-HSA-157579 ",
+            "Genes": "RFC3,PCNA,RFC2,RUVBL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004176571110241425,
+            "Source": "Reactome_2022"
+        },
+        "Translesion Synthesis By Y Family DNA Polymerases Bypasses Lesions On DNA Template ": {
+            "ID": "R-HSA-110313 ",
+            "Genes": "RFC3,PCNA,RFC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00043672826709409494,
+            "Source": "Reactome_2022"
+        },
+        "Condensation Of Prophase Chromosomes ": {
+            "ID": "R-HSA-2299718 ",
+            "Genes": "SET,CDK1,SMC4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005833472568815902,
+            "Source": "Reactome_2022"
+        },
+        "HuR (ELAVL1) Binds And Stabilizes mRNA ": {
+            "ID": "R-HSA-450520 ",
+            "Genes": "SET,ANP32A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000628730143298291,
+            "Source": "Reactome_2022"
+        },
+        "Integration Of Provirus ": {
+            "ID": "R-HSA-162592 ",
+            "Genes": "XRCC6,XRCC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000628730143298291,
+            "Source": "Reactome_2022"
+        },
+        "STAT3 Nuclear Events Downstream Of ALK Signaling ": {
+            "ID": "R-HSA-9701898 ",
+            "Genes": "HDAC2,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000628730143298291,
+            "Source": "Reactome_2022"
+        },
+        "Post-translational Protein Modification ": {
+            "ID": "R-HSA-597592 ",
+            "Genes": "NPM1,HDAC2,PCNA,PARP1,CDKN2A,HDAC1,PRKDC,SMC1A,YY1,DDB1,TRIM28,RUVBL1,CDK1,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006398934388873488,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase I Transcription Initiation ": {
+            "ID": "R-HSA-73762 ",
+            "Genes": "HDAC2,RBBP4,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007117025171134658,
+            "Source": "Reactome_2022"
+        },
+        "Assembly Of Pre-Replicative Complex ": {
+            "ID": "R-HSA-68867 ",
+            "Genes": "MCM7,MCM3,MCM5,MCM6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008196301203738561,
+            "Source": "Reactome_2022"
+        },
+        "Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer ": {
+            "ID": "R-HSA-2173793 ",
+            "Genes": "CDKN2B,PARP1,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009631598881733862,
+            "Source": "Reactome_2022"
+        },
+        "Nonhomologous End-Joining (NHEJ) ": {
+            "ID": "R-HSA-5693571 ",
+            "Genes": "XRCC6,PRKDC,XRCC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009631598881733862,
+            "Source": "Reactome_2022"
+        },
+        "Epigenetic Regulation Of Gene Expression ": {
+            "ID": "R-HSA-212165 ",
+            "Genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009992693657523291,
+            "Source": "Reactome_2022"
+        }
+    },
+    "RAB35,RDH11,RAP1B,RAB18,COPG1,TMED9,RAB1A,GDI2,SCFD1,DHCR7,RAB8A,ARF3,HSD17B12,ARF4,COPB2,VAPA,PGRMC1,RAB3GAP2,SACM1L,PLIN3,ARF1,ARL8A,CYB5R3,RAB5C,ARCN1,FAM114A2,PCYT1A,COPB1,ARL8B,ESYT1,RAB7A,COPZ1,SAR1B,RAB11A,RAB9B,VPS13C,GMPPA,RAB14,NSDHL,RAB21,RAB5B,COPG2,AP2B1,SCAMP3,RAB2B,YKT6,VPS13A,TMED10,RAB1B,RAB2A,RAB6A,CLINT1,RAB11B,SEC22B,TFRC,RAB10,ARL1,TRIP11,COPA,BCAP31,NSF,COPE,SAR1A,VAPB,RAB9A,IGF2R,CLTA,RAB3GAP1,LMAN2,AP1B1": {
+        "Membrane Trafficking ": {
+            "ID": "R-HSA-199991 ",
+            "Genes": "ARF3,ARF4,RAB1A,COPB2,RAB5B,COPA,RAB5C,TFRC,SAR1B,RAB1B,COPB1,GDI2,CLTA,CLINT1,RAB21,SCFD1,LMAN2,RAB6A,YKT6,RAB8A,NSF,TMED9,AP1B1,AP2B1,IGF2R,RAB11A,COPZ1,ARCN1,RAB10,RAB14,RAB35,RAB18,TRIP11,RAB9A,PLIN3,RAB3GAP2,COPG2,COPG1,SEC22B,COPE,RAB9B,RAB3GAP1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.860210804674913e-48,
+            "Source": "Reactome_2022"
+        },
+        "Vesicle-mediated Transport ": {
+            "ID": "R-HSA-5653656 ",
+            "Genes": "ARF3,ARF4,RAB1A,COPB2,RAB5B,COPA,RAB5C,TFRC,SAR1B,RAB1B,COPB1,GDI2,CLTA,CLINT1,RAB21,SCFD1,LMAN2,RAB6A,YKT6,RAB8A,NSF,TMED9,AP1B1,AP2B1,IGF2R,RAB11A,COPZ1,ARCN1,RAB10,RAB14,RAB35,RAB18,TRIP11,RAB9A,PLIN3,RAB3GAP2,COPG2,COPG1,SEC22B,COPE,RAB9B,RAB3GAP1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.613183192177214e-47,
+            "Source": "Reactome_2022"
+        },
+        "Intra-Golgi And Retrograde Golgi-to-ER Traffic ": {
+            "ID": "R-HSA-6811442 ",
+            "Genes": "ARF3,ARF4,RAB1A,COPB2,COPA,RAB1B,COPB1,RAB6A,YKT6,NSF,TMED9,IGF2R,COPZ1,ARCN1,RAB18,TRIP11,RAB9A,PLIN3,RAB3GAP2,COPG2,COPG1,SEC22B,COPE,RAB9B,RAB3GAP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.750564918630609e-34,
+            "Source": "Reactome_2022"
+        },
+        "RAB Geranylgeranylation ": {
+            "ID": "R-HSA-8873719 ",
+            "Genes": "RAB2A,RAB2B,RAB1A,RAB5B,RAB5C,RAB1B,RAB11A,RAB21,RAB10,RAB14,RAB35,RAB18,RAB9A,RAB6A,RAB8A,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4191557392448603e-28,
+            "Source": "Reactome_2022"
+        },
+        "Golgi-to-ER Retrograde Transport ": {
+            "ID": "R-HSA-8856688 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,RAB1B,COPB1,COPZ1,ARCN1,RAB18,RAB3GAP2,COPG2,COPG1,RAB6A,SEC22B,COPE,RAB3GAP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.659541692296756e-27,
+            "Source": "Reactome_2022"
+        },
+        "ER To Golgi Anterograde Transport ": {
+            "ID": "R-HSA-199977 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,SAR1B,RAB1B,COPB1,COPZ1,ARCN1,SCFD1,LMAN2,COPG2,COPG1,SEC22B,YKT6,COPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.402256308857536e-26,
+            "Source": "Reactome_2022"
+        },
+        "RAB GEFs Exchange GTP For GDP On RABs ": {
+            "ID": "R-HSA-8876198 ",
+            "Genes": "RAB1A,RAB5B,RAB5C,RAB1B,GDI2,RAB21,RAB10,RAB14,RAB35,RAB18,RAB9A,RAB3GAP2,RAB6A,RAB9B,RAB3GAP1,RAB8A,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.359371505333488e-25,
+            "Source": "Reactome_2022"
+        },
+        "Rab Regulation Of Trafficking ": {
+            "ID": "R-HSA-9007101 ",
+            "Genes": "RAB1A,RAB5B,RAB5C,RAB1B,GDI2,RAB11A,RAB21,RAB10,RAB14,RAB35,RAB18,RAB9A,RAB3GAP2,RAB6A,RAB9B,RAB3GAP1,RAB8A,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.600460827861496e-25,
+            "Source": "Reactome_2022"
+        },
+        "Transport To Golgi And Subsequent Modification ": {
+            "ID": "R-HSA-948021 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,SAR1B,RAB1B,COPB1,COPZ1,ARCN1,SCFD1,LMAN2,COPG2,COPG1,SEC22B,YKT6,COPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.499510975544425e-24,
+            "Source": "Reactome_2022"
+        },
+        "COPI-dependent Golgi-to-ER Retrograde Traffic ": {
+            "ID": "R-HSA-6811434 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,RAB1B,COPB1,COPZ1,ARCN1,COPG2,COPG1,SEC22B,COPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0728370111933493e-22,
+            "Source": "Reactome_2022"
+        },
+        "COPI-mediated Anterograde Transport ": {
+            "ID": "R-HSA-6807878 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,RAB1B,COPB1,COPZ1,ARCN1,COPG2,COPG1,YKT6,COPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6214998619806313e-22,
+            "Source": "Reactome_2022"
+        },
+        "Post-translational Protein Modification ": {
+            "ID": "R-HSA-597592 ",
+            "Genes": "ARF3,ARF4,RAB1A,COPB2,RAB5B,COPA,RAB5C,SAR1B,RAB1B,COPB1,RAB21,SCFD1,LMAN2,GMPPA,RAB6A,YKT6,RAB8A,RAB2A,NSF,RAB2B,TMED9,RAB11A,COPZ1,ARCN1,RAB10,RAB14,RAB35,RAB18,RAB9A,COPG2,COPG1,SEC22B,COPE,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7169224734971275e-22,
+            "Source": "Reactome_2022"
+        },
+        "Asparagine N-linked Glycosylation ": {
+            "ID": "R-HSA-446203 ",
+            "Genes": "ARF3,NSF,ARF4,RAB1A,COPB2,TMED9,COPA,SAR1B,RAB1B,COPB1,COPZ1,ARCN1,SCFD1,LMAN2,GMPPA,COPG2,COPG1,SEC22B,YKT6,COPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.2134583705085956e-21,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Proteins ": {
+            "ID": "R-HSA-392499 ",
+            "Genes": "ARF3,ARF4,RAB1A,COPB2,RAB5B,COPA,RAB5C,SAR1B,RAB1B,COPB1,RAB21,SCFD1,LMAN2,GMPPA,RAB6A,YKT6,RAB8A,RAB2A,NSF,RAB2B,TMED9,RAB11A,COPZ1,ARCN1,RAB10,RAB14,RAB35,RAB18,RAB9A,COPG2,COPG1,SEC22B,COPE,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.2347832019009944e-18,
+            "Source": "Reactome_2022"
+        },
+        "Neutrophil Degranulation ": {
+            "ID": "R-HSA-6798695 ",
+            "Genes": "RAB5B,RAB5C,COPB1,GDI2,IGF2R,RAP1B,RAB10,PGRMC1,CYB5R3,VAPA,RAB14,RAB18,RAB6A,ARL8A,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.870538017107541e-12,
+            "Source": "Reactome_2022"
+        },
+        "COPII-mediated Vesicle Transport ": {
+            "ID": "R-HSA-204005 ",
+            "Genes": "NSF,RAB1A,SCFD1,SAR1B,RAB1B,LMAN2,SEC22B,YKT6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.284360267638487e-11,
+            "Source": "Reactome_2022"
+        },
+        "TBC/RABGAPs ": {
+            "ID": "R-HSA-8854214 ",
+            "Genes": "RAB5B,RAB5C,RAB35,RAB6A,RAB8A,RAB11A,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9302109339848126e-10,
+            "Source": "Reactome_2022"
+        },
+        "Retrograde Transport At Trans-Golgi-Network ": {
+            "ID": "R-HSA-6811440 ",
+            "Genes": "NSF,PLIN3,RAB9A,RAB6A,IGF2R,RAB9B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6138550309658677e-08,
+            "Source": "Reactome_2022"
+        },
+        "Golgi Associated Vesicle Biogenesis ": {
+            "ID": "R-HSA-432722 ",
+            "Genes": "RAB5C,TFRC,AP1B1,CLTA,CLINT1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.739976208013591e-08,
+            "Source": "Reactome_2022"
+        },
+        "trans-Golgi Network Vesicle Budding ": {
+            "ID": "R-HSA-199992 ",
+            "Genes": "RAB5C,TFRC,AP1B1,CLTA,CLINT1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7683210136675208e-07,
+            "Source": "Reactome_2022"
+        },
+        "Innate Immune System ": {
+            "ID": "R-HSA-168249 ",
+            "Genes": "RAB5B,RAB5C,COPB1,GDI2,IGF2R,RAP1B,RAB10,PGRMC1,CYB5R3,VAPA,RAB14,RAB18,RAB6A,ARL8A,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.1700541531383475e-07,
+            "Source": "Reactome_2022"
+        },
+        "Immune System ": {
+            "ID": "R-HSA-168256 ",
+            "Genes": "RAB5B,RAB5C,SAR1B,COPB1,GDI2,AP1B1,CLTA,AP2B1,IGF2R,RAP1B,RAB10,PGRMC1,CYB5R3,VAPA,RAB14,RAB18,RAB6A,SEC22B,ARL8A,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7371921150474698e-06,
+            "Source": "Reactome_2022"
+        },
+        "RHOBTB3 ATPase Cycle ": {
+            "ID": "R-HSA-9706019 ",
+            "Genes": "PLIN3,RAB9A,RAB9B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.841001830223267e-06,
+            "Source": "Reactome_2022"
+        },
+        "COPI-independent Golgi-to-ER Retrograde Traffic ": {
+            "ID": "R-HSA-6811436 ",
+            "Genes": "RAB18,RAB3GAP2,RAB6A,RAB3GAP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.893727936484645e-06,
+            "Source": "Reactome_2022"
+        },
+        "RHOG GTPase Cycle ": {
+            "ID": "R-HSA-9013408 ",
+            "Genes": "TFRC,VAPB,ESYT1,YKT6,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.067137828854177e-06,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Lipids ": {
+            "ID": "R-HSA-556833 ",
+            "Genes": "ARF3,NSDHL,PCYT1A,VAPA,RAB14,SAR1B,VAPB,SACM1L,PLIN3,DHCR7,ESYT1,HSD17B12",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.003377947813956e-06,
+            "Source": "Reactome_2022"
+        },
+        "Clathrin-mediated Endocytosis ": {
+            "ID": "R-HSA-8856828 ",
+            "Genes": "RAB5B,RAB5C,TFRC,CLTA,AP2B1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0397179262911865e-05,
+            "Source": "Reactome_2022"
+        },
+        "Golgi Cisternae Pericentriolar Stack Reorganization ": {
+            "ID": "R-HSA-162658 ",
+            "Genes": "RAB2A,RAB1A,RAB1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4537663331549407e-05,
+            "Source": "Reactome_2022"
+        },
+        "Translocation Of SLC2A4 (GLUT4) To Plasma Membrane ": {
+            "ID": "R-HSA-1445148 ",
+            "Genes": "RAB10,RAB14,RAB8A,RAB11A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.0366999480968936e-05,
+            "Source": "Reactome_2022"
+        },
+        "MHC Class II Antigen Presentation ": {
+            "ID": "R-HSA-2132295 ",
+            "Genes": "SAR1B,AP1B1,CLTA,AP2B1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.193792290721057e-05,
+            "Source": "Reactome_2022"
+        },
+        "VxPx Cargo-Targeting To Cilium ": {
+            "ID": "R-HSA-5620916 ",
+            "Genes": "ARF4,RAB11A,RAB8A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.219335616340933e-05,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 ": {
+            "ID": "R-HSA-9716542 ",
+            "Genes": "BCAP31,SCFD1,TFRC,VAPB,RAB9A,PLIN3,ESYT1,YKT6,RAB9B,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.513667795349088e-05,
+            "Source": "Reactome_2022"
+        },
+        "RHOA GTPase Cycle ": {
+            "ID": "R-HSA-8980692 ",
+            "Genes": "BCAP31,SCFD1,TFRC,VAPB,YKT6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016513220718870767,
+            "Source": "Reactome_2022"
+        },
+        "Cargo Concentration In ER ": {
+            "ID": "R-HSA-5694530 ",
+            "Genes": "SAR1B,LMAN2,SEC22B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018935036976961672,
+            "Source": "Reactome_2022"
+        },
+        "RAC2 GTPase Cycle ": {
+            "ID": "R-HSA-9013404 ",
+            "Genes": "TFRC,VAPB,ESYT1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002460371125747186,
+            "Source": "Reactome_2022"
+        },
+        "RAC3 GTPase Cycle ": {
+            "ID": "R-HSA-9013423 ",
+            "Genes": "TFRC,ESYT1,YKT6,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00031768237564755734,
+            "Source": "Reactome_2022"
+        },
+        "Intra-Golgi Traffic ": {
+            "ID": "R-HSA-6811438 ",
+            "Genes": "NSF,TRIP11,YKT6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004274149218502022,
+            "Source": "Reactome_2022"
+        },
+        "Cargo Recognition For Clathrin-Mediated Endocytosis ": {
+            "ID": "R-HSA-8856825 ",
+            "Genes": "TFRC,CLTA,AP2B1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004860568525997246,
+            "Source": "Reactome_2022"
+        },
+        "WNT5A-dependent Internalization Of FZD2, FZD5 And ROR2 ": {
+            "ID": "R-HSA-5140745 ",
+            "Genes": "CLTA,AP2B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006507263545424821,
+            "Source": "Reactome_2022"
+        },
+        "Cargo Trafficking To Periciliary Membrane ": {
+            "ID": "R-HSA-5620920 ",
+            "Genes": "ARF4,RAB8A,RAB11A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007152738836628206,
+            "Source": "Reactome_2022"
+        },
+        "RHOD GTPase Cycle ": {
+            "ID": "R-HSA-9013405 ",
+            "Genes": "VAPB,ESYT1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008024853276700178,
+            "Source": "Reactome_2022"
+        },
+        "RHO GTPase Cycle ": {
+            "ID": "R-HSA-9012999 ",
+            "Genes": "BCAP31,SCFD1,TFRC,VAPB,ESYT1,YKT6,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008755308328404345,
+            "Source": "Reactome_2022"
+        }
+    },
+    "CMBL,MOB1A,MOB2,STK38,STK38L,MOB1B": {
+        "Signaling By Hippo ": {
+            "ID": "R-HSA-2028269 ",
+            "Genes": "MOB1B,MOB1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4215693891863761e-05,
+            "Source": "Reactome_2022"
+        }
+    },
+    "KCTD17,KCTD5,KCTD2": {}
+}

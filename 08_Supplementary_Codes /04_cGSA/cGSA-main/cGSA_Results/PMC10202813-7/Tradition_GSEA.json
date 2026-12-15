@@ -1,0 +1,115 @@
+{
+    "FOXN3,AFF1,ELF5,FOXO3,FBXO32,FEZF2": [],
+    "ABLIM2,DES,DSG1,CRB3,EZR": [
+        {
+            "term": "Establishment Or Maintenance Of Epithelial Cell Apical/Basal Polarity (GO:0045197)",
+            "p-value": 3.8852016054455135e-05,
+            "overlapping genes": "EZR,CRB3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Localization To Plasma Membrane (GO:0072659)",
+            "p-value": 0.0004595524823877063,
+            "overlapping genes": "EZR,CRB3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Localization To Cell Periphery (GO:1990778)",
+            "p-value": 0.0004935889129934685,
+            "overlapping genes": "EZR,CRB3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Localization To Membrane (GO:0072657)",
+            "p-value": 0.0008995256989849803,
+            "overlapping genes": "EZR,CRB3",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CAMK2A,DRD1,FAM155A,CPEB2": [
+        {
+            "term": "Positive Regulation Of Monoatomic Ion Transport (GO:0043270)",
+            "p-value": 2.334065334170721e-05,
+            "overlapping genes": "CAMK2A,DRD1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Hydrolase Activity (GO:0051346)",
+            "p-value": 3.233274447703642e-05,
+            "overlapping genes": "CAMK2A,CPEB2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Catecholamine (GO:0071869)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "DRD1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Prepulse Inhibition (GO:0060134)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "DRD1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CFLAR,EPM2A,ANKRD9": [
+        {
+            "term": "Regulation Of Skeletal Muscle Satellite Cell Proliferation (GO:0014842)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "CFLAR",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ARL2,TPPP": [
+        {
+            "term": "Regulation Of Protein Polymerization (GO:0032271)",
+            "p-value": 2.6399243101907516e-06,
+            "overlapping genes": "ARL2,TPPP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Protein Polymerization (GO:0032273)",
+            "p-value": 1.2074865377571702e-05,
+            "overlapping genes": "ARL2,TPPP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Astral Microtubule Organization (GO:0030953)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "TPPP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Myelin Assembly (GO:0032288)",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "TPPP",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GC,CD1A": [],
+    "CYP2A13": [
+        {
+            "term": "Epoxygenase P450 Pathway (GO:0019373)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "CYP2A13",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "AP5B1": [],
+    "CCL20": [
+        {
+            "term": "Positive Regulation Of Lymphocyte Migration (GO:2000403)",
+            "p-value": 0.0007999806025552998,
+            "overlapping genes": "CCL20",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium-Mediated Signaling Using Intracellular Calcium Source (GO:0035584)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "CCL20",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "C8B": [],
+    "NPFFR2": []
+}

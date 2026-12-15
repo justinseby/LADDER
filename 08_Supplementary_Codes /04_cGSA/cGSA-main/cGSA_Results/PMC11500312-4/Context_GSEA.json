@@ -1,0 +1,51 @@
+{
+    "CDKN2C,NOSTRIN,ANG,DEF6,FBXL16,SLC26A3,DGKA,DTX2,HSPB1,SIGLEC1,VGLL3,SCIN,MT1G": {
+        "Mineral absorption Homo sapiens ": {
+            "ID": "hsa04978 ",
+            "Genes": "MT1G,SLC26A3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004884058068615739,
+            "Source": "KEGG_2016"
+        }
+    },
+    "BLVRB,LDHD,ANPEP,COL25A1,PC,SELENBP1,ADHFE1,GSTO2,GGT7,ALDH4A1": {
+        "Glutathione metabolism ": {
+            "ID": "N/A ",
+            "Genes": "GGT7,GSTO2,ANPEP",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 3.690415109656957e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glutathione metabolism Homo sapiens ": {
+            "ID": "hsa00480 ",
+            "Genes": "GGT7,GSTO2,ANPEP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9636916511661936e-06,
+            "Source": "KEGG_2016"
+        },
+        "Pyruvate metabolism Homo sapiens ": {
+            "ID": "hsa00620 ",
+            "Genes": "PC,LDHD",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017373245503849396,
+            "Source": "KEGG_2016"
+        }
+    },
+    "ESPN,DLG2,RAB27A,STXBP6,SYT1": {},
+    "SEPP1,FMO5,HSD17B6": {},
+    "ABHD14A,EHHADH": {},
+    "RILP,TRAPPC1": {},
+    "SEMA3F,SEMA4G": {
+        "Axon guidance ": {
+            "ID": "hsa04360 ",
+            "Genes": "SEMA3F,SEMA4G",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.0005044152519945e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "NCAPD3": {},
+    "SIRT4": {},
+    "C17orf59": {},
+    "AZGP1": {}
+}

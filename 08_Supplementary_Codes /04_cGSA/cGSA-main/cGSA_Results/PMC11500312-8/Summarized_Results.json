@@ -1,0 +1,105 @@
+{
+    "PMC11500312-8": [
+        {
+            "Phenotype": "Rap1 signaling pathway",
+            "Genes": "ANGPT1,ANXA1,BMP7,BMPER,CD44,CTSB,DYSF,EYA4,FES,FGFR2,LGALS3,LGALS3BP,PLXNA2,RGMA,RND2,RRAS,SIX2,SPRY2,SPRY3",
+            "Candidate": "ANGPT1,ANXA1,BMP7,BMPER,CD44,CTSB,DYSF,EYA4,FES,FGFR2,LGALS3,LGALS3BP,PLXNA2,RGMA,RND2,RRAS,SIX2,SPRY2,SPRY3",
+            "Pathway": [
+                {
+                    "Enriched Term": "Rap1 signaling pathway ",
+                    "Enriched Genes": "ANGPT1,RRAS,FGFR2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Wnt signaling pathway",
+            "Genes": "APBB1,AXIN2,DMKN,DTX4,ETS2,FREM2,HOXA7,LGR6,LRP4,NOTCH1,NRG1,PROM1,RBM24,RBM38,RSPO2,RSPO3,SMARCD3,TCF7",
+            "Candidate": "APBB1,AXIN2,DMKN,DTX4,ETS2,FREM2,HOXA7,LGR6,LRP4,NOTCH1,NRG1,PROM1,RBM24,RBM38,RSPO2,RSPO3,SMARCD3,TCF7",
+            "Pathway": [
+                {
+                    "Enriched Term": "Wnt signaling pathway ",
+                    "Enriched Genes": "TCF7,RSPO2,RSPO3,AXIN2,LGR6",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PI3K-Akt signaling pathway",
+            "Genes": "COL4A6,FERMT1,FHL2,FZD10,ITGA2,ITGA3,ITGB4,ITGB8,LAMB2,PDLIM4,ROR2,SCUBE3,TRIP10,TRIP6,VANGL2,ZNF185,ZNF660",
+            "Candidate": "COL4A6,FERMT1,FHL2,FZD10,ITGA2,ITGA3,ITGB4,ITGB8,LAMB2,PDLIM4,ROR2,SCUBE3,TRIP10,TRIP6,VANGL2,ZNF185,ZNF660",
+            "Pathway": [
+                {
+                    "Enriched Term": "PI3K-Akt signaling pathway ",
+                    "Enriched Genes": "ITGA3,ITGB4,LAMB2,ITGA2,COL4A6,ITGB8",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Insulin signaling pathway",
+            "Genes": "ARHGEF4,CCNJL,CKM,CKMT2,ERC2,FBXO32,GCK,GNAZ,GSTP1,IRS1,LDHB,MAP1A,NDRG2,PDK2,PDK4,PGM5,PLEKHG5,PPARGC1A,PPP1R3C,PRKCQ,PYGM,RBP1,RHOB,RIMS3,SLC2A4,SOCS3,STAT6",
+            "Candidate": "ARHGEF4,CCNJL,CKM,CKMT2,FBXO32,GCK,GNAZ,GSTP1,IRS1,LDHB,MAP1A,MYL9,NDRG2,NTRK3,PDK2,PDK4,PGM5,PLEKHG5,PPARGC1A,PPP1R3C,PRKCQ,PYGM,RBP1,RHOB,SLC2A4,SOCS3,STAT6",
+            "Pathway": [
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "PPP1R3C,PYGM,SLC2A4,PPARGC1A",
+                    "Enriched Term": "Insulin resistance "
+                },
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "SOCS3,IRS1,GCK",
+                    "Enriched Term": "Insulin signaling pathway "
+                }
+            ]
+        },
+        {
+            "Phenotype": "cAMP signaling pathway",
+            "Genes": "DRD1,GRIA3,GRIN2A,L1CAM,MPP2,NRXN1,PARD6G,PCSK2,PLP1,RASD2,SNAP25,STXBP5L,SYT10,ZDHHC15,ZNF711",
+            "Candidate": "DRD1,GRIA3,GRIN2A,L1CAM,MPP2,NRXN1,PARD6G,PCSK2,PLP1,RASD2,SNAP25,STXBP5L,SYT10,ZDHHC15,ZNF711",
+            "Pathway": [
+                {
+                    "Enriched Term": "cAMP signaling pathway ",
+                    "Enriched Genes": "GRIN2A,DRD1,GRIA3",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cholesterol metabolic process",
+            "Genes": "ACOX2,ACSBG1,ATP1A2,ATP1B1,CYP27A1,FABP3,LCAT,LIPE,NUDT7,PCYT1B,PIPOX,PLIN2,PLN",
+            "Candidate": "ACOX2,ACSBG1,ATP1A2,ATP1B1,CYP27A1,FABP3,LCAT,LIPE,NUDT7,PCYT1B,PIPOX,PLIN2,PLN",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cholesterol metabolism ",
+                    "Enriched Genes": "CYP27A1,LCAT",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Calcium signaling pathway",
+            "Genes": "P2RX1,P2RX2",
+            "Candidate": "P2RX1,P2RX2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Calcium signaling pathway ",
+                    "Enriched Genes": "P2RX2,P2RX1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemical Carcinogenesis",
+            "Genes": "GSTM4,GSTM5",
+            "Candidate": "GSTM4,GSTM5",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemical Carcinogenesis ",
+                    "Enriched Genes": "GSTM4,GSTM5",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

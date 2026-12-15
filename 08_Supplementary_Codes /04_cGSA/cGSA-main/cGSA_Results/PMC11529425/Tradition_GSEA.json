@@ -1,0 +1,444 @@
+{
+    "HIST1H3A,SAMD14,HIST1H2BH,GP1BA,ITGA2B,BMP6,PPEF2,MYO16,ITGA9,NOG,COL4A2,BMP2,NRXN1,PARVB,VWF,VWCE,FSTL1,GP9": [
+        {
+            "term": "ECM-receptor interaction Homo sapiens hsa04512",
+            "p-value": 7.035578212231269e-11,
+            "overlapping genes": "GP9,VWF,COL4A2,ITGA2B,GP1BA,ITGA9",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction",
+            "p-value": 7.579906389548395e-11,
+            "overlapping genes": "GP9,VWF,COL4A2,ITGA2B,GP1BA,ITGA9",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion",
+            "p-value": 7.151522786434082e-07,
+            "overlapping genes": "VWF,COL4A2,ITGA2B,PARVB,ITGA9",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 7.700335022100136e-07,
+            "overlapping genes": "VWF,COL4A2,ITGA2B,PARVB,ITGA9",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation Homo sapiens hsa04611",
+            "p-value": 3.774243281451781e-06,
+            "overlapping genes": "GP9,VWF,ITGA2B,GP1BA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation",
+            "p-value": 4.157402560871631e-06,
+            "overlapping genes": "GP9,VWF,ITGA2B,GP1BA",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "TGF-beta signaling pathway Homo sapiens hsa04350",
+            "p-value": 5.5720941574446146e-05,
+            "overlapping genes": "BMP2,NOG,BMP6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Hematopoietic cell lineage Homo sapiens hsa04640",
+            "p-value": 6.402806649405614e-05,
+            "overlapping genes": "GP9,ITGA2B,GP1BA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "TGF-beta signaling pathway",
+            "p-value": 7.076377456637316e-05,
+            "overlapping genes": "BMP2,NOG,BMP6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hematopoietic cell lineage",
+            "p-value": 7.794760240599194e-05,
+            "overlapping genes": "GP9,ITGA2B,GP1BA",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 0.00021029099936442817,
+            "overlapping genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 0.0002505559471721714,
+            "overlapping genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 0.00025868347624529743,
+            "overlapping genes": "VWF,COL4A2,ITGA2B,ITGA9",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "MEIS1,ALAS2,HEMGN,AHSP,HBA2,HBD,GATA1,HBQ1,HBA1,KLF1,TRIM10,POU5F1B,TAL1,DYRK3,HBB,NENF,HBM": [
+        {
+            "term": "African trypanosomiasis Homo sapiens hsa05143",
+            "p-value": 3.2825551383464033e-06,
+            "overlapping genes": "HBB,HBA2,HBA1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "African trypanosomiasis",
+            "p-value": 3.892853014069904e-06,
+            "overlapping genes": "HBB,HBA2,HBA1",
+            "database": "KEGG_2019_Human"
+        },
+        {
+            "term": "Malaria",
+            "p-value": 9.172705093959606e-06,
+            "overlapping genes": "HBB,HBA2,HBA1",
+            "database": "KEGG_2019_Human"
+        },
+        {
+            "term": "Malaria Homo sapiens hsa05144",
+            "p-value": 9.172705093959606e-06,
+            "overlapping genes": "HBB,HBA2,HBA1",
+            "database": "KEGG_2016"
+        }
+    ],
+    "MYL4,FLNC,TGFB1I1,F13A1,TNS1,HRK,TMOD1,SNCA,COL25A1,MYL9,HSPB1,DLC1,CORO2B,BCL2L1,GAS2L1,TPM2": [],
+    "BATF3,FOXQ1,CXCL8,GPR3,FOSL1,MAPK10,KLC3,CYP2E1,GSTM4,JUN,SYNE4,CYP1B1,NR4A3,SPIB,TCL1A,HSD17B6": [
+        {
+            "term": "Salmonella infection Homo sapiens hsa05132",
+            "p-value": 5.574383323290405e-07,
+            "overlapping genes": "MAPK10,JUN,KLC3,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Non-alcoholic fatty liver disease (NAFLD) Homo sapiens hsa04932",
+            "p-value": 5.294943430324493e-06,
+            "overlapping genes": "MAPK10,JUN,CXCL8,CYP2E1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Steroid hormone biosynthesis Homo sapiens hsa00140",
+            "p-value": 1.2617578205007283e-05,
+            "overlapping genes": "CYP1B1,HSD17B6,CYP2E1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450",
+            "p-value": 1.863927541222082e-05,
+            "overlapping genes": "GSTM4,CYP1B1,CYP2E1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Epithelial cell signaling in Helicobacter pylori infection",
+            "p-value": 2.0393699200298096e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2019_Human"
+        },
+        {
+            "term": "Epithelial cell signaling in Helicobacter pylori infection Homo sapiens hsa05120",
+            "p-value": 2.0393699200298096e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450 Homo sapiens hsa00980",
+            "p-value": 2.5247795920511977e-05,
+            "overlapping genes": "GSTM4,CYP1B1,CYP2E1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pertussis Homo sapiens hsa05133",
+            "p-value": 2.7384331177608104e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Salmonella infection",
+            "p-value": 3.080704022356698e-05,
+            "overlapping genes": "MAPK10,JUN,KLC3",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Chemical carcinogenesis Homo sapiens hsa05204",
+            "p-value": 3.579256879776807e-05,
+            "overlapping genes": "GSTM4,CYP1B1,CYP2E1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Steroid hormone biosynthesis",
+            "p-value": 4.574182232818951e-05,
+            "overlapping genes": "CYP1B1,HSD17B6,CYP2E1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "IL-17 signaling pathway",
+            "p-value": 4.8884574766446685e-05,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Chemical carcinogenesis",
+            "p-value": 5.3859354046357384e-05,
+            "overlapping genes": "GSTM4,CYP1B1,CYP2E1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "AGE-RAGE signaling pathway in diabetic complications Homo sapiens hsa04933",
+            "p-value": 6.673233398331893e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chagas disease (American trypanosomiasis) Homo sapiens hsa05142",
+            "p-value": 7.281401281950036e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Toll-like receptor signaling pathway Homo sapiens hsa04620",
+            "p-value": 7.706355543179465e-05,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Osteoclast differentiation",
+            "p-value": 0.0001349097900093693,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Osteoclast differentiation Homo sapiens hsa04380",
+            "p-value": 0.00014777472952853766,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Wnt signaling pathway Homo sapiens hsa04310",
+            "p-value": 0.00018336981245399282,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fluid shear stress and atherosclerosis",
+            "p-value": 0.00018720778562133052,
+            "overlapping genes": "GSTM4,MAPK10,JUN",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Hepatitis B Homo sapiens hsa05161",
+            "p-value": 0.00019903430674096906,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Non-alcoholic fatty liver disease (NAFLD)",
+            "p-value": 0.00021980588811613416,
+            "overlapping genes": "MAPK10,JUN,CYP2E1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Wnt signaling pathway",
+            "p-value": 0.00026064618905925036,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Influenza A Homo sapiens hsa05164",
+            "p-value": 0.00033910235896514323,
+            "overlapping genes": "MAPK10,JUN,CXCL8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Human T-cell leukemia virus 1 infection",
+            "p-value": 0.0009036821141702741,
+            "overlapping genes": "FOSL1,MAPK10,JUN",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "NOD-like receptor signaling pathway Homo sapiens hsa04621",
+            "p-value": 0.0009333644713220405,
+            "overlapping genes": "MAPK10,CXCL8",
+            "database": "KEGG_2016"
+        }
+    ],
+    "PLAT,B3GNT3,KIF1A,CD79B,DAB2,CD19,CD79A,FN1,FBN2,PDGFA": [
+        {
+            "term": "B cell receptor signaling pathway",
+            "p-value": 5.2715714896058275e-06,
+            "overlapping genes": "CD79B,CD79A,CD19",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "B cell receptor signaling pathway Homo sapiens hsa04662",
+            "p-value": 5.496053063731222e-06,
+            "overlapping genes": "CD79B,CD79A,CD19",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Primary immunodeficiency",
+            "p-value": 0.00014047193487328206,
+            "overlapping genes": "CD79A,CD19",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Primary immunodeficiency Homo sapiens hsa05340",
+            "p-value": 0.0001484593618046431,
+            "overlapping genes": "CD79A,CD19",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 0.0005393719035964306,
+            "overlapping genes": "CD19,FN1,PDGFA",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 0.0006165434653891474,
+            "overlapping genes": "CD19,FN1,PDGFA",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "HEYL,TEK,DTX1,TAX1BP3,NOTCH3,HEY1,PTCRA,EGFL7,RTKN": [
+        {
+            "term": "Notch signaling pathway Homo sapiens hsa04330",
+            "p-value": 1.078726436801208e-06,
+            "overlapping genes": "PTCRA,NOTCH3,DTX1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Notch signaling pathway",
+            "p-value": 1.1488202286317837e-06,
+            "overlapping genes": "PTCRA,NOTCH3,DTX1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Breast cancer",
+            "p-value": 3.163516650539713e-05,
+            "overlapping genes": "NOTCH3,HEYL,HEY1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 0.0004482009878058298,
+            "overlapping genes": "NOTCH3,HEYL,HEY1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "DMTN,ANK1,SLC4A1,EPB42,AQP1,CLDN5,CA1,SPTB": [],
+    "RGS1,GNB5,TBXA2R,PTGS1,GNAZ,OPRD1": [
+        {
+            "term": "Serotonergic synapse Homo sapiens hsa04726",
+            "p-value": 0.00045941337405240465,
+            "overlapping genes": "GNB5,PTGS1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation Homo sapiens hsa04611",
+            "p-value": 0.000544788366532271,
+            "overlapping genes": "TBXA2R,PTGS1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Platelet activation",
+            "p-value": 0.0005717949105969484,
+            "overlapping genes": "TBXA2R,PTGS1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Serotonergic synapse",
+            "p-value": 0.0006373055040406711,
+            "overlapping genes": "GNB5,PTGS1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "CTSE,PTPRF,NAPSA,CTSV": [
+        {
+            "term": "Lysosome Homo sapiens hsa04142",
+            "p-value": 9.038289507704537e-07,
+            "overlapping genes": "NAPSA,CTSV,CTSE",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Lysosome",
+            "p-value": 0.00022692695888868865,
+            "overlapping genes": "NAPSA,CTSE",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "PRTN3,PRSS57,MPO": [],
+    "NGFR,NDN": [],
+    "PDE6H,PDE9A": [
+        {
+            "term": "Purine metabolism",
+            "p-value": 4.5900111177504293e-05,
+            "overlapping genes": "PDE6H,PDE9A",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Purine metabolism Homo sapiens hsa00230",
+            "p-value": 7.700055616667944e-05,
+            "overlapping genes": "PDE6H,PDE9A",
+            "database": "KEGG_2016"
+        }
+    ],
+    "CETP,LPL": [],
+    "RGPD1,RANGRF": [],
+    "PYCR1,ARG2": [
+        {
+            "term": "Arginine and proline metabolism",
+            "p-value": 6.124885469014406e-06,
+            "overlapping genes": "ARG2,PYCR1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arginine and proline metabolism Homo sapiens hsa00330",
+            "p-value": 6.124885469014406e-06,
+            "overlapping genes": "ARG2,PYCR1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Biosynthesis of amino acids Homo sapiens hsa01230",
+            "p-value": 1.350486567764394e-05,
+            "overlapping genes": "ARG2,PYCR1",
+            "database": "KEGG_2016"
+        }
+    ],
+    "MYZAP,RND1": [],
+    "ABCC4,CYP7A1": [
+        {
+            "term": "Bile secretion Homo sapiens hsa04976",
+            "p-value": 1.2424865305354247e-05,
+            "overlapping genes": "ABCC4,CYP7A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Bile secretion",
+            "p-value": 1.2779865329697893e-05,
+            "overlapping genes": "ABCC4,CYP7A1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "CNTNAP2,OXTR": [],
+    "RHOBTB1,KLHL13": [
+        {
+            "term": "Ubiquitin mediated proteolysis Homo sapiens hsa04120",
+            "p-value": 4.6580119344254854e-05,
+            "overlapping genes": "KLHL13,RHOBTB1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ubiquitin mediated proteolysis",
+            "p-value": 4.7265127657505554e-05,
+            "overlapping genes": "KLHL13,RHOBTB1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "GRAP2,GRB10": [],
+    "STON2,SYT3": [],
+    "DDN,MAGIX": [],
+    "TMEM176A,TMEM176B": []
+}

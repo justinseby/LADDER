@@ -1,0 +1,63 @@
+{
+    "LRP1B,LDB2,TERT,PRKAA2,DOK6,CHRNG,LGR6,RNF17,OTOF,PCSK5": {},
+    "ADAMTS20,COL23A1,CPN1,PCDH15,OTOG": {
+        "Extracellular Structure Organization ": {
+            "ID": "GO:0043062 ",
+            "Genes": "COL23A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029116843732961665,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "External Encapsulating Structure Organization ": {
+            "ID": "GO:0045229 ",
+            "Genes": "COL23A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029653074838543466,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Extracellular Matrix Organization ": {
+            "ID": "GO:0030198 ",
+            "Genes": "COL23A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007567062693350516,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CACNA1S,ANKRD23,MYBPC2,GABRP,GABRB2": {
+        "Anterograde Trans-Synaptic Signaling ": {
+            "ID": "GO:0098916 ",
+            "Genes": "GABRB2,GABRP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009658105071984863,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PBK,AURKB,TUBB3": {
+        "Regulation Of Mitotic Cytokinesis ": {
+            "ID": "GO:1902412 ",
+            "Genes": "AURKB",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CDC45": {
+        "DNA Replication Checkpoint Signaling ": {
+            "ID": "GO:0000076 ",
+            "Genes": "CDC45",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Unwinding Involved In DNA Replication ": {
+            "ID": "GO:0006268 ",
+            "Genes": "CDC45",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ATOX1": {},
+    "UCN2": {},
+    "": {}
+}

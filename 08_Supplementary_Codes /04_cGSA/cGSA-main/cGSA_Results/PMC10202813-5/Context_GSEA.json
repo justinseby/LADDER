@@ -1,0 +1,259 @@
+{
+    "APC2,AMH,CHRNG,KREMEN2,OLIG2,MNX1": {},
+    "LIN28B,BRSK2,NRG3,RTN4RL1,NLRP4,SIGIRR": {
+        "Axon Development ": {
+            "ID": "GO:0061564 ",
+            "Genes": "BRSK2,RTN4RL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00035915145937275825,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Response To External Stimulus ": {
+            "ID": "GO:0032102 ",
+            "Genes": "SIGIRR,RTN4RL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007787727931196428,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PCSK2,PCSK4,PCSK5": {
+        "Protein Processing ": {
+            "ID": "GO:0016485 ",
+            "Genes": "PCSK2,PCSK5,PCSK4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.95104560442106e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Maturation ": {
+            "ID": "GO:0051604 ",
+            "Genes": "PCSK2,PCSK5,PCSK4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.95104560442106e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Proteolysis ": {
+            "ID": "GO:0006508 ",
+            "Genes": "PCSK2,PCSK5,PCSK4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.451715461737471e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Insulin Processing ": {
+            "ID": "GO:0030070 ",
+            "Genes": "PCSK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GRIA4,DRD4": {
+        "Chemical Synaptic Transmission ": {
+            "ID": "GO:0007268 ",
+            "Genes": "DRD4,GRIA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018564274798258055,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Behavioral Fear Response ": {
+            "ID": "GO:0001662 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Smooth Muscle Cell Apoptotic Process ": {
+            "ID": "GO:0034392 ",
+            "Genes": "GRIA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Cocaine ": {
+            "ID": "GO:0042220 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Inhibitory Postsynaptic Potential ": {
+            "ID": "GO:0060080 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Dopamine Metabolic Process ": {
+            "ID": "GO:0042053 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Dopamine Uptake Involved In Synaptic Transmission ": {
+            "ID": "GO:0051584 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Arachidonate Transport ": {
+            "ID": "GO:1903963 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Arachidonic Acid Secretion ": {
+            "ID": "GO:0050482 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Histamine ": {
+            "ID": "GO:0034776 ",
+            "Genes": "DRD4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Muscle Cell Apoptotic Process ": {
+            "ID": "GO:0010656 ",
+            "Genes": "GRIA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Smooth Muscle Cell Apoptotic Process ": {
+            "ID": "GO:0034391 ",
+            "Genes": "GRIA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ADAMTS20,COL22A1": {
+        "Extracellular Structure Organization ": {
+            "ID": "GO:0043062 ",
+            "Genes": "COL22A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9429943903848518e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "External Encapsulating Structure Organization ": {
+            "ID": "GO:0045229 ",
+            "Genes": "COL22A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.997494833644614e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Extracellular Matrix Organization ": {
+            "ID": "GO:0030198 ",
+            "Genes": "COL22A1,ADAMTS20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.700055616667944e-05,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ABCB5,SLC9A3": {},
+    "SEMA3E,CNTN6": {
+        "Neuron Projection Guidance ": {
+            "ID": "GO:0097485 ",
+            "Genes": "CNTN6,SEMA3E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.813002436584448e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Axon Guidance ": {
+            "ID": "GO:0007411 ",
+            "Genes": "CNTN6,SEMA3E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.513022887676262e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Axonogenesis ": {
+            "ID": "GO:0007409 ",
+            "Genes": "CNTN6,SEMA3E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.789073909968437e-05,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PCDH15,LHCGR": {
+        "Equilibrioception ": {
+            "ID": "GO:0050957 ",
+            "Genes": "PCDH15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Reproductive System Development ": {
+            "ID": "GO:0061458 ",
+            "Genes": "LHCGR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Gonadotropin Stimulus ": {
+            "ID": "GO:0071371 ",
+            "Genes": "LHCGR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Inositol Phosphate Biosynthetic Process ": {
+            "ID": "GO:0060732 ",
+            "Genes": "LHCGR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "HUS1B": {
+        "Mitotic DNA Replication Checkpoint Signaling ": {
+            "ID": "GO:0033314 ",
+            "Genes": "HUS1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004499872571388355,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic DNA Integrity Checkpoint Signaling ": {
+            "ID": "GO:0044774 ",
+            "Genes": "HUS1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic intra-S DNA Damage Checkpoint Signaling ": {
+            "ID": "GO:0031573 ",
+            "Genes": "HUS1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Replication Checkpoint Signaling ": {
+            "ID": "GO:0000076 ",
+            "Genes": "HUS1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PRAME": {
+        "Negative Regulation Of Retinoic Acid Receptor Signaling Pathway ": {
+            "ID": "GO:0048387 ",
+            "Genes": "PRAME",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002999905873105514,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Retinoic Acid Receptor Signaling Pathway ": {
+            "ID": "GO:0048385 ",
+            "Genes": "PRAME",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "": {}
+}

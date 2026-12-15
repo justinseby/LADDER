@@ -1,0 +1,436 @@
+{
+    "ARC,CRHBP,XCR1,DNM3,RNF128,KCNQ5,KCNA5,RSPO3,SORCS3,ACKR2,CNR1,GPR18": [
+        {
+            "term": "Non-odorant GPCRs Mus musculus WP1396",
+            "p-value": 1.1971928879710297e-05,
+            "overlapping genes": "XCR1,CNR1,ACKR2,GPR18",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "GPCRs, Class A Rhodopsin-like Homo sapiens WP455",
+            "p-value": 1.253436841642725e-05,
+            "overlapping genes": "XCR1,CNR1,ACKR2,GPR18",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 1.6446058099453398e-05,
+            "overlapping genes": "DNM3,CRHBP,ARC,XCR1,RSPO3,ACKR2,SORCS3,GPR18",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GPCR Ligand Binding R-HSA-500792",
+            "p-value": 0.0001161005157646372,
+            "overlapping genes": "CRHBP,XCR1,ACKR2,GPR18",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Voltage Gated Potassium Channels R-HSA-1296072",
+            "p-value": 0.0002939497556798544,
+            "overlapping genes": "KCNA5,KCNQ5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G Protein-Coupled Receptor Signaling Pathway, Coupled To Cyclic Nucleotide Second Messenger (GO:0007187)",
+            "p-value": 0.00039784050239185316,
+            "overlapping genes": "XCR1,CNR1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Peptide Hormone Secretion (GO:0090276)",
+            "p-value": 0.00043035527752799174,
+            "overlapping genes": "CRHBP,KCNA5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Chemokine Receptors Bind Chemokines R-HSA-380108",
+            "p-value": 0.0004991438321826876,
+            "overlapping genes": "XCR1,ACKR2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By GPCR R-HSA-372790",
+            "p-value": 0.0005540375389939429,
+            "overlapping genes": "CRHBP,XCR1,ACKR2,GPR18",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Voltage-Gated Potassium Channel Complex (GO:0008076)",
+            "p-value": 0.0008469756722727654,
+            "overlapping genes": "KCNA5,KCNQ5",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Class A/1 (Rhodopsin-like Receptors) R-HSA-373076",
+            "p-value": 0.0008538834664060881,
+            "overlapping genes": "XCR1,ACKR2,GPR18",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GPCRs, Other Mus musculus WP41",
+            "p-value": 0.0009176063110616548,
+            "overlapping genes": "XCR1,CNR1",
+            "database": "WikiPathways_2016"
+        }
+    ],
+    "CD177,PRND,NOS2,LTA,PLP1,RNF112,CNTF,HBQ1,IL17RB": [
+        {
+            "term": "Cytokine-cytokine receptor interaction Homo sapiens hsa04060",
+            "p-value": 0.0001821178083201797,
+            "overlapping genes": "CNTF,LTA,IL17RB",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Heme Binding (GO:0020037)",
+            "p-value": 0.0006601646390790557,
+            "overlapping genes": "NOS2,HBQ1",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "IGFBP1,C6,GDF10,COL24A1,LPA,CR2,LIPE": [
+        {
+            "term": "Complement and Coagulation Cascades Mus musculus WP449",
+            "p-value": 0.00015455489350419234,
+            "overlapping genes": "CR2,C6",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Complement and Coagulation Cascades Homo sapiens WP558",
+            "p-value": 0.00017795777748118397,
+            "overlapping genes": "CR2,C6",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Complement and coagulation cascades Homo sapiens hsa04610",
+            "p-value": 0.0003193825184084565,
+            "overlapping genes": "CR2,C6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Adipogenesis genes Mus musculus WP447",
+            "p-value": 0.000835704547741178,
+            "overlapping genes": "GDF10,LIPE",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Adipogenesis Homo sapiens WP236",
+            "p-value": 0.0008618409605038339,
+            "overlapping genes": "GDF10,LIPE",
+            "database": "WikiPathways_2016"
+        }
+    ],
+    "INSM1,DCSTAMP,CAMK1G,DRP2,HIGD2B,UCP1": [],
+    "CYP1A1,TTPA,ADH1C,UGT3A2": [
+        {
+            "term": "Fatty Acid Omega Oxidation Homo sapiens WP206",
+            "p-value": 3.5965506045033277e-06,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Xenobiotic Metabolism",
+            "p-value": 3.9113839852410065e-06,
+            "overlapping genes": "ADH1C,TTPA,CYP1A1",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Biological Oxidations R-HSA-211859",
+            "p-value": 5.068249777865562e-06,
+            "overlapping genes": "ADH1C,CYP1A1,UGT3A2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Retinol metabolism Homo sapiens hsa00830",
+            "p-value": 6.213851458725652e-05,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450 Homo sapiens hsa00980",
+            "p-value": 7.846784163545818e-05,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemical carcinogenesis Homo sapiens hsa05204",
+            "p-value": 9.910029218076973e-05,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism R-HSA-1430728",
+            "p-value": 0.00010987236835452388,
+            "overlapping genes": "ADH1C,TTPA,CYP1A1,UGT3A2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Phase I - Functionalization Of Compounds R-HSA-211945",
+            "p-value": 0.00015959146051261374,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Fatty Acid Metabolism",
+            "p-value": 0.0003682384447551906,
+            "overlapping genes": "ADH1C,CYP1A1",
+            "database": "MSigDB_Hallmark_2020"
+        }
+    ],
+    "TNNC1,MYBPH,TCAP": [
+        {
+            "term": "Myogenesis",
+            "p-value": 9.851079184641641e-07,
+            "overlapping genes": "TNNC1,MYBPH,TCAP",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Skeletal Muscle Contraction (GO:0003009)",
+            "p-value": 2.5634718279486706e-06,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Muscle Contraction (GO:0006937)",
+            "p-value": 6.084403864684326e-06,
+            "overlapping genes": "TNNC1,MYBPH",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cardiac Muscle Tissue Morphogenesis (GO:0055008)",
+            "p-value": 6.968136336812062e-06,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cardiac Muscle Contraction (GO:0060048)",
+            "p-value": 7.911689670162182e-06,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Contraction Homo sapiens WP383",
+            "p-value": 1.0532210921470326e-05,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Striated Muscle Contraction Mus musculus WP216",
+            "p-value": 1.2283872799867457e-05,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Heart Contraction (GO:0060047)",
+            "p-value": 1.2283872799867457e-05,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Contraction (GO:0006941)",
+            "p-value": 2.3896007749647264e-05,
+            "overlapping genes": "TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Hypertrophy (GO:0014897)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Detection Of Muscle Stretch (GO:0035995)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Muscle Thin Filament Assembly (GO:0030240)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "TCAP",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CFAP45": [
+        {
+            "term": "AMP Binding (GO:0016208)",
+            "p-value": 0.0004999862257578379,
+            "overlapping genes": "CFAP45",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "NXF3": [],
+    "RAB27B": [
+        {
+            "term": "Platelet Dense Granule Membrane (GO:0031088)",
+            "p-value": 0.0002499917995416556,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Anterograde Axonal Protein Transport (GO:0099641)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Localization To Presynapse (GO:1905383)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Axo-Dendritic Protein Transport (GO:0099640)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Myosin V Binding (GO:0031489)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "trans-Golgi Network Transport Vesicle (GO:0030140)",
+            "p-value": 0.0007499814841592997,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Deregulation of Rab and Rab Effector Genes in Bladder Cancer Homo sapiens WP2291",
+            "p-value": 0.0007999806025552998,
+            "overlapping genes": "RAB27B",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Multivesicular Body Membrane (GO:0032585)",
+            "p-value": 0.00094997806231055,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Platelet Dense Granule (GO:0042827)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "RAB27B",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "CADM4": [
+        {
+            "term": "Regulation Of Response To Wounding (GO:1903034)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "CADM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cellular Response To Vascular Endothelial Growth Factor Stimulus (GO:1902548)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "CADM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Rac Protein Signal Transduction (GO:0035020)",
+            "p-value": 0.0007499814841592997,
+            "overlapping genes": "CADM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Vascular Endothelial Growth Factor Signaling Pathway (GO:1900746)",
+            "p-value": 0.00094997806231055,
+            "overlapping genes": "CADM4",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ASIC1": [
+        {
+            "term": "Protein Homotrimerization (GO:0070207)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "ASIC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Trimerization (GO:0070206)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "ASIC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To pH (GO:0071467)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "ASIC1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CNTN3": [],
+    "PKD2L1": [
+        {
+            "term": "Sensory Perception Of Sour Taste (GO:0050915)",
+            "p-value": 0.0003999883241497325,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium-Activated Potassium Channel Activity (GO:0015269)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cellular Response To Acidic pH (GO:0071468)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Muscle Alpha-Actinin Binding (GO:0051371)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Sensory Perception Of Taste (GO:0050909)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Acidic pH (GO:0010447)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Activated Cation Channel Activity (GO:0005227)",
+            "p-value": 0.0008999788927950273,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Detection Of Mechanical Stimulus (GO:0050982)",
+            "p-value": 0.0008999788927950273,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actinin Binding (GO:0042805)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cellular Response To pH (GO:0071467)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "PKD2L1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "MPZ": [
+        {
+            "term": "TP53 Regulates Transcription Of Additional Cell Death Genes With Uncertain Roles In P53-Dependent Apoptosis R-HSA-6803205",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "MPZ",
+            "database": "Reactome_2022"
+        }
+    ],
+    "": []
+}

@@ -1,0 +1,32 @@
+{
+    "PMC10202813-2": [
+        {
+            "Phenotype": "Negative Regulation of Cell Growth",
+            "Significant": 7.5,
+            "Genes": "CDKN2A,TP53,UBE2K,UBE2T,UCHL1",
+            "Candidate": "CDKN2A,TP53,UBE2K,UBE2T,UCHL1",
+            "Analysis": "The pathway \"Negative Regulation of Cell Growth\" is highly relevant to the background topic of therapy-resistant melanoma across multiple organs. Therapy resistance in melanoma is often associated with dysregulated cell growth and survival mechanisms. Key genes in this pathway, such as TP53 and CDKN2A, are well-known tumor suppressors that play critical roles in controlling cell cycle progression and apoptosis. Mutations or dysregulation of these genes are frequently observed in melanoma and are linked to therapy resistance by enabling unchecked proliferation and evasion of cell death. Additionally, UBE2K, UBE2T, and UCHL1 are involved in ubiquitin-mediated protein degradation, a process that can influence the stability of proteins critical for cell growth regulation, including oncogenes and tumor suppressors. The interplay between these genes and their roles in maintaining cellular homeostasis aligns with the mechanisms underlying therapy resistance in melanoma, such as the evasion of growth suppression and apoptosis. Therefore, the pathway's functional roles strongly intersect with the biological processes implicated in the background topic, justifying a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Negative Regulation Of Cell Growth ",
+                    "Enriched Genes": "CDKN2A,TP53",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Ras protein signal transduction",
+            "Significant": 7.5,
+            "Genes": "FGF1,MYO9B,NRAS,RAC1,SH3BP1",
+            "Candidate": "BRAF,FGF1,MYO9B,NRAS,RAC1",
+            "Analysis": "The Ras protein signal transduction pathway is highly relevant to the background topic of therapy-resistant melanoma across multiple organs. Ras signaling is a critical pathway in cellular proliferation, differentiation, and survival, processes that are often dysregulated in melanoma. NRAS, a key gene in this pathway, is one of the most frequently mutated genes in melanoma, and its mutations are strongly associated with therapy resistance and disease progression. Additionally, RAC1, another gene in the pathway, has been implicated in melanoma metastasis and resistance mechanisms through its role in cytoskeletal remodeling and cell migration. FGF1 is known to contribute to tumor angiogenesis and survival, which are essential for melanoma progression and resistance to therapy. SH3BP1 and MYO9B, while less directly studied in melanoma, are involved in cellular signaling and cytoskeletal dynamics, which may indirectly contribute to therapy resistance mechanisms. Overall, the pathway's functions align closely with the biological processes underlying therapy-resistant melanoma, warranting a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Ras Protein Signal Transduction ",
+                    "Enriched Genes": "NRAS,MYO9B,RAC1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

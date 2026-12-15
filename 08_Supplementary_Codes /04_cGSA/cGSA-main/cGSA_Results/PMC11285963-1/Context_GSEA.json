@@ -1,0 +1,1258 @@
+{
+    "PKP3,KRT6A,CDH3,EVPL,KRT7,POU5F1,RHOD,PLEC,RNF39,KRT19,ISG15,KRT17,SPRR3,OASL,KRT18,SFN,KRT16,KRT8": {
+        "Intermediate Filament ": {
+            "ID": "GO:0005882 ",
+            "Genes": "KRT18,KRT17,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.612762594053776e-16,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Intermediate Filament Cytoskeleton ": {
+            "ID": "GO:0045111 ",
+            "Genes": "KRT18,KRT17,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1476509044510636e-15,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Keratin Filament ": {
+            "ID": "GO:0045095 ",
+            "Genes": "KRT18,KRT17,KRT16,KRT8,KRT7,KRT6A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.701548345411441e-13,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Polymeric Cytoskeletal Fiber ": {
+            "ID": "GO:0099513 ",
+            "Genes": "KRT18,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8609112088694732e-09,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Intermediate Filament Organization ": {
+            "ID": "GO:0045109 ",
+            "Genes": "KRT19,KRT17,KRT16,KRT7,KRT6A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2377813930104e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cadherin Binding ": {
+            "ID": "GO:0045296 ",
+            "Genes": "CDH3,KRT18,SFN,PKP3,EVPL,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.481212482220103e-07,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Wound Healing ": {
+            "ID": "GO:0042060 ",
+            "Genes": "SPRR3,EVPL,KRT6A,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.958041836369585e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cornified Envelope ": {
+            "ID": "GO:0001533 ",
+            "Genes": "SPRR3,PKP3,EVPL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.386404770139251e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Keratinocyte Differentiation ": {
+            "ID": "GO:0030216 ",
+            "Genes": "SPRR3,KRT16,EVPL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.873802755637764e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Supramolecular Fiber Organization ": {
+            "ID": "GO:0097435 ",
+            "Genes": "KRT19,KRT17,KRT16,KRT7,KRT6A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.902957216468361e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epithelium Development ": {
+            "ID": "GO:0060429 ",
+            "Genes": "KRT19,KRT17,KRT16,KRT6A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.51017838964625e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytoskeleton ": {
+            "ID": "GO:0005856 ",
+            "Genes": "KRT17,KRT16,KRT8,KRT7,EVPL,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.607732326719018e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Epidermal Cell Differentiation ": {
+            "ID": "GO:0009913 ",
+            "Genes": "SPRR3,KRT16,EVPL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4751882567420537e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skin Development ": {
+            "ID": "GO:0043588 ",
+            "Genes": "SPRR3,KRT16,EVPL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9572170641587585e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cadherin Binding Involved In Cell-Cell Adhesion ": {
+            "ID": "GO:0098641 ",
+            "Genes": "KRT18,PKP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010321185160705684,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Establishment Of Skin Barrier ": {
+            "ID": "GO:0061436 ",
+            "Genes": "KRT16,SFN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012963563814508892,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skin Epidermis Development ": {
+            "ID": "GO:0098773 ",
+            "Genes": "KRT16,SFN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001590322318968525,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epithelial Cell Differentiation ": {
+            "ID": "GO:0030855 ",
+            "Genes": "KRT19,KRT17,KRT16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021325896706951106,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell-Substrate Junction Assembly ": {
+            "ID": "GO:0007044 ",
+            "Genes": "RHOD,PLEC",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002851929338387316,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Morphogenesis Of An Epithelium ": {
+            "ID": "GO:0002009 ",
+            "Genes": "KRT16,KRT6A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00030615524060429166,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Adherens Junction ": {
+            "ID": "GO:0005912 ",
+            "Genes": "CDH3,KRT18,PKP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00031064113801607774,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cell-Cell Adhesion Mediator Activity ": {
+            "ID": "GO:0098632 ",
+            "Genes": "KRT18,PKP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006758731147824064,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "B3GNT3,LAMB3,ITGB6,B3GNT7,ITGB4,LAD1,LAMC2,SDC1,EPHA2,COL14A1,COL17A1,OGN": {
+        "Collagen-Containing Extracellular Matrix ": {
+            "ID": "GO:0062023 ",
+            "Genes": "COL17A1,LAMB3,COL14A1,OGN,LAMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5619918964419588e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Epidermis Development ": {
+            "ID": "GO:0008544 ",
+            "Genes": "COL17A1,LAMB3,LAMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5853207730829946e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "UDP-galactose:beta-N-acetylglucosamine Beta-1,3-Galactosyltransferase Activity ": {
+            "ID": "GO:0008499 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8095491252897406e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Beta-1,3-Galactosyltransferase Activity ": {
+            "ID": "GO:0048531 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9910033177640367e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cell-Matrix Adhesion ": {
+            "ID": "GO:0007160 ",
+            "Genes": "COL17A1,ITGB4,ITGB6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.342362216616459e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Keratan Sulfate Biosynthetic Process ": {
+            "ID": "GO:0018146 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.450012056424365e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Keratan Sulfate Metabolic Process ": {
+            "ID": "GO:0042339 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4656194172606244e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "UDP-galactosyltransferase Activity ": {
+            "ID": "GO:0035250 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.6111289598260925e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cell-Substrate Junction ": {
+            "ID": "GO:0030055 ",
+            "Genes": "COL17A1,ITGB4,ITGB6,EPHA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.541977395431048e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cell-Substrate Junction Assembly ": {
+            "ID": "GO:0007044 ",
+            "Genes": "COL17A1,ITGB4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001236647340066097,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Acetylglucosaminyltransferase Activity ": {
+            "ID": "GO:0008375 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025416386531107297,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "O-glycan Processing ": {
+            "ID": "GO:0016266 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00026710895227871097,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycosaminoglycan Biosynthetic Process ": {
+            "ID": "GO:0006024 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005354125163723767,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skin Development ": {
+            "ID": "GO:0043588 ",
+            "Genes": "ITGB4,EPHA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007353984087050349,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sulfur Compound Biosynthetic Process ": {
+            "ID": "GO:0044272 ",
+            "Genes": "B3GNT7,B3GNT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007791063560372328,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "LGALS3,SLC2A1,SERPINB5,MMP7,PPARG,PDK4,MUC1,HMGA1,LGALS4,MUC5AC,FABP4": {
+        "Nuclear Retinoid X Receptor Binding ": {
+            "ID": "GO:0046965 ",
+            "Genes": "HMGA1,PPARG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.234519196297719e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Nuclear Retinoic Acid Receptor Binding ": {
+            "ID": "GO:0042974 ",
+            "Genes": "HMGA1,PPARG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.723204414400794e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Long-Chain Fatty Acid Transport ": {
+            "ID": "GO:0015909 ",
+            "Genes": "FABP4,PPARG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.9138361411835e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Transport ": {
+            "ID": "GO:0015908 ",
+            "Genes": "FABP4,PPARG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019125062201490235,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Insulin ": {
+            "ID": "GO:0032868 ",
+            "Genes": "SLC2A1,PPARG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008279436780256868,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "WFDC2,AGR2,ANXA10,ANXA2,AHNAK2,S100A10,S100A4,S100A6,S100A11": {
+        "Regulation Of Plasma Membrane Repair ": {
+            "ID": "GO:1905684 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7986799164027146e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Collagen-Containing Extracellular Matrix ": {
+            "ID": "GO:0062023 ",
+            "Genes": "ANXA2,S100A6,S100A4,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3929117674095194e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Membrane Raft Organization ": {
+            "ID": "GO:0031579 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.633405632897404e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cadherin Binding Involved In Cell-Cell Adhesion ": {
+            "ID": "GO:0098641 ",
+            "Genes": "ANXA2,S100A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4394349832130377e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of Protein Processing ": {
+            "ID": "GO:0010954 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.405659800132413e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Membrane Assembly ": {
+            "ID": "GO:0071709 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012548254326066126,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell-Cell Adhesion Mediator Activity ": {
+            "ID": "GO:0098632 ",
+            "Genes": "ANXA2,S100A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016099400163033776,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Cell Development ": {
+            "ID": "GO:0060284 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002359142900662674,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Serine-Type Endopeptidase Inhibitor Activity ": {
+            "ID": "GO:0004867 ",
+            "Genes": "ANXA2,WFDC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002451086696044955,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Exocytosis ": {
+            "ID": "GO:0017157 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025447657793138006,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Binding ": {
+            "ID": "GO:0005509 ",
+            "Genes": "ANXA2,S100A6,ANXA10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003990491679410481,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of Cell-Substrate Adhesion ": {
+            "ID": "GO:0010811 ",
+            "Genes": "AGR2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004401618893536392,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Secretion By Cell ": {
+            "ID": "GO:1903532 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046527396164461245,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vesicle Organization ": {
+            "ID": "GO:0016050 ",
+            "Genes": "ANXA2,S100A10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007700799168795737,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CCL19,CXCL12,CXCL17,CCL21,CXCL13": {
+        "Cellular Response To Cytokine Stimulus ": {
+            "ID": "GO:0071345 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 3.534875499600486e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemokine Activity ": {
+            "ID": "GO:0008009 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2218938765061173e-10,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Negative Regulation Of Dendritic Cell Apoptotic Process ": {
+            "ID": "GO:2000669 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.499521489242453e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemokine Receptor Binding ": {
+            "ID": "GO:0042379 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7241728214287142e-10,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chemokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0070098 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9565010351605567e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Chemokine ": {
+            "ID": "GO:1990869 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.40618354645594e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Dendritic Cell Apoptotic Process ": {
+            "ID": "GO:2000668 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.296761533789729e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Leukocyte Apoptotic Process ": {
+            "ID": "GO:2000107 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2366948659152855e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of T Cell Migration ": {
+            "ID": "GO:2000406 ",
+            "Genes": "CXCL12,CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7221502471564355e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine Activity ": {
+            "ID": "GO:0005125 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.011814503744661e-08,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "CCR Chemokine Receptor Binding ": {
+            "ID": "GO:0048020 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.902731670425784e-08,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Lymphocyte Chemotaxis ": {
+            "ID": "GO:0048247 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.902731670425784e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0019221 ",
+            "Genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3184293394587967e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neutrophil Chemotaxis ": {
+            "ID": "GO:0030593 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.085084406819135e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Granulocyte Chemotaxis ": {
+            "ID": "GO:0071621 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.640464975888469e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neutrophil Migration ": {
+            "ID": "GO:1990266 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.456117369869983e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine Receptor Binding ": {
+            "ID": "GO:0005126 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2040164998000132e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Glycoprotein Biosynthetic Process ": {
+            "ID": "GO:0010559 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2481312594056116e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Prostaglandin E ": {
+            "ID": "GO:0034695 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2481312594056116e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of T Cell Chemotaxis ": {
+            "ID": "GO:0010820 ",
+            "Genes": "CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2966149429844506e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "G Protein-Coupled Receptor Binding ": {
+            "ID": "GO:0001664 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3226922374520366e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of Glycoprotein Biosynthetic Process ": {
+            "ID": "GO:0010560 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.895617501090222e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T Cell Chemotaxis ": {
+            "ID": "GO:0010819 ",
+            "Genes": "CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.895617501090222e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "CXCR Chemokine Receptor Binding ": {
+            "ID": "GO:0045236 ",
+            "Genes": "CXCL12,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.9914892032562716e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of Lymphocyte Migration ": {
+            "ID": "GO:2000403 ",
+            "Genes": "CXCL12,CCL21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.9914892032562716e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Lymphocyte Chemotaxis ": {
+            "ID": "GO:0140131 ",
+            "Genes": "CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.789684747717526e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Adhesion Mediated By Integrin ": {
+            "ID": "GO:0033630 ",
+            "Genes": "CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.789684747717526e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of ERK1 And ERK2 Cascade ": {
+            "ID": "GO:0070374 ",
+            "Genes": "CCL21,CXCL17,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.957299430972609e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Monocyte Chemotaxis ": {
+            "ID": "GO:0090026 ",
+            "Genes": "CXCL12,CXCL17",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.6376412565148e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Neutrophil Chemotaxis ": {
+            "ID": "GO:0090023 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.6376412565148e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Dendritic Cell Migration ": {
+            "ID": "GO:0036336 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.6376412565148e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Ketone ": {
+            "ID": "GO:1901654 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.482777500558207e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Granulocyte Chemotaxis ": {
+            "ID": "GO:0071624 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0479927398842361e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Neutrophil Migration ": {
+            "ID": "GO:1902624 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2623316154643204e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T Cell Migration ": {
+            "ID": "GO:2000404 ",
+            "Genes": "CXCL12,CCL21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2623316154643204e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Motility ": {
+            "ID": "GO:2000147 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3094192259133266e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Monocyte Chemotaxis ": {
+            "ID": "GO:0090025 ",
+            "Genes": "CXCL12,CXCL17",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4965390725403082e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Neutrophil Chemotaxis ": {
+            "ID": "GO:0090022 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4965390725403082e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of GTPase Activity ": {
+            "ID": "GO:0043547 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.554008287277043e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Inflammatory Response ": {
+            "ID": "GO:0006954 ",
+            "Genes": "CCL21,CCL19,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5941299352535763e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Phosphatidylinositol 3-Kinase Activity ": {
+            "ID": "GO:0043552 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.621089789622037e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of ERK1 And ERK2 Cascade ": {
+            "ID": "GO:0070372 ",
+            "Genes": "CCL21,CXCL17,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.761477545745104e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Chemotaxis ": {
+            "ID": "GO:0050920 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8850777419928716e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Alcohol ": {
+            "ID": "GO:0097305 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0245119936613775e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Lipid Kinase Activity ": {
+            "ID": "GO:0090218 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1689044409521838e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Locomotion ": {
+            "ID": "GO:0040017 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1689044409521838e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Mononuclear Cell Migration ": {
+            "ID": "GO:0071677 ",
+            "Genes": "CXCL12,CXCL17",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3182535919118327e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Phosphatidylinositol 3-Kinase Activity ": {
+            "ID": "GO:0043551 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.796026355283031e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Sequestering Of Calcium Ion ": {
+            "ID": "GO:0051283 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1392977135267624e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of MAPK Cascade ": {
+            "ID": "GO:0043410 ",
+            "Genes": "CCL21,CXCL17,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.603866663981897e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Receptor-Mediated Endocytosis ": {
+            "ID": "GO:0048259 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.691309211142404e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lymphocyte Migration ": {
+            "ID": "GO:0072676 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.084035796971542e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Monocyte Chemotaxis ": {
+            "ID": "GO:0002548 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.287810296328655e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Receptor-Mediated Endocytosis ": {
+            "ID": "GO:0048260 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.496523613857176e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Chemotaxis ": {
+            "ID": "GO:0050921 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.710174260680587e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell Chemotaxis ": {
+            "ID": "GO:0060326 ",
+            "Genes": "CXCL12,CCL21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.0956786529959696e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Leukocyte Chemotaxis ": {
+            "ID": "GO:0002690 ",
+            "Genes": "CXCL12,CXCL17",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.117906252798429e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Type II Interferon ": {
+            "ID": "GO:0071346 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010656620364947746,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of JNK Cascade ": {
+            "ID": "GO:0046330 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014520749739458026,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Endocytosis ": {
+            "ID": "GO:0045807 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001528690500520884,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Type II Interferon ": {
+            "ID": "GO:0034341 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015677309135435125,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Interleukin-1 ": {
+            "ID": "GO:0071347 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016072595624248964,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Transmembrane Import Into Cytosol ": {
+            "ID": "GO:0097553 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001687780974099025,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Interleukin-1 ": {
+            "ID": "GO:0070555 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017702535507589228,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Plasma Membrane Bounded Cell Projection Assembly ": {
+            "ID": "GO:0120034 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018976182576342223,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Adhesion ": {
+            "ID": "GO:0045785 ",
+            "Genes": "CXCL12,CCL21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018976182576342223,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Kinase B Signaling ": {
+            "ID": "GO:0051897 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021196318119144034,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cellular Process ": {
+            "ID": "GO:0048522 ",
+            "Genes": "CXCL12,CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024926903453647973,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Homeostasis ": {
+            "ID": "GO:0055074 ",
+            "Genes": "CXCL12,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025498813828150007,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Activation Of GTPase Activity ": {
+            "ID": "GO:0090630 ",
+            "Genes": "CCL21,CXCL13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025498813828150007,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Kinase Activity ": {
+            "ID": "GO:0033674 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002650830977784653,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Stress-Activated MAPK Cascade ": {
+            "ID": "GO:0032874 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002702032877114542,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Tumor Necrosis Factor ": {
+            "ID": "GO:0034612 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002858545209370448,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of JNK Cascade ": {
+            "ID": "GO:0046328 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029653074838543466,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "T Cell Activation ": {
+            "ID": "GO:0042110 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003019414394328804,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Protein Kinase Activity ": {
+            "ID": "GO:0045859 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003469668760434559,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Tumor Necrosis Factor ": {
+            "ID": "GO:0071356 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003469668760434559,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Macromolecule Biosynthetic Process ": {
+            "ID": "GO:0010557 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000364647899802241,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Motility ": {
+            "ID": "GO:2000145 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003706380001080789,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Protein Kinase B Signaling ": {
+            "ID": "GO:0051896 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00045288908464819556,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intracellular Calcium Ion Homeostasis ": {
+            "ID": "GO:0006874 ",
+            "Genes": "CXCL12,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00047302321038342524,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Kinase Activity ": {
+            "ID": "GO:0045860 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005145857959825348,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Response To External Stimulus ": {
+            "ID": "GO:0032103 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005876843981730204,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of I-kappaB kinase/NF-kappaB Signaling ": {
+            "ID": "GO:0043123 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007481824272377489,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Hydrolase Activity ": {
+            "ID": "GO:0051345 ",
+            "Genes": "CCL21,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007567062693350516,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intracellular Monoatomic Cation Homeostasis ": {
+            "ID": "GO:0030003 ",
+            "Genes": "CXCL12,CCL19",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008810115609596226,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ST14,SEMA3B,CBLC,MST1R": {
+        "Regulation Of MAP Kinase Activity ": {
+            "ID": "GO:0043405 ",
+            "Genes": "CBLC,MST1R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019179291595455188,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GSTP1,CYP3A5,CYP2S1,ADH1B": {
+        "Retinoic Acid 4-Hydroxylase Activity ": {
+            "ID": "GO:0008401 ",
+            "Genes": "CYP2S1,CYP3A5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0794527804927066e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Prostanoid Metabolic Process ": {
+            "ID": "GO:0006692 ",
+            "Genes": "CYP2S1,GSTP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5965506045033277e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Prostaglandin Metabolic Process ": {
+            "ID": "GO:0006693 ",
+            "Genes": "CYP2S1,GSTP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.302551397787678e-05,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GJB3,CLDN4,TJP3,TACSTD2": {
+        "Bicellular Tight Junction ": {
+            "ID": "GO:0005923 ",
+            "Genes": "CLDN4,TJP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.668965258161824e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Tight Junction ": {
+            "ID": "GO:0070160 ",
+            "Genes": "CLDN4,TJP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012756409906586723,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Apical Junction Complex ": {
+            "ID": "GO:0043296 ",
+            "Genes": "CLDN4,TJP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016579685908668418,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Negative Regulation Of Morphogenesis Of An Epithelium ": {
+            "ID": "GO:1905331 ",
+            "Genes": "TACSTD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "C7,CLU,SPARCL1": {
+        "Protein Import ": {
+            "ID": "GO:0017038 ",
+            "Genes": "CLU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Binding ": {
+            "ID": "GO:0005509 ",
+            "Genes": "SPARCL1,CLU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008850312734855209,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Membrane Attack Complex ": {
+            "ID": "GO:0005579 ",
+            "Genes": "C7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Cellular_Component_2023"
+        }
+    },
+    "CEACAM6,CEACAM5": {
+        "Negative Regulation Of Anoikis ": {
+            "ID": "GO:2000811 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.999712805941452e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Anoikis ": {
+            "ID": "GO:2000209 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0499576120173647e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterophilic Cell-Cell Adhesion Via Plasma Membrane Cell Adhesion Molecules ": {
+            "ID": "GO:0007157 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.879887297967333e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Homophilic Cell Adhesion Via Plasma Membrane Adhesion Molecules ": {
+            "ID": "GO:0007156 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.849871227708247e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell-Cell Adhesion Via Plasma-Membrane Adhesion Molecules ": {
+            "ID": "GO:0098742 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.353050039303835e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Apoptotic Process ": {
+            "ID": "GO:0043066 ",
+            "Genes": "CEACAM6,CEACAM5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005796186286799575,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "KLK6,FA2H": {
+        "Galactolipid Biosynthetic Process ": {
+            "ID": "GO:0019375 ",
+            "Genes": "FA2H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Galactosylceramide Biosynthetic Process ": {
+            "ID": "GO:0006682 ",
+            "Genes": "FA2H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Plasma Membrane Raft Organization ": {
+            "ID": "GO:0044857 ",
+            "Genes": "FA2H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycosylceramide Biosynthetic Process ": {
+            "ID": "GO:0046476 ",
+            "Genes": "FA2H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Galactosylceramide Metabolic Process ": {
+            "ID": "GO:0006681 ",
+            "Genes": "FA2H",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PTX3,CRP": {},
+    "ERN2,IGSF9": {
+        "IRE1-mediated Unfolded Protein Response ": {
+            "ID": "GO:0036498 ",
+            "Genes": "ERN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PCSK1,SCG5": {},
+    "DUOXA2,DUOX2": {
+        "Positive Regulation Of Locomotion ": {
+            "ID": "GO:0040017 ",
+            "Genes": "DUOXA2,DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1749324410696155e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Motility ": {
+            "ID": "GO:2000145 ",
+            "Genes": "DUOXA2,DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.751501804618285e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Motility ": {
+            "ID": "GO:2000147 ",
+            "Genes": "DUOXA2,DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001215513671055798,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hydrogen Peroxide Biosynthetic Process ": {
+            "ID": "GO:0050665 ",
+            "Genes": "DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "NAD(P)H Oxidase H2O2-forming Activity ": {
+            "ID": "GO:0016174 ",
+            "Genes": "DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Superoxide-Generating NAD(P)H Oxidase Activity ": {
+            "ID": "GO:0016175 ",
+            "Genes": "DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of Cellular Process ": {
+            "ID": "GO:0048522 ",
+            "Genes": "DUOXA2,DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008806282507761117,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Thyroid Hormone Generation ": {
+            "ID": "GO:0006590 ",
+            "Genes": "DUOX2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "TRIM31,TRIM29": {},
+    "S100A14,S100A16": {
+        "Calcium Ion Binding ": {
+            "ID": "GO:0005509 ",
+            "Genes": "S100A16,S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029843054621864836,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Metal Ion Binding ": {
+            "ID": "GO:0046872 ",
+            "Genes": "S100A16,S100A14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006773166678273024,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    }
+}

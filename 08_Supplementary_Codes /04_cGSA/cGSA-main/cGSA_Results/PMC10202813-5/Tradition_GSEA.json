@@ -1,0 +1,225 @@
+{
+    "APC2,AMH,CHRNG,KREMEN2,OLIG2,MNX1": [],
+    "LIN28B,BRSK2,NRG3,RTN4RL1,NLRP4,SIGIRR": [
+        {
+            "term": "Axon Development (GO:0061564)",
+            "p-value": 0.00035915145937275825,
+            "overlapping genes": "BRSK2,RTN4RL1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Response To External Stimulus (GO:0032102)",
+            "p-value": 0.0007787727931196428,
+            "overlapping genes": "SIGIRR,RTN4RL1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PCSK2,PCSK4,PCSK5": [
+        {
+            "term": "Protein Processing (GO:0016485)",
+            "p-value": 1.95104560442106e-07,
+            "overlapping genes": "PCSK2,PCSK5,PCSK4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Maturation (GO:0051604)",
+            "p-value": 1.95104560442106e-07,
+            "overlapping genes": "PCSK2,PCSK5,PCSK4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Proteolysis (GO:0006508)",
+            "p-value": 4.451715461737471e-06,
+            "overlapping genes": "PCSK2,PCSK5,PCSK4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Insulin Processing (GO:0030070)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "PCSK2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GRIA4,DRD4": [
+        {
+            "term": "Chemical Synaptic Transmission (GO:0007268)",
+            "p-value": 0.00018564274798258055,
+            "overlapping genes": "DRD4,GRIA4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Behavioral Fear Response (GO:0001662)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Smooth Muscle Cell Apoptotic Process (GO:0034392)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "GRIA4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Cocaine (GO:0042220)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Inhibitory Postsynaptic Potential (GO:0060080)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Dopamine Metabolic Process (GO:0042053)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Dopamine Uptake Involved In Synaptic Transmission (GO:0051584)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Arachidonate Transport (GO:1903963)",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Arachidonic Acid Secretion (GO:0050482)",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Histamine (GO:0034776)",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "DRD4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Muscle Cell Apoptotic Process (GO:0010656)",
+            "p-value": 0.0008997988691311835,
+            "overlapping genes": "GRIA4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Smooth Muscle Cell Apoptotic Process (GO:0034391)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "GRIA4",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ADAMTS20,COL22A1": [
+        {
+            "term": "Extracellular Structure Organization (GO:0043062)",
+            "p-value": 2.9429943903848518e-05,
+            "overlapping genes": "COL22A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "External Encapsulating Structure Organization (GO:0045229)",
+            "p-value": 2.997494833644614e-05,
+            "overlapping genes": "COL22A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Extracellular Matrix Organization (GO:0030198)",
+            "p-value": 7.700055616667944e-05,
+            "overlapping genes": "COL22A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ABCB5,SLC9A3": [],
+    "SEMA3E,CNTN6": [
+        {
+            "term": "Neuron Projection Guidance (GO:0097485)",
+            "p-value": 3.813002436584448e-05,
+            "overlapping genes": "CNTN6,SEMA3E",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Axon Guidance (GO:0007411)",
+            "p-value": 5.513022887676262e-05,
+            "overlapping genes": "CNTN6,SEMA3E",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Axonogenesis (GO:0007409)",
+            "p-value": 8.789073909968437e-05,
+            "overlapping genes": "CNTN6,SEMA3E",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PCDH15,LHCGR": [
+        {
+            "term": "Equilibrioception (GO:0050957)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "PCDH15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Reproductive System Development (GO:0061458)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "LHCGR",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Gonadotropin Stimulus (GO:0071371)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "LHCGR",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Inositol Phosphate Biosynthetic Process (GO:0060732)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "LHCGR",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "HUS1B": [
+        {
+            "term": "Mitotic DNA Replication Checkpoint Signaling (GO:0033314)",
+            "p-value": 0.0004499872571388355,
+            "overlapping genes": "HUS1B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Mitotic DNA Integrity Checkpoint Signaling (GO:0044774)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "HUS1B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Mitotic intra-S DNA Damage Checkpoint Signaling (GO:0031573)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "HUS1B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "DNA Replication Checkpoint Signaling (GO:0000076)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "HUS1B",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PRAME": [
+        {
+            "term": "Negative Regulation Of Retinoic Acid Receptor Signaling Pathway (GO:0048387)",
+            "p-value": 0.0002999905873105514,
+            "overlapping genes": "PRAME",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Retinoic Acid Receptor Signaling Pathway (GO:0048385)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "PRAME",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "": []
+}

@@ -1,0 +1,207 @@
+{
+    "PKP3,KRT6A,CDH3,EVPL,KRT7,POU5F1,RHOD,PLEC,RNF39,KRT19,ISG15,KRT17,SPRR3,OASL,KRT18,SFN,KRT16,KRT8": [
+        {
+            "term": "Estrogen signaling pathway",
+            "p-value": 5.48066995986922e-06,
+            "overlapping genes": "KRT19,KRT18,KRT17,KRT16",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "B3GNT3,LAMB3,ITGB6,B3GNT7,ITGB4,LAD1,LAMC2,SDC1,EPHA2,COL14A1,COL17A1,OGN": [
+        {
+            "term": "ECM-receptor interaction Homo sapiens hsa04512",
+            "p-value": 7.925770444196451e-10,
+            "overlapping genes": "LAMB3,ITGB4,SDC1,LAMC2,ITGB6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction",
+            "p-value": 8.43137597887153e-10,
+            "overlapping genes": "LAMB3,ITGB4,SDC1,LAMC2,ITGB6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway Homo sapiens hsa04151",
+            "p-value": 1.0044000578796757e-06,
+            "overlapping genes": "LAMB3,ITGB4,LAMC2,ITGB6,EPHA2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PI3K-Akt signaling pathway",
+            "p-value": 1.2589289198061586e-06,
+            "overlapping genes": "LAMB3,ITGB4,LAMC2,ITGB6,EPHA2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion",
+            "p-value": 4.4222155484694755e-06,
+            "overlapping genes": "LAMB3,ITGB4,LAMC2,ITGB6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 4.692569926731969e-06,
+            "overlapping genes": "LAMB3,ITGB4,LAMC2,ITGB6",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Human papillomavirus infection",
+            "p-value": 4.5582804806105045e-05,
+            "overlapping genes": "LAMB3,ITGB4,LAMC2,ITGB6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC)",
+            "p-value": 0.0008240453340764276,
+            "overlapping genes": "ITGB4,ITGB6",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arrhythmogenic right ventricular cardiomyopathy (ARVC) Homo sapiens hsa05412",
+            "p-value": 0.0008702128240442448,
+            "overlapping genes": "ITGB4,ITGB6",
+            "database": "KEGG_2016"
+        }
+    ],
+    "LGALS3,SLC2A1,SERPINB5,MMP7,PPARG,PDK4,MUC1,HMGA1,LGALS4,MUC5AC,FABP4": [
+        {
+            "term": "PPAR signaling pathway Homo sapiens hsa03320",
+            "p-value": 0.0006323237618724635,
+            "overlapping genes": "FABP4,PPARG",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "PPAR signaling pathway",
+            "p-value": 0.0009576257501889189,
+            "overlapping genes": "FABP4,PPARG",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "WFDC2,AGR2,ANXA10,ANXA2,AHNAK2,S100A10,S100A4,S100A6,S100A11": [],
+    "CCL19,CXCL12,CXCL17,CCL21,CXCL13": [
+        {
+            "term": "Chemokine signaling pathway Homo sapiens hsa04062",
+            "p-value": 3.673434055319633e-08,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cytokine-cytokine receptor interaction Homo sapiens hsa04060",
+            "p-value": 1.490998028080072e-07,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cytokine-cytokine receptor interaction",
+            "p-value": 2.20024002901396e-07,
+            "overlapping genes": "CXCL12,CXCL17,CCL19,CXCL13",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "NF-kappa B signaling pathway Homo sapiens hsa04064",
+            "p-value": 9.667426634256938e-07,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemokine signaling pathway",
+            "p-value": 9.27603704505172e-06,
+            "overlapping genes": "CXCL12,CCL19,CXCL13",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "NF-kappa B signaling pathway",
+            "p-value": 0.00025498813828150007,
+            "overlapping genes": "CXCL12,CCL19",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "ST14,SEMA3B,CBLC,MST1R": [],
+    "GSTP1,CYP3A5,CYP2S1,ADH1B": [
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450 Homo sapiens hsa00980",
+            "p-value": 1.632739461127567e-10,
+            "overlapping genes": "ADH1B,CYP2S1,GSTP1,CYP3A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Retinol metabolism Homo sapiens hsa00830",
+            "p-value": 1.3073922133898457e-07,
+            "overlapping genes": "ADH1B,CYP2S1,CYP3A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Drug metabolism - cytochrome P450 Homo sapiens hsa00982",
+            "p-value": 1.5679806305116078e-07,
+            "overlapping genes": "ADH1B,GSTP1,CYP3A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Chemical carcinogenesis Homo sapiens hsa05204",
+            "p-value": 2.6490353704884586e-07,
+            "overlapping genes": "ADH1B,GSTP1,CYP3A5",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Metabolism of xenobiotics by cytochrome P450",
+            "p-value": 6.407608088156329e-05,
+            "overlapping genes": "CYP2S1,GSTP1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 0.0009048408123560446,
+            "overlapping genes": "ADH1B,CYP2S1,CYP3A5",
+            "database": "KEGG_2016"
+        }
+    ],
+    "GJB3,CLDN4,TJP3,TACSTD2": [
+        {
+            "term": "Tight junction Homo sapiens hsa04530",
+            "p-value": 0.00028511362048358496,
+            "overlapping genes": "CLDN4,TJP3",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Tight junction",
+            "p-value": 0.00041127799138912876,
+            "overlapping genes": "CLDN4,TJP3",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "C7,CLU,SPARCL1": [
+        {
+            "term": "Complement and coagulation cascades Homo sapiens hsa04610",
+            "p-value": 4.6096477584224155e-05,
+            "overlapping genes": "C7,CLU",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Complement and coagulation cascades",
+            "p-value": 5.7255629992687093e-05,
+            "overlapping genes": "C7,CLU",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "CEACAM6,CEACAM5": [],
+    "KLK6,FA2H": [],
+    "PTX3,CRP": [],
+    "ERN2,IGSF9": [],
+    "PCSK1,SCG5": [],
+    "DUOXA2,DUOX2": [
+        {
+            "term": "Thyroid hormone synthesis Homo sapiens hsa04918",
+            "p-value": 1.2424865305354247e-05,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Thyroid hormone synthesis",
+            "p-value": 1.313986545409361e-05,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "TRIM31,TRIM29": [],
+    "S100A14,S100A16": []
+}

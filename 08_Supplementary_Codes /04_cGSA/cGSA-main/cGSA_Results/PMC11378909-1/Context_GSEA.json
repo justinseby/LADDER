@@ -1,0 +1,3048 @@
+{
+    "TMOD3,SOCS4,ALMS1,GPR161,IPMK,NF1,BCL2L11,RASAL2,ARRB1,XPR1,FEM1C,BRAF,ARHGEF12,FRS2,SOS1,DOCK4,SYNJ1,ARHGAP5,FER,CBL,PHLPP2,PIGN,USP46,LIFR,PPP1R12A,IRS4,TMOD2,LRP1,IL6ST,SOCS5,HTR2C,ROBO1,PAK3,MYLK,TNIK,LPP,TRAF6,NFATC3,MTMR4,SMAP1,MDN1,VPS13C,MAPK10,PAK2,PTPN11,ARHGAP21,EDA,VWA8,SRGAP2,PIK3C2A,ABCC1,JAK1,AVL9,ADAM19,SSH1,PSTPIP2,PGAP1,GARNL3,ABLIM1,SYNGAP1,SRGAP3,DOCK1,LTB4R2,RASA3,SASH1,PPP1R12B,KIDINS220,RAF1,WDR48,RAPGEF5,LEPR,ADAM22": {
+        "Regulation Of MAPK Cascade ": {
+            "ID": "GO:0043408 ",
+            "Genes": "NF1,TNIK,RAF1,PAK3,PAK2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0008451712183096103,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0019221 ",
+            "Genes": "FER,TRAF6,LEPR,PTPN11,LIFR,IL6ST,SOS1,CBL,SOCS5,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7453574742607813e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Cytokine Stimulus ": {
+            "ID": "GO:0071345 ",
+            "Genes": "FER,TRAF6,LEPR,PTPN11,LIFR,IL6ST,SOS1,CBL,SOCS5,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4954732422329384e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epidermal Growth Factor Receptor Signaling Pathway ": {
+            "ID": "GO:0007173 ",
+            "Genes": "BRAF,PTPN11,CBL,PIK3C2A,SOS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.734768512642987e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fc-epsilon Receptor Signaling Pathway ": {
+            "ID": "GO:0038095 ",
+            "Genes": "MAPK10,FER,TRAF6,SOS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.075077866026606e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "ERBB Signaling Pathway ": {
+            "ID": "GO:0038127 ",
+            "Genes": "BRAF,PTPN11,PIK3C2A,SOS1,CBL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4476260272975085e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fc Receptor Signaling Pathway ": {
+            "ID": "GO:0038093 ",
+            "Genes": "MAPK10,FER,TRAF6,SOS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1734259897215924e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Modification Process ": {
+            "ID": "GO:0036211 ",
+            "Genes": "MAPK10,FER,PPP1R12A,PGAP1,PTPN11,BRAF,TNIK,MTMR4,PAK3,PAK2,SSH1,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.067660530345707e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Intracellular Signal Transduction ": {
+            "ID": "GO:1902531 ",
+            "Genes": "ARHGAP21,ARHGEF12,TRAF6,TNIK,SRGAP3,PAK3,ARHGAP5,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1301168332959045e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Interleukin-6-Mediated Signaling Pathway ": {
+            "ID": "GO:0070102 ",
+            "Genes": "FER,IL6ST,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2466844253637381e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylinositol Biosynthetic Process ": {
+            "ID": "GO:0006661 ",
+            "Genes": "SYNJ1,PIGN,MTMR4,PIK3C2A,SOCS5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7497460331755134e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Lectin ": {
+            "ID": "GO:1990858 ",
+            "Genes": "TRAF6,PAK3,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.158901702481721e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Stimulatory C-type Lectin Receptor Signaling Pathway ": {
+            "ID": "GO:0002223 ",
+            "Genes": "TRAF6,PAK3,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.158901702481721e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway ": {
+            "ID": "GO:0007169 ",
+            "Genes": "FER,IRS4,PTPN11,FRS2,PAK3,PIK3C2A,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.24088096082882e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Interleukin-6 ": {
+            "ID": "GO:0071354 ",
+            "Genes": "FER,IL6ST,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.522893668556878e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylinositol Metabolic Process ": {
+            "ID": "GO:0046488 ",
+            "Genes": "PGAP1,SYNJ1,PIK3C2A,MTMR4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.832058722716469e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Innate Immune Response Activating Cell Surface Receptor Signaling Pathway ": {
+            "ID": "GO:0002220 ",
+            "Genes": "TRAF6,PAK3,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001693722427413636,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Phosphorylation ": {
+            "ID": "GO:0001934 ",
+            "Genes": "LEPR,PTPN11,BRAF,ARRB1,TNIK,RAF1,PAK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00041129094685324406,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Smooth Muscle Tissue Development ": {
+            "ID": "GO:0048745 ",
+            "Genes": "NF1,MYLK",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00045263232550293614,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Axonogenesis ": {
+            "ID": "GO:0050770 ",
+            "Genes": "PAK3,PAK2,ROBO1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046431898126753974,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Insulin Receptor Signaling Pathway ": {
+            "ID": "GO:0008286 ",
+            "Genes": "FER,IRS4,PIK3C2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000647436269275984,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0051056 ",
+            "Genes": "ARHGAP21,ARHGEF12,SRGAP3,ARHGAP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008694562985420358,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of MAPK Cascade ": {
+            "ID": "GO:0043410 ",
+            "Genes": "HTR2C,PTPN11,BRAF,ARRB1,RAF1,ROBO1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008749612804672062,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphorylation ": {
+            "ID": "GO:0016310 ",
+            "Genes": "MAPK10,FER,BRAF,TNIK,PAK3,PAK2,JAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008826243082393685,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "TNKS,DYRK2,POLK,ATRX,HLTF,USP34,SEC14L1,ANAPC1,SMC4,FOXN2,PIAS1,SMG1,ZDHHC23,MTMR9,RIC1,ATXN7,BTAF1,MKI67,TTC3,TEP1,POLI,MOSPD2,PIKFYVE,CDC14B,SATB2,LIG3,HELB,PIAS3,SMC2,MYBL1,RNF144A,CFAP97,TRIM66,CENPF,ZNF764,POLA1,ZNF518B,SHPRH,UBE2V1,TTF2,ATM,ATR,RBL2,SH3PXD2B,MBTD1,PTAR1,TRRAP,MMS22L,CEP152,LARP4,SNX30,CBX5,RECQL,NPAT,G2E3,SMC5,SENP7,SMC1A,CEP350,RAD54B,ATP13A3,MON2,ASPM,CENPE,ACTL10,PRKDC,ARL10,ZNF618,KNTC1,RICTOR,NEMF": {
+        "DNA Damage Response ": {
+            "ID": "GO:0006974 ",
+            "Genes": "SHPRH,SMG1,CBX5,DYRK2,TRRAP,PRKDC,ATRX,RECQL,SMC5,SMC1A,POLA1,HELB,HLTF,POLI,ATM,ATR",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 3.0591745174043154e-13,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intrinsic Apoptotic Signaling Pathway In Response To DNA Damage ": {
+            "ID": "GO:0008630 ",
+            "Genes": "DYRK2,PRKDC,ATM",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.0007025701573374969,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Metabolic Process ": {
+            "ID": "GO:0006259 ",
+            "Genes": "POLA1,HELB,TRRAP,PRKDC,HLTF,ATRX,RECQL,POLI,LIG3,ATM,SMC1A,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.7995219794876754e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Repair ": {
+            "ID": "GO:0006281 ",
+            "Genes": "POLA1,TRRAP,PRKDC,HLTF,ATRX,RECQL,POLI,LIG3,ATM,UBE2V1,SMC1A,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.2776601939914605e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Double-Strand Break Repair ": {
+            "ID": "GO:0006302 ",
+            "Genes": "MBTD1,POLA1,MMS22L,PRKDC,RECQL,LIG3,ATM,SMC5,RAD54B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.003653606033638e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Serine Phosphorylation ": {
+            "ID": "GO:0018105 ",
+            "Genes": "PIKFYVE,SMG1,DYRK2,TNKS,PRKDC,ATM,RICTOR,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.859516983515464e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Double-Strand Break Repair Via Homologous Recombination ": {
+            "ID": "GO:0000724 ",
+            "Genes": "MBTD1,MMS22L,ATRX,RECQL,LIG3,SMC5,RAD54B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3297581724822685e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Recombinational Repair ": {
+            "ID": "GO:0000725 ",
+            "Genes": "MBTD1,MMS22L,RECQL,LIG3,SMC5,RAD54B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0932767059796464e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Serine Modification ": {
+            "ID": "GO:0018209 ",
+            "Genes": "SMG1,DYRK2,TNKS,PRKDC,ATM,RICTOR,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.034453746164804e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Chromosome Segregation ": {
+            "ID": "GO:0051983 ",
+            "Genes": "SMC5,MKI67,SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.798724806445166e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Kinetochore Assembly ": {
+            "ID": "GO:0051382 ",
+            "Genes": "CENPE,CENPF,KNTC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.54629695036879e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of DNA Metabolic Process ": {
+            "ID": "GO:0051052 ",
+            "Genes": "SMG1,HELB,TRRAP,ATXN7,SMC5,UBE2V1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.181412131521999e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Localization To Chromosome ": {
+            "ID": "GO:0034502 ",
+            "Genes": "MMS22L,TNKS,ATRX,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2097155682736579e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Double-Strand Break Repair Via Nonhomologous End Joining ": {
+            "ID": "GO:0006303 ",
+            "Genes": "POLA1,PRKDC,SMC5,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3369130866008912e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Localization To Chromosome, Telomeric Region ": {
+            "ID": "GO:0070198 ",
+            "Genes": "TNKS,ATRX,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8917705058591048e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Chromosome Segregation ": {
+            "ID": "GO:0051984 ",
+            "Genes": "SMC5,SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3668850292685725e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cellular Response To Stress ": {
+            "ID": "GO:0080135 ",
+            "Genes": "TRRAP,ATXN7,ATM,UBE2V1,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.922999173373023e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic Sister Chromatid Segregation ": {
+            "ID": "GO:0000070 ",
+            "Genes": "CENPE,KNTC1,SMC1A,SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.6779269631626244e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Cycle Process ": {
+            "ID": "GO:0090068 ",
+            "Genes": "ATRX,SMC5,SMC4,CDC14B,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.26463039389348e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Telomere Organization ": {
+            "ID": "GO:0032200 ",
+            "Genes": "PRKDC,ATRX,ATM,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.41437278010608e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of DNA Repair ": {
+            "ID": "GO:0006282 ",
+            "Genes": "MBTD1,TRRAP,ATXN7,UBE2V1,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.562137365018703e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Telomere Maintenance ": {
+            "ID": "GO:0000723 ",
+            "Genes": "PRKDC,SMC5,ATM,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010002318281220824,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Spindle Assembly Checkpoint Signaling ": {
+            "ID": "GO:0071173 ",
+            "Genes": "CENPF,KNTC1,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010511515842229564,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic Spindle Assembly Checkpoint Signaling ": {
+            "ID": "GO:0007094 ",
+            "Genes": "CENPF,KNTC1,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010511515842229564,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic Spindle Checkpoint Signaling ": {
+            "ID": "GO:0071174 ",
+            "Genes": "CENPF,KNTC1,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010511515842229564,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Mitotic Metaphase/Anaphase Transition ": {
+            "ID": "GO:0045841 ",
+            "Genes": "CENPF,KNTC1,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013177273000718559,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Polyubiquitination ": {
+            "ID": "GO:0000209 ",
+            "Genes": "RNF144A,SHPRH,TNKS,TTC3,UBE2V1,ANAPC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015122278800460285,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Telomere Maintenance Via Telomerase ": {
+            "ID": "GO:0032212 ",
+            "Genes": "TNKS,ATM,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019748957670473097,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Chromosome Organization ": {
+            "ID": "GO:2001252 ",
+            "Genes": "ATRX,SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00021668677686643235,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sister Chromatid Segregation ": {
+            "ID": "GO:0000819 ",
+            "Genes": "KNTC1,SMC1A,SMC4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023705292254257046,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Mitotic Cell Cycle Phase Transition ": {
+            "ID": "GO:1901990 ",
+            "Genes": "CENPE,CENPF,KNTC1,CDC14B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002485803577724237,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Chromosome Condensation ": {
+            "ID": "GO:0060623 ",
+            "Genes": "SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025794373721271563,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Chromosome Condensation ": {
+            "ID": "GO:1905821 ",
+            "Genes": "SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025794373721271563,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Telomere Maintenance Via Telomere Lengthening ": {
+            "ID": "GO:1904358 ",
+            "Genes": "TNKS,ATM,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002586182672889904,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Telomere Maintenance ": {
+            "ID": "GO:0032204 ",
+            "Genes": "SMG1,ATRX,SMC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033080677823591555,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Lysine Modification ": {
+            "ID": "GO:0018205 ",
+            "Genes": "PIAS3,SENP7,SMC5,PIAS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034943517952004444,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Sumoylation ": {
+            "ID": "GO:0033235 ",
+            "Genes": "PIAS3,PIAS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004401618893536392,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA-templated DNA Replication Maintenance Of Fidelity ": {
+            "ID": "GO:0045005 ",
+            "Genes": "MMS22L,ATRX,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00047782785171347563,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic Nuclear Division ": {
+            "ID": "GO:0140014 ",
+            "Genes": "KNTC1,SMC1A,SMC4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005466354763987162,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Kinetochore Organization ": {
+            "ID": "GO:0051383 ",
+            "Genes": "CENPE,CENPF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005489398561006515,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Sumoylation ": {
+            "ID": "GO:0016925 ",
+            "Genes": "PIAS3,SMC5,PIAS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005832900407260156,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Replication Fork Processing ": {
+            "ID": "GO:0031297 ",
+            "Genes": "MMS22L,ATRX,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005832900407260156,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Telomere Maintenance Via Telomerase ": {
+            "ID": "GO:0032210 ",
+            "Genes": "TNKS,ATM,ATR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007901086851781953,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Chromosome Separation ": {
+            "ID": "GO:1905818 ",
+            "Genes": "SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008014221236830578,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Strand Elongation Involved In DNA Replication ": {
+            "ID": "GO:0006271 ",
+            "Genes": "POLA1,LIG3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008014221236830578,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "V(D)J Recombination ": {
+            "ID": "GO:0033151 ",
+            "Genes": "PRKDC,LIG3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008014221236830578,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Telomere Maintenance ": {
+            "ID": "GO:0032206 ",
+            "Genes": "TNKS,ATRX,ATM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008363582502382255,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Chromosome Separation ": {
+            "ID": "GO:1905820 ",
+            "Genes": "SMC4,SMC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009449631056544972,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ASH1L,PEX1,KMT2D,PHF6,ZNF384,UBXN7,AMER1,MED21,ZMYND11,HIPK1,EZH1,PBRM1,LANCL1,SETD7,TET1,BOD1L1,NCOR1,MED1,MED13L,RNMT,ATP11C,PHC1,TRIM33,SMARCC1,KAT6B,MED14,MYSM1,CCNT1,ZNF215,RNF111,UBN2,SPEN,BAZ2A,MED12L,PJA2,CDK13,CHD7,ZNF740,ZNF318,SFMBT2,KMT2C,TET3,KMT2A,CHD9,BRWD3,USP37,OGT,ASXL2,ZBTB43,NSD1,KDM1B,NR1D2,ZNF81,CSTF2,AFF4,KDM7A,SMARCA2,CHD6,ANKRD42,TBRG1,MBD5,REST,EPB41L5,PHF8": {
+        "Chromatin Organization ": {
+            "ID": "GO:0006325 ",
+            "Genes": "SMARCC1,PBRM1,PHC1,CHD7,SETD7,CHD6,TET1,BAZ2A,SMARCA2,MYSM1,REST,KAT6B,EZH1",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 2.399548033318069e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0006357 ",
+            "Genes": "KMT2D,CCNT1,KMT2A,KDM1B,KMT2C,CHD6,ZBTB43,PHF6,MYSM1,MED12L,PHF8,MED14,NSD1,ZNF740,SPEN,MED1,SMARCC1,PBRM1,TET1,NR1D2,SMARCA2,REST,NCOR1,MED21,TET3,ASXL2,ZNF215,CDK13,OGT,BRWD3,KDM7A,EZH1,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.423901609119388e-17,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045893 ",
+            "Genes": "KMT2D,CCNT1,KMT2A,KDM1B,KMT2C,CHD6,MYSM1,MED12L,PHF8,MED14,NSD1,RNF111,MED1,SMARCC1,TET1,NR1D2,SMARCA2,REST,KAT6B,MED21,TET3,ZNF318,ASXL2,CDK13,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0779652481245056e-14,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0006355 ",
+            "Genes": "KMT2D,CCNT1,KMT2A,CHD7,ZBTB43,BAZ2A,PHF8,MED14,NSD1,RNF111,ZNF740,SPEN,MED1,SMARCC1,PBRM1,NR1D2,ASH1L,SMARCA2,REST,NCOR1,KAT6B,MED21,ZNF318,ZNF215,ZMYND11,OGT,BRWD3,KDM7A,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2565418582853891e-13,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chromatin Remodeling ": {
+            "ID": "GO:0006338 ",
+            "Genes": "SMARCC1,PBRM1,REST,PHC1,CHD7,SETD7,CHD6,TET1,BAZ2A,SMARCA2,MYSM1,EZH1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.020721044634524e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0045944 ",
+            "Genes": "MED1,KMT2D,CCNT1,KMT2A,KDM1B,KMT2C,CHD6,TET1,NR1D2,SMARCA2,MYSM1,MED12L,PHF8,MED14,MED21,TET3,ASXL2,CDK13,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.559143857892605e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045892 ",
+            "Genes": "SPEN,MED1,KDM1B,TET1,NR1D2,BAZ2A,SMARCA2,PHF6,REST,NCOR1,KAT6B,NSD1,ZNF318,ZMYND11,OGT,EZH1,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4318060089610941e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Nucleic Acid-Templated Transcription ": {
+            "ID": "GO:1903508 ",
+            "Genes": "MED1,SMARCC1,KMT2A,NR1D2,SMARCA2,PHF8,MED14,REST,KAT6B,NSD1,ZNF318,OGT,RNF111",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.887700525972704e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transcription Elongation By RNA Polymerase II ": {
+            "ID": "GO:0034243 ",
+            "Genes": "MED1,MED14,CCNT1,MED21,ZMYND11,CDK13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6769443885801438e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Stem Cell Population Maintenance ": {
+            "ID": "GO:1902459 ",
+            "Genes": "SMARCC1,REST,TET1,SMARCA2,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.726775640148084e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Transcription Elongation By RNA Polymerase II ": {
+            "ID": "GO:0032968 ",
+            "Genes": "MED1,MED14,CCNT1,MED21,CDK13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.507538790820266e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0000122 ",
+            "Genes": "SPEN,MED1,KDM1B,TET1,NR1D2,SMARCA2,PHF6,REST,NCOR1,NSD1,OGT,EZH1,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.119578297919752e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Stem Cell Population Maintenance ": {
+            "ID": "GO:2000036 ",
+            "Genes": "SMARCC1,REST,TET1,SMARCA2,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.637641437175613e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA-templated Transcription, Elongation ": {
+            "ID": "GO:0032786 ",
+            "Genes": "MED1,MED14,CCNT1,MED21,CDK13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.637641437175613e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Histone H3-K4 Methylation ": {
+            "ID": "GO:0051568 ",
+            "Genes": "KMT2D,KMT2A,KMT2C,BOD1L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3517819251037633e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Histone Lysine Methylation ": {
+            "ID": "GO:0034968 ",
+            "Genes": "KMT2D,KMT2A,KMT2C,BOD1L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.205060697151062e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterochromatin Organization ": {
+            "ID": "GO:0070828 ",
+            "Genes": "KMT2D,SETD7,BAZ2A,EZH1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.208899318504008e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Gene Expression ": {
+            "ID": "GO:0010468 ",
+            "Genes": "MED1,KMT2D,SFMBT2,CHD7,CHD6,NR1D2,BAZ2A,ASH1L,SMARCA2,AFF4,REST,KAT6B,NSD1,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0155478124596237e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Nucleic Acid-Templated Transcription ": {
+            "ID": "GO:1903506 ",
+            "Genes": "KMT2D,REST,KAT6B,NSD1,CHD7,NR1D2,BAZ2A,ASH1L,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3000429725649795e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Nucleic Acid-Templated Transcription ": {
+            "ID": "GO:1903507 ",
+            "Genes": "SPEN,REST,NCOR1,KAT6B,ZNF318,NR1D2,ZMYND11,SMARCA2,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.394320231441954e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Nucleotide-Excision Repair ": {
+            "ID": "GO:2000819 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.708882666316403e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Developmental Process ": {
+            "ID": "GO:0051094 ",
+            "Genes": "SMARCC1,PBRM1,REST,TET1,SMARCA2,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.996733911235259e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Heterochromatin Formation ": {
+            "ID": "GO:0031452 ",
+            "Genes": "TET1,PHF8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001001773411518344,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterochromatin Formation ": {
+            "ID": "GO:0031507 ",
+            "Genes": "KMT2D,BAZ2A,EZH1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014506114180439216,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Metaphase/Anaphase Transition Of Cell Cycle ": {
+            "ID": "GO:1902099 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014506114180439216,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of G0 To G1 Transition ": {
+            "ID": "GO:0070316 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001592035232275284,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Myoblast Differentiation ": {
+            "ID": "GO:0045663 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024336656727177135,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Lymphocyte Differentiation ": {
+            "ID": "GO:0045621 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00026304650987746833,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hemopoiesis ": {
+            "ID": "GO:0030097 ",
+            "Genes": "KMT2A,HIPK1,CDK13,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00030850330268500343,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Differentiation ": {
+            "ID": "GO:0045595 ",
+            "Genes": "SMARCC1,PBRM1,REST,NR1D2,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003818861765398607,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Developmental Process ": {
+            "ID": "GO:0051093 ",
+            "Genes": "SMARCC1,TET1,SMARCA2,OGT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00041240133140586007,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transforming Growth Factor Beta Receptor Signaling Pathway ": {
+            "ID": "GO:0017015 ",
+            "Genes": "TET1,OGT,RNF111,TRIM33",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00044184759865141017,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T Cell Differentiation ": {
+            "ID": "GO:0045580 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00045827997631098575,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Mitotic Metaphase/Anaphase Transition ": {
+            "ID": "GO:0030071 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005183450664787606,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Gene Expression, Epigenetic ": {
+            "ID": "GO:0045814 ",
+            "Genes": "KMT2D,BAZ2A,EZH1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005832323658016302,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Transcription Initiation By RNA Polymerase II ": {
+            "ID": "GO:0060261 ",
+            "Genes": "MED1,MED14,MED21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006175325154121532,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Myoblast Differentiation ": {
+            "ID": "GO:0045661 ",
+            "Genes": "PBRM1,SMARCC1,SMARCA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006899403049097444,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Polymerase II Preinitiation Complex Assembly ": {
+            "ID": "GO:0051123 ",
+            "Genes": "MED1,MED14,MED21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007675482934822753,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA-templated Transcription Initiation ": {
+            "ID": "GO:2000144 ",
+            "Genes": "MED1,MED14,MED21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007675482934822753,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transcription Initiation By RNA Polymerase II ": {
+            "ID": "GO:0060260 ",
+            "Genes": "MED1,MED14,MED21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008083479151376057,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Transcription Preinitiation Complex Assembly ": {
+            "ID": "GO:0070897 ",
+            "Genes": "MED1,MED14,MED21",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008940277238204347,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Hemopoiesis ": {
+            "ID": "GO:1903706 ",
+            "Genes": "KAT6B,MYSM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00089483639284657,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "KLF6,HOXB4,CPS1,PARD3B,PTPN13,SMAD3,PROX1,LCOR,SMAD5,BMPR2,NCOA3,EIF4EBP2,PBX1,LRP6,PRKAA2,YAP1,WWC2,AKAP11,TEAD1,IGDCC4,MOB1B,NFAT5,PKD2,ETV3,PPARA,FNIP2,PPARGC1B,FZD5,TANC2,NCOA2,ATP8A1,LRP4,KLF12,FOXO3,TAOK1,DOCK7,ETS1,PKN2,PTPRG,LRIG1,GSK3B,FAT1,ZBED4,PRTG,HIPK2,PTPN14,PPM1E,CSNK1G1,PTPN4,SP1,TRPS1,NCOA6,CYP51A1,PRKAB2,DCHS1,LATS1,TGFBR3,VGLL3,PTPRM,E2F7,PRKAA1,TP53INP1": {
+        "Positive Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0045944 ",
+            "Genes": "YAP1,NCOA2,NFAT5,BMPR2,SMAD3,FZD5,NCOA6,NCOA3,PROX1,FOXO3,PKD2,SMAD5,ETS1,PBX1,HIPK2,LRP6,KLF6,HOXB4,PPARA,TEAD1,PPARGC1B,E2F7,ZBED4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1888609510333968e-15,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045893 ",
+            "Genes": "YAP1,NFAT5,PRKAA1,BMPR2,FOXO3,PKD2,ETS1,LRP6,TP53INP1,TEAD1,PPARGC1B,E2F7,ZBED4,NCOA2,SMAD3,FZD5,NCOA6,NCOA3,PROX1,SMAD5,PBX1,HIPK2,KLF6,HOXB4,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.616450498238327e-15,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0006357 ",
+            "Genes": "YAP1,NFAT5,BMPR2,WWC2,FOXO3,PKD2,ETS1,LRP6,TRPS1,TEAD1,FNIP2,PPARGC1B,E2F7,ZBED4,NCOA2,KLF12,SMAD3,FZD5,NCOA6,NCOA3,PROX1,ETV3,SMAD5,PBX1,HIPK2,KLF6,HOXB4,LCOR,PPARA,VGLL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1737655221099956e-14,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0006355 ",
+            "Genes": "YAP1,NFAT5,PRKAA1,WWC2,FOXO3,ETS1,LRP6,TRPS1,TP53INP1,TEAD1,PPARGC1B,E2F7,NCOA2,KLF12,SMAD3,NCOA6,PROX1,ETV3,SMAD5,PBX1,HIPK2,KLF6,HOXB4,LCOR,PPARA,VGLL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.040817809832727e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hippo Signaling ": {
+            "ID": "GO:0035329 ",
+            "Genes": "YAP1,LATS1,MOB1B,DCHS1,TEAD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4597911819010483e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Nucleic Acid-Templated Transcription ": {
+            "ID": "GO:1903508 ",
+            "Genes": "YAP1,PRKAA1,SMAD3,NCOA6,FOXO3,SMAD5,ETS1,HIPK2,LRP6,KLF6,TP53INP1,PPARA,TEAD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2562487581919642e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Modification Process ": {
+            "ID": "GO:0036211 ",
+            "Genes": "GSK3B,PRKAA1,BMPR2,PRKAA2,PTPRM,PTPN13,PPM1E,HIPK2,PTPRG,LATS1,TAOK1,PKN2,FNIP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1625399895465996e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Phosphorylation ": {
+            "ID": "GO:0006468 ",
+            "Genes": "TGFBR3,LATS1,GSK3B,PRKAA1,BMPR2,PRKAA2,TAOK1,PKN2,FNIP2,HIPK2,CSNK1G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.433157045534895e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of miRNA Transcription ": {
+            "ID": "GO:1902893 ",
+            "Genes": "SMAD3,PPARA,FOXO3,ETS1,TEAD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0689670367374147e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Acetylation ": {
+            "ID": "GO:1901985 ",
+            "Genes": "PRKAA1,PRKAA2,TAOK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.351371782046063e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Cell Population Proliferation ": {
+            "ID": "GO:0008285 ",
+            "Genes": "TGFBR3,BMPR2,SMAD3,TP53INP1,PROX1,PKD2,PTPN14,ETS1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3965483923111246e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Liver Development ": {
+            "ID": "GO:0001889 ",
+            "Genes": "TGFBR3,PROX1,PKD2,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.078040689370286e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Protein Modification Process ": {
+            "ID": "GO:0031400 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,PTPN13,LRP6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.308887968417488e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Nutrient Levels ": {
+            "ID": "GO:0031669 ",
+            "Genes": "PRKAB2,PRKAA1,BMPR2,PRKAA2,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.308887968417488e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Epithelial Cell Apoptotic Process ": {
+            "ID": "GO:1904036 ",
+            "Genes": "YAP1,PRKAA1,PRKAA2,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.709221211595564e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cellular Catabolic Process ": {
+            "ID": "GO:0031331 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,TP53INP1,FOXO3,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.9934066897451545e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphorylation ": {
+            "ID": "GO:0016310 ",
+            "Genes": "LATS1,GSK3B,PRKAA1,BMPR2,PRKAA2,TAOK1,PKN2,FNIP2,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.554904140460146e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Microtubule Cytoskeleton Organization ": {
+            "ID": "GO:0070507 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,TAOK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.035873131220634e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Multicellular Organismal Process ": {
+            "ID": "GO:0051241 ",
+            "Genes": "GSK3B,BMPR2,CYP51A1,DOCK7,WWC2,LRP4,PTPRG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.175632063867622e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Microtubule-Based Process ": {
+            "ID": "GO:0032886 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,TAOK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.77846193733406e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytoplasmic Sequestering Of Protein ": {
+            "ID": "GO:0051220 ",
+            "Genes": "LATS1,PTPRM,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.935402970401364e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of miRNA Transcription ": {
+            "ID": "GO:1902895 ",
+            "Genes": "SMAD3,FOXO3,ETS1,TEAD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.435188835906888e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of miRNA Metabolic Process ": {
+            "ID": "GO:2000630 ",
+            "Genes": "SMAD3,FOXO3,ETS1,TEAD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5975153966283793e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0000122 ",
+            "Genes": "YAP1,KLF12,SMAD3,TRPS1,WWC2,LCOR,PROX1,FOXO3,PPARA,FNIP2,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9925053799216455e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Autophagy ": {
+            "ID": "GO:0010508 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,TP53INP1,FOXO3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0255631284078202e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Macromolecule Metabolic Process ": {
+            "ID": "GO:0010605 ",
+            "Genes": "YAP1,GSK3B,PRKAA1,PRKAA2,SMAD3,SMAD5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3810094891097015e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Starvation ": {
+            "ID": "GO:0009267 ",
+            "Genes": "PRKAA1,BMPR2,PRKAA2,FOXO3,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.448374860635153e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hepaticobiliary System Development ": {
+            "ID": "GO:0061008 ",
+            "Genes": "TGFBR3,PROX1,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.8064428636545826e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Cycle ": {
+            "ID": "GO:0045787 ",
+            "Genes": "PKN2,PROX1,PKD2,LRP6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.919124008017534e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway ": {
+            "ID": "GO:0007178 ",
+            "Genes": "TGFBR3,BMPR2,SMAD3,SMAD5,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.164574028136742e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Catabolic Process ": {
+            "ID": "GO:0009895 ",
+            "Genes": "PRKAA1,CYP51A1,PPARA,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.354703375907516e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ventricular Septum Morphogenesis ": {
+            "ID": "GO:0060412 ",
+            "Genes": "TGFBR3,BMPR2,PROX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.868531923192397e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hepatocyte Differentiation ": {
+            "ID": "GO:0070365 ",
+            "Genes": "PROX1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.398472243329423e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lipid Droplet Disassembly ": {
+            "ID": "GO:1905691 ",
+            "Genes": "PRKAA1,PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.398472243329423e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Autophagy ": {
+            "ID": "GO:0010506 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,FZD5,TP53INP1,FOXO3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010060716732424376,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neuron Development ": {
+            "ID": "GO:0048666 ",
+            "Genes": "GSK3B,TAOK1,DOCK7,PTPRM,PBX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001018002997391765,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Serine Phosphorylation ": {
+            "ID": "GO:0018105 ",
+            "Genes": "LATS1,GSK3B,PKN2,HIPK2,CSNK1G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012997081964353233,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Localization ": {
+            "ID": "GO:1903829 ",
+            "Genes": "YAP1,GSK3B,PRKAA1,PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014046225607114744,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Gene Expression ": {
+            "ID": "GO:0010468 ",
+            "Genes": "YAP1,NCOA2,GSK3B,PRKAA1,BMPR2,PRKAA2,SMAD3,WWC2,PROX1,SMAD5,ETS1,PPARGC1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015215065657342994,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Endothelial Cell Migration ": {
+            "ID": "GO:0010594 ",
+            "Genes": "BMPR2,PTPRM,PROX1,ETS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001606485666674845,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Serine Modification ": {
+            "ID": "GO:0018209 ",
+            "Genes": "LATS1,GSK3B,PKN2,HIPK2,CSNK1G1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016376652683949705,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Chemical Stress ": {
+            "ID": "GO:0062197 ",
+            "Genes": "PRKAA1,PRKAA2,FOXO3,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016782013908741525,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Nutrient Levels ": {
+            "ID": "GO:0031667 ",
+            "Genes": "PRKAA1,PRKAB2,PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017298435789061796,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Multicellular Organismal Process ": {
+            "ID": "GO:0051240 ",
+            "Genes": "NCOA2,PRKAB2,PRKAA1,BMPR2,SMAD3,NCOA3,PPARGC1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018937228347360273,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Adipose Tissue Development ": {
+            "ID": "GO:1904179 ",
+            "Genes": "NCOA2,PRKAA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019658095723117602,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Venous Blood Vessel Development ": {
+            "ID": "GO:0060841 ",
+            "Genes": "BMPR2,PROX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019658095723117602,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lymphatic Endothelial Cell Differentiation ": {
+            "ID": "GO:0060836 ",
+            "Genes": "BMPR2,PROX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019658095723117602,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ventricular Septum Development ": {
+            "ID": "GO:0003281 ",
+            "Genes": "TGFBR3,BMPR2,PROX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020445675387769746,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Cellular Process ": {
+            "ID": "GO:0048523 ",
+            "Genes": "BMPR2,SMAD3,TP53INP1,PROX1,PKD2,PTPN14,ETS1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024234360359722633,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Oxygen-Containing Compound ": {
+            "ID": "GO:1901701 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,NCOA3,LCOR,PKD2,PPM1E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00025365234090008517,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Glycolytic Process ": {
+            "ID": "GO:0006110 ",
+            "Genes": "PRKAA1,PRKAA2,PPARA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002582634811033408,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Organ Growth ": {
+            "ID": "GO:0046620 ",
+            "Genes": "LATS1,WWC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00026158482125483696,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045892 ",
+            "Genes": "YAP1,KLF12,SMAD3,TRPS1,WWC2,LCOR,PROX1,FOXO3,PPARA,FNIP2,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00027855849205335193,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Glucose Starvation ": {
+            "ID": "GO:0042149 ",
+            "Genes": "PRKAA1,PRKAA2,FOXO3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000298766691137322,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Protein Acetylation ": {
+            "ID": "GO:1901983 ",
+            "Genes": "GSK3B,TAOK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033565212479853954,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitral Valve Morphogenesis ": {
+            "ID": "GO:0003183 ",
+            "Genes": "BMPR2,DCHS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033565212479853954,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transforming Growth Factor Beta Receptor Signaling Pathway ": {
+            "ID": "GO:0017015 ",
+            "Genes": "LATS1,SMAD3,PPARA,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00039124592844504705,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Peptidyl-Lysine Acetylation ": {
+            "ID": "GO:2000756 ",
+            "Genes": "PRKAA1,PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004187278779227326,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Homeostasis ": {
+            "ID": "GO:0055089 ",
+            "Genes": "PRKAA1,PRKAA2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004187278779227326,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cytoskeleton Organization ": {
+            "ID": "GO:0051493 ",
+            "Genes": "GSK3B,PRKAA1,PRKAA2,TAOK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004329133457779406,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Oxidative Stress ": {
+            "ID": "GO:0034599 ",
+            "Genes": "PRKAA1,PRKAA2,FOXO3,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004776574340887102,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Adipose Tissue Development ": {
+            "ID": "GO:1904177 ",
+            "Genes": "NCOA2,PRKAA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005107573333408307,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "SMAD Protein Signal Transduction ": {
+            "ID": "GO:0060395 ",
+            "Genes": "SMAD3,SMAD5,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005313238767898746,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Population Proliferation ": {
+            "ID": "GO:0042127 ",
+            "Genes": "YAP1,BMPR2,SMAD3,TP53INP1,PROX1,PKD2,PTPN14,ETS1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005565111628392909,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Protein Localization To Nucleus ": {
+            "ID": "GO:1900180 ",
+            "Genes": "LATS1,YAP1,GSK3B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005626130204912686,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Dephosphorylation ": {
+            "ID": "GO:0006470 ",
+            "Genes": "PTPRM,PTPN13,PPM1E,PTPRG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005947419726066568,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Gene Expression ": {
+            "ID": "GO:0010629 ",
+            "Genes": "YAP1,GSK3B,PRKAA1,PRKAA2,SMAD3,SMAD5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005990337849609227,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Body Organization ": {
+            "ID": "GO:0030575 ",
+            "Genes": "ETS1,HIPK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006116859859072667,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mesenchymal Cell Differentiation ": {
+            "ID": "GO:0048762 ",
+            "Genes": "TGFBR3,GSK3B,LRP6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006286745850183041,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endothelial Cell Differentiation ": {
+            "ID": "GO:0045446 ",
+            "Genes": "BMPR2,PROX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007214595718669826,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Plasma Membrane Bounded Cell Projection Organization ": {
+            "ID": "GO:0120036 ",
+            "Genes": "GSK3B,DOCK7,PTPRM,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007520094984158517,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epithelial Cell Differentiation ": {
+            "ID": "GO:0030855 ",
+            "Genes": "YAP1,LATS1,PROX1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007520094984158517,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Developmental Process ": {
+            "ID": "GO:0051094 ",
+            "Genes": "NCOA2,GSK3B,PRKAA1,BMPR2,NCOA3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007750020767361281,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "BMP Signaling Pathway ": {
+            "ID": "GO:0030509 ",
+            "Genes": "TGFBR3,BMPR2,SMAD5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008982406261000737,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Macromolecule Metabolic Process ": {
+            "ID": "GO:0010604 ",
+            "Genes": "YAP1,GSK3B,PRKAA1,BMPR2,SMAD3,ETS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009087082306508225,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cyclin-Dependent Protein Serine/Threonine Kinase Activity ": {
+            "ID": "GO:0045737 ",
+            "Genes": "PROX1,PKD2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009673256915685465,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PHLDB2,ZFYVE16,DDHD2,EEA1,TMTC3,ARL13B,DYNLL2,SEC24C,MYO9A,TACC1,RHOBTB3,SORL1,TBC1D8B,EXOC5,MYO5A,HEATR5A,HIP1,EXOC8,PPFIBP1,KIF5A,TBC1D14,HTT,CPNE3,DYNC2H1,MICAL3,STRN,MKLN1,DDI2,WDFY3,BICD1,CCDC186,CHM,DDHD1,CD2AP,SPAG9,CHML,IQGAP1,DYNC1H1,STARD9,EXOC6B,ATG2B,RASEF,KIF21A,MYO5C,VPS54,DYNC1LI2,WIPF1,DNAJC27,RAB3IP,LUZP1,TRAK1,AP4E1,TRAPPC6B,IGF2R,TTBK2,EHBP1,BMP2K,WDR26,STX17,CRACR2A,RAB30": {
+        "Vesicle-Mediated Transport ": {
+            "ID": "GO:0016192 ",
+            "Genes": "TBC1D8B,SPAG9,HIP1,EXOC8,STX17,RAB3IP,RASEF,EXOC6B,AP4E1,CHM,MYO5A,TRAK1,EEA1,RAB30,ZFYVE16,HEATR5A,KIF5A,EXOC5,CHML",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.81488443719776e-18,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "post-Golgi Vesicle-Mediated Transport ": {
+            "ID": "GO:0006892 ",
+            "Genes": "EXOC8,EXOC6B,VPS54,MYO5A,EXOC5,SORL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8034805145000073e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vesicle Cytoskeletal Trafficking ": {
+            "ID": "GO:0099518 ",
+            "Genes": "CCDC186,MYO5C,HTT,MYO5A,TRAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1868616580372365e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Golgi Vesicle Transport ": {
+            "ID": "GO:0048193 ",
+            "Genes": "STX17,TRAPPC6B,TBC1D14,MYO5A,HTT,EXOC5,SEC24C,SORL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4476391507524627e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Receptor-Mediated Endocytosis ": {
+            "ID": "GO:0048259 ",
+            "Genes": "MKLN1,HIP1,BMP2K,BICD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.945808098458062e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Exocytosis ": {
+            "ID": "GO:0006887 ",
+            "Genes": "EXOC8,STX17,RAB3IP,EXOC6B,EXOC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.43375538396113e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vesicle Organization ": {
+            "ID": "GO:0016050 ",
+            "Genes": "EEA1,ZFYVE16,EXOC8,STX17,TRAPPC6B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.953135974111037e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Retrograde Transport, Endosome To Golgi ": {
+            "ID": "GO:0042147 ",
+            "Genes": "SPAG9,HEATR5A,RHOBTB3,VPS54,TBC1D14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.953135974111037e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lysosomal Transport ": {
+            "ID": "GO:0007041 ",
+            "Genes": "ZFYVE16,VPS54,TRAK1,SORL1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7065770303527863e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vesicle Transport Along Microtubule ": {
+            "ID": "GO:0047496 ",
+            "Genes": "KIF5A,HTT,TRAK1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.9889174519359884e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cytosolic Transport ": {
+            "ID": "GO:0016482 ",
+            "Genes": "SPAG9,EEA1,HEATR5A,RHOBTB3,VPS54",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.268735285006262e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Targeting ": {
+            "ID": "GO:0006605 ",
+            "Genes": "RAB3IP,AP4E1,CHM,TRAK1,SORL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.599911325350211e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Actin Filament Organization ": {
+            "ID": "GO:0007015 ",
+            "Genes": "HIP1,WIPF1,MYO5C,MYO5A,CD2AP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.76306618798211e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Membrane Fission ": {
+            "ID": "GO:0090148 ",
+            "Genes": "EXOC8,EXOC6B,EXOC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002110511881300141,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endosomal Transport ": {
+            "ID": "GO:0016197 ",
+            "Genes": "SPAG9,ZFYVE16,HEATR5A,RHOBTB3,VPS54",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022098307743695765,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Organelle Transport Along Microtubule ": {
+            "ID": "GO:0072384 ",
+            "Genes": "HTT,TRAK1,BICD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022814342490374334,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endocytosis ": {
+            "ID": "GO:0006897 ",
+            "Genes": "EEA1,HIP1,HEATR5A,SORL1,IGF2R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002769407200701922,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endomembrane System Organization ": {
+            "ID": "GO:0010256 ",
+            "Genes": "DYNC2H1,RAB30,EXOC8,STX17,HTT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003274358479685298,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Golgi To Plasma Membrane Transport ": {
+            "ID": "GO:0006893 ",
+            "Genes": "EXOC8,EXOC6B,EXOC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00039782680276226356,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Prenylation ": {
+            "ID": "GO:0018342 ",
+            "Genes": "CHM,CHML",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00040532855479229646,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Golgi Organization ": {
+            "ID": "GO:0007030 ",
+            "Genes": "DYNC2H1,RAB30,STX17,HTT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006677332761586963,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Localization ": {
+            "ID": "GO:0008104 ",
+            "Genes": "EXOC8,HEATR5A,STX17,AP4E1,BICD1,DNAJC27",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006897035704206108,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitotic Cytokinesis ": {
+            "ID": "GO:0000281 ",
+            "Genes": "EXOC8,EXOC6B,EXOC5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007771308610344455,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Retrograde Axonal Transport ": {
+            "ID": "GO:0008090 ",
+            "Genes": "DYNC1H1,KIF5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009365269021087002,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "RAVER1,CPEB4,MBNL3,PHF2,ASCC3,DCP1A,CELF2,ANGEL2,MKRN2,ZBTB41,SNRNP200,ERI2,RBM20,SAMD4A,GAB2,LONRF3,FAM168A,YTHDC2,ARHGAP32,CELF1,ERN1,CNOT1,RNPC3,DHX8,AGO4,GUF1,HELZ,DICER1,CPEB2,MATR3,ANKRD17,PRRC2B,LIN28B,SRRM2,DDX21,ATXN1L,PRRC2A,AGO2,RBFOX1,KLF7,IGF2BP3,GPATCH8,CDC42BPA,PLEKHM3,CNOT4,ATXN1,PRRC2C,PPAN-P2RY11,TRIM56,RC3H2,RBM12B,NFIA,RC3H1,RBFOX2,PAN2,LSM8,NUFIP2,UHMK1": {
+        "Nuclear-Transcribed mRNA Catabolic Process, Deadenylation-Dependent Decay ": {
+            "ID": "GO:0000288 ",
+            "Genes": "CNOT4,PAN2,SAMD4A,RC3H1,DCP1A,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.380912402166268e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Destabilization ": {
+            "ID": "GO:0061157 ",
+            "Genes": "CELF1,AGO4,CNOT1,AGO2,RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5574382112874048e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear-Transcribed mRNA Catabolic Process ": {
+            "ID": "GO:0000956 ",
+            "Genes": "CNOT4,PAN2,CNOT1,SAMD4A,RC3H1,DCP1A,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.912904342028802e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA-mediated Gene Silencing ": {
+            "ID": "GO:0031047 ",
+            "Genes": "CELF1,AGO4,AGO2,HELZ,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9357856705034154e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Translation ": {
+            "ID": "GO:0017148 ",
+            "Genes": "CNOT1,AGO4,CELF1,AGO2,IGF2BP3,CPEB2,CPEB4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4709510617614974e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "pre-miRNA Processing ": {
+            "ID": "GO:0031054 ",
+            "Genes": "LIN28B,AGO4,AGO2,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.0966633394263146e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Metabolic Process ": {
+            "ID": "GO:0016070 ",
+            "Genes": "RBFOX2,ATXN1,DHX8,AGO4,CELF2,AGO2,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.189736766697242e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of RNA Metabolic Process ": {
+            "ID": "GO:0051252 ",
+            "Genes": "CELF1,RBM12B,RC3H1,RBM20,MBNL3,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5124061401819995e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RISC Complex Assembly ": {
+            "ID": "GO:0070922 ",
+            "Genes": "AGO4,AGO2,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2827225069693618e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "miRNA Processing ": {
+            "ID": "GO:0035196 ",
+            "Genes": "LIN28B,AGO4,AGO2,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1545940296867065e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Processing ": {
+            "ID": "GO:0006397 ",
+            "Genes": "SRRM2,ERN1,LSM8,DHX8,CELF1,RNPC3,SNRNP200",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7549084903718315e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Post-Transcriptional Gene Silencing ": {
+            "ID": "GO:0016441 ",
+            "Genes": "CELF1,HELZ,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.756172963024966e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "protein-RNA Complex Assembly ": {
+            "ID": "GO:0022618 ",
+            "Genes": "AGO4,CELF1,CELF2,AGO2,DICER1,SNRNP200",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.724473807005357e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0048024 ",
+            "Genes": "RBFOX1,RBFOX2,CELF1,CELF2,RBM20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.751656317855363e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of RNA Splicing ": {
+            "ID": "GO:0043484 ",
+            "Genes": "ERN1,CELF1,RBM12B,RBM20,MBNL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1556585122036161e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Processing ": {
+            "ID": "GO:0006396 ",
+            "Genes": "LIN28B,ATXN1,DHX8,CELF1,CELF2,RNPC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4742426464208603e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "ncRNA-mediated Post-Transcriptional Gene Silencing ": {
+            "ID": "GO:0035194 ",
+            "Genes": "CELF1,CNOT1,HELZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.831001175616155e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear-Transcribed mRNA poly(A) Tail Shortening ": {
+            "ID": "GO:0000289 ",
+            "Genes": "CNOT4,PAN2,SAMD4A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5474983887326053e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Gene Expression ": {
+            "ID": "GO:0010629 ",
+            "Genes": "ERN1,CNOT1,AGO4,CELF1,AGO2,IGF2BP3,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.113765658160081e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "miRNA-mediated Gene Silencing ": {
+            "ID": "GO:0035195 ",
+            "Genes": "AGO4,CNOT1,AGO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.738724601054727e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of RNA Metabolic Process ": {
+            "ID": "GO:0051254 ",
+            "Genes": "ERN1,LIN28B,RBM20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011870193207546081,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of T-helper 17 Type Immune Response ": {
+            "ID": "GO:2000317 ",
+            "Genes": "RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012305345182974436,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulatory ncRNA Processing ": {
+            "ID": "GO:0070918 ",
+            "Genes": "AGO4,AGO2,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001418095782222368,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of T-helper 17 Cell Differentiation ": {
+            "ID": "GO:2000320 ",
+            "Genes": "RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001719539508912564,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Splicing, Via Transesterification Reactions With Bulged Adenosine As Nucleophile ": {
+            "ID": "GO:0000377 ",
+            "Genes": "SRRM2,LSM8,DHX8,RNPC3,SNRNP200",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017394647991122888,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Secondary Structure Unwinding ": {
+            "ID": "GO:0010501 ",
+            "Genes": "AGO4,AGO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022884486091265618,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of miRNA Metabolic Process ": {
+            "ID": "GO:2000628 ",
+            "Genes": "RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022884486091265618,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Cytoplasmic Translation ": {
+            "ID": "GO:2000766 ",
+            "Genes": "CPEB2,CPEB4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022884486091265618,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Catabolic Process ": {
+            "ID": "GO:0006402 ",
+            "Genes": "ERN1,AGO4,RC3H1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00026302643187754954,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Translation ": {
+            "ID": "GO:0006417 ",
+            "Genes": "CNOT1,SAMD4A,GUF1,RC3H1,IGF2BP3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002967892183148337,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0000398 ",
+            "Genes": "SRRM2,LSM8,DHX8,RNPC3,SNRNP200",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036260513250772745,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of T-helper Cell Differentiation ": {
+            "ID": "GO:0045623 ",
+            "Genes": "RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036641752551901487,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T-helper 17 Cell Differentiation ": {
+            "ID": "GO:2000319 ",
+            "Genes": "RC3H1,RC3H2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00044700954794706256,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Alternative mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0000381 ",
+            "Genes": "RBFOX1,RBFOX2,CELF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004891263826698153,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Post-Transcriptional Regulation Of Gene Expression ": {
+            "ID": "GO:0010608 ",
+            "Genes": "CELF1,RC3H1,MATR3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006059394828225805,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "miRNA-mediated Gene Silencing By Inhibition Of Translation ": {
+            "ID": "GO:0035278 ",
+            "Genes": "AGO4,AGO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00073547385272901,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Spliceosomal Complex Assembly ": {
+            "ID": "GO:0000245 ",
+            "Genes": "CELF1,CELF2,SNRNP200",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007752082980911259,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "miRNA Metabolic Process ": {
+            "ID": "GO:0010586 ",
+            "Genes": "LIN28B,DICER1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008470439593569769,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "LAMC1,NEO1,LONRF2,AHNAK,ITGAV,TNC,LAMA3,NOTCH2,JAM3,FREM2,LAMA2,LOX,TENM1,MAGI3,COL11A1,MIB1,FRAS1,LAMA1,FBN2,MEGF9,TENM3,ITGA2,ITGA4,ADAM17,ITGA1,FLNB,NUMB,PTPRD,FN1,COL25A1,COL4A1,VPS13A,NPNT,NOTCH3,SCUBE3,HSPG2,CDON,ADAM9,NID1,FREM1,PPM1L,FLT1,FGF2,ITGB1,ABL2,ITGA8,ELK4,FBN1,MPDZ,FLRT2,GXYLT1": {
+        "Cell-Matrix Adhesion ": {
+            "ID": "GO:0007160 ",
+            "Genes": "ITGB1,ITGA4,ITGA2,ITGA1,FN1,ITGA8,ADAM9,ITGAV,NPNT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.61723432704376e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Integrin-Mediated Signaling Pathway ": {
+            "ID": "GO:0007229 ",
+            "Genes": "ITGB1,ITGA4,ITGA2,ITGA1,FN1,ITGA8,ADAM9,ITGAV",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.169339076921508e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Adhesion ": {
+            "ID": "GO:0045785 ",
+            "Genes": "LAMA2,LAMA1,ADAM9,ITGAV,LAMC1,NPNT,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4775735826701e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endodermal Cell Differentiation ": {
+            "ID": "GO:0035987 ",
+            "Genes": "ITGA4,COL11A1,LAMA3,FN1,ITGAV",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4243960739197691e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Integrin-Mediated Signaling Pathway ": {
+            "ID": "GO:2001046 ",
+            "Genes": "LAMA2,LAMA1,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8280524849960873e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Substrate Adhesion-Dependent Cell Spreading ": {
+            "ID": "GO:0034446 ",
+            "Genes": "ITGA4,FN1,ITGA8,ITGAV,LAMC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.130268180539423e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Muscle Cell Differentiation ": {
+            "ID": "GO:0051149 ",
+            "Genes": "LAMA2,LAMA1,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.0127021273734056e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Adhesion ": {
+            "ID": "GO:0030155 ",
+            "Genes": "LAMA2,LAMA1,TNC,ABL2,ITGAV,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.695634504408585e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Integrin-Mediated Signaling Pathway ": {
+            "ID": "GO:2001044 ",
+            "Genes": "LAMA2,LAMA1,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4127387094532586e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Basement Membrane Organization ": {
+            "ID": "GO:0110011 ",
+            "Genes": "LAMA2,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5563075356585404e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Extracellular Matrix Organization ": {
+            "ID": "GO:0030198 ",
+            "Genes": "FLRT2,LOX,COL4A1,COL11A1,LAMC1,NPNT,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.029039771529415e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Extracellular Matrix Organization ": {
+            "ID": "GO:1903053 ",
+            "Genes": "LAMA2,LAMA1,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.203348494782196e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Muscle Cell Differentiation ": {
+            "ID": "GO:0051147 ",
+            "Genes": "LAMA2,LAMA1,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.836804823671186e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterotypic Cell-Cell Adhesion ": {
+            "ID": "GO:0034113 ",
+            "Genes": "ITGB1,ITGA4,ITGAV,JAM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.495771179815548e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maintenance Of Blood-Brain Barrier ": {
+            "ID": "GO:0035633 ",
+            "Genes": "ITGB1,LAMA2,LAMC1,JAM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.495771179815548e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mesodermal Cell Differentiation ": {
+            "ID": "GO:0048333 ",
+            "Genes": "ITGB1,ITGA2,ITGA8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.668557394033958e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Basement Membrane Organization ": {
+            "ID": "GO:0071711 ",
+            "Genes": "FLRT2,COL4A1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8508868377139068e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endoderm Formation ": {
+            "ID": "GO:0001706 ",
+            "Genes": "ITGA4,LAMA3,FN1,ITGAV",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8519339650070533e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Phospholipase C Activity ": {
+            "ID": "GO:1900274 ",
+            "Genes": "FLT1,ABL2,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.540400260486493e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Notch Signaling Pathway ": {
+            "ID": "GO:0007219 ",
+            "Genes": "NOTCH2,NOTCH3,ADAM17,MIB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.202178006479703e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Differentiation ": {
+            "ID": "GO:0045597 ",
+            "Genes": "FBN2,SCUBE3,LAMA2,LAMA1,LAMC1,NPNT,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.168309580454692e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Vascular Endothelial Cell Proliferation ": {
+            "ID": "GO:1905562 ",
+            "Genes": "FLT1,ITGA4,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2406326585066697e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Eye Morphogenesis ": {
+            "ID": "GO:0048592 ",
+            "Genes": "FBN2,TENM3,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.47060488016152e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mesoderm Formation ": {
+            "ID": "GO:0001707 ",
+            "Genes": "ITGB1,ITGA2,ITGA8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.727015605473611e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Camera-Type Eye Development ": {
+            "ID": "GO:0043010 ",
+            "Genes": "FBN2,TENM3,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.896550965832325e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Migration ": {
+            "ID": "GO:0030335 ",
+            "Genes": "ITGB1,ADAM17,FLT1,FN1,NUMB,ADAM9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.453598977083484e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of MAP Kinase Activity ": {
+            "ID": "GO:0043406 ",
+            "Genes": "TENM1,FLT1,ADAM9,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.509745574743987e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maintenance Of Protein Location In Extracellular Region ": {
+            "ID": "GO:0071694 ",
+            "Genes": "FBN2,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.500271376770704e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Migration ": {
+            "ID": "GO:0030334 ",
+            "Genes": "ITGB1,ADAM17,FLT1,NUMB,TNC,ADAM9,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010959860554331546,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cellular Process ": {
+            "ID": "GO:0048522 ",
+            "Genes": "ADAM17,LAMA2,LAMA1,FN1,ITGAV,LAMC1,NID1,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011920814726277665,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of MAPK Cascade ": {
+            "ID": "GO:0043410 ",
+            "Genes": "NOTCH2,TENM1,FLT1,ADAM9,NPNT,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013233134075673882,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Branching Morphogenesis Of An Epithelial Tube ": {
+            "ID": "GO:0048754 ",
+            "Genes": "COL4A1,NPNT,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016717245151712492,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Osteoblast Differentiation ": {
+            "ID": "GO:0045669 ",
+            "Genes": "FBN2,SCUBE3,NPNT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019216859965495128,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of MAP Kinase Activity ": {
+            "ID": "GO:0043405 ",
+            "Genes": "TENM1,FLT1,ADAM9,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002034975350190166,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Serine/Threonine Kinase Activity ": {
+            "ID": "GO:0071902 ",
+            "Genes": "TENM1,FLT1,ADAM9,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002248227445064615,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Wound Healing, Spreading Of Epidermal Cells ": {
+            "ID": "GO:0035313 ",
+            "Genes": "ITGB1,ADAM17",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002268935624318299,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Embryonic Eye Morphogenesis ": {
+            "ID": "GO:0048048 ",
+            "Genes": "FBN2,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002268935624318299,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sequestering Of Extracellular Ligand From Receptor ": {
+            "ID": "GO:0035581 ",
+            "Genes": "FBN2,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002268935624318299,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Motility ": {
+            "ID": "GO:2000147 ",
+            "Genes": "ITGB1,ADAM17,FLT1,NUMB,ADAM9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024455743566260783,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterophilic Cell-Cell Adhesion Via Plasma Membrane Cell Adhesion Molecules ": {
+            "ID": "GO:0007157 ",
+            "Genes": "PTPRD,TENM1,TENM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002649410581707226,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Blood Vessel Morphogenesis ": {
+            "ID": "GO:0048514 ",
+            "Genes": "FLT1,LOX,COL4A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003344615653829076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Vascular Endothelial Cell Proliferation ": {
+            "ID": "GO:1905564 ",
+            "Genes": "ITGA4,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004139409991332273,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Eye Development ": {
+            "ID": "GO:0001654 ",
+            "Genes": "FBN2,FREM2,FBN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004366088078414149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Signal Transduction ": {
+            "ID": "GO:0009967 ",
+            "Genes": "LAMA2,LAMA1,ITGAV,LAMC1,NID1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005712602609859554,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Phosphatidylinositol 3-Kinase Signaling ": {
+            "ID": "GO:0014068 ",
+            "Genes": "FLT1,FN1,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000726892904067874,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transforming Growth Factor Beta Production ": {
+            "ID": "GO:0071634 ",
+            "Genes": "FN1,ITGAV",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007477269425466376,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0051057 ",
+            "Genes": "NOTCH2,ITGAV",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008460435467739499,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Leukocyte Tethering Or Rolling ": {
+            "ID": "GO:0050901 ",
+            "Genes": "ITGB1,ITGA4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008460435467739499,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ureteric Bud Morphogenesis ": {
+            "ID": "GO:0060675 ",
+            "Genes": "NPNT,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009502488602876735,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Branching Involved In Ureteric Bud Morphogenesis ": {
+            "ID": "GO:0001658 ",
+            "Genes": "NPNT,FGF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009502488602876735,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell-Cell Adhesion Via Plasma-Membrane Adhesion Molecules ": {
+            "ID": "GO:0098742 ",
+            "Genes": "PTPRD,ITGB1,TENM1,TENM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009632822599576928,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "SACS,HUWE1,DNAH11,HERC1,CEP162,NKD1,HIF1AN,BIRC6,CEP290,VPS13D,USP24,ZNF770,N4BP2,MYCBP2,YOD1,LYST,UBR4,INVS,RLIM,CLCN5,UBE3B,CEP170,UBE4B,NEK1,ASB7,VANGL1,ZNF280C,HERC2,SLC9A6,ASAP2,ZNF142,VPS13B,DOCK3,FZD3,FZD6,UBE4A,INTU,UBE3A": {
+        "Protein Ubiquitination ": {
+            "ID": "GO:0016567 ",
+            "Genes": "HERC2,MYCBP2,HUWE1,RLIM,UBE4A,UBE4B,BIRC6,UBE3A,UBE3B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.163191626409097e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Polyubiquitination ": {
+            "ID": "GO:0000209 ",
+            "Genes": "MYCBP2,HUWE1,UBE4A,UBE4B,UBE3A,UBE3B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.975109009820799e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Wnt Signaling Pathway, Planar Cell Polarity Pathway ": {
+            "ID": "GO:0060071 ",
+            "Genes": "VANGL1,FZD3,FZD6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5962350220476515e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Establishment Of Planar Polarity ": {
+            "ID": "GO:0090175 ",
+            "Genes": "VANGL1,FZD3,FZD6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2345191734545304e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Modification-Dependent Protein Catabolic Process ": {
+            "ID": "GO:0019941 ",
+            "Genes": "RLIM,UBR4,UBE4A,UBE4B,UBE3B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.0033524335964524e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Non-Canonical Wnt Signaling Pathway ": {
+            "ID": "GO:0035567 ",
+            "Genes": "VANGL1,FZD3,FZD6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.417145309345527e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Eye Photoreceptor Cell Differentiation ": {
+            "ID": "GO:0001754 ",
+            "Genes": "CEP290,NKD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022922592789026422,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquitin-Dependent ERAD Pathway ": {
+            "ID": "GO:0030433 ",
+            "Genes": "UBE4A,UBE4B,YOD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00035904243199805333,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Modification By Small Protein Conjugation Or Removal ": {
+            "ID": "GO:1903322 ",
+            "Genes": "MYCBP2,HUWE1,UBE3A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004529336409587193,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Ubiquitination ": {
+            "ID": "GO:0031398 ",
+            "Genes": "MYCBP2,HUWE1,UBE3A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005421912851282127,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquitin-Dependent Protein Catabolic Process ": {
+            "ID": "GO:0006511 ",
+            "Genes": "RLIM,UBR4,UBE4A,UBE4B,UBE3B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006176244438505823,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "ERAD Pathway ": {
+            "ID": "GO:0036503 ",
+            "Genes": "UBE4A,UBE4B,YOD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000641997084713315,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cilium Organization ": {
+            "ID": "GO:0044782 ",
+            "Genes": "INTU,CEP162,NEK1,CEP290",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008958320211215091,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "AHCYL2,ATP11B,CNTN1,ANK3,PHKA2,RYR2,EPB41,HOOK1,CACHD1,HOMER1,GRIK3,MPP7,SCN5A,TCEANC2,SLC4A7,CACNA1I,PLCB1,ITPR2,ADCY6,ATP2B4,KCNQ5,CALML4,CASK,EPB41L2,CACNA2D1,SPTB,ATP10D,TRPM7,DLG1,FARP2,CNTNAP1,LIN7A,DGKH,ITPR1": {
+        "Calcium Ion Transmembrane Import Into Cytosol ": {
+            "ID": "GO:0097553 ",
+            "Genes": "RYR2,CACNA1I,CACNA2D1,ATP2B4,ITPR1,ITPR2,SCN5A,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0351647111543194e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Sodium Ion Transport ": {
+            "ID": "GO:0002028 ",
+            "Genes": "DLG1,ATP2B4,ANK3,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5099567138305876e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Sequestering Of Calcium Ion ": {
+            "ID": "GO:0051283 ",
+            "Genes": "RYR2,ITPR1,ITPR2,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.9439696213889607e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Release Of Sequestered Calcium Ion Into Cytosol ": {
+            "ID": "GO:0051209 ",
+            "Genes": "RYR2,ITPR1,ITPR2,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.487320168706848e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Transport ": {
+            "ID": "GO:0006816 ",
+            "Genes": "RYR2,CACNA2D1,ATP2B4,ITPR1,TRPM7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2303664880167042e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Localization To Cell Periphery ": {
+            "ID": "GO:1904377 ",
+            "Genes": "DLG1,EPB41,EPB41L2,ATP2B4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6433685980893296e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Catecholamine Stimulus ": {
+            "ID": "GO:0071870 ",
+            "Genes": "RYR2,ATP2B4,ADCY6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.269021949350451e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Metal Ion Transport ": {
+            "ID": "GO:0030001 ",
+            "Genes": "RYR2,CACNA2D1,ITPR1,TRPM7,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.808427139740294e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cardiac Muscle Cell Contraction ": {
+            "ID": "GO:0086004 ",
+            "Genes": "RYR2,DLG1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1361838379594155e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Cell Action Potential Involved In Contraction ": {
+            "ID": "GO:0086002 ",
+            "Genes": "RYR2,CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.765973730172786e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Metal Ion Transport ": {
+            "ID": "GO:0010959 ",
+            "Genes": "EPB41,CACNA2D1,ANK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.590793013404524e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Inorganic Cation Import Across Plasma Membrane ": {
+            "ID": "GO:0098659 ",
+            "Genes": "CACNA1I,CACNA2D1,ATP2B4,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7316576131704516e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glutamate Receptor Signaling Pathway ": {
+            "ID": "GO:0007215 ",
+            "Genes": "HOMER1,GRIK3,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.830391573602437e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Import Across Plasma Membrane ": {
+            "ID": "GO:0098703 ",
+            "Genes": "CACNA1I,CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3523502411008864e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Monoatomic Cation Transmembrane Transport ": {
+            "ID": "GO:1904062 ",
+            "Genes": "DLG1,HOMER1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.933856986980241e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Monoatomic Ion Transport ": {
+            "ID": "GO:0043270 ",
+            "Genes": "DLG1,ANK3,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.2478836064023835e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Transport Into Cytosol ": {
+            "ID": "GO:0060402 ",
+            "Genes": "RYR2,CACNA2D1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010022949748932253,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cation Channel Activity ": {
+            "ID": "GO:2001257 ",
+            "Genes": "DLG1,HOMER1,ANK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011698840707848896,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Calcium Ion Transport ": {
+            "ID": "GO:0051924 ",
+            "Genes": "HOMER1,EPB41,CACNA2D1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012334453455785754,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Ventricular Cardiac Muscle Cell Action Potential ": {
+            "ID": "GO:0098911 ",
+            "Genes": "RYR2,DLG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015280264738462226,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Sodium Ion Transport ": {
+            "ID": "GO:0010765 ",
+            "Genes": "ANK3,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001831680104570772,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Protein Localization To Membrane ": {
+            "ID": "GO:1905477 ",
+            "Genes": "DLG1,ATP2B4,ANK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00032495453959432334,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Membrane Depolarization During Cardiac Muscle Cell Action Potential ": {
+            "ID": "GO:0086012 ",
+            "Genes": "CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033161703785482386,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion Transmembrane Transport ": {
+            "ID": "GO:0070588 ",
+            "Genes": "CACNA2D1,ATP2B4,TRPM7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003372238210031123,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Organic Substance Transport ": {
+            "ID": "GO:0071702 ",
+            "Genes": "RYR2,CACNA2D1,ITPR1,TRPM7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003625623479566389,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ventricular Cardiac Muscle Cell Action Potential ": {
+            "ID": "GO:0086005 ",
+            "Genes": "RYR2,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003754326017445429,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Cell Contraction ": {
+            "ID": "GO:0086003 ",
+            "Genes": "CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004219121242602919,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Ventricular Cardiac Muscle Cell Membrane Repolarization ": {
+            "ID": "GO:0060307 ",
+            "Genes": "CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004219121242602919,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cardiac Conduction ": {
+            "ID": "GO:1903779 ",
+            "Genes": "RYR2,ATP2B4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005772480755165086,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cardiac Muscle Cell Membrane Repolarization ": {
+            "ID": "GO:0099623 ",
+            "Genes": "CACNA2D1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006342971648874719,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lipid Translocation ": {
+            "ID": "GO:0034204 ",
+            "Genes": "ATP10D,ATP11B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000756249572304744,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Calcium Ion ": {
+            "ID": "GO:0051592 ",
+            "Genes": "RYR2,HOMER1,SCN5A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007683292589631011,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PLAGL2,PHLDB1,ERC1,KLHL11,PCLO,SYDE2,SPOPL,HIPK3,CACUL1,SYN3,ZNF460,ZNF436,TBC1D2B,WNK1,RIMS3,SYT2,KLHL15,ERC2,ZKSCAN1,DCUN1D3,CLCN3,SLC12A6,RAB3B,DNAJC16,BBX,WNK3,STON2,MAP1A,ZNF24,ANKFY1": {
+        "Presynaptic Active Zone Organization ": {
+            "ID": "GO:1990709 ",
+            "Genes": "PCLO,ERC1,ERC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.038857528973556e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Synaptic Vesicle Exocytosis ": {
+            "ID": "GO:0016079 ",
+            "Genes": "SYT2,RIMS3,PCLO",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.123742232540663e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Threonine Phosphorylation ": {
+            "ID": "GO:0018107 ",
+            "Genes": "WNK1,WNK3,HIPK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.887739009987521e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maintenance Of Synapse Structure ": {
+            "ID": "GO:0099558 ",
+            "Genes": "ERC1,ERC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.714758850353401e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptidyl-Threonine Modification ": {
+            "ID": "GO:0018210 ",
+            "Genes": "WNK1,WNK3,HIPK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001307449285420355,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Ion-Regulated Exocytosis Of Neurotransmitter ": {
+            "ID": "GO:0048791 ",
+            "Genes": "SYT2,RIMS3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019572323532665868,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neuromuscular Synaptic Transmission ": {
+            "ID": "GO:0007274 ",
+            "Genes": "ERC1,ERC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00032784881716921787,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium-Ion Regulated Exocytosis ": {
+            "ID": "GO:0017156 ",
+            "Genes": "RIMS3,SYT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006912391650978139,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemical Synaptic Transmission ": {
+            "ID": "GO:0007268 ",
+            "Genes": "ERC1,SLC12A6,SYN3,ERC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007036523308680974,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Monoatomic Ion Transmembrane Transport ": {
+            "ID": "GO:0034765 ",
+            "Genes": "WNK1,WNK3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008611074752315914,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Presynaptic Endocytosis ": {
+            "ID": "GO:0140238 ",
+            "Genes": "SYT2,STON2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009844083630700538,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GTF2IRD1,ZNF451,ZMYM4,UTRN,XPO4,HMCN1,DSC3,TTN,MYBPC2,VCL,CLASP2,SYNE2,DSP,DSG2,DST,ZMYM2,GTF2I,MACF1,THOC2,SYNM": {
+        "Bundle Of His cell-Purkinje Myocyte Adhesion Involved In Cell Communication ": {
+            "ID": "GO:0086073 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.482777500558207e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Cell-Cardiac Muscle Cell Adhesion ": {
+            "ID": "GO:0086042 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4215693891863761e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Focal Adhesion Assembly ": {
+            "ID": "GO:0051893 ",
+            "Genes": "MACF1,VCL,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0530658518209544e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Bundle Of His Cell To Purkinje Myocyte Communication ": {
+            "ID": "GO:0086069 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.650430025143172e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell-Matrix Adhesion ": {
+            "ID": "GO:0001952 ",
+            "Genes": "MACF1,UTRN,VCL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.590209163637451e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Epithelial Cell-Cell Adhesion ": {
+            "ID": "GO:0090136 ",
+            "Genes": "DSP,VCL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.196871583395421e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Ventricular Cardiac Muscle Cell Action Potential ": {
+            "ID": "GO:0098911 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.196871583395421e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Wound Healing ": {
+            "ID": "GO:0042060 ",
+            "Genes": "DSP,MACF1,DST",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.68876617521441e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell-Substrate Junction Assembly ": {
+            "ID": "GO:0090109 ",
+            "Genes": "MACF1,VCL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019724142352188197,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cardiac Muscle Cell Contraction ": {
+            "ID": "GO:0086004 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00030434158117427734,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cardiac Muscle Cell Action Potential ": {
+            "ID": "GO:0098901 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003535487787187227,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heterotypic Cell-Cell Adhesion ": {
+            "ID": "GO:0034113 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003795101348772626,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Morphogenesis ": {
+            "ID": "GO:0022604 ",
+            "Genes": "MACF1,ZMYM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00043414010265241555,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Heart Rate By Cardiac Conduction ": {
+            "ID": "GO:0086091 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007610076105649785,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Microtubule-Based Process ": {
+            "ID": "GO:0032886 ",
+            "Genes": "MACF1,CLASP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007610076105649785,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Conduction ": {
+            "ID": "GO:0061337 ",
+            "Genes": "DSP,DSG2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009576675617417909,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "NKTR,TTC28,NUP98,SIX4,DMXL2,RREB1,RANBP6,NUP153,HEATR1,ZBTB38,BBS10,TNPO1,IPO7,UTP20,NEK9,DMXL1,IPO8,NUP188,KPNA5,IPO9": {
+        "Protein Localization To Nucleus ": {
+            "ID": "GO:0034504 ",
+            "Genes": "IPO8,IPO9,NUP188,SIX4,NUP153,NUP98,KPNA5,RANBP6,TNPO1,IPO7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.587337795978226e-18,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Import Into Nucleus ": {
+            "ID": "GO:0051170 ",
+            "Genes": "IPO8,IPO9,NUP188,NUP153,NUP98,KPNA5,RANBP6,TNPO1,IPO7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2753308149743816e-17,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Import Into Nucleus ": {
+            "ID": "GO:0006606 ",
+            "Genes": "IPO8,IPO9,NUP188,NUP153,NUP98,KPNA5,RANBP6,TNPO1,IPO7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3690087897447016e-17,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Establishment Of Protein Localization To Organelle ": {
+            "ID": "GO:0072594 ",
+            "Genes": "IPO8,IPO9,NUP188,NUP153,NUP98,KPNA5,RANBP6,TNPO1,IPO7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.725283044562279e-17,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intracellular Protein Transport ": {
+            "ID": "GO:0006886 ",
+            "Genes": "IPO8,IPO9,NUP188,NUP153,NUP98,KPNA5,RANBP6,TNPO1,IPO7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0152823824079464e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Transport ": {
+            "ID": "GO:0050658 ",
+            "Genes": "NUP188,NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.637120838980064e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Transport ": {
+            "ID": "GO:0051169 ",
+            "Genes": "NUP188,NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.637120838980064e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Export ": {
+            "ID": "GO:0051168 ",
+            "Genes": "NUP188,NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5298489183805048e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nucleocytoplasmic Transport ": {
+            "ID": "GO:0006913 ",
+            "Genes": "NUP188,NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.626462332560456e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Export From Nucleus ": {
+            "ID": "GO:0006405 ",
+            "Genes": "NUP188,NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.590209163637451e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Pore Complex Assembly ": {
+            "ID": "GO:0051292 ",
+            "Genes": "NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.2545300346497585e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Pore Organization ": {
+            "ID": "GO:0006999 ",
+            "Genes": "NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.583035665856277e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Pore Complex Assembly ": {
+            "ID": "GO:0046931 ",
+            "Genes": "NUP153,NUP98",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001608034054265043,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vacuolar Acidification ": {
+            "ID": "GO:0007035 ",
+            "Genes": "DMXL1,DMXL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003795101348772626,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maturation Of SSU-rRNA From Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) ": {
+            "ID": "GO:0000462 ",
+            "Genes": "HEATR1,UTP20",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00040637445946356223,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Intracellular pH Reduction ": {
+            "ID": "GO:0051452 ",
+            "Genes": "DMXL1,DMXL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004628054168177868,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "SLC6A6,SLC7A2,SLC7A6,SLC38A1,SLC36A1,SLC2A13,SLC7A11,ZNF805": {
+        "Amino Acid Transport ": {
+            "ID": "GO:0006865 ",
+            "Genes": "SLC36A1,SLC6A6,SLC7A6,SLC38A1,SLC7A11,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.941072774178929e-15,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neutral Amino Acid Transport ": {
+            "ID": "GO:0015804 ",
+            "Genes": "SLC36A1,SLC6A6,SLC7A6,SLC38A1,SLC7A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.792585321019756e-13,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Amino Acid Transmembrane Transport ": {
+            "ID": "GO:0003333 ",
+            "Genes": "SLC36A1,SLC6A6,SLC7A6,SLC38A1,SLC7A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7784195134509377e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "L-alpha-amino Acid Transmembrane Transport ": {
+            "ID": "GO:1902475 ",
+            "Genes": "SLC7A6,SLC38A1,SLC7A11,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.541684622414508e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Carboxylic Acid Transport ": {
+            "ID": "GO:0046942 ",
+            "Genes": "SLC36A1,SLC6A6,SLC38A1,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.0509796537046847e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vascular Transport ": {
+            "ID": "GO:0010232 ",
+            "Genes": "SLC6A6,SLC38A1,SLC2A13,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.905509685692353e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Transport Across Blood-Brain Barrier ": {
+            "ID": "GO:0150104 ",
+            "Genes": "SLC6A6,SLC38A1,SLC2A13,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0989189694061365e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "L-amino Acid Transport ": {
+            "ID": "GO:0015807 ",
+            "Genes": "SLC36A1,SLC38A1,SLC7A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0873279196018093e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Amino Acid Import Across Plasma Membrane ": {
+            "ID": "GO:0089718 ",
+            "Genes": "SLC36A1,SLC6A6,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2230165559448218e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Modified Amino Acid Transport ": {
+            "ID": "GO:0072337 ",
+            "Genes": "SLC7A6,SLC7A11,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5272616551784111e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nitrogen Compound Transport ": {
+            "ID": "GO:0071705 ",
+            "Genes": "SLC36A1,SLC6A6,SLC38A1,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.901532447708508e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Import Into Cell ": {
+            "ID": "GO:0098657 ",
+            "Genes": "SLC36A1,SLC6A6,SLC38A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5200844541829516e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Carboxylic Acid Transmembrane Transport ": {
+            "ID": "GO:1905039 ",
+            "Genes": "SLC7A6,SLC38A1,SLC7A11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.8127132962741454e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ornithine Transport ": {
+            "ID": "GO:0015822 ",
+            "Genes": "SLC7A6,SLC7A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3991087462114677e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Alanine Transport ": {
+            "ID": "GO:0032328 ",
+            "Genes": "SLC36A1,SLC6A6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.221402746009655e-06,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ZBTB1,DENND5B,MLLT6,DENND4A": {
+        "Regulation Of Gene Expression ": {
+            "ID": "GO:0010468 ",
+            "Genes": "DENND4A,ZBTB1,MLLT6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006838066699024896,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "HS6ST3,HS3ST3B1,SULF1": {
+        "Heparan Sulfate Proteoglycan Metabolic Process ": {
+            "ID": "GO:0030201 ",
+            "Genes": "HS3ST3B1,SULF1,HS6ST3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1448148345630116e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heparan Sulfate Proteoglycan Biosynthetic Process, Enzymatic Modification ": {
+            "ID": "GO:0015015 ",
+            "Genes": "HS3ST3B1,HS6ST3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.747887447551852e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Heparan Sulfate Proteoglycan Biosynthetic Process ": {
+            "ID": "GO:0015012 ",
+            "Genes": "HS3ST3B1,HS6ST3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.792250913340651e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chondrocyte Development ": {
+            "ID": "GO:0002063 ",
+            "Genes": "SULF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Morphogenesis Of An Epithelium ": {
+            "ID": "GO:1905331 ",
+            "Genes": "SULF1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "MBOAT2,LPCAT3,LPCAT1": {
+        "Phosphatidylcholine Metabolic Process ": {
+            "ID": "GO:0046470 ",
+            "Genes": "LPCAT3,LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9676247590270953e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycerophospholipid Biosynthetic Process ": {
+            "ID": "GO:0046474 ",
+            "Genes": "LPCAT3,LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5312199024992443e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylglycerol Acyl-Chain Remodeling ": {
+            "ID": "GO:0036148 ",
+            "Genes": "LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.1989381141540056e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylethanolamine Acyl-Chain Remodeling ": {
+            "ID": "GO:0036152 ",
+            "Genes": "LPCAT3,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.398473530773135e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylcholine Acyl-Chain Remodeling ": {
+            "ID": "GO:0036151 ",
+            "Genes": "LPCAT3,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.8962921702316e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylglycerol Metabolic Process ": {
+            "ID": "GO:0046471 ",
+            "Genes": "LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.84821068744046e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidylserine Metabolic Process ": {
+            "ID": "GO:0006658 ",
+            "Genes": "LPCAT3,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.84821068744046e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidic Acid Biosynthetic Process ": {
+            "ID": "GO:0006654 ",
+            "Genes": "LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.084403864684326e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phosphatidic Acid Metabolic Process ": {
+            "ID": "GO:0046473 ",
+            "Genes": "LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.911689670162182e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lipid Modification ": {
+            "ID": "GO:0030258 ",
+            "Genes": "LPCAT3,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.289764264982172e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phospholipid Metabolic Process ": {
+            "ID": "GO:0006644 ",
+            "Genes": "LPCAT1,MBOAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.511139150148894e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Intestinal Cholesterol Absorption ": {
+            "ID": "GO:0030300 ",
+            "Genes": "LPCAT3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ZNF507,PAQR9,AMMECR1": {},
+    "GALNT7,MAN2A2,FUT11": {},
+    "PAIP2B,PABPC4L": {},
+    "FOXRED2,TXNDC16": {},
+    "GEMIN5,LSM11": {
+        "mRNA 3'-End Processing By Stem-Loop Binding And Cleavage ": {
+            "ID": "GO:0006398 ",
+            "Genes": "LSM11",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "PDPR,VPS36": {
+        "Positive Regulation Of Pyruvate Dehydrogenase Activity ": {
+            "ID": "GO:1904184 ",
+            "Genes": "PDPR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Pyruvate Dehydrogenase Activity ": {
+            "ID": "GO:1904182 ",
+            "Genes": "PDPR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "MICA,NCR3LG1": {
+        "T Cell Mediated Cytotoxicity ": {
+            "ID": "GO:0001913 ",
+            "Genes": "MICA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Natural Killer Cell Mediated Immunity ": {
+            "ID": "GO:0002716 ",
+            "Genes": "MICA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GOLGA8B,ANKRD36B": {}
+}

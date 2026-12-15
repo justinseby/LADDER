@@ -1,0 +1,504 @@
+{
+    "ARC,CRHBP,XCR1,DNM3,RNF128,KCNQ5,KCNA5,RSPO3,SORCS3,ACKR2,CNR1,GPR18": {
+        "Non-odorant GPCRs Mus musculus ": {
+            "ID": "WP1396 ",
+            "Genes": "XCR1,CNR1,ACKR2,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1971928879710297e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "GPCRs, Class A Rhodopsin-like Homo sapiens ": {
+            "ID": "WP455 ",
+            "Genes": "XCR1,CNR1,ACKR2,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.253436841642725e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Signal Transduction ": {
+            "ID": "R-HSA-162582 ",
+            "Genes": "DNM3,CRHBP,ARC,XCR1,RSPO3,ACKR2,SORCS3,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6446058099453398e-05,
+            "Source": "Reactome_2022"
+        },
+        "GPCR Ligand Binding ": {
+            "ID": "R-HSA-500792 ",
+            "Genes": "CRHBP,XCR1,ACKR2,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001161005157646372,
+            "Source": "Reactome_2022"
+        },
+        "Voltage Gated Potassium Channels ": {
+            "ID": "R-HSA-1296072 ",
+            "Genes": "KCNA5,KCNQ5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002939497556798544,
+            "Source": "Reactome_2022"
+        },
+        "G Protein-Coupled Receptor Signaling Pathway, Coupled To Cyclic Nucleotide Second Messenger ": {
+            "ID": "GO:0007187 ",
+            "Genes": "XCR1,CNR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00039784050239185316,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Peptide Hormone Secretion ": {
+            "ID": "GO:0090276 ",
+            "Genes": "CRHBP,KCNA5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00043035527752799174,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemokine Receptors Bind Chemokines ": {
+            "ID": "R-HSA-380108 ",
+            "Genes": "XCR1,ACKR2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004991438321826876,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By GPCR ": {
+            "ID": "R-HSA-372790 ",
+            "Genes": "CRHBP,XCR1,ACKR2,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005540375389939429,
+            "Source": "Reactome_2022"
+        },
+        "Voltage-Gated Potassium Channel Complex ": {
+            "ID": "GO:0008076 ",
+            "Genes": "KCNA5,KCNQ5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008469756722727654,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Class A/1 (Rhodopsin-like Receptors) ": {
+            "ID": "R-HSA-373076 ",
+            "Genes": "XCR1,ACKR2,GPR18",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008538834664060881,
+            "Source": "Reactome_2022"
+        },
+        "GPCRs, Other Mus musculus ": {
+            "ID": "WP41 ",
+            "Genes": "XCR1,CNR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009176063110616548,
+            "Source": "WikiPathways_2016"
+        }
+    },
+    "CD177,PRND,NOS2,LTA,PLP1,RNF112,CNTF,HBQ1,IL17RB": {
+        "Cytokine-cytokine receptor interaction Homo sapiens ": {
+            "ID": "hsa04060 ",
+            "Genes": "CNTF,LTA,IL17RB",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0001821178083201797,
+            "Source": "KEGG_2016"
+        },
+        "Heme Binding ": {
+            "ID": "GO:0020037 ",
+            "Genes": "NOS2,HBQ1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006601646390790557,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "IGFBP1,C6,GDF10,COL24A1,LPA,CR2,LIPE": {
+        "Complement and Coagulation Cascades Mus musculus ": {
+            "ID": "WP449 ",
+            "Genes": "CR2,C6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015455489350419234,
+            "Source": "WikiPathways_2016"
+        },
+        "Complement and Coagulation Cascades Homo sapiens ": {
+            "ID": "WP558 ",
+            "Genes": "CR2,C6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017795777748118397,
+            "Source": "WikiPathways_2016"
+        },
+        "Complement and coagulation cascades Homo sapiens ": {
+            "ID": "hsa04610 ",
+            "Genes": "CR2,C6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003193825184084565,
+            "Source": "KEGG_2016"
+        },
+        "Adipogenesis genes Mus musculus ": {
+            "ID": "WP447 ",
+            "Genes": "GDF10,LIPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000835704547741178,
+            "Source": "WikiPathways_2016"
+        },
+        "Adipogenesis Homo sapiens ": {
+            "ID": "WP236 ",
+            "Genes": "GDF10,LIPE",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008618409605038339,
+            "Source": "WikiPathways_2016"
+        }
+    },
+    "INSM1,DCSTAMP,CAMK1G,DRP2,HIGD2B,UCP1": {},
+    "CYP1A1,TTPA,ADH1C,UGT3A2": {
+        "Fatty Acid Metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0003682384447551906,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Xenobiotic Metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ADH1C,TTPA,CYP1A1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.9113839852410065e-06,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Fatty Acid Omega Oxidation Homo sapiens ": {
+            "ID": "WP206 ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5965506045033277e-06,
+            "Source": "WikiPathways_2016"
+        },
+        "Biological Oxidations ": {
+            "ID": "R-HSA-211859 ",
+            "Genes": "ADH1C,CYP1A1,UGT3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.068249777865562e-06,
+            "Source": "Reactome_2022"
+        },
+        "Retinol metabolism Homo sapiens ": {
+            "ID": "hsa00830 ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.213851458725652e-05,
+            "Source": "KEGG_2016"
+        },
+        "Metabolism of xenobiotics by cytochrome P450 ": {
+            "ID": "hsa00980 ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.846784163545818e-05,
+            "Source": "KEGG_2016"
+        },
+        "Chemical carcinogenesis ": {
+            "ID": "hsa05204 ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.910029218076973e-05,
+            "Source": "KEGG_2016"
+        },
+        "Metabolism ": {
+            "ID": "R-HSA-1430728 ",
+            "Genes": "ADH1C,TTPA,CYP1A1,UGT3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010987236835452388,
+            "Source": "Reactome_2022"
+        },
+        "Phase I - Functionalization Of Compounds ": {
+            "ID": "R-HSA-211945 ",
+            "Genes": "ADH1C,CYP1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015959146051261374,
+            "Source": "Reactome_2022"
+        }
+    },
+    "TNNC1,MYBPH,TCAP": {
+        "Myogenesis ": {
+            "ID": "N/A ",
+            "Genes": "TNNC1,MYBPH,TCAP",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 9.851079184641641e-07,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Skeletal Muscle Contraction ": {
+            "ID": "GO:0003009 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5634718279486706e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Muscle Contraction ": {
+            "ID": "GO:0006937 ",
+            "Genes": "TNNC1,MYBPH",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.084403864684326e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Tissue Morphogenesis ": {
+            "ID": "GO:0055008 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.968136336812062e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cardiac Muscle Contraction ": {
+            "ID": "GO:0060048 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.911689670162182e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Contraction Homo sapiens ": {
+            "ID": "WP383 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0532210921470326e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Striated Muscle Contraction Mus musculus ": {
+            "ID": "WP216 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2283872799867457e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Heart Contraction ": {
+            "ID": "GO:0060047 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2283872799867457e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Contraction ": {
+            "ID": "GO:0006941 ",
+            "Genes": "TNNC1,TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3896007749647264e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Striated Muscle Hypertrophy ": {
+            "ID": "GO:0014897 ",
+            "Genes": "TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Detection Of Muscle Stretch ": {
+            "ID": "GO:0035995 ",
+            "Genes": "TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Skeletal Muscle Thin Filament Assembly ": {
+            "ID": "GO:0030240 ",
+            "Genes": "TCAP",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CFAP45": {
+        "AMP Binding ": {
+            "ID": "GO:0016208 ",
+            "Genes": "CFAP45",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999862257578379,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "NXF3": {},
+    "RAB27B": {
+        "Platelet Dense Granule Membrane ": {
+            "ID": "GO:0031088 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002499917995416556,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Anterograde Axonal Protein Transport ": {
+            "ID": "GO:0099641 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Localization To Presynapse ": {
+            "ID": "GO:1905383 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Axo-Dendritic Protein Transport ": {
+            "ID": "GO:0099640 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Myosin V Binding ": {
+            "ID": "GO:0031489 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "trans-Golgi Network Transport Vesicle ": {
+            "ID": "GO:0030140 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007499814841592997,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Deregulation of Rab and Rab Effector Genes in Bladder Cancer Homo sapiens WP2291 ": {
+            "ID": "WP2291 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007999806025552998,
+            "Source": "WikiPathways_2016"
+        },
+        "Multivesicular Body Membrane ": {
+            "ID": "GO:0032585 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00094997806231055,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Platelet Dense Granule ": {
+            "ID": "GO:0042827 ",
+            "Genes": "RAB27B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Cellular_Component_2023"
+        }
+    },
+    "CADM4": {
+        "Regulation Of Response To Wounding ": {
+            "ID": "GO:1903034 ",
+            "Genes": "CADM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Cellular Response To Vascular Endothelial Growth Factor Stimulus ": {
+            "ID": "GO:1902548 ",
+            "Genes": "CADM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Rac Protein Signal Transduction ": {
+            "ID": "GO:0035020 ",
+            "Genes": "CADM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007499814841592997,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Vascular Endothelial Growth Factor Signaling Pathway ": {
+            "ID": "GO:1900746 ",
+            "Genes": "CADM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00094997806231055,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ASIC1": {
+        "Protein Homotrimerization ": {
+            "ID": "GO:0070207 ",
+            "Genes": "ASIC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Trimerization ": {
+            "ID": "GO:0070206 ",
+            "Genes": "ASIC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To pH ": {
+            "ID": "GO:0071467 ",
+            "Genes": "ASIC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CNTN3": {},
+    "PKD2L1": {
+        "Sensory Perception Of Sour Taste ": {
+            "ID": "GO:0050915 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003999883241497325,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium-Activated Potassium Channel Activity ": {
+            "ID": "GO:0015269 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cellular Response To Acidic pH ": {
+            "ID": "GO:0071468 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Muscle Alpha-Actinin Binding ": {
+            "ID": "GO:0051371 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Sensory Perception Of Taste ": {
+            "ID": "GO:0050909 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Acidic pH ": {
+            "ID": "GO:0010447 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Calcium Activated Cation Channel Activity ": {
+            "ID": "GO:0005227 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008999788927950273,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Detection Of Mechanical Stimulus ": {
+            "ID": "GO:0050982 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008999788927950273,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Actinin Binding ": {
+            "ID": "GO:0042805 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cellular Response To pH ": {
+            "ID": "GO:0071467 ",
+            "Genes": "PKD2L1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "MPZ": {
+        "TP53 Regulates Transcription Of Additional Cell Death Genes With Uncertain Roles In P53-Dependent Apoptosis ": {
+            "ID": "R-HSA-6803205 ",
+            "Genes": "MPZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "Reactome_2022"
+        }
+    },
+    "": {}
+}

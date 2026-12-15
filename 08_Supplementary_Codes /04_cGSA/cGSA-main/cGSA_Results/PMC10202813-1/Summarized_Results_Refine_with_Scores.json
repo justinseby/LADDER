@@ -1,0 +1,60 @@
+{
+    "PMC10202813-1": [
+        {
+            "Phenotype": "EGF receptor signaling pathway",
+            "Significant": 7.5,
+            "Genes": "AGER,ANKS1A,BAK1,BTBD9,CDKN1A,CYCS,DEF6,EGFR,GMNN,GORASP2,GRB10,GRB14,GTF2H4,IGFBP3,ITPR3,KCTD7,LANCL2,MAPK13,MAPK14,PIM1,RABGEF1,RBM43,RGL2,RND3,RUNX2,SCUBE3,STAM2,STK39,SUPT3H,SYNGAP1,TAF11,TEAD3,TNS3,ZNF76",
+            "Candidate": "AGER,ANKS1A,BAK1,BTBD9,CDKN1A,CYCS,DEF6,EGFR,GMNN,GORASP2,GRB10,GRB14,GTF2H4,IGFBP3,ITPR3,KCTD7,LANCL2,MAPK13,MAPK14,PIM1,RABGEF1,RBM43,RGL2,RND3,RUNX2,SCUBE3,STAM2,STK39,SUPT3H,SYNGAP1,TAF11,TEAD3,TNS3,ZNF76",
+            "Analysis": "The EGF receptor signaling pathway is highly relevant to the background topic of therapy-resistant melanoma and somatic structural variations (SVs) in RAM tumors. This pathway is central to cell proliferation, survival, and differentiation, processes that are often dysregulated in cancer, including melanoma. EGFR, a key gene in this pathway, is known to play a critical role in tumor progression and resistance to therapy by activating downstream signaling cascades such as the MAPK and PI3K/AKT pathways. These cascades are frequently implicated in melanoma's resistance to targeted therapies and immune evasion mechanisms. Additionally, genes like MAPK13 and MAPK14 are involved in stress response and apoptosis regulation, which are critical in therapy resistance. The presence of genes such as CDKN1A, which regulates cell cycle arrest, and CYCS, which is involved in apoptosis, further supports the pathway's relevance to the mechanisms underlying therapy resistance in melanoma. While no direct PubMed articles were provided, the pathway's functions align well with the biological mechanisms of therapy resistance and tumor progression in melanoma, justifying a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "EGF receptor signaling pathway ",
+                    "Enriched Genes": "MAPK14,EGFR,MAPK13",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TNF-mediated signaling pathway",
+            "Significant": 7.5,
+            "Genes": "ABHD16A,AIF1,ALDH5A1,GAD1,HIBADH,LTA,LTB,NR4A2,RNF5,TANK,TBR1,TNF",
+            "Candidate": "ABHD16A,AIF1,ALDH5A1,GAD1,HIBADH,LTA,LTB,NR4A2,RNF5,TANK,TBR1,TNF",
+            "Analysis": "The TNF-mediated signaling pathway is highly relevant to the background topic of therapy-resistant melanoma and somatic structural variations (SVs) in RAM tumors. Tumor necrosis factor (TNF) is a key cytokine involved in inflammation, immune response, and apoptosis, all of which are critical processes in cancer progression and therapy resistance. Dysregulation of TNF signaling has been implicated in promoting tumor survival, immune evasion, and resistance to therapies, particularly in melanoma.",
+            "Pathway": [
+                {
+                    "Enriched Term": "TNF Signaling ",
+                    "Enriched Genes": "TNF,TANK",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Antigen Processing and Presentation",
+            "Significant": 6.0,
+            "Genes": "HFE,HLA-A,HLA-B,HLA-C,HLA-DMA,HLA-DMB,HLA-DOA,HLA-DOB,HLA-DPA1,HLA-DPB1,HLA-DQA1,HLA-DQA2,HLA-DQB1,HLA-DQB2,HLA-DRA,HLA-DRB1,HLA-DRB5,HLA-E,HLA-F,HLA-G,PRL,TAP1,TAP2,TAPBP",
+            "Candidate": "BTNL2,HFE,HLA-A,HLA-B,HLA-C,HLA-DMA,HLA-DMB,HLA-DOA,HLA-DOB,HLA-DPA1,HLA-DPB1,HLA-DQA1,HLA-DQA2,HLA-DQB1,HLA-DQB2,HLA-DRA,HLA-DRB1,HLA-DRB5,HLA-E,HLA-F,HLA-G,PRL,PSMB8,PSMB9,TAP1,TAP2,TAPBP",
+            "Analysis": "The pathway \"Antigen Processing and Presentation\" is primarily involved in the immune system's ability to present antigens to T cells, a critical step in initiating adaptive immune responses. This pathway includes genes encoding major histocompatibility complex (MHC) molecules (e.g., HLA-A, HLA-B, HLA-C, HLA-DRA, HLA-DRB1) and associated components (e.g., TAP1, TAP2, TAPBP) that are essential for presenting peptides derived from intracellular or extracellular proteins.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Class I MHC Mediated Antigen Processing And Presentation ",
+                    "Enriched Genes": "HLA-B,HLA-C,HLA-A,HLA-F,HLA-G,HLA-E,TAPBP",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Interferon-alpha response",
+            "Significant": 6.0,
+            "Genes": "ABCF1,BAG6,CMTR1,DXO,EGFL8,GNL1,HSD17B8,METAP1D,NCR3,NOTCH4,PSMB8,PSMB9,PSMD14,RBMS1,RNF103,RPL10A,RPS10,RPS10-NUDT3,RPS18,SBDS,SEC61G,SKIV2L,UBD,WDSUB1",
+            "Candidate": "ABCF1,BAG6,CMTR1,DXO,EGFL8,GNL1,HSD17B8,METAP1D,NCR3,NOTCH4,PSMB8,PSMB9,PSMD14,RBMS1,RNF103,RPL10A,RPS10,RPS10-NUDT3,RPS18,SBDS,SEC61G,SKIV2L,UBD,WDSUB1",
+            "Analysis": "The \"Interferon-alpha response\" pathway is primarily associated with immune modulation, antiviral defense, and cellular stress responses. In the context of therapy-resistant melanoma, immune evasion and tumor microenvironment remodeling are critical mechanisms. Interferon-alpha signaling can influence these processes by modulating immune cell activity, enhancing antigen presentation, and inducing apoptosis in tumor cells. However, the direct involvement of this pathway in the context of somatic structural variants (SVs) in RAM tumors is not explicitly clear. While some genes in the pathway, such as PSMB8 and PSMB9, are known to play roles in antigen processing and presentation, which could be relevant to immune evasion in melanoma, there is no strong evidence directly linking the pathway to the specific mechanisms of therapy resistance or SVs in RAM tumors. Therefore, the relevance of this pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Interferon Alpha Response ",
+                    "Enriched Genes": "CMTR1,PSMB8,PSMB9",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

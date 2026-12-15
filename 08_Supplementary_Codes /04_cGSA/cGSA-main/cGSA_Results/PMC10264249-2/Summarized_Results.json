@@ -1,0 +1,52 @@
+{
+    "PMC10264249-2": [
+        {
+            "Phenotype": "B cell receptor signaling pathway",
+            "Genes": "ATF7,BATF3,BTK,CD22,DRD4,FCRL3,FGFR1,GAB1,GNAI2,GYS1,MAP3K2,MAPK1,NFATC1,OPRD1,PIK3AP1,PPP2R1B,PRKACA,PTPN22,PTPRJ,RAP1A,RASAL1,RASAL2,SGSM3,SH3BP2,SIK2,ST6GAL1,STRN3,SYK,SYT5,TFEB,TRAF1,ULK2",
+            "Candidate": "ATF7,BATF3,BTK,CD22,DRD4,FCRL3,FGFR1,GAB1,GNAI2,GYS1,MAP3K2,MAPK1,NFATC1,OPRD1,PIK3AP1,PPP2R1B,PRKACA,PTPN22,PTPRJ,RAP1A,RASAL1,RASAL2,SGSM3,SH3BP2,SIK2,ST6GAL1,STRN3,SYK,SYT5,TFEB,TRAF1,ULK2",
+            "Pathway": [
+                {
+                    "Enriched Term": "B cell receptor signaling pathway ",
+                    "Enriched Genes": "SYK,BTK,MAPK1,NFATC1,PIK3AP1,CD22",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Genes": "ADIPOR1,ANKRD52,DUSP14,ETV4,GDF15,HOXB7,LEF1,LHX2,NCOR2,NLRP7,NR4A1,PPP6R3,RUNX3,SKIL,SLC9A3R2,SMAD4,SMAD7,STK40,TAB1,TCF3,TGFBR1,WNT5A,WNT7B,WNT9A,YAP1,ZBTB16,ZKSCAN7",
+            "Candidate": "ADIPOR1,ANKRD52,DUSP14,ETV4,GDF15,HOXB7,LEF1,LHX2,NCOR2,NLRP7,NR4A1,PPP6R3,RUNX3,SKIL,SLC9A3R2,SMAD4,SMAD7,STK40,TAB1,TCF3,TGFBR1,WNT5A,WNT7B,WNT9A,YAP1,ZBTB16,ZKSCAN7",
+            "Pathway": [
+                {
+                    "Enriched Term": "TGF-beta signaling pathway Homo sapiens ",
+                    "Enriched Genes": "SMAD4,GDF15,TAB1,SKIL,TGFBR1,SMAD7",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "DNA Damage Response",
+            "Genes": "CSNK1G2,CSNK2A1,CTR9,DNAJC9,GINS2,GTF2E1,MCM2,MCM3,NAP1L1,PMS1,PMS2,PTGES3L-AARSD1,RAD50,RAD51,RAD9A,RMDN3,RPA1,RTF1,TCEA2,TCEANC,TCEANC2,XRCC1,YWHAG,ZKSCAN2",
+            "Candidate": "CSNK1G2,CSNK2A1,CTR9,DNAJC9,GINS2,GTF2E1,MCM2,MCM3,NAP1L1,PMS1,PMS2,PTGES3L-AARSD1,RAD50,RAD51,RAD9A,RMDN3,RPA1,RTF1,TCEA2,TCEANC,TCEANC2,XRCC1,YWHAG,ZKSCAN2",
+            "Pathway": [
+                {
+                    "Enriched Term": "DNA Damage Response Homo sapiens ",
+                    "Enriched Genes": "RAD50,RAD51,RAD9A",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "G1/S transition of mitotic cell cycle",
+            "Genes": "ARF4,ARFGAP3,CCDC12,CCND2,CDKN2A,E2F5,ERGIC3,FAT1,ISY1,ISY1-RAB43,L3MBTL2,MACROD2,MGA,MXD3,MYB,MYBL2,PGR,RAB23,RABEP1,RERE,SAP130,SURF4,TBC1D24,TFDP1",
+            "Candidate": "ARF4,ARFGAP3,CCDC12,CCND2,CDKN2A,E2F5,EFTUD2,ERGIC3,ISY1,ISY1-RAB43,L3MBTL2,LEF1,MGA,MYB,MYBL2,NCOR2,PGR,RAB23,RABEP1,RERE,RUNX3,SAP130,SMAD4,TBC1D24,TFDP1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Mitotic G1 Phase And G1/S Transition ",
+                    "Enriched Genes": "TFDP1,CCND2,CDKN2A,MYBL2,E2F5",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

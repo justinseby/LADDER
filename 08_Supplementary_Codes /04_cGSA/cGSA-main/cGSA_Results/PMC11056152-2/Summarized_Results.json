@@ -1,0 +1,52 @@
+{
+    "PMC11056152-2": [
+        {
+            "Phenotype": "Myogenesis",
+            "Genes": "ABCG5,AHNAK,ANK2,ANXA11,ANXA4,ATP1A4,CACNA1H,CACNA1I,CATSPER3,CAV3,CD86,CHP2,CNTNAP3,DLG1,EPB41L1,EPB41L3,EPB42,FXYD1,GRIN2C,HCN4,HIVEP3,KCNH7,MAST2,NETO1,NOS1,NPLOC4,PEX5L,PEX6,PLEKHG4,POGZ,RABGAP1L,RYR3,SCN4A,SLC12A4,SLC12A6,SLC14A1,SLC4A1,SLC9A3,SPHKAP,SPTA1,SPTBN2,TENM3,ZNF337,ZNF831",
+            "Candidate": "ABCG5,AHNAK,ANK2,ANXA11,ANXA4,ATP1A4,CACNA1H,CACNA1I,CATSPER3,CAV3,CD86,CHP2,CNTNAP3,DLG1,EPB41L1,EPB41L3,EPB42,FXYD1,GRIN2C,HCN4,HIVEP3,KCNH7,MAST2,NETO1,NOS1,NPLOC4,PEX5L,PEX6,PLEKHG4,POGZ,RABGAP1L,RYR3,SCN4A,SLC12A4,SLC12A6,SLC14A1,SLC4A1,SLC9A3,SPHKAP,SPTA1,SPTBN2,TENM3,ZNF337,ZNF831",
+            "Pathway": [
+                {
+                    "Enriched Term": "Myogenesis ",
+                    "Enriched Genes": "CAV3,FXYD1,NOS1,CACNA1H",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Epithelial to Mesenchymal Transition",
+            "Genes": "AGRN,CDAN1,COL12A1,COL14A1,COL21A1,COL28A1,COL6A2,COL6A5,COL6A6,COLGALT2,DAG1,FBLN1,FGFR3,HSPG2,IBSP,ITGA2,ITGA7,KIAA1324L,KLB,LAMA5,LAMB1,LAMB4,LDLRAD3,LUM,MEGF9,MSR1,NID2,PLOD2,STAB2,TINAGL1,VWA1,VWF",
+            "Candidate": "AGRN,CDAN1,COL12A1,COL14A1,COL21A1,COL28A1,COL6A2,COL6A5,COL6A6,COLGALT2,DAG1,FBLN1,FGFR3,HSPG2,IBSP,ITGA2,ITGA7,KIAA1324L,KLB,LAMA5,LAMB1,LAMB4,LDLRAD3,LUM,MEGF9,MSR1,NID2,PLOD2,STAB2,TINAGL1,VWA1,VWF",
+            "Pathway": [
+                {
+                    "Enriched Term": "Epithelial Mesenchymal Transition ",
+                    "Enriched Genes": "LUM,ITGA2,COL6A2,COL12A1,PLOD2,FBLN1,NID2",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Genes": "ACSS3,AMH,BMPER,CREB3L1,CTSE,EPHA2,FASN,FBN3,GDF2,GPD1,HIF1A,KLK2,MTMR6,NES,OCLN,PCSK5,SMAD6,TGFBR2",
+            "Candidate": "ACSS3,AMH,BMPER,CREB3L1,CTSE,EPHA2,FASN,FBN3,GDF2,GPD1,HIF1A,KLK2,MTMR6,NES,OCLN,PCSK5,SMAD6,TGFBR2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Signaling By TGFB Family Members ",
+                    "Enriched Genes": "GDF2,SMAD6,AMH,TGFBR2",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Oxidative Phosphorylation",
+            "Genes": "ATP6V1D,ATP6V1G1,D2HGDH",
+            "Candidate": "ATP6V1D,ATP6V1G1,D2HGDH",
+            "Pathway": [
+                {
+                    "Enriched Term": "Oxidative Phosphorylation ",
+                    "Enriched Genes": "ATP6V1G1,ATP6V1D",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,164 @@
+{
+    "LRP2,SESN3,MYLK2,LCOR,NRXN2,B2M,ITGA6,DLX5,ZNF518B,TBX1,CLEC2D,PRUNE2,PRSS3,DSCAM,NR1D2,FZD9,REN,COL11A2,KRT9": [
+        {
+            "term": "Sensory Perception Of Mechanical Stimulus (GO:0050954)",
+            "p-value": 7.838853821213195e-05,
+            "overlapping genes": "TBX1,COL11A2,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sensory Perception Of Sound (GO:0007605)",
+            "p-value": 8.652680954774387e-05,
+            "overlapping genes": "TBX1,COL11A2,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell Junction Assembly (GO:0034329)",
+            "p-value": 9.519884552274388e-05,
+            "overlapping genes": "DSCAM,NRXN2,ITGA6",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Muscle Tissue Morphogenesis (GO:0060415)",
+            "p-value": 0.00011529687235353156,
+            "overlapping genes": "TBX1,MYLK2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Outflow Tract Septum Morphogenesis (GO:0003148)",
+            "p-value": 0.00023306007599526184,
+            "overlapping genes": "TBX1,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Neural Precursor Cell Proliferation (GO:2000179)",
+            "p-value": 0.0003418661725917297,
+            "overlapping genes": "FZD9,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Phosphate Metabolic Process (GO:0045937)",
+            "p-value": 0.00036607797729844163,
+            "overlapping genes": "DSCAM,ITGA6",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Artery Morphogenesis (GO:0048844)",
+            "p-value": 0.00036607797729844163,
+            "overlapping genes": "TBX1,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Growth Factor Stimulus (GO:0071363)",
+            "p-value": 0.0004038366410340549,
+            "overlapping genes": "TBX1,DLX5,LRP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Nervous System Development (GO:0007399)",
+            "p-value": 0.0006487468941785179,
+            "overlapping genes": "DSCAM,DLX5,FZD9,NRXN2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "STXBP5,DDC,NUS1,KCNJ13,ALDH3A1": [],
+    "MRPS6,DPP6,LTV1": [
+        {
+            "term": "Ribosomal Small Subunit Export From Nucleus (GO:0000056)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "LTV1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "TAF9B,ASF1A": [],
+    "CPSF6,CELF2": [
+        {
+            "term": "protein-RNA Complex Assembly (GO:0022618)",
+            "p-value": 5.587523898098794e-05,
+            "overlapping genes": "CPSF6,CELF2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "RNA Processing (GO:0006396)",
+            "p-value": 8.32656600080915e-05,
+            "overlapping genes": "CPSF6,CELF2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of mRNA Polyadenylation (GO:1900363)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "CPSF6",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GLI2": [
+        {
+            "term": "Positive Regulation Of T Cell Differentiation In Thymus (GO:0033089)",
+            "p-value": 0.0002499917995416556,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Spinal Cord Dorsal/Ventral Patterning (GO:0021513)",
+            "p-value": 0.0002999905873105514,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Osteoblast Development (GO:0002076)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Proximal/Distal Pattern Formation (GO:0009954)",
+            "p-value": 0.00034998943191536045,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Central Nervous System Projection Neuron Axonogenesis (GO:0021952)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of T Cell Differentiation In Thymus (GO:0033081)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Spinal Cord Development (GO:0021510)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Odontogenesis Of Dentin-Containing Tooth (GO:0042475)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of DNA Replication (GO:0045740)",
+            "p-value": 0.0008999788927950273,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Embryonic Digestive Tract Development (GO:0048566)",
+            "p-value": 0.00094997806231055,
+            "overlapping genes": "GLI2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "DNAH8": [
+        {
+            "term": "Cilium-Dependent Cell Motility (GO:0060285)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "DNAH8",
+            "database": "GO_Biological_Process_2023"
+        }
+    ]
+}

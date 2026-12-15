@@ -1,0 +1,144 @@
+{
+    "PMC10851453-2": [
+        {
+            "Phenotype": "Regulation of Synaptic Transmission",
+            "Significant": 8.5,
+            "Genes": "ABR,ADRB1,ANK1,AP2A1,ARFIP1,CALN1,CARD14,CDH23,CPLX2,CRHR2,EPHB2,EPHB3,GABBR2,GABRA4,GABRG3,GABRR1,GNA15,GNAS,GRB10,GRK4,GRM4,GRM8,JAKMIP3,LIMCH1,LRTM2,MTSS1L,MYO15A,MYO7A,NCS1,NMT1,OCM,PICK1,PLAGL1,PLEKHG1,PLXNA1,PLXNB2,PRKCB,PTGFR,PTPRE,PTPRR,RAB21,RALBP1,RUNDC3A,SASH1,SCUBE1,SEMA3A,SEMA6D,SPSB4,SYT2,TIAM1,TRIM62,TRIO,TYK2,UNC80,YKT6,ZNF331",
+            "Candidate": "ABR,ADRB1,ANK1,AP2A1,ARFIP1,CALN1,CARD14,CDH23,CPLX2,CRHR2,EPHB2,EPHB3,GABBR2,GABRA4,GABRG3,GABRR1,GNA15,GNAS,GRB10,GRK4,GRM4,GRM8,JAKMIP3,LIMCH1,LRTM2,MTSS1L,MYO15A,MYO7A,NCS1,NMT1,OCM,PICK1,PLAGL1,PLEKHG1,PLXNA1,PLXNB2,PRKCB,PTGFR,PTPRE,PTPRR,RAB21,RALBP1,RUNDC3A,SASH1,SCUBE1,SEMA3A,SEMA6D,SPSB4,SYT2,TIAM1,TRIM62,TRIO,TYK2,UNC80,YKT6,ZNF331",
+            "Analysis": "The pathway \"Regulation of Synaptic Transmission\" is highly relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypermethylated genes in differentially methylated regions (DMRs). Synaptic dysfunction is a hallmark of Alzheimer\u2019s disease, and the regulation of synaptic transmission is critical for maintaining proper neuronal communication, plasticity, and memory formation, all of which are impaired in AD.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Modulation Of Chemical Synaptic Transmission ",
+                    "Enriched Genes": "TRIO,GRM4,GRM8,CPLX2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Amyloid Precursor Protein Catabolic Process",
+            "Significant": 8.5,
+            "Genes": "ADAMTS4,APBB2,APOE,APP,BGN,CD101,CD81,CHRNA7,COL15A1,COL1A2,COL22A1,COL4A1,COL6A2,COL9A2,COMP,DAB2IP,ELN,FBLN1,FBLN2,FBXO31,HAPLN1,HPX,ITGA2,ITGA8,LAMA1,LAMB3,MAP2K6,MAP3K6,MMP14,MMP23B,NOTCH3,PKNOX2,PRRX1,RBPJL,THY1,TIMP2",
+            "Candidate": "ADAMTS4,APBB2,APOE,APP,BGN,CD101,CD81,CHRNA7,COL15A1,COL1A2,COL22A1,COL4A1,COL6A2,COL9A2,COMP,DAB2IP,ELN,FBLN1,FBLN2,FBXO31,HAPLN1,HPX,ITGA2,ITGA8,LAMA1,LAMB3,MAP2K6,MAP3K6,MMP14,MMP23B,NOTCH3,PKNOX2,PRRX1,RBPJL,THY1,TIMP2",
+            "Analysis": "The pathway \"Regulation of Amyloid Precursor Protein Catabolic Process\" is highly relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypermethylated genes in differentially methylated regions (DMRs). Amyloid precursor protein (APP) metabolism is central to the pathogenesis of AD, as its improper processing leads to the accumulation of amyloid-beta plaques, a hallmark of the disease. Genes such as APP, APOE, and TIMP2 are directly implicated in AD. APP is the precursor to amyloid-beta, and its catabolic regulation is critical in preventing plaque formation. APOE is a well-established genetic risk factor for AD, influencing amyloid-beta clearance and deposition. TIMP2 is involved in matrix metalloproteinase regulation, which can impact extracellular matrix remodeling and amyloid-beta aggregation. Additionally, genes like MMP14 and NOTCH3 are indirectly associated with pathways that influence neurodegeneration and vascular contributions to cognitive impairment, which are relevant to AD pathology. The presence of multiple collagen genes (e.g., COL1A2, COL4A1, COL6A2) and extracellular matrix-related genes (e.g., ELN, FBLN1, FBLN2) suggests potential roles in maintaining neuronal and vascular integrity, which are often compromised in AD. While no PubMed articles were provided, the biological significance of this pathway and its genes strongly aligns with mechanisms underlying Alzheimer\u2019s disease, particularly in the context of amyloid precursor protein processing and extracellular matrix interactions.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Amyloid Precursor Protein Catabolic Process ",
+                    "Enriched Genes": "CHRNA7,APOE",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Synapse Organization",
+            "Significant": 8.5,
+            "Genes": "ARHGAP22,ASAP2,BAIAP2,BAIAP2L1,CNTN4,CYFIP1,EFR3B,EVL,GPR149,IGDCC3,IL1RAPL1,IQSEC1,LRRC3B,MCF2L,NLGN3,NLGN4X,PTPRN2,SDK1,SHANK2,SPTAN1,TACC1,TACC2,TBCB,TBCD,TRPC4,TTC7A,ZNF511",
+            "Candidate": "ARHGAP22,ASAP2,BAIAP2,BAIAP2L1,CNTN4,CYFIP1,EFR3B,EVL,GPR149,IGDCC3,IL1RAPL1,IQSEC1,LRRC3B,MCF2L,NLGN3,NLGN4X,PTPRN2,SDK1,SHANK2,SPTAN1,TACC1,TACC2,TBCB,TBCD,TRPC4,TTC7A,ZNF511",
+            "Analysis": "Synapse organization is a critical biological process that involves the formation, maintenance, and remodeling of synaptic connections in the brain. Alzheimer's disease (AD) is characterized by synaptic dysfunction and loss, which are early pathological features of the disease. The genes involved in the \"Synapse Organization\" pathway, such as SHANK2, NLGN3, and NLGN4X, are known to play essential roles in synaptic structure and function. Dysregulation of synaptic organization has been implicated in cognitive decline and memory impairment, hallmark symptoms of AD. Furthermore, hypermethylation in differentially methylated regions (DMRs) of genes associated with synaptic processes could contribute to the epigenetic regulation of synaptic dysfunction in AD. Although no specific PubMed articles were provided, the pathway's relevance to the background topic is supported by the well-established role of synaptic organization in neurodegenerative diseases, including AD. The presence of multiple genes in this pathway that are directly or indirectly linked to synaptic function and potential epigenetic regulation in AD justifies a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Synapse Organization ",
+                    "Enriched Genes": "NLGN3,SDK1,CYFIP1,NLGN4X,SHANK2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Amyloid Precursor Protein Biosynthetic Process",
+            "Significant": 8.5,
+            "Genes": "ABCA7,SLC24A4",
+            "Candidate": "ABCA7,SLC24A4",
+            "Analysis": "The pathway \"Regulation of Amyloid Precursor Protein Biosynthetic Process\" is highly relevant to the background topic of studying Alzheimer\u2019s disease (AD) through GO biological processes for genes with hypermethylation in differentially methylated regions (DMRs). Amyloid precursor protein (APP) is a central molecule in the pathogenesis of Alzheimer\u2019s disease, as its cleavage leads to the production of amyloid-beta (A\u03b2) peptides, which aggregate to form amyloid plaques, a hallmark of AD. The regulation of APP biosynthesis is therefore critical in understanding the molecular mechanisms underlying AD.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Amyloid Precursor Protein Biosynthetic Process ",
+                    "Enriched Genes": "ABCA7",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Negative Regulation of Neuron Death",
+            "Significant": 7.5,
+            "Genes": "ACTR2,ANKFY1,ATP2B3,ATP2B4,AXIN1,BDNF,CACNA1E,CALM3,CALML5,CD40,CDC42BPB,CELSR1,COBL,CORO2A,CSF1R,CTNND1,CYTH1,CYTH2,DAAM1,DGKA,EXOC6B,FGD4,FLRT1,FRMD4A,GAB1,IGFN1,IKBKG,IL4R,ITGB2,KDR,MAG,MLC1,MTHFR,MYO10,MYO18A,NCK2,NOS3,NRP2,NTF3,PIK3AP1,PIK3CD,PIK3R1,PLEKHA7,PLXNB1,POTEE,PREX1,PRKAR1B,PRKCZ,RDX,RHOH,ROCK1,SEMA4D,SHC4,SHROOM2,SRGAP3,STX1B,STXBP5,SYNJ2,TAOK3,THOC5,TRAF7,VAV2,XPO4,ZFAND5",
+            "Candidate": "ACTR2,ANKFY1,ATP2B3,ATP2B4,AXIN1,BDNF,CACNA1E,CALM3,CALML5,CD40,CDC42BPB,CELSR1,COBL,CORO2A,CSF1R,CTNND1,CYTH1,CYTH2,DAAM1,DGKA,EXOC6B,FGD4,FLRT1,FRMD4A,GAB1,IGFN1,IKBKG,IL4R,ITGB2,KDR,MAG,MLC1,MTHFR,MYO10,MYO18A,NCK2,NOS3,NRP2,NTF3,PIK3AP1,PIK3CD,PIK3R1,PLEKHA7,PLXNB1,POTEE,PREX1,PRKAR1B,PRKCZ,RDX,RHOH,ROCK1,SEMA4D,SHC4,SHROOM2,SRGAP3,STX1B,STXBP5,SYNJ2,TAOK3,THOC5,TRAF7,VAV2,XPO4,ZFAND5",
+            "Analysis": "The pathway \"Negative Regulation of Neuron Death\" is highly relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypermethylated genes in differentially methylated regions (DMRs). Alzheimer\u2019s disease is characterized by progressive neurodegeneration, and the regulation of neuron death is a critical biological process in its pathology. Dysregulation of pathways that prevent neuron death can contribute to the loss of neuronal function and structure observed in AD.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Negative Regulation Of Neuron Death ",
+                    "Enriched Genes": "MAG,BDNF,NTF3,IKBKG",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Wnt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ASRGL1,ATOH1,AXIN2,BAP1,BCL6,BHLHE23,BMPR1B,CNTN5,CTBP2,CUX1,DEPDC1B,DMRTB1,EMX2,FBLN7,FEV,FOXP1,FZD10,GDF1,GLIS1,GPC1,GPC6,GSX2,GUCA1A,HDAC4,HIC1,HLF,HOXA2,HS3ST1,HS6ST2,IRF8,ITGAX,KDM2A,KMT2C,KMT2E,LHX2,LHX8,LRRTM3,MAP1S,MOB2,MSX1,NACC2,NKD1,NKX2-2,NKX2-5,NKX3-2,NKX6-2,NPAS1,OPN4,PAX4,PAX6,PAX7,PIAS2,PIAS4,PPFIA2,PPFIBP2,PRDM1,PRDM15,PRDM6,PRDM8,PTCH1,PTPRF,RB1,RBP3,RD3,RHO,ROR2,SALL4,SFRP1,SHH,SLMAP,SMYD3,SOX10,SULF2,TCF7,TLE2,TLE6,USF2,WNT5B,ZBTB46,ZBTB7B,ZNF354C,ZNF488",
+            "Candidate": "ASRGL1,ATOH1,AXIN2,BAP1,BCL6,BHLHE23,BMPR1B,CNTN5,CTBP2,CUX1,DEPDC1B,DMRTB1,EMX2,FBLN7,FEV,FOXP1,FZD10,GDF1,GLIS1,GPC1,GPC6,GSX2,GUCA1A,HDAC4,HIC1,HLF,HOXA2,HS3ST1,HS6ST2,IRF8,ITGAX,KDM2A,KMT2C,KMT2E,LHX2,LHX8,LRRTM3,MAP1S,MOB2,MSX1,NACC2,NKD1,NKX2-2,NKX2-5,NKX3-2,NKX6-2,NPAS1,OPN4,PAX4,PAX6,PAX7,PIAS2,PIAS4,PPFIA2,PPFIBP2,PRDM1,PRDM15,PRDM6,PRDM8,PTCH1,PTPRF,RB1,RBP3,RD3,RHO,ROR2,SALL4,SFRP1,SHH,SLMAP,SMYD3,SOX10,SULF2,TCF7,TLE2,TLE6,USF2,WNT5B,ZBTB46,ZBTB7B,ZNF354C,ZNF488",
+            "Analysis": "The Wnt signaling pathway is a critical regulator of various cellular processes, including cell proliferation, differentiation, and apoptosis. Dysregulation of this pathway has been implicated in neurodegenerative diseases, including Alzheimer's disease (AD). Hyper-methylation in differentially methylated regions (DMRs) can lead to altered gene expression, which may impact pathways like Wnt signaling. While the pathway contains genes involved in neural development and synaptic function (e.g., AXIN2, FZD10, and TCF7), there is no direct evidence provided linking these specific genes to hypermethylation in DMRs associated with AD. However, the indirect relevance of Wnt signaling to AD pathology, particularly through its role in neurogenesis and synaptic plasticity, supports a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Wnt Signaling Pathway ",
+                    "Enriched Genes": "SFRP1,WNT5B,TCF7,FZD10",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Protein Ubiquitination",
+            "Significant": 6.0,
+            "Genes": "AIPL1,AMFR,BRD3,CBFA2T3,CHD3,CSNK1G2,CUL2,FNTA,KAT2A,KCNH2,KLF16,LGALS4,LTN1,LYL1,MED15,MED9,MLLT1,MUC5AC,MYT1,MYT1L,NCAPH,NCOA7,NEDD4,NEDD4L,NFIB,PDS5A,PMEPA1,PRKAG2,PRR5,RHEB,RXRA,SAP130,SCNN1B,SIN3B,SKI,SMAD3,TFE3,TOP2B,TRIM31,UBA6,UBE2K,UBE4B,UBR2,USP51,VBP1,WWP2,ZBED1,ZMIZ1,ZNF469",
+            "Candidate": "AIPL1,AMFR,AXIN1,BRD3,CBFA2T3,CHD3,CSNK1G2,CUL2,ELL,FNTA,GRB10,HDAC4,KAT2A,KCNH2,KCNQ1,LGALS4,LTN1,LYL1,MED15,MED27,MED9,MLLT1,MUC16,MUC21,MUC5AC,MYT1,NCAPH,NCOA7,NEDD4,NEDD4L,NR1H3,PDS5A,PIAS4,PMEPA1,PPARGC1A,PRKAG2,PRR5,RHEB,RXRA,SAP130,SCNN1B,SIN3B,SKI,SMAD3,TFE3,TOP2B,UBA6,UBE2K,UBE4B,UBR2,VBP1,WWP2,ZMIZ1",
+            "Analysis": "Protein ubiquitination is a critical post-translational modification process that regulates protein stability, degradation, and cellular homeostasis. While the background topic focuses on hypermethylated genes in differentially methylated regions (DMRs) to study Alzheimer\u2019s disease (AD), there is an indirect but notable connection between protein ubiquitination and AD. Dysregulation of the ubiquitin-proteasome system (UPS) has been implicated in the accumulation of misfolded proteins, such as amyloid-beta and tau, which are hallmark features of AD pathology. However, the specific genes listed in the pathway, such as UBE2K, NEDD4, and USP51, are not directly linked to AD in the absence of supporting PubMed articles. Therefore, while the pathway has moderate relevance due to its indirect association with protein homeostasis mechanisms in neurodegenerative diseases, the lack of direct evidence or gene-specific connections to AD limits the confidence score to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Protein Ubiquitination ",
+                    "Enriched Genes": "UBA6,AMFR,NEDD4,CUL2,NEDD4L,UBE4B,WWP2,TRIM31,UBE2K",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "DNA Repair",
+            "Significant": 6.0,
+            "Genes": "ADARB2,ASB6,ATG4B,BAG3,BRD1,BRD4,BRF1,CECR2,DEK,ELL,ERCC5,FANCL,GABARAP,GINS2,HELZ2,IGHMBP2,ING1,INTS1,KLHDC4,LUC7L,MAST1,MGMT,MKRN1,MTERF4,NSUN4,PABPN1L,PES1,PLD6,POLR2A,PRMT8,RAD51,RBM10,RECQL4,RECQL5,REV1,RPRD2,SH2B2,SPIDR,SRPK2,SRSF6,STK38,TDRD12,TMEM184B,TOM1L2,TRMT11,UBN1",
+            "Candidate": "ADARB2,ASB6,ATG4B,BAG3,BRD1,BRD4,BRF1,CECR2,DEK,ELL,ERCC5,FANCL,GABARAP,GINS2,HELZ2,IGHMBP2,ING1,INTS1,KLHDC4,LUC7L,MAST1,MGMT,MKRN1,MTERF4,NSUN4,PABPN1L,PES1,PLD6,POLR2A,PRMT8,RAD51,RBM10,RECQL4,RECQL5,REV1,RPRD2,SH2B2,SPIDR,SRPK2,SRSF6,STK38,TDRD12,TMEM184B,TOM1L2,TRMT11,UBN1",
+            "Analysis": "The pathway \"DNA Repair\" is moderately relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypermethylated genes in differentially methylated regions (DMRs). DNA repair mechanisms are crucial for maintaining genomic integrity, and their dysfunction has been implicated in neurodegenerative diseases, including AD. Accumulation of DNA damage and impaired repair processes are known to contribute to neuronal death and cognitive decline in AD. For example, oxidative stress, a hallmark of AD, can lead to DNA damage, which requires efficient repair mechanisms to prevent further cellular dysfunction.",
+            "Pathway": [
+                {
+                    "Enriched Term": "DNA Repair ",
+                    "Enriched Genes": "RECQL4,RAD51,RECQL5,FANCL,MGMT,ERCC5",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Anterograde Axonal Transport",
+            "Significant": 6.0,
+            "Genes": "ARL8B,BRSK2,CDC25A,CDK18,CENPU,DCTN1,DNAH10,DYNC2H1,FA2H,KAZN,KIF1A,KIF4A,KIF6,KLC1,KPNA7,LSS,NUP85,PAFAH1B1,RGPD4,SAMD14,SDR42E1,SENP5,SLC2A8,SNED1,TMEM241,TRAK1,TUBB1,WDFY4,ZNF414",
+            "Candidate": "ARL8B,BRSK2,CDC25A,CDK18,CENPU,DCTN1,DNAH10,DYNC2H1,FA2H,KAZN,KIF1A,KIF4A,KIF6,KLC1,KPNA7,LSS,NUP85,PAFAH1B1,RGPD4,SAMD14,SDR42E1,SENP5,SLC2A8,SNED1,TMEM241,TRAK1,TUBB1,WDFY4,ZNF414",
+            "Analysis": "Anterograde axonal transport is a critical cellular process responsible for the movement of organelles, proteins, and other molecules from the neuronal cell body to the axon terminal. This pathway is essential for maintaining neuronal function and synaptic activity. In the context of Alzheimer\u2019s disease (AD), disruptions in axonal transport have been implicated in the accumulation of amyloid-beta plaques and tau protein aggregates, which are hallmark features of the disease. Hypermethylation in differentially methylated regions (DMRs) may influence the expression of genes involved in axonal transport, potentially exacerbating these disruptions.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Anterograde Axonal Transport ",
+                    "Enriched Genes": "KIF4A,KIF1A,TRAK1,ARL8B",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of MAPK Cascade",
+            "Significant": 6.0,
+            "Genes": "AATK,ARHGEF4,CA5A,CDH4,CDK5R1,CDK5RAP1,DGKQ,FGF14,FGF18,FGFR1,FLRT2,GPM6B,ITM2C,KSR1,KSR2,MAP2,MAP4,NPFFR1,NTM,OPCML,PDGFB,RAPGEF1,RIT2,TPPP,USP46",
+            "Candidate": "AATK,ARHGEF4,CA5A,CDH4,CDK5R1,CDK5RAP1,DGKQ,FGF14,FGF18,FGFR1,FLRT2,GPM6B,ITM2C,KSR1,KSR2,MAP2,MAP4,NPFFR1,NTM,OPCML,PDGFB,RAPGEF1,RIT2,TPPP,USP46",
+            "Analysis": "The pathway \"Regulation of MAPK Cascade\" is moderately relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypermethylated genes in differentially methylated regions (DMRs). The MAPK cascade is a critical signaling pathway involved in various cellular processes, including cell growth, differentiation, and apoptosis. Dysregulation of MAPK signaling has been implicated in neurodegenerative diseases, including AD, as it can influence tau phosphorylation, amyloid-beta production, and neuronal survival.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of MAPK Cascade ",
+                    "Enriched Genes": "RIT2,KSR1,PDGFB,FGFR1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

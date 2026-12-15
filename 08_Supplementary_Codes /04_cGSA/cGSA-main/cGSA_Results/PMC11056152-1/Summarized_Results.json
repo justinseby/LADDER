@@ -1,0 +1,52 @@
+{
+    "PMC11056152-1": [
+        {
+            "Phenotype": "Oxidative Phosphorylation",
+            "Genes": "ACTR1B,ATXN3,CACNA1A,CACNA1S,CATSPER4,CATSPERG,CDKN1B,CNBD2,COX17,COX4I2,DIDO1,DNAH11,DNAH17,DNAH9,DNAJA3,DNHD1,GABRB3,HAP1,IMMT,KIF14,LRRK2,NDUFA10,PHLPP2,PINK1,PITX1,POLDIP3,PP2D1,PPA2,PRRC2B,RCBTB1,RPS6KA1,RPS6KB2,SCN10A,SEC16A,SSH2,TIMM50,TOR1AIP1,TPR,TRPA1,TTBK2,UQCRH,ZC3H3",
+            "Candidate": "ACTR1B,ATXN3,CACNA1A,CACNA1S,CATSPER4,CATSPERG,CDKN1B,CNBD2,COX17,COX4I2,DIDO1,DNAH11,DNAH17,DNAH9,DNAJA3,DNHD1,GABRB3,HAP1,IMMT,KIF14,LRRK2,NDUFA10,PHLPP2,PINK1,PITX1,POLDIP3,PP2D1,PPA2,PRRC2B,RCBTB1,RPS6KA1,RPS6KB2,SCN10A,SEC16A,SSH2,TIMM50,TOR1AIP1,TPR,TRPA1,TTBK2,UQCRH,ZC3H3",
+            "Pathway": [
+                {
+                    "Enriched Term": "Oxidative Phosphorylation ",
+                    "Enriched Genes": "COX17,IMMT,UQCRH,TIMM50",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Extracellular Matrix Organization",
+            "Genes": "ACAN,ADAMTS5,ADAMTS7,BMP2,BMP4,CDH11,COL11A1,COL12A1,COL4A3,COL6A2,COL9A1,CTBP2,CTNNAL1,ELN,ETV1,FOXA1,GATA2,HIVEP1,IL1F10,ITGA7,ITGA9,JAG2,KISS1,LAMC3,LOXL1,LTBP4,MMP25,MMP27,MMP9,POU5F1B,PRG4,SERPING1,TNN",
+            "Candidate": "ACAN,ADAMTS5,ADAMTS7,BMP2,BMP4,CDH11,COL11A1,COL12A1,COL4A3,COL6A2,COL9A1,CTBP2,CTNNAL1,ELN,ETV1,FOXA1,GATA2,HIVEP1,IL1F10,ITGA7,ITGA9,JAG2,KISS1,LAMC3,LOXL1,LTBP4,MMP25,MMP27,MMP9,POU5F1B,PRG4,SERPING1,TNN",
+            "Pathway": [
+                {
+                    "Enriched Term": "Extracellular Matrix Organization ",
+                    "Enriched Genes": "LAMC3,COL11A1,COL12A1,LTBP4,MMP9,LOXL1,BMP4,ACAN,ADAMTS5,BMP2,TNN,COL6A2,COL4A3,COL9A1,ITGA7,ITGA9",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "inflammatory response",
+            "Genes": "ABCB5,ATP10A,CNPY3,IFNAR1,IKBKE,KCNJ11,KHDC3L,LIPC,MAVS,MEFV,NLRP2,NLRP5,SLC22A14,SLC22A18,SLC22A4,SPEG,STAB2,TLR1,TLR3,TMPRSS15,TYRO3,WDFY4",
+            "Candidate": "ABCB5,ATP10A,CNPY3,IFNAR1,IKBKE,KCNJ11,KHDC3L,LIPC,MAVS,MEFV,NLRP2,NLRP5,SLC22A14,SLC22A18,SLC22A4,SPEG,STAB2,TLR1,TLR3,TMPRSS15,TYRO3,WDFY4",
+            "Pathway": [
+                {
+                    "Enriched Term": "Inflammatory Response ",
+                    "Enriched Genes": "TLR1,MEFV,TLR3,IFNAR1",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "MAPK signaling pathway",
+            "Genes": "ERAP1,ERP27,HDGF,IL6R,NAALADL2,OXNAD1,PSMB8,PSMD9,PSMG4,TXNDC11,UGGT2,XBP1",
+            "Candidate": "ERAP1,ERP27,HDGF,IL6R,NAALADL2,OXNAD1,PSMB8,PSMD9,PSMG4,TXNDC11,UGGT2,XBP1",
+            "Pathway": [
+                {
+                    "Enriched Term": "MAPK Family Signaling Cascades ",
+                    "Enriched Genes": "PSMD9,IL6R,PSMB8",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

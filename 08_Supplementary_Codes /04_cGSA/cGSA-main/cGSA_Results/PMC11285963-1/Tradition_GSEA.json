@@ -1,0 +1,1083 @@
+{
+    "PKP3,KRT6A,CDH3,EVPL,KRT7,POU5F1,RHOD,PLEC,RNF39,KRT19,ISG15,KRT17,SPRR3,OASL,KRT18,SFN,KRT16,KRT8": [
+        {
+            "term": "Intermediate Filament (GO:0005882)",
+            "p-value": 5.612762594053776e-16,
+            "overlapping genes": "KRT18,KRT17,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Intermediate Filament Cytoskeleton (GO:0045111)",
+            "p-value": 2.1476509044510636e-15,
+            "overlapping genes": "KRT18,KRT17,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Keratin Filament (GO:0045095)",
+            "p-value": 6.701548345411441e-13,
+            "overlapping genes": "KRT18,KRT17,KRT16,KRT8,KRT7,KRT6A",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Polymeric Cytoskeletal Fiber (GO:0099513)",
+            "p-value": 1.8609112088694732e-09,
+            "overlapping genes": "KRT18,KRT16,KRT8,KRT7,EVPL,KRT6A,PLEC",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Intermediate Filament Organization (GO:0045109)",
+            "p-value": 3.2377813930104e-09,
+            "overlapping genes": "KRT19,KRT17,KRT16,KRT7,KRT6A",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cadherin Binding (GO:0045296)",
+            "p-value": 2.481212482220103e-07,
+            "overlapping genes": "CDH3,KRT18,SFN,PKP3,EVPL,PLEC",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Wound Healing (GO:0042060)",
+            "p-value": 6.958041836369585e-07,
+            "overlapping genes": "SPRR3,EVPL,KRT6A,PLEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cornified Envelope (GO:0001533)",
+            "p-value": 6.386404770139251e-06,
+            "overlapping genes": "SPRR3,PKP3,EVPL",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Keratinocyte Differentiation (GO:0030216)",
+            "p-value": 6.873802755637764e-06,
+            "overlapping genes": "SPRR3,KRT16,EVPL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Supramolecular Fiber Organization (GO:0097435)",
+            "p-value": 6.902957216468361e-06,
+            "overlapping genes": "KRT19,KRT17,KRT16,KRT7,KRT6A",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Epithelium Development (GO:0060429)",
+            "p-value": 9.51017838964625e-06,
+            "overlapping genes": "KRT19,KRT17,KRT16,KRT6A",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytoskeleton (GO:0005856)",
+            "p-value": 9.607732326719018e-06,
+            "overlapping genes": "KRT17,KRT16,KRT8,KRT7,EVPL,PLEC",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Epidermal Cell Differentiation (GO:0009913)",
+            "p-value": 1.4751882567420537e-05,
+            "overlapping genes": "SPRR3,KRT16,EVPL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skin Development (GO:0043588)",
+            "p-value": 2.9572170641587585e-05,
+            "overlapping genes": "SPRR3,KRT16,EVPL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cadherin Binding Involved In Cell-Cell Adhesion (GO:0098641)",
+            "p-value": 0.00010321185160705684,
+            "overlapping genes": "KRT18,PKP3",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Establishment Of Skin Barrier (GO:0061436)",
+            "p-value": 0.00012963563814508892,
+            "overlapping genes": "KRT16,SFN",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skin Epidermis Development (GO:0098773)",
+            "p-value": 0.0001590322318968525,
+            "overlapping genes": "KRT16,SFN",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Epithelial Cell Differentiation (GO:0030855)",
+            "p-value": 0.00021325896706951106,
+            "overlapping genes": "KRT19,KRT17,KRT16",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Substrate Junction Assembly (GO:0007044)",
+            "p-value": 0.0002851929338387316,
+            "overlapping genes": "RHOD,PLEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Morphogenesis Of An Epithelium (GO:0002009)",
+            "p-value": 0.00030615524060429166,
+            "overlapping genes": "KRT16,KRT6A",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Adherens Junction (GO:0005912)",
+            "p-value": 0.00031064113801607774,
+            "overlapping genes": "CDH3,KRT18,PKP3",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Cell-Cell Adhesion Mediator Activity (GO:0098632)",
+            "p-value": 0.0006758731147824064,
+            "overlapping genes": "KRT18,PKP3",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "B3GNT3,LAMB3,ITGB6,B3GNT7,ITGB4,LAD1,LAMC2,SDC1,EPHA2,COL14A1,COL17A1,OGN": [
+        {
+            "term": "Collagen-Containing Extracellular Matrix (GO:0062023)",
+            "p-value": 1.5619918964419588e-06,
+            "overlapping genes": "COL17A1,LAMB3,COL14A1,OGN,LAMC2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Epidermis Development (GO:0008544)",
+            "p-value": 1.5853207730829946e-05,
+            "overlapping genes": "COL17A1,LAMB3,LAMC2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "UDP-galactose:beta-N-acetylglucosamine Beta-1,3-Galactosyltransferase Activity (GO:0008499)",
+            "p-value": 1.8095491252897406e-05,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Beta-1,3-Galactosyltransferase Activity (GO:0048531)",
+            "p-value": 2.9910033177640367e-05,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cell-Matrix Adhesion (GO:0007160)",
+            "p-value": 3.342362216616459e-05,
+            "overlapping genes": "COL17A1,ITGB4,ITGB6",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Keratan Sulfate Biosynthetic Process (GO:0018146)",
+            "p-value": 3.450012056424365e-05,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Keratan Sulfate Metabolic Process (GO:0042339)",
+            "p-value": 4.4656194172606244e-05,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "UDP-galactosyltransferase Activity (GO:0035250)",
+            "p-value": 5.6111289598260925e-05,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cell-Substrate Junction (GO:0030055)",
+            "p-value": 6.541977395431048e-05,
+            "overlapping genes": "COL17A1,ITGB4,ITGB6,EPHA2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Cell-Substrate Junction Assembly (GO:0007044)",
+            "p-value": 0.0001236647340066097,
+            "overlapping genes": "COL17A1,ITGB4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Acetylglucosaminyltransferase Activity (GO:0008375)",
+            "p-value": 0.00025416386531107297,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "O-glycan Processing (GO:0016266)",
+            "p-value": 0.00026710895227871097,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glycosaminoglycan Biosynthetic Process (GO:0006024)",
+            "p-value": 0.0005354125163723767,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skin Development (GO:0043588)",
+            "p-value": 0.0007353984087050349,
+            "overlapping genes": "ITGB4,EPHA2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sulfur Compound Biosynthetic Process (GO:0044272)",
+            "p-value": 0.0007791063560372328,
+            "overlapping genes": "B3GNT7,B3GNT3",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "LGALS3,SLC2A1,SERPINB5,MMP7,PPARG,PDK4,MUC1,HMGA1,LGALS4,MUC5AC,FABP4": [
+        {
+            "term": "Nuclear Retinoid X Receptor Binding (GO:0046965)",
+            "p-value": 1.234519196297719e-05,
+            "overlapping genes": "HMGA1,PPARG",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Nuclear Retinoic Acid Receptor Binding (GO:0042974)",
+            "p-value": 3.723204414400794e-05,
+            "overlapping genes": "HMGA1,PPARG",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Long-Chain Fatty Acid Transport (GO:0015909)",
+            "p-value": 6.9138361411835e-05,
+            "overlapping genes": "FABP4,PPARG",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Fatty Acid Transport (GO:0015908)",
+            "p-value": 0.00019125062201490235,
+            "overlapping genes": "FABP4,PPARG",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Insulin (GO:0032868)",
+            "p-value": 0.0008279436780256868,
+            "overlapping genes": "SLC2A1,PPARG",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "WFDC2,AGR2,ANXA10,ANXA2,AHNAK2,S100A10,S100A4,S100A6,S100A11": [
+        {
+            "term": "Regulation Of Plasma Membrane Repair (GO:1905684)",
+            "p-value": 1.7986799164027146e-06,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Collagen-Containing Extracellular Matrix (GO:0062023)",
+            "p-value": 1.3929117674095194e-05,
+            "overlapping genes": "ANXA2,S100A6,S100A4,S100A10",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Membrane Raft Organization (GO:0031579)",
+            "p-value": 1.633405632897404e-05,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cadherin Binding Involved In Cell-Cell Adhesion (GO:0098641)",
+            "p-value": 2.4394349832130377e-05,
+            "overlapping genes": "ANXA2,S100A11",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Protein Processing (GO:0010954)",
+            "p-value": 3.405659800132413e-05,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Membrane Assembly (GO:0071709)",
+            "p-value": 0.00012548254326066126,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Adhesion Mediator Activity (GO:0098632)",
+            "p-value": 0.00016099400163033776,
+            "overlapping genes": "ANXA2,S100A11",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Regulation Of Cell Development (GO:0060284)",
+            "p-value": 0.0002359142900662674,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Serine-Type Endopeptidase Inhibitor Activity (GO:0004867)",
+            "p-value": 0.0002451086696044955,
+            "overlapping genes": "ANXA2,WFDC2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Regulation Of Exocytosis (GO:0017157)",
+            "p-value": 0.00025447657793138006,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Binding (GO:0005509)",
+            "p-value": 0.0003990491679410481,
+            "overlapping genes": "ANXA2,S100A6,ANXA10",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell-Substrate Adhesion (GO:0010811)",
+            "p-value": 0.0004401618893536392,
+            "overlapping genes": "AGR2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Secretion By Cell (GO:1903532)",
+            "p-value": 0.00046527396164461245,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Vesicle Organization (GO:0016050)",
+            "p-value": 0.0007700799168795737,
+            "overlapping genes": "ANXA2,S100A10",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CCL19,CXCL12,CXCL17,CCL21,CXCL13": [
+        {
+            "term": "Chemokine Activity (GO:0008009)",
+            "p-value": 1.2218938765061173e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Negative Regulation Of Dendritic Cell Apoptotic Process (GO:2000669)",
+            "p-value": 1.499521489242453e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Chemokine Receptor Binding (GO:0042379)",
+            "p-value": 1.7241728214287142e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Chemokine-Mediated Signaling Pathway (GO:0070098)",
+            "p-value": 2.9565010351605567e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Chemokine (GO:1990869)",
+            "p-value": 3.40618354645594e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Dendritic Cell Apoptotic Process (GO:2000668)",
+            "p-value": 6.296761533789729e-10,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Leukocyte Apoptotic Process (GO:2000107)",
+            "p-value": 1.2366948659152855e-09,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of T Cell Migration (GO:2000406)",
+            "p-value": 1.7221502471564355e-08,
+            "overlapping genes": "CXCL12,CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytokine Activity (GO:0005125)",
+            "p-value": 3.011814503744661e-08,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "CCR Chemokine Receptor Binding (GO:0048020)",
+            "p-value": 9.902731670425784e-08,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Lymphocyte Chemotaxis (GO:0048247)",
+            "p-value": 9.902731670425784e-08,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytokine-Mediated Signaling Pathway (GO:0019221)",
+            "p-value": 1.3184293394587967e-07,
+            "overlapping genes": "CXCL12,CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Neutrophil Chemotaxis (GO:0030593)",
+            "p-value": 4.085084406819135e-07,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Granulocyte Chemotaxis (GO:0071621)",
+            "p-value": 4.640464975888469e-07,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Neutrophil Migration (GO:1990266)",
+            "p-value": 5.456117369869983e-07,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytokine Receptor Binding (GO:0005126)",
+            "p-value": 1.2040164998000132e-06,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Regulation Of Glycoprotein Biosynthetic Process (GO:0010559)",
+            "p-value": 2.2481312594056116e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Prostaglandin E (GO:0034695)",
+            "p-value": 2.2481312594056116e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of T Cell Chemotaxis (GO:0010820)",
+            "p-value": 3.2966149429844506e-06,
+            "overlapping genes": "CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "G Protein-Coupled Receptor Binding (GO:0001664)",
+            "p-value": 3.3226922374520366e-06,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Glycoprotein Biosynthetic Process (GO:0010560)",
+            "p-value": 3.895617501090222e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of T Cell Chemotaxis (GO:0010819)",
+            "p-value": 3.895617501090222e-06,
+            "overlapping genes": "CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "CXCR Chemokine Receptor Binding (GO:0045236)",
+            "p-value": 5.9914892032562716e-06,
+            "overlapping genes": "CXCL12,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Lymphocyte Migration (GO:2000403)",
+            "p-value": 5.9914892032562716e-06,
+            "overlapping genes": "CXCL12,CCL21",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Lymphocyte Chemotaxis (GO:0140131)",
+            "p-value": 6.789684747717526e-06,
+            "overlapping genes": "CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Adhesion Mediated By Integrin (GO:0033630)",
+            "p-value": 6.789684747717526e-06,
+            "overlapping genes": "CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of ERK1 And ERK2 Cascade (GO:0070374)",
+            "p-value": 6.957299430972609e-06,
+            "overlapping genes": "CCL21,CXCL17,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Monocyte Chemotaxis (GO:0090026)",
+            "p-value": 7.6376412565148e-06,
+            "overlapping genes": "CXCL12,CXCL17",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Neutrophil Chemotaxis (GO:0090023)",
+            "p-value": 7.6376412565148e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Dendritic Cell Migration (GO:0036336)",
+            "p-value": 7.6376412565148e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Ketone (GO:1901654)",
+            "p-value": 9.482777500558207e-06,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Granulocyte Chemotaxis (GO:0071624)",
+            "p-value": 1.0479927398842361e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Neutrophil Migration (GO:1902624)",
+            "p-value": 1.2623316154643204e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of T Cell Migration (GO:2000404)",
+            "p-value": 1.2623316154643204e-05,
+            "overlapping genes": "CXCL12,CCL21",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Motility (GO:2000147)",
+            "p-value": 1.3094192259133266e-05,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Monocyte Chemotaxis (GO:0090025)",
+            "p-value": 1.4965390725403082e-05,
+            "overlapping genes": "CXCL12,CXCL17",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Neutrophil Chemotaxis (GO:0090022)",
+            "p-value": 1.4965390725403082e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of GTPase Activity (GO:0043547)",
+            "p-value": 1.554008287277043e-05,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Inflammatory Response (GO:0006954)",
+            "p-value": 1.5941299352535763e-05,
+            "overlapping genes": "CCL21,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Phosphatidylinositol 3-Kinase Activity (GO:0043552)",
+            "p-value": 1.621089789622037e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of ERK1 And ERK2 Cascade (GO:0070372)",
+            "p-value": 1.761477545745104e-05,
+            "overlapping genes": "CCL21,CXCL17,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Chemotaxis (GO:0050920)",
+            "p-value": 1.8850777419928716e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Alcohol (GO:0097305)",
+            "p-value": 2.0245119936613775e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Lipid Kinase Activity (GO:0090218)",
+            "p-value": 2.1689044409521838e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Locomotion (GO:0040017)",
+            "p-value": 2.1689044409521838e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Mononuclear Cell Migration (GO:0071677)",
+            "p-value": 2.3182535919118327e-05,
+            "overlapping genes": "CXCL12,CXCL17",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Phosphatidylinositol 3-Kinase Activity (GO:0043551)",
+            "p-value": 2.796026355283031e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Sequestering Of Calcium Ion (GO:0051283)",
+            "p-value": 3.1392977135267624e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Cytokine Stimulus (GO:0071345)",
+            "p-value": 3.534875499600486e-05,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of MAPK Cascade (GO:0043410)",
+            "p-value": 3.603866663981897e-05,
+            "overlapping genes": "CCL21,CXCL17,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Receptor-Mediated Endocytosis (GO:0048259)",
+            "p-value": 3.691309211142404e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lymphocyte Migration (GO:0072676)",
+            "p-value": 4.084035796971542e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Monocyte Chemotaxis (GO:0002548)",
+            "p-value": 4.287810296328655e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Receptor-Mediated Endocytosis (GO:0048260)",
+            "p-value": 4.496523613857176e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Chemotaxis (GO:0050921)",
+            "p-value": 4.710174260680587e-05,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell Chemotaxis (GO:0060326)",
+            "p-value": 6.0956786529959696e-05,
+            "overlapping genes": "CXCL12,CCL21",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Leukocyte Chemotaxis (GO:0002690)",
+            "p-value": 7.117906252798429e-05,
+            "overlapping genes": "CXCL12,CXCL17",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Type II Interferon (GO:0071346)",
+            "p-value": 0.00010656620364947746,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of JNK Cascade (GO:0046330)",
+            "p-value": 0.00014520749739458026,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Endocytosis (GO:0045807)",
+            "p-value": 0.0001528690500520884,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Type II Interferon (GO:0034341)",
+            "p-value": 0.00015677309135435125,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Interleukin-1 (GO:0071347)",
+            "p-value": 0.00016072595624248964,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Transmembrane Import Into Cytosol (GO:0097553)",
+            "p-value": 0.0001687780974099025,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Interleukin-1 (GO:0070555)",
+            "p-value": 0.00017702535507589228,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Plasma Membrane Bounded Cell Projection Assembly (GO:0120034)",
+            "p-value": 0.00018976182576342223,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Adhesion (GO:0045785)",
+            "p-value": 0.00018976182576342223,
+            "overlapping genes": "CXCL12,CCL21",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Protein Kinase B Signaling (GO:0051897)",
+            "p-value": 0.00021196318119144034,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cellular Process (GO:0048522)",
+            "p-value": 0.00024926903453647973,
+            "overlapping genes": "CXCL12,CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Homeostasis (GO:0055074)",
+            "p-value": 0.00025498813828150007,
+            "overlapping genes": "CXCL12,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Activation Of GTPase Activity (GO:0090630)",
+            "p-value": 0.00025498813828150007,
+            "overlapping genes": "CCL21,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Kinase Activity (GO:0033674)",
+            "p-value": 0.0002650830977784653,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Stress-Activated MAPK Cascade (GO:0032874)",
+            "p-value": 0.0002702032877114542,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Tumor Necrosis Factor (GO:0034612)",
+            "p-value": 0.0002858545209370448,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of JNK Cascade (GO:0046328)",
+            "p-value": 0.00029653074838543466,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "T Cell Activation (GO:0042110)",
+            "p-value": 0.0003019414394328804,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Protein Kinase Activity (GO:0045859)",
+            "p-value": 0.0003469668760434559,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Tumor Necrosis Factor (GO:0071356)",
+            "p-value": 0.0003469668760434559,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Macromolecule Biosynthetic Process (GO:0010557)",
+            "p-value": 0.000364647899802241,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cell Motility (GO:2000145)",
+            "p-value": 0.0003706380001080789,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Protein Kinase B Signaling (GO:0051896)",
+            "p-value": 0.00045288908464819556,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Intracellular Calcium Ion Homeostasis (GO:0006874)",
+            "p-value": 0.00047302321038342524,
+            "overlapping genes": "CXCL12,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Protein Kinase Activity (GO:0045860)",
+            "p-value": 0.0005145857959825348,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Response To External Stimulus (GO:0032103)",
+            "p-value": 0.0005876843981730204,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of I-kappaB kinase/NF-kappaB Signaling (GO:0043123)",
+            "p-value": 0.0007481824272377489,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Hydrolase Activity (GO:0051345)",
+            "p-value": 0.0007567062693350516,
+            "overlapping genes": "CCL21,CCL19",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Intracellular Monoatomic Cation Homeostasis (GO:0030003)",
+            "p-value": 0.0008810115609596226,
+            "overlapping genes": "CXCL12,CCL19",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ST14,SEMA3B,CBLC,MST1R": [
+        {
+            "term": "Regulation Of MAP Kinase Activity (GO:0043405)",
+            "p-value": 0.00019179291595455188,
+            "overlapping genes": "CBLC,MST1R",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GSTP1,CYP3A5,CYP2S1,ADH1B": [
+        {
+            "term": "Retinoic Acid 4-Hydroxylase Activity (GO:0008401)",
+            "p-value": 1.0794527804927066e-06,
+            "overlapping genes": "CYP2S1,CYP3A5",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Prostanoid Metabolic Process (GO:0006692)",
+            "p-value": 3.5965506045033277e-06,
+            "overlapping genes": "CYP2S1,GSTP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Prostaglandin Metabolic Process (GO:0006693)",
+            "p-value": 1.302551397787678e-05,
+            "overlapping genes": "CYP2S1,GSTP1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GJB3,CLDN4,TJP3,TACSTD2": [
+        {
+            "term": "Bicellular Tight Junction (GO:0005923)",
+            "p-value": 9.668965258161824e-05,
+            "overlapping genes": "CLDN4,TJP3",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Tight Junction (GO:0070160)",
+            "p-value": 0.00012756409906586723,
+            "overlapping genes": "CLDN4,TJP3",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Apical Junction Complex (GO:0043296)",
+            "p-value": 0.00016579685908668418,
+            "overlapping genes": "CLDN4,TJP3",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Negative Regulation Of Morphogenesis Of An Epithelium (GO:1905331)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "TACSTD2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "C7,CLU,SPARCL1": [
+        {
+            "term": "Protein Import (GO:0017038)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "CLU",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Binding (GO:0005509)",
+            "p-value": 0.0008850312734855209,
+            "overlapping genes": "SPARCL1,CLU",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Membrane Attack Complex (GO:0005579)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "C7",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "CEACAM6,CEACAM5": [
+        {
+            "term": "Negative Regulation Of Anoikis (GO:2000811)",
+            "p-value": 5.999712805941452e-07,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Anoikis (GO:2000209)",
+            "p-value": 1.0499576120173647e-06,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Heterophilic Cell-Cell Adhesion Via Plasma Membrane Cell Adhesion Molecules (GO:0007157)",
+            "p-value": 5.879887297967333e-06,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Homophilic Cell Adhesion Via Plasma Membrane Adhesion Molecules (GO:0007156)",
+            "p-value": 8.849871227708247e-06,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Adhesion Via Plasma-Membrane Adhesion Molecules (GO:0098742)",
+            "p-value": 7.353050039303835e-05,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Apoptotic Process (GO:0043066)",
+            "p-value": 0.0005796186286799575,
+            "overlapping genes": "CEACAM6,CEACAM5",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "KLK6,FA2H": [
+        {
+            "term": "Galactolipid Biosynthetic Process (GO:0019375)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "FA2H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Galactosylceramide Biosynthetic Process (GO:0006682)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "FA2H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Plasma Membrane Raft Organization (GO:0044857)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "FA2H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glycosylceramide Biosynthetic Process (GO:0046476)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "FA2H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Galactosylceramide Metabolic Process (GO:0006681)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "FA2H",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PTX3,CRP": [],
+    "ERN2,IGSF9": [
+        {
+            "term": "IRE1-mediated Unfolded Protein Response (GO:0036498)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "ERN2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PCSK1,SCG5": [],
+    "DUOXA2,DUOX2": [
+        {
+            "term": "Positive Regulation Of Locomotion (GO:0040017)",
+            "p-value": 2.1749324410696155e-06,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cell Motility (GO:2000145)",
+            "p-value": 3.751501804618285e-05,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Motility (GO:2000147)",
+            "p-value": 0.0001215513671055798,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Hydrogen Peroxide Biosynthetic Process (GO:0050665)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "DUOX2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "NAD(P)H Oxidase H2O2-forming Activity (GO:0016174)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "DUOX2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Superoxide-Generating NAD(P)H Oxidase Activity (GO:0016175)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "DUOX2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cellular Process (GO:0048522)",
+            "p-value": 0.0008806282507761117,
+            "overlapping genes": "DUOXA2,DUOX2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Thyroid Hormone Generation (GO:0006590)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "DUOX2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "TRIM31,TRIM29": [],
+    "S100A14,S100A16": [
+        {
+            "term": "Calcium Ion Binding (GO:0005509)",
+            "p-value": 0.00029843054621864836,
+            "overlapping genes": "S100A16,S100A14",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Metal Ion Binding (GO:0046872)",
+            "p-value": 0.0006773166678273024,
+            "overlapping genes": "S100A16,S100A14",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ]
+}

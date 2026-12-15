@@ -1,0 +1,142 @@
+{
+    "TERT,BIRC5,MELK,CDC25C,PTTG1,CDCA5,AURKB,CHTF18,CDKN3,MYBL2,FOXM1,EZH2,UBE2C,SKA3,PLK1,CCNA2,KIF4A,PBK,RRM2": [
+        {
+            "term": "Cell cycle",
+            "p-value": 4.915185489397692e-06,
+            "overlapping genes": "CCNA2,PTTG1,PLK1,CDC25C",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cell cycle Homo sapiens hsa04110",
+            "p-value": 5.075972926776044e-06,
+            "overlapping genes": "CCNA2,PTTG1,PLK1,CDC25C",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Progesterone-mediated oocyte maturation",
+            "p-value": 8.104295474585264e-05,
+            "overlapping genes": "CCNA2,PLK1,CDC25C",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Progesterone-mediated oocyte maturation Homo sapiens hsa04914",
+            "p-value": 0.00010442022318891157,
+            "overlapping genes": "CCNA2,PLK1,CDC25C",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Oocyte meiosis",
+            "p-value": 0.00017214160102457053,
+            "overlapping genes": "PTTG1,PLK1,CDC25C",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oocyte meiosis Homo sapiens hsa04114",
+            "p-value": 0.00020466865823546562,
+            "overlapping genes": "PTTG1,PLK1,CDC25C",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Cellular senescence",
+            "p-value": 0.0006765258615787958,
+            "overlapping genes": "CCNA2,MYBL2,FOXM1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "HIST1H3J,HIST1H4B,HIST1H4D,HIST1H4E,CENPM,HIST3H2A,KAT2A,CENPA,HJURP,HIST3H2BB,HIST1H2AM": [
+        {
+            "term": "Systemic lupus erythematosus Homo sapiens hsa05322",
+            "p-value": 1.7599135177849354e-13,
+            "overlapping genes": "HIST1H2AM,HIST3H2A,HIST1H4B,HIST1H3J,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Alcoholism Homo sapiens hsa05034",
+            "p-value": 1.308796751614081e-12,
+            "overlapping genes": "HIST1H2AM,HIST3H2A,HIST1H4B,HIST1H3J,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Viral carcinogenesis Homo sapiens hsa05203",
+            "p-value": 4.734530966541693e-08,
+            "overlapping genes": "KAT2A,HIST1H4B,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Systemic lupus erythematosus",
+            "p-value": 5.6625409396352574e-05,
+            "overlapping genes": "HIST3H2A,HIST1H4B,HIST1H4D",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Alcoholism",
+            "p-value": 0.00015095012783525785,
+            "overlapping genes": "HIST3H2A,HIST1H4B,HIST1H4D",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Viral carcinogenesis",
+            "p-value": 0.00022841284258145103,
+            "overlapping genes": "KAT2A,HIST1H4B,HIST1H4D",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "ASPN,PDIA2,THBS4,COMP": [
+        {
+            "term": "Malaria",
+            "p-value": 3.5169529965184864e-05,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Malaria Homo sapiens hsa05144",
+            "p-value": 3.5169529965184864e-05,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction Homo sapiens hsa04512",
+            "p-value": 9.910029218076973e-05,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "ECM-receptor interaction",
+            "p-value": 0.00010154044817667041,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Phagosome Homo sapiens hsa04145",
+            "p-value": 0.0003498651799126191,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Phagosome",
+            "p-value": 0.0004775937052355056,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion",
+            "p-value": 0.0005833090926591922,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Focal adhesion Homo sapiens hsa04510",
+            "p-value": 0.0006009531587006614,
+            "overlapping genes": "COMP,THBS4",
+            "database": "KEGG_2016"
+        }
+    ],
+    "DLX1,DLX2,ZIC5": [],
+    "HOXC6,HOXC5,HOXC4": [],
+    "ARHGDIG,RAC3": [],
+    "LMX1B,MNX1": [],
+    "F12,ANGPTL3": [],
+    "PKP3,LRRC56": [],
+    "SLC45A2,SLC7A11": [],
+    "STX19,CPLX1": []
+}

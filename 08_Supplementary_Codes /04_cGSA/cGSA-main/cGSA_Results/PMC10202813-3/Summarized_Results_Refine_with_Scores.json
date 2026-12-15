@@ -1,0 +1,18 @@
+{
+    "PMC10202813-3": [
+        {
+            "Phenotype": "Response to Type I Interferon",
+            "Significant": 6.0,
+            "Genes": "CHI3L1,DDX60,GBP1,HERC5,IFIT1,IFIT2,IFIT3,ISG15,MX1,OAS3,OASL",
+            "Candidate": "CHI3L1,DDX60,HERC5,IFI44,IFI44L,IFI6,IFIT1,IFIT2,IFIT3,ISG15,MX1,OAS1,OAS3,OASL",
+            "Analysis": "The pathway \"Response to Type I Interferon\" is moderately relevant to the background topic of enriched gene ontology (GO) terms for recurrently upregulated or downregulated genes in tumors metastatic to the brain versus other organs. Type I interferons (IFNs) are critical components of the innate immune response, and their signaling pathways are known to regulate antiviral defense mechanisms, immune modulation, and tumor surveillance. Genes such as ISG15, IFIT1, IFIT2, IFIT3, and MX1 are well-documented interferon-stimulated genes (ISGs) that play roles in immune responses and may indirectly influence tumor progression and metastasis. However, the direct association between the pathway and brain-specific metastatic processes is not strongly established in the absence of supporting PubMed articles. While immune modulation by Type I IFNs could impact the tumor microenvironment and metastatic behavior, the pathway's relevance to brain-specific metastasis remains speculative, warranting a moderate confidence score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Response To Type I Interferon ",
+                    "Enriched Genes": "MX1,ISG15,IFIT1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

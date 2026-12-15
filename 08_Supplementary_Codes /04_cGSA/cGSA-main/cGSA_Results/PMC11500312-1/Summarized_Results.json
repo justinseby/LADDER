@@ -1,0 +1,28 @@
+{
+    "PMC11500312-1": [
+        {
+            "Phenotype": "Cell cycle",
+            "Genes": "AURKB,BIRC5,CCNA2,CDC25C,CDCA5,CDKN3,CHTF18,EZH2,FOXM1,KIF4A,MELK,MYBL2,PBK,PLK1,PTTG1,RRM2,SKA3,TERT,UBE2C",
+            "Candidate": "AURKB,BIRC5,CCNA2,CDC25C,CDCA5,CDKN3,CENPA,CHTF18,EZH2,FOXM1,KIAA0101,KIF4A,MELK,MYBL2,PBK,PLK1,PTTG1,RRM2,SKA3,TERT,UBE2C",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cell cycle ",
+                    "Enriched Genes": "CCNA2,PTTG1,PLK1,CDC25C",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Extracellular matrix organization",
+            "Genes": "ASPN,COMP,PDIA2,THBS4",
+            "Candidate": "ASPN,COMP,PDIA2,THBS4",
+            "Pathway": [
+                {
+                    "Enriched Term": "ECM-receptor interaction ",
+                    "Enriched Genes": "COMP,THBS4",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

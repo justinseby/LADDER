@@ -1,0 +1,32 @@
+{
+    "PMC9205785-1": [
+        {
+            "Phenotype": "Extracellular Matrix Organization",
+            "Significant": 6.0,
+            "Genes": "ADAMTS3,BCHE,CA8,CASP14,CDSN,CHRND,CLEC3A,CLUL1,DRP2,DSG1,FERMT1,FOLR3,GDF6,GPC5,HAPLN1,HBG1,HES7,HHIP,HOXD13,HS6ST2,IBSP,IGFBP1,IL18RAP,IL36RN,KLK5,KRT14,KRT2,KRT73,KRT75,KRT77,KRT9,LBX1,LGALS7B,LOR,MATN3,MMP10,MMP7,MUC7,ORM1,PIP,RELN,SBSN,SCEL,SERPINA12,SERPINB2,SERPINB5,SERPINB7,SFRP5,SKOR1,SMR3B,TSPAN8,UPK3A,VGLL2,WNT16",
+            "Candidate": "ADAMTS3,BCHE,CA8,CASP14,CDSN,CHRND,CLEC3A,CLUL1,DRP2,DSG1,FERMT1,FOLR3,GDF6,GPC5,HAPLN1,HBG1,HES7,HHIP,HOXD13,HS6ST2,IBSP,IGFBP1,IL18RAP,IL36RN,KLK5,KRT14,KRT2,KRT73,KRT75,KRT77,KRT9,LBX1,LGALS7B,LOR,MATN3,MMP10,MMP7,MUC7,ORM1,PIP,RELN,SBSN,SCEL,SERPINA12,SERPINB2,SERPINB5,SERPINB7,SFRP5,SKOR1,SMR3B,TSPAN8,UPK3A,VGLL2,WNT16",
+            "Analysis": "The pathway \"Extracellular Matrix Organization\" is moderately relevant to the background topic of studying downregulated genes in rheumatoid arthritis (RA) patients treated with rituximab. Rheumatoid arthritis is characterized by chronic inflammation and joint damage, which involves significant remodeling of the extracellular matrix (ECM). The ECM plays a critical role in maintaining tissue structure and function, and its dysregulation is a hallmark of RA pathology.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Extracellular Matrix Organization ",
+                    "Enriched Genes": "MMP7,ADAMTS3,IBSP,KLK5,MMP10,MATN3",
+                    "Database": "GO_Cellular_Component_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine-mediated signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ACKR2,AMPD1,CCL22,CCL27,CXCL11,MC4R,SSTR5,ST20-MTHFS,TAC1",
+            "Candidate": "ACKR2,AMPD1,CCL22,CCL27,CXCL11,IL6,MC4R,SSTR5,ST20-MTHFS,TAC1",
+            "Analysis": "The Chemokine-mediated signaling pathway is moderately relevant to the background topic of studying downregulated genes in rheumatoid arthritis (RA) patients treated with rituximab. Chemokines are known to play a critical role in immune cell recruitment and inflammation, which are central to the pathophysiology of RA. Dysregulation of chemokine signaling can contribute to the chronic inflammation and joint damage observed in RA. However, the specific genes in this pathway, such as ACKR2, AMPD1, CCL22, CCL27, CXCL11, MC4R, SSTR5, ST20-MTHFS, and TAC1, do not have direct, well-established roles in the context of rituximab treatment or the downregulation of genes over time in RA patients. While chemokine signaling is broadly relevant to RA, the lack of direct evidence linking these specific genes to the background topic limits the confidence score to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine-Mediated Signaling Pathway ",
+                    "Enriched Genes": "CXCL11,CCL22",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1488 @@
+{
+    "TNNT3,FOXS1,TNNC2,ACTC1,TNNC1,CSRP3,MYL1,MYH8,LMOD2,CMYA5,CASQ1,MB,MYOM2,PPP1R3A,ANKRD23,MYLPF,MYH1,KY,LRRC39,MYOT,MYLK2,ACTA2,CKMT2,PVALB,CHODL,ANKRD1,MYH2,IGFN1,SMTNL2,DTNA,TNNT1,TCAP,MYOZ1,LMOD3,DRP2,S100A1,KLHL40": [
+        {
+            "term": "Myogenesis",
+            "p-value": 6.298405948365133e-29,
+            "overlapping genes": "DTNA,TNNC1,TNNC2,MYOM2,MYLPF,CKMT2,MYH1,MYH2,CSRP3,ACTC1,MYL1,TNNT1,MB,TNNT3,MYH8,TCAP,CASQ1,MYOZ1,PVALB",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Striated Muscle Contraction Mus musculus WP216",
+            "p-value": 5.087974011256718e-22,
+            "overlapping genes": "ACTA2,MYH1,ACTC1,MYL1,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP,MYOM2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Myofibril Assembly (GO:0030239)",
+            "p-value": 4.820729546095077e-19,
+            "overlapping genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sarcomere Organization (GO:0045214)",
+            "p-value": 8.618684754297302e-19,
+            "overlapping genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Contraction (GO:0006941)",
+            "p-value": 5.03867024683235e-18,
+            "overlapping genes": "MYLK2,CSRP3,DTNA,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Muscle Contraction (GO:0006936)",
+            "p-value": 1.0440202582013985e-17,
+            "overlapping genes": "CKMT2,MYH1,MYLK2,MYH2,DTNA,MYL1,MYOT,MYH8,MYOM2,LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Contraction Homo sapiens WP383",
+            "p-value": 1.3871406945617017e-17,
+            "overlapping genes": "ACTA2,ACTC1,MYL1,TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Actomyosin Structure Organization (GO:0031032)",
+            "p-value": 1.2490053439908988e-16,
+            "overlapping genes": "CSRP3,TNNT1,TNNT3,ANKRD1,TCAP,CASQ1,MYOZ1,MYOM2,LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Muscle Contraction (GO:0003009)",
+            "p-value": 6.977042049044661e-13,
+            "overlapping genes": "TNNT1,TNNC1,TNNC2,TNNT3,MYH8,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Striated Muscle Contraction R-HSA-390522",
+            "p-value": 2.7958351005011423e-11,
+            "overlapping genes": "MYL1,TNNT1,TNNC2,TNNT3,MYH8,TCAP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Tropomyosin Binding (GO:0005523)",
+            "p-value": 6.898779874133833e-10,
+            "overlapping genes": "TNNT1,TNNT3,LMOD3,LMOD2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Regulation Of Muscle Contraction (GO:0006937)",
+            "p-value": 1.8805693305901135e-09,
+            "overlapping genes": "MYLK2,TNNT1,TNNC1,TNNC2,TNNT3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytoskeletal regulation by Rho GTPase Homo sapiens P00016",
+            "p-value": 3.15104758588525e-09,
+            "overlapping genes": "ACTA2,MYH1,MYLK2,MYH2,ACTC1,MYH8",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Heart Contraction (GO:0060047)",
+            "p-value": 1.167907299907474e-08,
+            "overlapping genes": "MYLK2,CSRP3,ACTC1,TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Muscle Tissue Development (GO:0007519)",
+            "p-value": 1.3239671028496742e-08,
+            "overlapping genes": "MYLK2,CSRP3,MYOZ1,KLHL40,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Muscle Contraction R-HSA-397014",
+            "p-value": 6.258869373352895e-08,
+            "overlapping genes": "ACTA2,MYL1,TNNT1,TNNC2,TNNT3,MYH8,TCAP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Skeletal Muscle Thin Filament Assembly (GO:0030240)",
+            "p-value": 1.1610799625188442e-07,
+            "overlapping genes": "ACTC1,TCAP,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Nicotinic acetylcholine receptor signaling pathway Homo sapiens P00044",
+            "p-value": 1.5671168828450983e-07,
+            "overlapping genes": "ACTA2,MYH1,MYH2,ACTC1,MYH8",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Myofibril (GO:0030016)",
+            "p-value": 2.2769468550059647e-07,
+            "overlapping genes": "MYH2,MYL1,LMOD3,LMOD2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Cardiac Muscle Tissue Morphogenesis (GO:0055008)",
+            "p-value": 3.008523030083533e-07,
+            "overlapping genes": "MYLK2,TNNC1,ANKRD1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Myofibril Assembly (GO:0014866)",
+            "p-value": 3.2427879682455133e-07,
+            "overlapping genes": "ACTC1,TCAP,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cardiac Muscle Contraction (GO:0060048)",
+            "p-value": 3.902255728421028e-07,
+            "overlapping genes": "MYLK2,CSRP3,TNNC1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Inflammation mediated by chemokine and cytokine signaling pathway Homo sapiens P00031",
+            "p-value": 1.1619322101596975e-06,
+            "overlapping genes": "ACTA2,MYH1,MYLK2,MYH2,ACTC1,MYH8",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Actin-Myosin Filament Sliding (GO:0033275)",
+            "p-value": 1.2674919418847194e-06,
+            "overlapping genes": "MYH2,MYL1,MYH8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Titin Binding (GO:0031432)",
+            "p-value": 1.2674919418847194e-06,
+            "overlapping genes": "ANKRD23,ANKRD1,TCAP",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Muscle Myosin Complex (GO:0005859)",
+            "p-value": 2.0917934803415043e-06,
+            "overlapping genes": "MYH2,MYL1,MYH8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Striated Muscle Cell Development (GO:0055002)",
+            "p-value": 2.0917934803415043e-06,
+            "overlapping genes": "MYOZ1,LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cardiac Muscle Tissue Development (GO:0048738)",
+            "p-value": 2.5178119191205836e-06,
+            "overlapping genes": "MYLK2,CSRP3,ANKRD1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Myosin Filament (GO:0032982)",
+            "p-value": 2.6114163150401846e-06,
+            "overlapping genes": "MYH1,MYH2,MYH8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Muscle Tissue Morphogenesis (GO:0060415)",
+            "p-value": 3.892853014069904e-06,
+            "overlapping genes": "MYLK2,ANKRD1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actin Binding (GO:0003779)",
+            "p-value": 2.0871359351627296e-05,
+            "overlapping genes": "TNNC2,TNNT3,MYOZ1,LMOD3,LMOD2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Myosin Light Chain Binding (GO:0032027)",
+            "p-value": 3.318355775015145e-05,
+            "overlapping genes": "MYLK2,MYH8",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Supramolecular Fiber (GO:0099512)",
+            "p-value": 3.989789745274057e-05,
+            "overlapping genes": "MYH1,MYH2,MYH8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Detection Of Muscle Stretch (GO:0035995)",
+            "p-value": 4.9717470517636224e-05,
+            "overlapping genes": "CSRP3,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Muscle Cell Differentiation (GO:0035914)",
+            "p-value": 4.9717470517636224e-05,
+            "overlapping genes": "MYLK2,KLHL40",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Telethonin Binding (GO:0031433)",
+            "p-value": 4.9717470517636224e-05,
+            "overlapping genes": "CSRP3,MYOZ1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cardiac Muscle Hypertrophy (GO:0003300)",
+            "p-value": 6.952349496042318e-05,
+            "overlapping genes": "CSRP3,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sarcoplasmic Reticulum (GO:0016529)",
+            "p-value": 7.838949822515351e-05,
+            "overlapping genes": "S100A1,CMYA5,CASQ1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Tight junction Homo sapiens hsa04530",
+            "p-value": 0.0001234819277273799,
+            "overlapping genes": "MYLPF,MYH1,MYH2,MYH8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Myosin Binding (GO:0017022)",
+            "p-value": 0.0001354635173682446,
+            "overlapping genes": "MYLK2,ACTC1,MYH8",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Actin Filament Organization (GO:0007015)",
+            "p-value": 0.00014151211934777287,
+            "overlapping genes": "ACTC1,TCAP,LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Muscle Filament Sliding (GO:0030049)",
+            "p-value": 0.0001484593618046431,
+            "overlapping genes": "MYL1,MYH8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Wnt signaling pathway Homo sapiens P00057",
+            "p-value": 0.00015158336815570926,
+            "overlapping genes": "ACTA2,MYH1,MYH2,ACTC1,MYH8",
+            "database": "Panther_2016"
+        },
+        {
+            "term": "Heart Morphogenesis (GO:0003007)",
+            "p-value": 0.00017641728800310054,
+            "overlapping genes": "MYLK2,ANKRD1,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Muscle System Process (GO:0090257)",
+            "p-value": 0.00018123909805951383,
+            "overlapping genes": "TNNC1,TNNC2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Skeletal Muscle Fiber Development (GO:0048741)",
+            "p-value": 0.00018123909805951383,
+            "overlapping genes": "KLHL40,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Myotube Cell Development (GO:0014904)",
+            "p-value": 0.0002988222171700243,
+            "overlapping genes": "KLHL40,LMOD3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Muscle Stretch (GO:0035994)",
+            "p-value": 0.0002988222171700243,
+            "overlapping genes": "CSRP3,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actin Cytoskeleton (GO:0015629)",
+            "p-value": 0.0003214501467302849,
+            "overlapping genes": "ACTC1,MYOT,ANKRD23,MYOZ1,LMOD2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Cardiac Myofibril Assembly (GO:0055003)",
+            "p-value": 0.00034439345847537867,
+            "overlapping genes": "CSRP3,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Detection Of Mechanical Stimulus (GO:0050982)",
+            "p-value": 0.0005000799632796284,
+            "overlapping genes": "CSRP3,TCAP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actinin Binding (GO:0042805)",
+            "p-value": 0.0006195695304718364,
+            "overlapping genes": "CSRP3,MYOT",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Actin Nucleation (GO:0045010)",
+            "p-value": 0.0008221288393654596,
+            "overlapping genes": "LMOD3,LMOD2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actin Monomer Binding (GO:0003785)",
+            "p-value": 0.0008221288393654596,
+            "overlapping genes": "LMOD3,LMOD2",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "HSPB3,ASB12,TNFRSF17,KIR2DL1,IP6K3,ASB10,EEF1A2,FBXO40,GPRIN2,GALR1,SLAMF1,ANKRD55,FBXL22,CLEC1B,LGR5,ASB15,NNAT,MUC5B,BIRC7,ACHE,CIDEC,RSAD2,ASB5,CIDEA,EFNA3,HCN1,ASB2": [
+        {
+            "term": "Neddylation R-HSA-8951664",
+            "p-value": 2.1788761727623752e-08,
+            "overlapping genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Antigen Processing: Ubiquitination And Proteasome Degradation R-HSA-983168",
+            "p-value": 1.2795545063411475e-07,
+            "overlapping genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Class I MHC Mediated Antigen Processing And Presentation R-HSA-983169",
+            "p-value": 5.222975867083018e-07,
+            "overlapping genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adaptive Immune System R-HSA-1280218",
+            "p-value": 3.7451243831884546e-06,
+            "overlapping genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,CLEC1B,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Immune System R-HSA-168256",
+            "p-value": 2.112085948880581e-05,
+            "overlapping genes": "FBXO40,RSAD2,ASB10,TNFRSF17,ASB5,ASB12,MUC5B,ASB2,CLEC1B,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Lipid Particle Organization R-HSA-8964572",
+            "p-value": 2.6237275376282452e-05,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Proteins R-HSA-392499",
+            "p-value": 0.00010364784400067769,
+            "overlapping genes": "ACHE,FBXO40,ASB10,EEF1A2,ASB5,ASB12,MUC5B,ASB2,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Lipid Droplet (GO:0005811)",
+            "p-value": 0.00018096808365390533,
+            "overlapping genes": "RSAD2,CIDEA,CIDEC",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Negative Regulation Of Lipid Catabolic Process (GO:0050995)",
+            "p-value": 0.0002649630840801269,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Phosphatidic Acid Binding (GO:0070300)",
+            "p-value": 0.0003284920428102522,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Post-translational Protein Modification R-HSA-597592",
+            "p-value": 0.0003466639879462896,
+            "overlapping genes": "FBXO40,ASB10,ASB5,ASB12,MUC5B,ASB2,ASB15,FBXL22",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Lipid Catabolic Process (GO:0050994)",
+            "p-value": 0.0004363226617166182,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Organelle Fusion (GO:0048284)",
+            "p-value": 0.0005590963824391395,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Lipid Metabolic Process (GO:0045833)",
+            "p-value": 0.0005590963824391395,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lipid Droplet Organization (GO:0034389)",
+            "p-value": 0.0006966995649997684,
+            "overlapping genes": "CIDEA,CIDEC",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Ubiquitin Protein Ligase Activity (GO:0061630)",
+            "p-value": 0.0007587980291269656,
+            "overlapping genes": "BIRC7,ASB12,ASB2,FBXL22",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Ubiquitin-Like Protein Ligase Activity (GO:0061659)",
+            "p-value": 0.0008341794909715051,
+            "overlapping genes": "BIRC7,ASB12,ASB2,FBXL22",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "RIPPLY2,RBM24,LEFTY1,MYOD1,HOXD10,SOSTDC1,LOXHD1,NR0B1,CA9,CIPC,ETV4,LGALS7,CA3,DLX1,RORC,CA8,FABP7,NR2E3,RRAD,LGALS7B,FOXD3,PEG10,TBX4": [
+        {
+            "term": "Nitrogen metabolism Homo sapiens hsa00910",
+            "p-value": 8.938226733599011e-07,
+            "overlapping genes": "CA3,CA9,CA8",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Regulation Of Transcription By RNA Polymerase II (GO:0006357)",
+            "p-value": 4.819531163582714e-06,
+            "overlapping genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,MYOD1,RORC,NR0B1,NR2E3,ETV4,HOXD10,TBX4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sequence-Specific DNA Binding (GO:0043565)",
+            "p-value": 1.0964568584944274e-05,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Negative Regulation Of DNA-templated Transcription (GO:0045892)",
+            "p-value": 1.1389390244383118e-05,
+            "overlapping genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,CIPC,RORC,NR0B1,NR2E3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Transcription By RNA Polymerase II (GO:0000122)",
+            "p-value": 1.6423564869086248e-05,
+            "overlapping genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,RORC,NR0B1,NR2E3",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cis-Regulatory Region Sequence-Specific DNA Binding (GO:0000987)",
+            "p-value": 1.8808031497711137e-05,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "RNA Polymerase II Cis-Regulatory Region Sequence-Specific DNA Binding (GO:0000978)",
+            "p-value": 2.2002257950548515e-05,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Nuclear Receptor Transcription Pathway R-HSA-383280",
+            "p-value": 2.9972972295988117e-05,
+            "overlapping genes": "RORC,NR0B1,NR2E3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Myoblast Differentiation (GO:0045661)",
+            "p-value": 3.1712312522348865e-05,
+            "overlapping genes": "MYOD1,SOSTDC1,RBM24",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "RNA Polymerase II Transcription Regulatory Region Sequence-Specific DNA Binding (GO:0000977)",
+            "p-value": 4.14374246720631e-05,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,NR2E3,ETV4,HOXD10,TBX4",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Double-Stranded DNA Binding (GO:0003690)",
+            "p-value": 7.242629101386253e-05,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,ETV4,HOXD10",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Reversible Hydration Of Carbon Dioxide R-HSA-1475029",
+            "p-value": 8.290811266862965e-05,
+            "overlapping genes": "CA3,CA9",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Carbonate Dehydratase Activity (GO:0004089)",
+            "p-value": 9.791389793376443e-05,
+            "overlapping genes": "CA3,CA9",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Sequence-Specific Double-Stranded DNA Binding (GO:1990837)",
+            "p-value": 0.00012251855460827175,
+            "overlapping genes": "DLX1,FOXD3,MYOD1,RORC,ETV4,HOXD10",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Negative Regulation Of Transmembrane Receptor Protein Serine/Threonine Kinase Signaling Pathway (GO:0090101)",
+            "p-value": 0.0002717346449509861,
+            "overlapping genes": "DLX1,PEG10,SOSTDC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "PluriNetWork Mus musculus WP1763",
+            "p-value": 0.0002848751469089931,
+            "overlapping genes": "FOXD3,LEFTY1,MYOD1,NR0B1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Positive Regulation Of Striated Muscle Cell Differentiation (GO:0051155)",
+            "p-value": 0.00037344700460227045,
+            "overlapping genes": "MYOD1,RBM24",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Nuclear Receptors Mus musculus WP509",
+            "p-value": 0.0008221288393654596,
+            "overlapping genes": "RORC,NR0B1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Nuclear Receptors Homo sapiens WP170",
+            "p-value": 0.0008671965195517725,
+            "overlapping genes": "RORC,NR0B1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Positive Regulation Of Myoblast Differentiation (GO:0045663)",
+            "p-value": 0.0008671965195517725,
+            "overlapping genes": "MYOD1,RBM24",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of DNA-templated Transcription (GO:0006355)",
+            "p-value": 0.000937982970804469,
+            "overlapping genes": "FOXD3,CIPC,MYOD1,RORC,NR0B1,ETV4,HOXD10,TBX4",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ENTPD2,ST6GALNAC5,TMPRSS13,SLC27A6,TECRL,FMO1,PYGM,NMRK2,PAQR6,BBOX1,GYG2,RDH12,PEBP4,FBP2,LHX8,HMX1,ALX1,PMP2,CYP2C8,GPD1L": [
+        {
+            "term": "Metabolism R-HSA-1430728",
+            "p-value": 7.164502298543369e-05,
+            "overlapping genes": "CYP2C8,ENTPD2,NMRK2,BBOX1,FMO1,PYGM,GPD1L,TECRL,GYG2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycogen Breakdown (Glycogenolysis) R-HSA-70221",
+            "p-value": 8.583035665856277e-05,
+            "overlapping genes": "PYGM,GYG2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nicotinamide Nucleotide Metabolic Process (GO:0046496)",
+            "p-value": 0.0001280437171265482,
+            "overlapping genes": "NMRK2,GPD1L",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glycogen Metabolic Process (GO:0005977)",
+            "p-value": 0.0001608034054265043,
+            "overlapping genes": "PYGM,GYG2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Tamoxifen metabolism Homo sapiens WP691",
+            "p-value": 0.00019724142352188197,
+            "overlapping genes": "CYP2C8,FMO1",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "NAD Metabolic Process (GO:0019674)",
+            "p-value": 0.00021683563043902658,
+            "overlapping genes": "NMRK2,GPD1L",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glycogen Metabolism R-HSA-8982491",
+            "p-value": 0.00025876610708752327,
+            "overlapping genes": "PYGM,GYG2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Very Long-Chain Fatty Acid Metabolic Process (GO:0000038)",
+            "p-value": 0.0004628054168177868,
+            "overlapping genes": "SLC27A6,TECRL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Purine Nucleotide Metabolic Process (GO:0006163)",
+            "p-value": 0.0005228284778315545,
+            "overlapping genes": "NMRK2,GPD1L",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glycogen Metabolism Homo sapiens WP500",
+            "p-value": 0.000586430503116779,
+            "overlapping genes": "PYGM,GYG2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Fatty Acid Transport (GO:0015908)",
+            "p-value": 0.0006535983868982156,
+            "overlapping genes": "SLC27A6,PMP2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CNTN3,PTPRQ,KCNIP2,CACNG1,DDN,LTK,CHRNA4,ARG1,NTS,PPP1R27,MAFA,HPCAL4,KCNAB1,GRIN3A,CAV3,ARX,PCDH7,CNTNAP4": [
+        {
+            "term": "Regulation Of Potassium Ion Transmembrane Transport (GO:1901379)",
+            "p-value": 3.283413386010621e-06,
+            "overlapping genes": "CAV3,KCNIP2,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Potassium Channel Regulator Activity (GO:0015459)",
+            "p-value": 8.482137967085975e-06,
+            "overlapping genes": "CAV3,KCNIP2,KCNAB1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Metal Ion Transport (GO:0030001)",
+            "p-value": 1.4376417786583406e-05,
+            "overlapping genes": "GRIN3A,CHRNA4,KCNIP2,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Potassium Ion Transmembrane Transporter Activity (GO:1901017)",
+            "p-value": 2.7437270887714988e-05,
+            "overlapping genes": "CAV3,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Transport (GO:0006816)",
+            "p-value": 0.0001312017854446831,
+            "overlapping genes": "GRIN3A,CHRNA4,CACNG1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Calcium Ion Transmembrane Transport (GO:1903169)",
+            "p-value": 0.00014396293387323563,
+            "overlapping genes": "CAV3,CACNG1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Potassium Ion Transmembrane Transporter Activity (GO:1901016)",
+            "p-value": 0.00024546687981125164,
+            "overlapping genes": "CAV3,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Potassium Ion Transport (GO:0043266)",
+            "p-value": 0.00032784881716921787,
+            "overlapping genes": "KCNIP2,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Blood Circulation (GO:1903522)",
+            "p-value": 0.0004219121242602919,
+            "overlapping genes": "CAV3,KCNIP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Transmitter-Gated Monoatomic Ion Channel Activity Involved In Regulation Of Postsynaptic Membrane Potential (GO:1904315)",
+            "p-value": 0.0004219121242602919,
+            "overlapping genes": "GRIN3A,CHRNA4",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Calcium Channel Regulator Activity (GO:0005246)",
+            "p-value": 0.0005000799632796284,
+            "overlapping genes": "CAV3,CACNG1",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Regulation Of Monoatomic Cation Transmembrane Transport (GO:1904062)",
+            "p-value": 0.0005558029199639917,
+            "overlapping genes": "KCNIP2,KCNAB1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Nicotine addiction Homo sapiens hsa05033",
+            "p-value": 0.0005847441918510701,
+            "overlapping genes": "GRIN3A,CHRNA4",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Sarcolemma (GO:0042383)",
+            "p-value": 0.0009877327017010398,
+            "overlapping genes": "CAV3,CACNG1",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "SERPINA12,IL36RN,HBG1,COL2A1,APOD,COL7A1,HP,KLK7,KLK11,SERPINB7,MMP10,ACAN,CRISP3,SAA2,FLRT3,IL36B,SERPINB2": [
+        {
+            "term": "Extracellular Matrix Organization R-HSA-1474244",
+            "p-value": 3.378000122047627e-06,
+            "overlapping genes": "ACAN,COL2A1,COL7A1,KLK7,MMP10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Serine-Type Peptidase Activity (GO:0008236)",
+            "p-value": 5.394918574087982e-06,
+            "overlapping genes": "HP,KLK11,KLK7,MMP10",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Serine-Type Endopeptidase Inhibitor Activity (GO:0004867)",
+            "p-value": 1.1638584417883093e-05,
+            "overlapping genes": "SERPINA12,SERPINB2,SERPINB7",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Extracellular Matrix Organization (GO:0030198)",
+            "p-value": 1.2611869336024242e-05,
+            "overlapping genes": "COL2A1,COL7A1,KLK7,MMP10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Interleukin-36 Pathway R-HSA-9014826",
+            "p-value": 1.4244198490555207e-05,
+            "overlapping genes": "IL36B,IL36RN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Negative Regulation Of Peptidase Activity (GO:0010466)",
+            "p-value": 1.693895628023485e-05,
+            "overlapping genes": "SERPINA12,SERPINB2,SERPINB7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Endopeptidase Activity (GO:0010951)",
+            "p-value": 2.2580052737559447e-05,
+            "overlapping genes": "SERPINA12,SERPINB2,SERPINB7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Endopeptidase Activity (GO:0052548)",
+            "p-value": 2.5812886349118805e-05,
+            "overlapping genes": "SERPINA12,SERPINB2,SERPINB7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Degradation Of Extracellular Matrix R-HSA-1474228",
+            "p-value": 0.0001012781420617614,
+            "overlapping genes": "ACAN,KLK7,MMP10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Endopeptidase Inhibitor Activity (GO:0004866)",
+            "p-value": 0.00010978197783324695,
+            "overlapping genes": "SERPINA12,SERPINB2,SERPINB7",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Interleukin-1 Family Signaling R-HSA-446652",
+            "p-value": 0.00027063448488720565,
+            "overlapping genes": "IL36B,SAA2,IL36RN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Interleukins R-HSA-449147",
+            "p-value": 0.0004890040100122828,
+            "overlapping genes": "SERPINB2,IL36B,SAA2,IL36RN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intracellular Organelle Lumen (GO:0070013)",
+            "p-value": 0.0005711965835294138,
+            "overlapping genes": "ACAN,COL2A1,CRISP3,COL7A1,HP",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "KRAS Signaling Dn",
+            "p-value": 0.0006040394207294829,
+            "overlapping genes": "SERPINB2,COL2A1,KLK7",
+            "database": "MSigDB_Hallmark_2020"
+        },
+        {
+            "term": "Collagen Chain Trimerization R-HSA-8948216",
+            "p-value": 0.0006299290459948651,
+            "overlapping genes": "COL2A1,COL7A1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Extracellular Matrix Disassembly (GO:0022617)",
+            "p-value": 0.0006299290459948651,
+            "overlapping genes": "KLK7,MMP10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Component Disassembly (GO:0022411)",
+            "p-value": 0.0006885050542203426,
+            "overlapping genes": "KLK7,MMP10",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Death (GO:0010942)",
+            "p-value": 0.0008132713373134499,
+            "overlapping genes": "HBG1,HP",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Tertiary Granule Lumen (GO:1904724)",
+            "p-value": 0.0009134779480079395,
+            "overlapping genes": "CRISP3,HP",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "KRT14,CDSN,KRT80,CASP14,KRT75,CDH19,DSG1,KRT5,KRT9,CD207,DSC3,IVL,KRT77,PKP3": [
+        {
+            "term": "Keratinization R-HSA-6805567",
+            "p-value": 1.0375977430279531e-22,
+            "overlapping genes": "CASP14,KRT80,CDSN,KRT14,DSG1,KRT77,KRT5,PKP3,KRT75,IVL,KRT9,DSC3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Developmental Biology R-HSA-1266738",
+            "p-value": 4.412389580762364e-14,
+            "overlapping genes": "CASP14,KRT80,CDSN,KRT14,DSG1,KRT77,KRT5,PKP3,KRT75,IVL,KRT9,DSC3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Keratin Filament (GO:0045095)",
+            "p-value": 1.0901767045469507e-13,
+            "overlapping genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Intermediate Filament Organization (GO:0045109)",
+            "p-value": 3.6213633068997652e-12,
+            "overlapping genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Intermediate Filament (GO:0005882)",
+            "p-value": 3.964900676936107e-12,
+            "overlapping genes": "KRT80,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Formation Of Cornified Envelope R-HSA-6809371",
+            "p-value": 6.116638655020123e-12,
+            "overlapping genes": "CASP14,CDSN,DSG1,PKP3,IVL,DSC3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Supramolecular Fiber Organization (GO:0097435)",
+            "p-value": 7.179235625081858e-10,
+            "overlapping genes": "KRT80,CDSN,KRT14,KRT77,KRT5,KRT75,KRT9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Epidermis Development (GO:0008544)",
+            "p-value": 2.3904154508796444e-09,
+            "overlapping genes": "CASP14,CDSN,KRT14,KRT5,KRT9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cornified Envelope (GO:0001533)",
+            "p-value": 1.4984284000146806e-08,
+            "overlapping genes": "CDSN,DSG1,PKP3,IVL",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Intermediate Filament Cytoskeleton (GO:0045111)",
+            "p-value": 2.422693045089942e-07,
+            "overlapping genes": "KRT80,KRT14,KRT5,KRT75",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Skin Development (GO:0043588)",
+            "p-value": 1.3320622626610035e-05,
+            "overlapping genes": "CDSN,IVL,KRT9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Desmosome (GO:0030057)",
+            "p-value": 6.15100567126949e-05,
+            "overlapping genes": "CDSN,DSG1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Keratinocyte Differentiation (GO:0030216)",
+            "p-value": 0.0003855442169962099,
+            "overlapping genes": "CDSN,IVL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Epidermal Cell Differentiation (GO:0009913)",
+            "p-value": 0.0006377173030824915,
+            "overlapping genes": "CDSN,IVL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Polymeric Cytoskeletal Fiber (GO:0099513)",
+            "p-value": 0.000751352477477142,
+            "overlapping genes": "KRT14,KRT5,KRT75",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "RAMP1,CXCL11,PCSK2,PKIA,CHRM2,GLP1R,CCL19,TAC1,CXCL13,ADRA2C,PIP": [
+        {
+            "term": "GPCR Ligand Binding R-HSA-500792",
+            "p-value": 1.1056556634769402e-11,
+            "overlapping genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GPCR Downstream Signaling R-HSA-388396",
+            "p-value": 1.2236880445916464e-10,
+            "overlapping genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By GPCR R-HSA-372790",
+            "p-value": 2.869105421493735e-10,
+            "overlapping genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Class A/1 (Rhodopsin-like Receptors) R-HSA-373076",
+            "p-value": 7.868510002676532e-09,
+            "overlapping genes": "CHRM2,CXCL11,CCL19,CXCL13,TAC1,ADRA2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adenylate Cyclase-Activating G Protein-Coupled Receptor Signaling Pathway (GO:0007189)",
+            "p-value": 2.7745265641658715e-07,
+            "overlapping genes": "GLP1R,CXCL11,ADRA2C,RAMP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "G Alpha (I) Signaling Events R-HSA-418594",
+            "p-value": 3.8275552824201007e-07,
+            "overlapping genes": "CHRM2,CXCL11,CCL19,CXCL13,ADRA2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adenylate Cyclase-Modulating G Protein-Coupled Receptor Signaling Pathway (GO:0007188)",
+            "p-value": 1.3419836709679436e-06,
+            "overlapping genes": "CHRM2,GLP1R,CXCL11,RAMP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lymphocyte Chemotaxis (GO:0048247)",
+            "p-value": 1.6190004743883632e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Chemokine Activity (GO:0008009)",
+            "p-value": 1.8545538388357956e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Chemokine Receptor Binding (GO:0042379)",
+            "p-value": 2.3916814733302466e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Peptide Ligand-Binding Receptors R-HSA-375276",
+            "p-value": 2.7971585784439837e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13,TAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chemokine Receptors Bind Chemokines R-HSA-380108",
+            "p-value": 3.3764441182127443e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chemokine-Mediated Signaling Pathway (GO:0070098)",
+            "p-value": 3.562956126502991e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Chemokine (GO:1990869)",
+            "p-value": 3.956210234653257e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Inflammatory Response (GO:0006954)",
+            "p-value": 5.844213672420929e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13,TAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 6.150841620308557e-06,
+            "overlapping genes": "CHRM2,GLP1R,CXCL11,CCL19,CXCL13,TAC1,ADRA2C,RAMP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Neutrophil Chemotaxis (GO:0030593)",
+            "p-value": 6.639689759524489e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Granulocyte Chemotaxis (GO:0071621)",
+            "p-value": 7.537278341820425e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Neutrophil Migration (GO:1990266)",
+            "p-value": 8.854114822628033e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Allograft Rejection Homo sapiens WP2328",
+            "p-value": 9.205516370396433e-06,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Positive Regulation Of Glycoprotein Biosynthetic Process (GO:0010560)",
+            "p-value": 2.137920088451626e-05,
+            "overlapping genes": "CCL19,RAMP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "CXCR Chemokine Receptor Binding (GO:0045236)",
+            "p-value": 3.286162327694617e-05,
+            "overlapping genes": "CXCL11,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cytokine Activity (GO:0005125)",
+            "p-value": 0.00010851771306630506,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Chemokine signaling pathway Homo sapiens hsa04062",
+            "p-value": 0.00012558691889375074,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Monoamine GPCRs Mus musculus WP570",
+            "p-value": 0.00013517920606612052,
+            "overlapping genes": "CHRM2,ADRA2C",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Monoamine GPCRs Homo sapiens WP58",
+            "p-value": 0.00014385734571119708,
+            "overlapping genes": "CHRM2,ADRA2C",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Amine Ligand-Binding Receptors R-HSA-375280",
+            "p-value": 0.000212071277436947,
+            "overlapping genes": "CHRM2,ADRA2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CCR Chemokine Receptor Binding (GO:0048020)",
+            "p-value": 0.0002568962468343873,
+            "overlapping genes": "CCL19,CXCL13",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Non-odorant GPCRs Mus musculus WP1396",
+            "p-value": 0.00031695954398523485,
+            "overlapping genes": "CHRM2,GLP1R,ADRA2C",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Cytokine-Mediated Signaling Pathway (GO:0019221)",
+            "p-value": 0.00032060648238056363,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytokine-cytokine receptor interaction Homo sapiens hsa04060",
+            "p-value": 0.00035076556638942956,
+            "overlapping genes": "CXCL11,CCL19,CXCL13",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Neuroactive ligand-receptor interaction Homo sapiens hsa04080",
+            "p-value": 0.00039935689178160756,
+            "overlapping genes": "CHRM2,GLP1R,ADRA2C",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Antimicrobial Humoral Immune Response Mediated By Antimicrobial Peptide (GO:0061844)",
+            "p-value": 0.0005613009114282874,
+            "overlapping genes": "CXCL11,CXCL13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Insulin Secretion R-HSA-422356",
+            "p-value": 0.000786762964181551,
+            "overlapping genes": "GLP1R,ADRA2C",
+            "database": "Reactome_2022"
+        }
+    ],
+    "AQP5,CNTF,SORCS1,SYT4,SYT8": [
+        {
+            "term": "Calcium Ion-Regulated Exocytosis Of Neurotransmitter (GO:0048791)",
+            "p-value": 4.54444066889218e-06,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Dense Core Granule (GO:0031045)",
+            "p-value": 5.9914892032562716e-06,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Axon (GO:0030424)",
+            "p-value": 1.0452586223690968e-05,
+            "overlapping genes": "SYT4,CNTF,SYT8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Regulation Of Dopamine Secretion (GO:0014059)",
+            "p-value": 1.1526778589426107e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium-Ion Regulated Exocytosis (GO:0017156)",
+            "p-value": 1.621089789622037e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Catecholamine Secretion (GO:0050433)",
+            "p-value": 1.750603176699575e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Calcium Ion-Dependent Exocytosis (GO:0017158)",
+            "p-value": 1.8850777419928716e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Regulated Secretory Pathway (GO:1903305)",
+            "p-value": 2.965187409973277e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Synaptic Vesicle Exocytosis (GO:0016079)",
+            "p-value": 4.084035796971542e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium-Dependent Phospholipid Binding (GO:0005544)",
+            "p-value": 5.380735278485345e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Exocytic Vesicle Membrane (GO:0099501)",
+            "p-value": 6.854964198711411e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Synaptic Vesicle Membrane (GO:0030672)",
+            "p-value": 7.117906252798429e-05,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Cellular Response To Calcium Ion (GO:0071277)",
+            "p-value": 0.00011651719460226656,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Neuron Projection (GO:0043005)",
+            "p-value": 0.0002060429624145211,
+            "overlapping genes": "SYT4,CNTF,SYT8",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Response To Calcium Ion (GO:0051592)",
+            "p-value": 0.0002753719313903778,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Salt (GO:1902075)",
+            "p-value": 0.00029116843732961665,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Metal Ion (GO:0071248)",
+            "p-value": 0.0004462736840000329,
+            "overlapping genes": "SYT4,SYT8",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "NPY5R,IGFBP1,PRKAA2,IRGM": [
+        {
+            "term": "Positive Regulation Of Macroautophagy (GO:0016239)",
+            "p-value": 6.023056607590156e-05,
+            "overlapping genes": "PRKAA2,IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Autophagy (GO:0010508)",
+            "p-value": 0.00016894362153708182,
+            "overlapping genes": "PRKAA2,IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cellular Catabolic Process (GO:0031331)",
+            "p-value": 0.0003145152687044494,
+            "overlapping genes": "PRKAA2,IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Intracellular Signal Transduction (GO:1902532)",
+            "p-value": 0.0007848538389440871,
+            "overlapping genes": "PRKAA2,IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Autophagy (GO:0010506)",
+            "p-value": 0.0008538585815566471,
+            "overlapping genes": "PRKAA2,IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "C-terminal Protein Lipidation (GO:0006501)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Lysosome Organization (GO:1905671)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Protein Targeting To Vacuole Involved In Autophagy (GO:0071211)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IRGM",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lipid Droplet Disassembly (GO:1905691)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "PRKAA2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "BH Domain Binding (GO:0051400)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IRGM",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "BH3 Domain Binding (GO:0051434)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IRGM",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Neuropeptide Y Receptor Activity (GO:0004983)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "NPY5R",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "CERS3,ASAH2": [
+        {
+            "term": "Sphingolipid Metabolism Homo sapiens WP1422",
+            "p-value": 9.499603962554258e-07,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "WikiPathways_2016"
+        },
+        {
+            "term": "Ceramide Biosynthetic Process (GO:0046513)",
+            "p-value": 4.304901870261312e-06,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sphingolipid metabolism Homo sapiens hsa00600",
+            "p-value": 5.404891154935645e-06,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amide Biosynthetic Process (GO:0043604)",
+            "p-value": 6.374883709031937e-06,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Ceramide Metabolic Process (GO:0006672)",
+            "p-value": 7.424877388961081e-06,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sphingolipid Biosynthetic Process (GO:0030148)",
+            "p-value": 1.4629866961219494e-05,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sphingolipid Metabolism R-HSA-428157",
+            "p-value": 1.957988173794021e-05,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sphingolipid Metabolic Process (GO:0006665)",
+            "p-value": 2.185489270892562e-05,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sphingolipid signaling pathway Homo sapiens hsa04071",
+            "p-value": 3.5699999924798227e-05,
+            "overlapping genes": "CERS3,ASAH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "N-acylsphingosine Amidohydrolase Activity (GO:0017040)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "ASAH2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Sphingosine N-acyltransferase Activity (GO:0050291)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "CERS3",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "LCE1C,CRCT1": [],
+    "GPC5": [
+        {
+            "term": "Release Of Hh-Np From Secreting Cell R-HSA-5362798",
+            "p-value": 0.0003999883241497325,
+            "overlapping genes": "GPC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective EXT1 Causes Exostoses 1, TRPS2 And CHDS R-HSA-3656253",
+            "p-value": 0.0006499833083207112,
+            "overlapping genes": "GPC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective B3GALT6 Causes EDSP2 And SEMDJL1 R-HSA-4420332",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "GPC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective B3GAT3 Causes JDSSDHD R-HSA-3560801",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "GPC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective B4GALT7 Causes EDS, Progeroid Type R-HSA-3560783",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "GPC5",
+            "database": "Reactome_2022"
+        }
+    ],
+    "IL20RB": [],
+    "DEFA3": [
+        {
+            "term": "Intracellular Estrogen Receptor Signaling Pathway (GO:0030520)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "DEFA3",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "APOBEC2": [
+        {
+            "term": "Formation Of Editosome R-HSA-75094",
+            "p-value": 0.0003999883241497325,
+            "overlapping genes": "APOBEC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Editing R-HSA-75072",
+            "p-value": 0.0004999862257578379,
+            "overlapping genes": "APOBEC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cytidine To Uridine Editing (GO:0016554)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "APOBEC2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cytidine Deaminase Activity (GO:0004126)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "APOBEC2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Base Conversion Or Substitution Editing (GO:0016553)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "APOBEC2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Hydrolase Activity, Acting On Carbon-Nitrogen (But Not Peptide) Bonds, In Cyclic Amidines (GO:0016814)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "APOBEC2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Deaminase Activity (GO:0019239)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "APOBEC2",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "LRRC6": [],
+    "S100A14": [
+        {
+            "term": "Cell Surface Toll-Like Receptor Signaling Pathway (GO:0140895)",
+            "p-value": 0.0007999806025552998,
+            "overlapping genes": "S100A14",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Toll-Like Receptor 4 Signaling Pathway (GO:0034142)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "S100A14",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Monocyte Chemotaxis (GO:0090026)",
+            "p-value": 0.0008999788927950273,
+            "overlapping genes": "S100A14",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Granulocyte Chemotaxis (GO:0071622)",
+            "p-value": 0.00094997806231055,
+            "overlapping genes": "S100A14",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "": []
+}

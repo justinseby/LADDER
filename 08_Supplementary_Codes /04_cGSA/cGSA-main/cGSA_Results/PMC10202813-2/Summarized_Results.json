@@ -1,0 +1,28 @@
+{
+    "PMC10202813-2": [
+        {
+            "Phenotype": "Negative Regulation of Cell Growth",
+            "Genes": "CDKN2A,TP53,UBE2K,UBE2T,UCHL1",
+            "Candidate": "CDKN2A,TP53,UBE2K,UBE2T,UCHL1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Negative Regulation Of Cell Growth ",
+                    "Enriched Genes": "CDKN2A,TP53",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Ras protein signal transduction",
+            "Genes": "FGF1,MYO9B,NRAS,RAC1,SH3BP1",
+            "Candidate": "BRAF,FGF1,MYO9B,NRAS,RAC1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Ras Protein Signal Transduction ",
+                    "Enriched Genes": "NRAS,MYO9B,RAC1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "LRP1B,LDB2,TERT,PRKAA2,DOK6,CHRNG,LGR6,RNF17,OTOF,PCSK5": [],
+    "ADAMTS20,COL23A1,CPN1,PCDH15,OTOG": [
+        {
+            "term": "Extracellular Structure Organization (GO:0043062)",
+            "p-value": 0.00029116843732961665,
+            "overlapping genes": "COL23A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "External Encapsulating Structure Organization (GO:0045229)",
+            "p-value": 0.00029653074838543466,
+            "overlapping genes": "COL23A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Extracellular Matrix Organization (GO:0030198)",
+            "p-value": 0.0007567062693350516,
+            "overlapping genes": "COL23A1,ADAMTS20",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CACNA1S,ANKRD23,MYBPC2,GABRP,GABRB2": [
+        {
+            "term": "Anterograde Trans-Synaptic Signaling (GO:0098916)",
+            "p-value": 0.0009658105071984863,
+            "overlapping genes": "GABRB2,GABRP",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "PBK,AURKB,TUBB3": [
+        {
+            "term": "Regulation Of Mitotic Cytokinesis (GO:1902412)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "AURKB",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CDC45": [
+        {
+            "term": "DNA Replication Checkpoint Signaling (GO:0000076)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "CDC45",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "DNA Unwinding Involved In DNA Replication (GO:0006268)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "CDC45",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ATOX1": [],
+    "UCN2": [],
+    "": []
+}

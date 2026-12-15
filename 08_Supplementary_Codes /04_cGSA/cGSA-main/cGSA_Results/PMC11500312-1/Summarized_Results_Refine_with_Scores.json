@@ -1,0 +1,32 @@
+{
+    "PMC11500312-1": [
+        {
+            "Phenotype": "Cell cycle",
+            "Significant": 8.5,
+            "Genes": "AURKB,BIRC5,CCNA2,CDC25C,CDCA5,CDKN3,CHTF18,EZH2,FOXM1,KIF4A,MELK,MYBL2,PBK,PLK1,PTTG1,RRM2,SKA3,TERT,UBE2C",
+            "Candidate": "AURKB,BIRC5,CCNA2,CDC25C,CDCA5,CDKN3,CENPA,CHTF18,EZH2,FOXM1,KIAA0101,KIF4A,MELK,MYBL2,PBK,PLK1,PTTG1,RRM2,SKA3,TERT,UBE2C",
+            "Analysis": "The \"Cell cycle\" pathway is highly relevant to the background topic of prostate cancer progression, as dysregulation of the cell cycle is a hallmark of cancer. The genes in this pathway, such as AURKB, BIRC5, CCNA2, PLK1, and FOXM1, are well-documented to play critical roles in cell proliferation, mitosis, and genomic stability, which are processes frequently altered in cancer. For instance, overexpression of FOXM1 and PLK1 has been associated with aggressive prostate cancer phenotypes and poor prognosis. Additionally, TERT, a key component of telomerase, is often upregulated in cancer to maintain telomere length and enable unlimited cell division. The presence of these genes in the pathway strongly supports its relevance to the mechanisms underlying prostate cancer progression. Furthermore, the pathway's involvement in regulating checkpoints and mitotic fidelity aligns with the upregulation of genes observed in the study, as these processes are critical for tumor growth and survival. While no specific PubMed articles were provided, the biological significance of the cell cycle in cancer progression is well-established, justifying the high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cell cycle ",
+                    "Enriched Genes": "CCNA2,PTTG1,PLK1,CDC25C",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Extracellular matrix organization",
+            "Significant": 6.0,
+            "Genes": "ASPN,COMP,PDIA2,THBS4",
+            "Candidate": "ASPN,COMP,PDIA2,THBS4",
+            "Analysis": "The pathway \"Extracellular matrix organization\" is moderately relevant to the background topic of KEGG pathway enrichment in upregulated genes shared by the four paths of cancer progression in prostate cancer. The extracellular matrix (ECM) plays a critical role in cancer progression, including prostate cancer, by influencing tumor microenvironment remodeling, cell adhesion, migration, and invasion. Dysregulation of ECM components can promote metastasis and resistance to therapy.",
+            "Pathway": [
+                {
+                    "Enriched Term": "ECM-receptor interaction ",
+                    "Enriched Genes": "COMP,THBS4",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

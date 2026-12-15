@@ -1,0 +1,60 @@
+{
+    "PMC11056152-2": [
+        {
+            "Phenotype": "Myogenesis",
+            "Significant": 6.0,
+            "Genes": "ABCG5,AHNAK,ANK2,ANXA11,ANXA4,ATP1A4,CACNA1H,CACNA1I,CATSPER3,CAV3,CD86,CHP2,CNTNAP3,DLG1,EPB41L1,EPB41L3,EPB42,FXYD1,GRIN2C,HCN4,HIVEP3,KCNH7,MAST2,NETO1,NOS1,NPLOC4,PEX5L,PEX6,PLEKHG4,POGZ,RABGAP1L,RYR3,SCN4A,SLC12A4,SLC12A6,SLC14A1,SLC4A1,SLC9A3,SPHKAP,SPTA1,SPTBN2,TENM3,ZNF337,ZNF831",
+            "Candidate": "ABCG5,AHNAK,ANK2,ANXA11,ANXA4,ATP1A4,CACNA1H,CACNA1I,CATSPER3,CAV3,CD86,CHP2,CNTNAP3,DLG1,EPB41L1,EPB41L3,EPB42,FXYD1,GRIN2C,HCN4,HIVEP3,KCNH7,MAST2,NETO1,NOS1,NPLOC4,PEX5L,PEX6,PLEKHG4,POGZ,RABGAP1L,RYR3,SCN4A,SLC12A4,SLC12A6,SLC14A1,SLC4A1,SLC9A3,SPHKAP,SPTA1,SPTBN2,TENM3,ZNF337,ZNF831",
+            "Analysis": "Myogenesis refers to the process of muscle formation, which involves the differentiation and development of muscle cells. While Williams\u2013Beuren Syndrome (WBS) is primarily characterized by cardiovascular abnormalities, neurodevelopmental deficits, and connective tissue anomalies, there is no direct evidence linking the myogenesis pathway to the syndrome. However, some genes in the pathway, such as ANK2 and RYR3, are involved in muscle and cardiac function, which could have indirect relevance to the cardiovascular phenotypes observed in WBS. Additionally, the pathway's role in cellular differentiation and structural organization may have moderate relevance to the broader developmental aspects of WBS. In the absence of specific PubMed articles, the relevance of this pathway to WBS remains moderate, as there is no strong evidence to suggest a direct association.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Myogenesis ",
+                    "Enriched Genes": "CAV3,FXYD1,NOS1,CACNA1H",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Epithelial to Mesenchymal Transition",
+            "Significant": 6.0,
+            "Genes": "AGRN,CDAN1,COL12A1,COL14A1,COL21A1,COL28A1,COL6A2,COL6A5,COL6A6,COLGALT2,DAG1,FBLN1,FGFR3,HSPG2,IBSP,ITGA2,ITGA7,KIAA1324L,KLB,LAMA5,LAMB1,LAMB4,LDLRAD3,LUM,MEGF9,MSR1,NID2,PLOD2,STAB2,TINAGL1,VWA1,VWF",
+            "Candidate": "AGRN,CDAN1,COL12A1,COL14A1,COL21A1,COL28A1,COL6A2,COL6A5,COL6A6,COLGALT2,DAG1,FBLN1,FGFR3,HSPG2,IBSP,ITGA2,ITGA7,KIAA1324L,KLB,LAMA5,LAMB1,LAMB4,LDLRAD3,LUM,MEGF9,MSR1,NID2,PLOD2,STAB2,TINAGL1,VWA1,VWF",
+            "Analysis": "The Epithelial to Mesenchymal Transition (EMT) pathway is a critical biological process involved in tissue remodeling, organ development, and pathological conditions such as fibrosis and cancer metastasis. Williams\u2013Beuren Syndrome (WBS) is a multisystem disorder characterized by developmental abnormalities, including cardiovascular defects, connective tissue abnormalities, and neurodevelopmental issues. While EMT is not directly implicated in the etiology of WBS, it is indirectly relevant due to its role in extracellular matrix remodeling and cellular differentiation, which are processes that may contribute to some phenotypic features of WBS, such as connective tissue abnormalities.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Epithelial Mesenchymal Transition ",
+                    "Enriched Genes": "LUM,ITGA2,COL6A2,COL12A1,PLOD2,FBLN1,NID2",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ACSS3,AMH,BMPER,CREB3L1,CTSE,EPHA2,FASN,FBN3,GDF2,GPD1,HIF1A,KLK2,MTMR6,NES,OCLN,PCSK5,SMAD6,TGFBR2",
+            "Candidate": "ACSS3,AMH,BMPER,CREB3L1,CTSE,EPHA2,FASN,FBN3,GDF2,GPD1,HIF1A,KLK2,MTMR6,NES,OCLN,PCSK5,SMAD6,TGFBR2",
+            "Analysis": "The TGF-beta signaling pathway is a critical regulator of various cellular processes, including cell growth, differentiation, apoptosis, and extracellular matrix production. Williams\u2013Beuren Syndrome (WBS) is a complex genetic disorder characterized by cardiovascular abnormalities, connective tissue defects, and neurodevelopmental issues. While the TGF-beta signaling pathway is not directly implicated in WBS, it plays a role in processes that could indirectly influence the phenotypic manifestations of the syndrome. For example, genes such as SMAD6 and TGFBR2 are involved in modulating TGF-beta signaling, which is known to impact vascular development and connective tissue integrity. These functions may have indirect relevance to the cardiovascular and connective tissue abnormalities observed in WBS. However, without direct evidence or strong associations from the literature, the pathway's relevance to WBS remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Signaling By TGFB Family Members ",
+                    "Enriched Genes": "GDF2,SMAD6,AMH,TGFBR2",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Oxidative Phosphorylation",
+            "Significant": 6.0,
+            "Genes": "ATP6V1D,ATP6V1G1,D2HGDH",
+            "Candidate": "ATP6V1D,ATP6V1G1,D2HGDH",
+            "Analysis": "Oxidative Phosphorylation is a critical metabolic pathway responsible for ATP production through the electron transport chain and chemiosmosis. While this pathway is essential for cellular energy metabolism, its direct relevance to Williams\u2013Beuren Syndrome (WBS) is not well-established. WBS is a genetic disorder characterized by cardiovascular abnormalities, neurodevelopmental issues, and distinctive facial features, primarily caused by deletions in the 7q11.23 region. The genes in this pathway, such as ATP6V1D, ATP6V1G1, and D2HGDH, are not directly implicated in the known molecular mechanisms or phenotypic manifestations of WBS. However, indirect relevance may exist, as energy metabolism and mitochondrial function can influence cellular processes, including those in the cardiovascular and nervous systems, which are affected in WBS. In the absence of specific evidence linking this pathway to WBS, the relevance is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Oxidative Phosphorylation ",
+                    "Enriched Genes": "ATP6V1G1,ATP6V1D",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

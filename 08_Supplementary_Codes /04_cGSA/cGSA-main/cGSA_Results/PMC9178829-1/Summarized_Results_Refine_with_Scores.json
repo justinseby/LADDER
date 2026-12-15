@@ -1,0 +1,32 @@
+{
+    "PMC9178829-1": [
+        {
+            "Phenotype": "Cellular Response to Transforming Growth Factor Beta Stimulus",
+            "Significant": 6.0,
+            "Genes": "AR,CDKN1A,CDKN2B,CEBPB,FBXO32,FOSB,ITGA6,KLF4,RARA,RARG,RUNX2,SKI,SMAD7,TGFBR2",
+            "Candidate": "AR,ATF3,BMPR2,CDKN1A,CDKN2B,CEBPB,FBXO32,FOSB,ITGA6,KLF4,RARA,RARG,RUNX2,SKI,SMAD7,TGFBR2,TP53",
+            "Analysis": "The pathway \"Cellular Response to Transforming Growth Factor Beta Stimulus\" involves genes that are primarily associated with cellular responses to TGF-beta signaling, a pathway known to regulate cell proliferation, differentiation, and apoptosis. In the context of leukemia, TGF-beta signaling can play a dual role, acting as a tumor suppressor in early stages and promoting tumor progression in later stages. However, the direct involvement of this pathway in the function of the PRC1 complex member CBX2 in leukemia is not explicitly evident. While some genes in the pathway, such as SMAD7 and TGFBR2, are known mediators of TGF-beta signaling and may have indirect relevance to chromatin remodeling and transcriptional regulation, there is no strong evidence linking this pathway to CBX2's role in leukemia. Therefore, the relevance of this pathway to the background topic is considered moderate, as it may contribute indirectly to the broader mechanisms of leukemia progression and gene regulation.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Transforming Growth Factor Beta Stimulus ",
+                    "Enriched Genes": "SKI,SMAD7,TGFBR2",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "p53 signaling pathway",
+            "Significant": 6.0,
+            "Genes": "BBC3,BHLHE40,HMGA2,LMNA,MVP,SIRT5,STK17A,TP53,VEGFA,ZNF385A",
+            "Candidate": "BBC3,BHLHE40,CDKN1A,HMGA2,HSPA1A,LMNA,MVP,PTK2,SIRT5,TP53,VEGFA",
+            "Analysis": "The p53 signaling pathway is a critical regulator of cellular processes such as apoptosis, cell cycle arrest, and DNA repair, which are often disrupted in cancer, including leukemia. CBX2, a member of the PRC1 complex, is implicated in chromatin remodeling and transcriptional regulation, processes that can influence the expression of genes involved in the p53 pathway. While the pathway includes genes like TP53, VEGFA, and BBC3, which are known to play roles in tumorigenesis and cellular stress responses, there is no direct evidence provided here linking these genes or the pathway to CBX2's function in leukemia. However, the indirect relevance of the p53 pathway to cancer biology and its potential interplay with chromatin remodeling mechanisms suggests a moderate relevance to the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "p53 signaling pathway Homo sapiens ",
+                    "Enriched Genes": "TP53,BBC3",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        }
+    ]
+}

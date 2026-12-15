@@ -1,0 +1,88 @@
+{
+    "PMC11529425": [
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Significant": 6.0,
+            "Genes": "BMP2,BMP6,COL4A2,FSTL1,GP1BA,GP9,HIST1H2BH,HIST1H3A,ITGA2B,ITGA9,MYO16,NOG,NRXN1,PARVB,PPEF2,SAMD14,VWCE,VWF",
+            "Candidate": "BMP2,BMP6,COL4A2,FSTL1,GP1BA,GP9,HIST1H2BH,HIST1H3A,ITGA2B,ITGA9,MYO16,NOG,NRXN1,PARVB,PPEF2,SAMD14,VWCE,VWF",
+            "Analysis": "The TGF-beta signaling pathway plays a critical role in regulating immune responses, inflammation, and tissue remodeling, which are processes relevant to rheumatoid arthritis (RA) and metabolic diseases. TGF-beta signaling is known to influence the differentiation and function of immune cells, including T cells and macrophages, which are implicated in the pathogenesis of RA. Additionally, this pathway contributes to fibrosis and extracellular matrix production, which are associated with joint damage and tissue remodeling in RA. However, while the pathway has indirect relevance to the background topic, the specific genes listed (e.g., BMP2, BMP6, COL4A2, VWF) are not directly established as key players in RA or metabolic diseases based on current knowledge. Therefore, the pathway's relevance to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "TGF-beta signaling pathway ",
+                    "Enriched Genes": "BMP2,NOG,BMP6",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "IL-17 signaling pathway",
+            "Significant": 6.0,
+            "Genes": "BATF3,CXCL8,CYP1B1,CYP2E1,FOSL1,FOXQ1,GPR3,GSTM4,HSD17B6,JUN,KLC3,MAPK10,NR4A3,SPIB,SYNE4,TCL1A",
+            "Candidate": "BATF3,CXCL8,CYP1B1,CYP2E1,FOSL1,FOXQ1,GPR3,GSTM4,HSD17B6,JUN,KLC3,MAPK10,NR4A3,SPIB,SYNE4,TCL1A",
+            "Analysis": "The IL-17 signaling pathway is primarily involved in inflammatory responses and plays a critical role in autoimmune diseases, including rheumatoid arthritis (RA). IL-17 is a pro-inflammatory cytokine that drives the production of other inflammatory mediators, such as chemokines and cytokines, which contribute to the pathogenesis of RA. The genes within this pathway, such as JUN and FOSL1, are known to regulate inflammatory processes and cellular responses, which are central to RA progression. Additionally, CXCL8 (IL-8) is a chemokine that recruits neutrophils to inflamed tissues, a hallmark of RA. However, the pathway also includes genes like CYP1B1 and CYP2E1, which are more associated with metabolic processes and may have indirect relevance to RA-related metabolic diseases. While the pathway is moderately relevant to the background topic due to its role in inflammation and immune regulation, the lack of direct evidence from PubMed articles limits the ability to assign a higher confidence score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "FOSL1,MAPK10,JUN",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "B cell receptor signaling pathway",
+            "Significant": 6.0,
+            "Genes": "B3GNT3,CD19,CD79A,CD79B,DAB2,FBN2,FN1,KIF1A,PDGFA,PLAT",
+            "Candidate": "B3GNT3,CD19,CD72,CD79A,CD79B,DAB2,FBN2,FN1,ITGA2B,ITGA9,PDGFA,PLAT,VWF",
+            "Analysis": "The B cell receptor signaling pathway plays a critical role in the activation and regulation of B cells, which are essential components of the adaptive immune system. Rheumatoid arthritis (RA) is an autoimmune disease characterized by chronic inflammation and immune dysregulation, where B cells are known to contribute to disease pathogenesis through autoantibody production, antigen presentation, and cytokine secretion. However, the pathway's direct involvement in the metabolic aspects of RA is less clear. While some genes in the pathway, such as CD19, CD79A, and CD79B, are central to B cell activation and may indirectly influence inflammatory processes in RA, there is no strong evidence directly linking this pathway to the metabolic dysregulation observed in RA. Given the lack of specific PubMed articles to support a stronger association and the indirect relevance of the pathway to the metabolic disease context, the relevance score is set to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "B cell receptor signaling pathway ",
+                    "Enriched Genes": "CD79B,CD79A,CD19",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Notch signaling pathway",
+            "Significant": 6.0,
+            "Genes": "DTX1,EGFL7,HEY1,HEYL,NOTCH3,PTCRA,RTKN,TAX1BP3,TEK",
+            "Candidate": "DTX1,EGFL7,HEY1,HEYL,NOTCH3,PTCRA,RTKN,TAX1BP3,TEK",
+            "Analysis": "The Notch signaling pathway is a highly conserved pathway involved in cell differentiation, proliferation, and apoptosis. While it is not directly implicated in the pathogenesis of rheumatoid arthritis (RA) or metabolic diseases, it may have indirect relevance due to its role in immune system regulation and inflammation. RA is characterized by chronic inflammation and immune dysregulation, and the Notch pathway has been shown to influence T-cell activation and differentiation, which are critical in autoimmune diseases. Additionally, metabolic diseases often involve inflammatory processes, which could be modulated by Notch signaling. However, without direct evidence or strong associations between the pathway and the background topic, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Notch signaling pathway ",
+                    "Enriched Genes": "PTCRA,NOTCH3,DTX1",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Purine nucleotide metabolic process",
+            "Significant": 6.0,
+            "Genes": "PDE6H,PDE9A",
+            "Candidate": "GNB5,PDE6H",
+            "Analysis": "The purine nucleotide metabolic process is a fundamental biochemical pathway involved in the synthesis, degradation, and recycling of purine nucleotides, which are essential for numerous cellular functions, including energy transfer, signal transduction, and nucleic acid synthesis. Rheumatoid arthritis (RA) is a chronic inflammatory autoimmune disease that has been linked to metabolic dysregulation, including alterations in nucleotide metabolism. While there is no direct evidence provided in the context of this analysis to link the purine nucleotide metabolic process to RA, it is plausible that disruptions in purine metabolism could contribute to the inflammatory and immune dysregulation observed in RA. For example, purine metabolites such as adenosine are known to have immunomodulatory effects, and their dysregulation could influence inflammatory pathways. However, the genes PDE6H and PDE9A, which are part of this pathway, do not have well-established roles in RA or its metabolic underpinnings based on current knowledge. Therefore, the relevance of this pathway to the background topic is considered moderate, reflecting its potential indirect association with the metabolic and immune mechanisms of RA.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Purine metabolism ",
+                    "Enriched Genes": "PDE6H,PDE9A",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Arginine and proline metabolism",
+            "Significant": 6.0,
+            "Genes": "ARG2,PYCR1",
+            "Candidate": "ARG2,PYCR1",
+            "Analysis": "The pathway \"Arginine and proline metabolism\" involves metabolic processes related to the amino acids arginine and proline. Rheumatoid arthritis (RA), as a chronic inflammatory autoimmune disease, is associated with metabolic dysregulation, including amino acid metabolism. Arginine plays a role in immune responses and inflammation, as it is a precursor for nitric oxide (NO) synthesis, which is involved in inflammatory signaling. Proline metabolism is linked to collagen synthesis and tissue repair, which may be relevant in the context of joint damage and repair in RA. However, without specific evidence or strong associations from the literature, the relevance of this pathway to RA remains moderate. The genes ARG2 and PYCR1, while involved in this pathway, do not have direct evidence linking them to RA in the absence of supporting PubMed articles. Therefore, the pathway's relevance to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Arginine and proline metabolism ",
+                    "Enriched Genes": "ARG2,PYCR1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

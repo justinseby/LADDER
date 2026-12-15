@@ -1,0 +1,52 @@
+{
+    "PMC10202813-1": [
+        {
+            "Phenotype": "EGF receptor signaling pathway",
+            "Genes": "AGER,ANKS1A,BAK1,BTBD9,CDKN1A,CYCS,DEF6,EGFR,GMNN,GORASP2,GRB10,GRB14,GTF2H4,IGFBP3,ITPR3,KCTD7,LANCL2,MAPK13,MAPK14,PIM1,RABGEF1,RBM43,RGL2,RND3,RUNX2,SCUBE3,STAM2,STK39,SUPT3H,SYNGAP1,TAF11,TEAD3,TNS3,ZNF76",
+            "Candidate": "AGER,ANKS1A,BAK1,BTBD9,CDKN1A,CYCS,DEF6,EGFR,GMNN,GORASP2,GRB10,GRB14,GTF2H4,IGFBP3,ITPR3,KCTD7,LANCL2,MAPK13,MAPK14,PIM1,RABGEF1,RBM43,RGL2,RND3,RUNX2,SCUBE3,STAM2,STK39,SUPT3H,SYNGAP1,TAF11,TEAD3,TNS3,ZNF76",
+            "Pathway": [
+                {
+                    "Enriched Term": "EGF receptor signaling pathway ",
+                    "Enriched Genes": "MAPK14,EGFR,MAPK13",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Antigen Processing and Presentation",
+            "Genes": "HFE,HLA-A,HLA-B,HLA-C,HLA-DMA,HLA-DMB,HLA-DOA,HLA-DOB,HLA-DPA1,HLA-DPB1,HLA-DQA1,HLA-DQA2,HLA-DQB1,HLA-DQB2,HLA-DRA,HLA-DRB1,HLA-DRB5,HLA-E,HLA-F,HLA-G,PRL,TAP1,TAP2,TAPBP",
+            "Candidate": "BTNL2,HFE,HLA-A,HLA-B,HLA-C,HLA-DMA,HLA-DMB,HLA-DOA,HLA-DOB,HLA-DPA1,HLA-DPB1,HLA-DQA1,HLA-DQA2,HLA-DQB1,HLA-DQB2,HLA-DRA,HLA-DRB1,HLA-DRB5,HLA-E,HLA-F,HLA-G,PRL,PSMB8,PSMB9,TAP1,TAP2,TAPBP",
+            "Pathway": [
+                {
+                    "Enriched Term": "Class I MHC Mediated Antigen Processing And Presentation ",
+                    "Enriched Genes": "HLA-B,HLA-C,HLA-A,HLA-F,HLA-G,HLA-E,TAPBP",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Interferon-alpha response",
+            "Genes": "ABCF1,BAG6,CMTR1,DXO,EGFL8,GNL1,HSD17B8,METAP1D,NCR3,NOTCH4,PSMB8,PSMB9,PSMD14,RBMS1,RNF103,RPL10A,RPS10,RPS10-NUDT3,RPS18,SBDS,SEC61G,SKIV2L,UBD,WDSUB1",
+            "Candidate": "ABCF1,BAG6,CMTR1,DXO,EGFL8,GNL1,HSD17B8,METAP1D,NCR3,NOTCH4,PSMB8,PSMB9,PSMD14,RBMS1,RNF103,RPL10A,RPS10,RPS10-NUDT3,RPS18,SBDS,SEC61G,SKIV2L,UBD,WDSUB1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Interferon Alpha Response ",
+                    "Enriched Genes": "CMTR1,PSMB8,PSMB9",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TNF-mediated signaling pathway",
+            "Genes": "ABHD16A,AIF1,ALDH5A1,GAD1,HIBADH,LTA,LTB,NR4A2,RNF5,TANK,TBR1,TNF",
+            "Candidate": "ABHD16A,AIF1,ALDH5A1,GAD1,HIBADH,LTA,LTB,NR4A2,RNF5,TANK,TBR1,TNF",
+            "Pathway": [
+                {
+                    "Enriched Term": "TNF Signaling ",
+                    "Enriched Genes": "TNF,TANK",
+                    "Database": "WikiPathways_2016"
+                }
+            ]
+        }
+    ]
+}

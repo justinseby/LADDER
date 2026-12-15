@@ -1,0 +1,16 @@
+{
+    "PMC10202813-3": [
+        {
+            "Phenotype": "Response to Type I Interferon",
+            "Genes": "CHI3L1,DDX60,GBP1,HERC5,IFIT1,IFIT2,IFIT3,ISG15,MX1,OAS3,OASL",
+            "Candidate": "CHI3L1,DDX60,HERC5,IFI44,IFI44L,IFI6,IFIT1,IFIT2,IFIT3,ISG15,MX1,OAS1,OAS3,OASL",
+            "Pathway": [
+                {
+                    "Enriched Term": "Response To Type I Interferon ",
+                    "Enriched Genes": "MX1,ISG15,IFIT1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

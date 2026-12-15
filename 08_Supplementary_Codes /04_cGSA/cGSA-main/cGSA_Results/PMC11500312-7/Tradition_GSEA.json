@@ -1,0 +1,76 @@
+{
+    "ZNF467,MYT1,SOX4,EN2,NKX6-1,INSM1,RCC2,DLX1,BEND3,PTK6,PAX1,DLL3,NKX2-2,PRAME,TP53INP1": [
+        {
+            "term": "Maturity onset diabetes of the young Homo sapiens hsa04950",
+            "p-value": 0.00016886178864621807,
+            "overlapping genes": "NKX6-1,NKX2-2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Maturity onset diabetes of the young",
+            "p-value": 0.00018229184189191621,
+            "overlapping genes": "NKX6-1,NKX2-2",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "DIRAS2,ALOX15,PLXNB3,SRCIN1,CACNA1D,GRIN3A,PPP3R2,APBA2,CDR2L,RGS10": [
+        {
+            "term": "Amphetamine addiction Homo sapiens hsa05031",
+            "p-value": 4.239876739569354e-06,
+            "overlapping genes": "GRIN3A,PPP3R2,CACNA1D",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Amphetamine addiction",
+            "p-value": 4.434399496193174e-06,
+            "overlapping genes": "GRIN3A,PPP3R2,CACNA1D",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse",
+            "p-value": 2.1021319019149436e-05,
+            "overlapping genes": "GRIN3A,PPP3R2,CACNA1D",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glutamatergic synapse Homo sapiens hsa04724",
+            "p-value": 2.1021319019149436e-05,
+            "overlapping genes": "GRIN3A,PPP3R2,CACNA1D",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Renin secretion Homo sapiens hsa04924",
+            "p-value": 0.00044616894757922194,
+            "overlapping genes": "PPP3R2,CACNA1D",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Renin secretion",
+            "p-value": 0.000628730143298291,
+            "overlapping genes": "PPP3R2,CACNA1D",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "THEG,NUP210": [],
+    "NVL,REXO2": [
+        {
+            "term": "Ribosome biogenesis in eukaryotes Homo sapiens hsa03008",
+            "p-value": 1.957988173794021e-05,
+            "overlapping genes": "NVL,REXO2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ribosome biogenesis in eukaryotes",
+            "p-value": 3.27749724547037e-05,
+            "overlapping genes": "NVL,REXO2",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "UBE2E3,TMEM45B": [],
+    "OTP,FOXB2": [],
+    "LMNB1": [],
+    "F5": [],
+    "LPCAT1": [],
+    "VAX1": [],
+    "": []
+}

@@ -1,0 +1,189 @@
+{
+    "LRP2,SESN3,MYLK2,LCOR,NRXN2,B2M,ITGA6,DLX5,ZNF518B,TBX1,CLEC2D,PRUNE2,PRSS3,DSCAM,NR1D2,FZD9,REN,COL11A2,KRT9": {
+        "Sensory Perception Of Mechanical Stimulus ": {
+            "ID": "GO:0050954 ",
+            "Genes": "TBX1,COL11A2,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.838853821213195e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sensory Perception Of Sound ": {
+            "ID": "GO:0007605 ",
+            "Genes": "TBX1,COL11A2,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.652680954774387e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell Junction Assembly ": {
+            "ID": "GO:0034329 ",
+            "Genes": "DSCAM,NRXN2,ITGA6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.519884552274388e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Muscle Tissue Morphogenesis ": {
+            "ID": "GO:0060415 ",
+            "Genes": "TBX1,MYLK2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011529687235353156,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Outflow Tract Septum Morphogenesis ": {
+            "ID": "GO:0003148 ",
+            "Genes": "TBX1,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023306007599526184,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Neural Precursor Cell Proliferation ": {
+            "ID": "GO:2000179 ",
+            "Genes": "FZD9,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003418661725917297,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Phosphate Metabolic Process ": {
+            "ID": "GO:0045937 ",
+            "Genes": "DSCAM,ITGA6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036607797729844163,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Artery Morphogenesis ": {
+            "ID": "GO:0048844 ",
+            "Genes": "TBX1,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036607797729844163,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Growth Factor Stimulus ": {
+            "ID": "GO:0071363 ",
+            "Genes": "TBX1,DLX5,LRP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004038366410340549,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nervous System Development ": {
+            "ID": "GO:0007399 ",
+            "Genes": "DSCAM,DLX5,FZD9,NRXN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006487468941785179,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "STXBP5,DDC,NUS1,KCNJ13,ALDH3A1": {},
+    "MRPS6,DPP6,LTV1": {
+        "Ribosomal Small Subunit Export From Nucleus ": {
+            "ID": "GO:0000056 ",
+            "Genes": "LTV1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "TAF9B,ASF1A": {},
+    "CPSF6,CELF2": {
+        "protein-RNA Complex Assembly ": {
+            "ID": "GO:0022618 ",
+            "Genes": "CPSF6,CELF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.587523898098794e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Processing ": {
+            "ID": "GO:0006396 ",
+            "Genes": "CPSF6,CELF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.32656600080915e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of mRNA Polyadenylation ": {
+            "ID": "GO:1900363 ",
+            "Genes": "CPSF6",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GLI2": {
+        "Positive Regulation Of T Cell Differentiation In Thymus ": {
+            "ID": "GO:0033089 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002499917995416556,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Spinal Cord Dorsal/Ventral Patterning ": {
+            "ID": "GO:0021513 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002999905873105514,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Osteoblast Development ": {
+            "ID": "GO:0002076 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Proximal/Distal Pattern Formation ": {
+            "ID": "GO:0009954 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034998943191536045,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Central Nervous System Projection Neuron Axonogenesis ": {
+            "ID": "GO:0021952 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T Cell Differentiation In Thymus ": {
+            "ID": "GO:0033081 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Spinal Cord Development ": {
+            "ID": "GO:0021510 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Odontogenesis Of Dentin-Containing Tooth ": {
+            "ID": "GO:0042475 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA Replication ": {
+            "ID": "GO:0045740 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008999788927950273,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Embryonic Digestive Tract Development ": {
+            "ID": "GO:0048566 ",
+            "Genes": "GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00094997806231055,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "DNAH8": {
+        "Cilium-Dependent Cell Motility ": {
+            "ID": "GO:0060285 ",
+            "Genes": "DNAH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Biological_Process_2023"
+        }
+    }
+}

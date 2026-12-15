@@ -1,0 +1,32 @@
+{
+    "PMC9178829-2": [
+        {
+            "Phenotype": "cell cycle",
+            "Significant": 6.0,
+            "Genes": "AHCTF1,ANP32E,APEX1,BCL11A,CHD1,CTR9,DNMT3A,E2F7,GATAD2A,GINS2,GMDS,HDAC2,HELLS,HIST1H1C,HIST1H1E,HIST1H2BD,HIST1H2BJ,INO80C,IRF8,L3MBTL3,MCM3,MYCBP2,MYOF,NCAPG2,PIWIL4,PLOD1,POLE4,PTMA,RAD51,RCC1,RPA1,RRM2,SATB1,SESN3,SHFM1,SMC3,SMYD3,TDRD3,TOP1,TOP2B,UBR3,UCK2,UGDH,WT1,ZEB2,ZNF217",
+            "Candidate": "AHCTF1,ANP32E,APEX1,BCL11A,CDCA7,CHD1,CTR9,DNMT3A,E2F7,GATAD2A,GINS2,GMDS,HDAC2,HELLS,HIST1H1C,HIST1H1E,HIST1H2BD,HIST1H2BJ,INO80C,IRF8,MCM3,MKI67,MYCBP2,MYOF,NCAPG2,PIWIL4,POLE4,POLR2D,PSMD12,PTMA,RAD51,RCC1,RPA1,RRM2,SATB1,SHFM1,SMC3,SMYD3,TDRD3,TOP1,TOP2B,UCK2,UGDH,WT1,ZEB2,ZNF217",
+            "Analysis": "The cell cycle pathway is moderately relevant to the background topic, which investigates the function of the PRC1 complex member CBX2 in leukemia. CBX2 is a chromatin regulator, and its role in leukemia may involve alterations in chromatin accessibility and gene expression, as suggested by ATAC-seq and RNA-seq analyses. The cell cycle pathway encompasses genes involved in DNA replication, repair, and chromatin dynamics, which are processes potentially influenced by CBX2-mediated regulation. For example, genes such as RAD51 and RPA1 are involved in DNA repair, while others like HDAC2 and CHD1 are associated with chromatin remodeling. These functions are indirectly related to the mechanisms of leukemia progression and CBX2's role in transcriptional regulation. However, without direct evidence linking CBX2 to specific genes in the cell cycle pathway, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cell Cycle ",
+                    "Enriched Genes": "POLE4,GINS2,AHCTF1,RRM2,RAD51,NCAPG2,MCM3,RCC1,SMC3",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PI3K-Akt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ACTR2,ALDH1L1,ANGPT1,ARHGAP30,ARHGAP35,ARPC5L,CD4,CORO1C,CSF1R,DAAM1,DPYSL3,EFHD2,ENAH,EPHB2,EZR,FCGR2A,HGF,IFNAR1,ITGA4,KRAS,MARCKSL1,PIK3CB,PIK3R1,PLEKHG3,PRKCD,QDPR,RAC1,RALGPS2,RAP1A,RHOU,SDHC,TIMM9,WDR1,WWOX,YWHAZ",
+            "Candidate": "ACTR2,ALDH1L1,ANGPT1,ARHGAP30,ARHGAP35,ARPC5L,CD4,CORO1C,CSF1R,DAAM1,DPYSL3,EFHD2,ENAH,EPHB2,EZR,FCGR2A,HGF,IFNAR1,ITGA4,KRAS,MARCKSL1,PIK3CB,PIK3R1,PLEKHG3,PRKCD,QDPR,RAC1,RALGPS2,RAP1A,RHOU,SDHC,TIMM9,WDR1,WWOX,YWHAZ",
+            "Analysis": "The PI3K-Akt signaling pathway is a critical pathway involved in cell survival, proliferation, and metabolism. In the context of leukemia, dysregulation of this pathway has been implicated in promoting leukemic cell growth and resistance to apoptosis. CBX2, a member of the PRC1 complex, is known to play a role in chromatin remodeling and gene regulation, which can indirectly influence pathways like PI3K-Akt through transcriptional control of genes involved in cell signaling and survival. While the pathway contains genes such as KRAS, PIK3CB, and PIK3R1, which are known to be involved in oncogenic signaling, there is no direct evidence provided linking these genes or the pathway to CBX2's function in leukemia. Therefore, the relevance of the PI3K-Akt signaling pathway to the background topic is considered moderate, as it may indirectly contribute to the observed phenotypes through general mechanisms of cell survival and proliferation.",
+            "Pathway": [
+                {
+                    "Enriched Term": "PI3K-Akt signaling pathway Homo sapiens ",
+                    "Enriched Genes": "CSF1R,ITGA4,ANGPT1,HGF,KRAS,PIK3R1,PIK3CB,RAC1,YWHAZ,IFNAR1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

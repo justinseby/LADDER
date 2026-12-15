@@ -1,0 +1,109 @@
+{
+    "DHX40,HNRNPL,SF3B1,ITFG1,HNRNPA3,SRSF5,FUBP1,SNW1,DHX16,RCN2": {
+        "GNF2 DEK ": {
+            "ID": "N/A ",
+            "Genes": "HNRNPA3,SNW1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036641752551901487,
+            "Source": "MSigDB_Computational"
+        },
+        "MODULE 72 ": {
+            "ID": "N/A ",
+            "Genes": "SNW1,RCN2,SRSF5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00041207919289728206,
+            "Source": "MSigDB_Computational"
+        },
+        "GNF2 DDX5 ": {
+            "ID": "N/A ",
+            "Genes": "SRSF5,SF3B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004323414002614042,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF FEN1 ": {
+            "ID": "N/A ",
+            "Genes": "HNRNPA3,DHX16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046021034561651085,
+            "Source": "MSigDB_Computational"
+        },
+        "GCM DDX5 ": {
+            "ID": "N/A ",
+            "Genes": "HNRNPL,SRSF5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046021034561651085,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "CDH1,PARP1,HSPA1A,H2AFY2,H2AFY,XRCC6,SMC3,GRPEL1,HSPA1B,TERF2IP": {
+        "TBK1.DN.48HRS DN ": {
+            "ID": "N/A ",
+            "Genes": "TERF2IP,HSPA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00027212309342677823,
+            "Source": "MSigDB_Oncogenic_Signatures"
+        },
+        "MORF SMC1L1 ": {
+            "ID": "N/A ",
+            "Genes": "XRCC6,PARP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004187278779227326,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF PCNA ": {
+            "ID": "N/A ",
+            "Genes": "XRCC6,PARP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000749325943468871,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "ATP6V0A1,VAMP3,VAMP2,CTSD": {
+        "MODULE 257 ": {
+            "ID": "N/A ",
+            "Genes": "CTSD,VAMP2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003589936594012709,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "AK1,WDR1,PTPN23,PGM2": {},
+    "G6PD,IDH2": {},
+    "SCG3,CHGA": {
+        "KRAS.KIDNEY UP.V1 UP ": {
+            "ID": "N/A ",
+            "Genes": "CHGA,SCG3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.220018997773222e-05,
+            "Source": "MSigDB_Oncogenic_Signatures"
+        },
+        "KRAS.300 UP.V1 UP ": {
+            "ID": "N/A ",
+            "Genes": "CHGA,SCG3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.2925199476437754e-05,
+            "Source": "MSigDB_Oncogenic_Signatures"
+        },
+        "KRAS.600 UP.V1 UP ": {
+            "ID": "N/A ",
+            "Genes": "CHGA,SCG3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020520820508200264,
+            "Source": "MSigDB_Oncogenic_Signatures"
+        }
+    },
+    "CYCS,SLC25A6": {
+        "Oxidative Phosphorylation ": {
+            "ID": "N/A ",
+            "Genes": "CYCS,SLC25A6",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 9.950094596471051e-05,
+            "Source": "MSigDB_Hallmark_2020"
+        }
+    },
+    "TMOD3,GSN": {},
+    "LMNB2,ZRANB2": {},
+    "DOPEY2,ATP9A": {},
+    "CAMSAP3,MACF1": {}
+}

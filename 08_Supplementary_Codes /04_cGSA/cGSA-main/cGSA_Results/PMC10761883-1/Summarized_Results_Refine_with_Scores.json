@@ -1,0 +1,74 @@
+{
+    "PMC10761883-1": [
+        {
+            "Phenotype": "Positive Regulation of Angiogenesis",
+            "Significant": 7.5,
+            "Genes": "ANGPTL4,DKK1,HK2,NR3C2,PPARG,SERPINE1,SFRP2,TRIB3,ZNF467",
+            "Candidate": "ANGPTL4,DKK1,FOS,HK2,JUN,PPARG,SERPINE1,SFRP2,TRIB3",
+            "Analysis": "The pathway \"Positive Regulation of Angiogenesis\" is highly relevant to the background topic of exploring shared therapeutic targets in diabetic cardiomyopathy (DCM) and diabetic foot ulcers (DFU). Angiogenesis, the process of forming new blood vessels, is a critical biological mechanism in both conditions. In DCM, impaired angiogenesis contributes to myocardial ischemia and fibrosis, while in DFU, insufficient angiogenesis delays wound healing. The genes in this pathway, such as ANGPTL4, PPARG, and SERPINE1, are known to play roles in vascular biology and metabolic regulation, which are central to the pathophysiology of diabetes-related complications. For instance, ANGPTL4 is involved in lipid metabolism and vascular permeability, both of which are dysregulated in diabetes. PPARG is a key regulator of glucose and lipid metabolism and has been implicated in improving endothelial function. SERPINE1, also known as PAI-1, is associated with impaired fibrinolysis and vascular remodeling, which are relevant to both DCM and DFU. The pathway's focus on promoting angiogenesis aligns with therapeutic strategies aimed at enhancing vascular repair and regeneration in these diabetic complications. Therefore, the pathway demonstrates a strong functional association with the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of Angiogenesis ",
+                    "Enriched Genes": "SFRP2,SERPINE1,ANGPTL4,HK2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of Angiogenesis",
+            "Significant": 6.0,
+            "Genes": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Candidate": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Analysis": "The pathway \"Regulation of Angiogenesis\" is moderately relevant to the background topic of exploring shared therapeutic targets in diabetic cardiomyopathy and diabetic foot ulcers. Angiogenesis, the process of forming new blood vessels, plays a critical role in tissue repair and regeneration, which is highly relevant to diabetic complications such as cardiomyopathy and foot ulcers. Both conditions are characterized by impaired vascular function and reduced angiogenic capacity, which contribute to poor healing and tissue damage.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Angiogenesis ",
+                    "Enriched Genes": "HSPB6,NRG1,PGF,VEGFA",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cellular Response to Hypoxia",
+            "Significant": 6.0,
+            "Genes": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Candidate": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Analysis": "The pathway \"Cellular Response to Hypoxia\" is moderately relevant to the background topic of exploring shared therapeutic targets in diabetic cardiomyopathy and diabetic foot ulcers. Hypoxia is a common pathological feature in diabetes-related complications, including diabetic cardiomyopathy and diabetic foot ulcers, as both conditions involve impaired blood flow and oxygen delivery to tissues. The genes in this pathway, such as ENO2, LDHA, and PGK1, are involved in metabolic adaptations to low oxygen levels, which are critical in maintaining cellular function under hypoxic conditions. Additionally, genes like BNIP3 and TXNIP are associated with oxidative stress and apoptosis, processes that are often dysregulated in diabetes and its complications. While the pathway does not directly address the therapeutic targets of diabetic cardiomyopathy and diabetic foot ulcers, its indirect relevance through hypoxia-related mechanisms warrants a moderate confidence score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Hypoxia ",
+                    "Enriched Genes": "BNIP3,PGK1,NDRG1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cholesterol Metabolic Process",
+            "Significant": 6.0,
+            "Genes": "CYP1A1,CYP4V2,CYP51A1,DBI,DHCR7,FDPS,HMGCR,MSMO1,SCD,SQLE",
+            "Candidate": "CYP1A1,CYP51A1,DBI,DHCR7,FDPS,HMGCR,IDI1,MSMO1,SCD,SQLE",
+            "Analysis": "The \"Cholesterol Metabolic Process\" pathway involves genes that regulate cholesterol biosynthesis, metabolism, and homeostasis. While cholesterol metabolism is not directly implicated in diabetic cardiomyopathy (DCM) or diabetic foot ulcers (DFU), it is indirectly relevant due to its role in systemic metabolic regulation and cardiovascular health. Dysregulated cholesterol metabolism is a known contributor to atherosclerosis and lipid accumulation, which are common complications in diabetes and can exacerbate DCM. Additionally, impaired cholesterol homeostasis may influence wound healing processes, which are critical in DFU. However, the pathway's direct involvement in the shared therapeutic targets of DCM and DFU is not strongly established, leading to a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cholesterol Metabolic Process ",
+                    "Enriched Genes": "SQLE,CYP51A1,MSMO1,HMGCR,DHCR7",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Nerve Growth Factor Signaling Pathway",
+            "Significant": 6.0,
+            "Genes": "NGF,SORCS2",
+            "Candidate": "NGF,SORCS2",
+            "Analysis": "The Nerve Growth Factor (NGF) Signaling Pathway is primarily involved in neuronal growth, survival, and repair mechanisms. While NGF and its associated signaling components, such as SORCS2, are not directly implicated in diabetic cardiomyopathy (DCM) or diabetic foot ulcers (DFU), there is moderate relevance due to the indirect association between NGF signaling and diabetic complications. NGF has been shown to play a role in peripheral nerve regeneration and repair, which could be relevant to the neuropathy often observed in DFU. Additionally, NGF has been implicated in vascular remodeling and endothelial function, which may have indirect connections to the vascular complications seen in DCM. However, the pathway does not directly address the shared therapeutic targets or mechanisms underlying DCM and DFU, such as inflammation, oxidative stress, or metabolic dysregulation. Therefore, the relevance of this pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Nerve Growth Factor Signaling Pathway ",
+                    "Enriched Genes": "NGF",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

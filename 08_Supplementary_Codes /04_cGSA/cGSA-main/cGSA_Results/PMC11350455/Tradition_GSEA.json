@@ -1,0 +1,96 @@
+{
+    "DHX40,HNRNPL,SF3B1,ITFG1,HNRNPA3,SRSF5,FUBP1,SNW1,DHX16,RCN2": [
+        {
+            "term": "GNF2 DEK",
+            "p-value": 0.00036641752551901487,
+            "overlapping genes": "HNRNPA3,SNW1",
+            "database": "MSigDB_Computational"
+        },
+        {
+            "term": "MODULE 72",
+            "p-value": 0.00041207919289728206,
+            "overlapping genes": "SNW1,RCN2,SRSF5",
+            "database": "MSigDB_Computational"
+        },
+        {
+            "term": "GNF2 DDX5",
+            "p-value": 0.0004323414002614042,
+            "overlapping genes": "SRSF5,SF3B1",
+            "database": "MSigDB_Computational"
+        },
+        {
+            "term": "MORF FEN1",
+            "p-value": 0.00046021034561651085,
+            "overlapping genes": "HNRNPA3,DHX16",
+            "database": "MSigDB_Computational"
+        },
+        {
+            "term": "GCM DDX5",
+            "p-value": 0.00046021034561651085,
+            "overlapping genes": "HNRNPL,SRSF5",
+            "database": "MSigDB_Computational"
+        }
+    ],
+    "CDH1,PARP1,HSPA1A,H2AFY2,H2AFY,XRCC6,SMC3,GRPEL1,HSPA1B,TERF2IP": [
+        {
+            "term": "TBK1.DN.48HRS DN",
+            "p-value": 0.00027212309342677823,
+            "overlapping genes": "TERF2IP,HSPA1A",
+            "database": "MSigDB_Oncogenic_Signatures"
+        },
+        {
+            "term": "MORF SMC1L1",
+            "p-value": 0.0004187278779227326,
+            "overlapping genes": "XRCC6,PARP1",
+            "database": "MSigDB_Computational"
+        },
+        {
+            "term": "MORF PCNA",
+            "p-value": 0.000749325943468871,
+            "overlapping genes": "XRCC6,PARP1",
+            "database": "MSigDB_Computational"
+        }
+    ],
+    "ATP6V0A1,VAMP3,VAMP2,CTSD": [
+        {
+            "term": "MODULE 257",
+            "p-value": 0.0003589936594012709,
+            "overlapping genes": "CTSD,VAMP2",
+            "database": "MSigDB_Computational"
+        }
+    ],
+    "AK1,WDR1,PTPN23,PGM2": [],
+    "G6PD,IDH2": [],
+    "SCG3,CHGA": [
+        {
+            "term": "KRAS.KIDNEY UP.V1 UP",
+            "p-value": 5.220018997773222e-05,
+            "overlapping genes": "CHGA,SCG3",
+            "database": "MSigDB_Oncogenic_Signatures"
+        },
+        {
+            "term": "KRAS.300 UP.V1 UP",
+            "p-value": 5.2925199476437754e-05,
+            "overlapping genes": "CHGA,SCG3",
+            "database": "MSigDB_Oncogenic_Signatures"
+        },
+        {
+            "term": "KRAS.600 UP.V1 UP",
+            "p-value": 0.00020520820508200264,
+            "overlapping genes": "CHGA,SCG3",
+            "database": "MSigDB_Oncogenic_Signatures"
+        }
+    ],
+    "CYCS,SLC25A6": [
+        {
+            "term": "Oxidative Phosphorylation",
+            "p-value": 9.950094596471051e-05,
+            "overlapping genes": "CYCS,SLC25A6",
+            "database": "MSigDB_Hallmark_2020"
+        }
+    ],
+    "TMOD3,GSN": [],
+    "LMNB2,ZRANB2": [],
+    "DOPEY2,ATP9A": [],
+    "CAMSAP3,MACF1": []
+}

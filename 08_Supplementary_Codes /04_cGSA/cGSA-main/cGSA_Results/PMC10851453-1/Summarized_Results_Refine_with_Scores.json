@@ -1,0 +1,130 @@
+{
+    "PMC10851453-1": [
+        {
+            "Phenotype": "Regulation of Chemical Synaptic Transmission",
+            "Significant": 8.5,
+            "Genes": "ABR,ACHE,AKAP5,APBA2,ARC,BAZ2B,CACNG8,CAMK2A,CDH22,CDH4,CHGA,CHRM1,CNTN4,CNTNAP2,DLG1,DLG4,EGFL7,FRMD4A,GABBR2,GABRA5,GABRB3,GABRR1,GFAP,GRASP,GRIK4,GRIN2C,GRM2,IL1RAPL1,JAKMIP1,JAKMIP3,KCNJ4,KIF13A,NLGN2,NLGN3,NLGN4X,NRP2,NRXN2,OPCML,PHACTR2,PLXNA1,PLXNA3,PLXND1,PPP1R9A,PTPRS,RAB3B,RIMBP2,RIMS1,SEMA3B,SEMA4C,SEMA4D,SEMA6C,SLC12A5,SLC12A7,SLC1A2,SLC6A1,SYN1,SYTL4,TANC1,TAS1R1,TAS1R2,TMPRSS9,UNC13A,WNK2,ZBTB38,ZNF331",
+            "Candidate": "ABR,ACHE,AKAP5,APBA2,ARC,BAZ2B,CACNG8,CAMK2A,CDH22,CDH4,CHGA,CHRM1,CNTN4,CNTNAP2,DLG1,DLG4,EGFL7,FRMD4A,GABBR2,GABRA5,GABRB3,GABRR1,GFAP,GRASP,GRIK4,GRIN2C,GRM2,IL1RAPL1,JAKMIP1,JAKMIP3,KCNJ4,KIF13A,NLGN2,NLGN3,NLGN4X,NRP2,NRXN2,OPCML,PHACTR2,PLXNA1,PLXNA3,PLXND1,PPP1R9A,PTPRS,RAB3B,RIMBP2,RIMS1,SEMA3B,SEMA4C,SEMA4D,SEMA6C,SLC12A5,SLC12A7,SLC1A2,SLC6A1,SYN1,SYTL4,TANC1,TAS1R1,TAS1R2,TMPRSS9,UNC13A,WNK2,ZBTB38,ZNF331",
+            "Analysis": "The pathway \"Regulation of Chemical Synaptic Transmission\" is highly relevant to the background topic of \"GO biological processes for genes with hypomethylated in differentially methylated regions (DMRs) to study Alzheimer.\" Alzheimer's disease (AD) is characterized by synaptic dysfunction, which is a critical early event in the disease's progression. The pathway involves genes that regulate synaptic transmission, a process essential for neuronal communication and cognitive functions, both of which are severely impaired in AD.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Modulation Of Chemical Synaptic Transmission ",
+                    "Enriched Genes": "NLGN3,GRM2,RIMS1,UNC13A,NLGN2,NLGN4X,DLG4,CAMK2A,GRIK4,SYN1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemical Synaptic Transmission",
+            "Significant": 7.5,
+            "Genes": "CACNA1I,CACNA2D3,CACNB2,CCDC124,CNTNAP1,EEFSEC,FBLN2,HCN2,KCNAB1,KCNAB2,KCNC4,KCNG1,KCNG2,KCNIP2,KCNQ2,KCNV1,KIF26B,MARS2,MRPL12,MRPS12,MRPS18A,MTCH2,PAPLN,PLEC,RPL36,RPL39,SUN1,SYNE1,TOMM40,TPTE,UBL4B,VARS2",
+            "Candidate": "CACNA1I,CACNA2D3,CACNB2,CCDC124,CNTNAP1,EEFSEC,FBLN2,HCN2,KCNAB1,KCNAB2,KCNC4,KCNG1,KCNG2,KCNIP2,KCNQ2,KCNV1,KIF26B,MARS2,MRPL12,MRPS12,MRPS18A,MTCH2,PAPLN,PLEC,RPL36,RPL39,SUN1,SYNE1,TOMM40,TPTE,UBL4B,VARS2",
+            "Analysis": "The pathway \"Chemical Synaptic Transmission\" is highly relevant to the background topic of studying Alzheimer\u2019s disease (AD) through hypomethylated genes in differentially methylated regions (DMRs). Synaptic dysfunction is a hallmark of Alzheimer\u2019s disease, and chemical synaptic transmission plays a critical role in neuronal communication, memory formation, and cognitive processes, all of which are impaired in AD. Several genes in this pathway, such as CACNA1I, CACNB2, KCNQ2, and SYNE1, are involved in ion channel regulation, synaptic plasticity, and neuronal signaling, which are directly associated with mechanisms underlying AD pathology. Furthermore, dysregulation of synaptic transmission has been linked to neurodegeneration and cognitive decline, key features of Alzheimer\u2019s disease. While no specific PubMed articles were provided, the biological relevance of synaptic transmission to AD is well-established in the literature. The presence of genes involved in mitochondrial function (e.g., TOMM40, MRPL12, MRPS12) further strengthens the connection, as mitochondrial dysfunction is another critical aspect of AD pathogenesis. Overall, the pathway demonstrates a strong association with the background topic, warranting a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemical Synaptic Transmission ",
+                    "Enriched Genes": "CACNB2,KCNIP2,KCNQ2,KCNC4",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Nervous System Development",
+            "Significant": 6.0,
+            "Genes": "ADAMTS18,AKT1,ALK,ARHGEF7,ARID1B,AXIN2,BCAR1,BRD9,CABIN1,CDH1,COMP,CSNK1G2,CXXC5,DAG1,DBNDD2,DOK7,DTNB,EFNA2,EFNB1,EPHA8,EPHB3,ERBB4,ETV1,FGF18,FGF9,FGFR1,FGFR2,FZD7,GDF1,GDF6,GLI2,GLIS1,GRB10,GSX1,HK1,HOXB2,IGF1R,INSRR,IRS4,ITGA6,LAMA5,LAMB1,LAPTM4B,LGR6,LHX2,LHX6,LMO1,LRP5,MAPK8IP3,MAPKAP1,MEOX1,MET,MMP15,MMP9,MSGN1,MSX1,MTSS1,NEUROD6,NPAS1,NR2F1,NTF3,OTX1,PDGFB,PFKFB3,PFKP,PPP2R3B,RAPGEF1,RASSF1,RBP1,RNF111,RNF165,ROR2,RYK,SASH1,SCARB1,SERPINF1,SHH,SHOX,SIX3,SMAD9,SMARCB1,SPSB1,ST14,STK40,TBX4,TFAP2B,TIMP3,TNS1,TXK,UBASH3B,UBN1,VAV2,VAV3,WWTR1,ZFP36L1,ZIC1,ZNF384,ZNF490",
+            "Candidate": "ADAMTS18,AKT1,ALK,ARHGEF7,ARID1B,AXIN2,BCAR1,BRD9,CABIN1,CDH1,COMP,CSNK1G2,CXXC5,DAG1,DBNDD2,DOK7,DTNB,EFNA2,EFNB1,EPHA8,EPHB3,ERBB4,ETV1,FGF18,FGF9,FGFR1,FGFR2,FZD7,GDF1,GDF6,GLI2,GLIS1,GRB10,GSX1,HK1,HOXB2,IGF1R,INSRR,IRS4,ITGA6,LAMA5,LAMB1,LAPTM4B,LGR6,LHX2,LHX6,LMO1,LRP5,MAPK8IP3,MAPKAP1,MEOX1,MET,MMP15,MMP9,MSGN1,MSX1,MTSS1,NEUROD6,NPAS1,NR2F1,NTF3,OTX1,PDGFB,PFKFB3,PFKP,PPP2R3B,RAPGEF1,RASSF1,RBP1,RNF111,RNF165,ROR2,RYK,SASH1,SCARB1,SERPINF1,SHH,SHOX,SIX3,SMAD9,SMARCB1,SPSB1,ST14,STK40,TBX4,TFAP2B,TIMP3,TNS1,TXK,UBASH3B,UBN1,VAV2,VAV3,WWTR1,ZFP36L1,ZIC1,ZNF384,ZNF490",
+            "Analysis": "The pathway \"Nervous System Development\" is moderately relevant to the background topic of studying Alzheimer\u2019s disease through hypomethylated genes in differentially methylated regions (DMRs). Alzheimer\u2019s disease is characterized by neurodegeneration, synaptic dysfunction, and cognitive decline, which are closely tied to processes in the nervous system. The genes in this pathway are involved in various aspects of nervous system development, such as axon guidance, synapse formation, and neuronal differentiation, which are indirectly related to the mechanisms underlying Alzheimer\u2019s pathology.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Nervous System Development ",
+                    "Enriched Genes": "SHH,GSX1,RYK,CDH1,ERBB4,NTF3,ZIC1,HOXB2,NPAS1,MET",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Sterol Homeostasis",
+            "Significant": 6.0,
+            "Genes": "ABCA1,ABCA12,ABCB6,ABCG8,AEBP1,AKT2,ANAPC5,ANKRD11,ARNTL,ATF3,ATF5,BANP,BCORL1,CAMTA1,CARM1,CBFA2T3,CBX4,CBX6,CCND1,CEBPA,CEBPG,CRYGC,DOT1L,EBF1,EBF3,EGR1,ERF,ESR1,ESRRB,GADD45A,GALR1,GATAD2A,GNB1L,HDAC4,HSPB1,IGFBP3,INSM1,IRF5,JADE1,JARID2,KAT6B,KDM4B,KLF17,KLF2,KMT2E,LSP1,MAP2K3,MAP3K10,MAPK1,MAPK13,MAPK7,MBD3L1,MBP,MGA,MRGBP,MTA1,NFATC2,NFIA,NFIC,NPAS4,NPC1L1,NR1D1,NR1H3,NR5A2,PECAM1,PHACTR3,PHF2,PHF8,PML,PPARGC1A,PPARGC1B,PRDM14,PRDM16,PRDM2,PSMD9,PTPRG,PXDN,RCOR1,REST,RPS6KA2,RUNX1T1,RXRA,SP1,STYX,TCF3,TFDP1,TLE1,TRIB3,TXNRD2,USF1,USP2,VEZF1,WDR5,ZNF423,ZNF516,ZNF703",
+            "Candidate": "ABCA1,ABCA12,ABCB6,ABCG8,AEBP1,AKT2,ANAPC5,ANKRD11,ARNTL,ATF3,ATF5,BANP,BCORL1,CAMTA1,CARM1,CBFA2T3,CBX4,CBX6,CCND1,CEBPA,CEBPG,CRYGC,DOT1L,EBF1,EBF3,EGR1,ERF,ESR1,ESRRB,GADD45A,GALR1,GATAD2A,GNB1L,HDAC4,HSPB1,IGFBP3,INSM1,IRF5,JADE1,JARID2,KAT6B,KDM4B,KLF17,KLF2,KMT2E,LSP1,MAP2K3,MAP3K10,MAPK1,MAPK13,MAPK7,MBD3L1,MBP,MGA,MRGBP,MTA1,NFATC2,NFIA,NFIC,NPAS4,NPC1L1,NR1D1,NR1H3,NR5A2,PECAM1,PHACTR3,PHF2,PHF8,PML,PPARGC1A,PPARGC1B,PRDM14,PRDM16,PRDM2,PSMD9,PTPRG,PXDN,RCOR1,REST,RPS6KA2,RUNX1T1,RXRA,SP1,STYX,TCF3,TFDP1,TLE1,TRIB3,TXNRD2,USF1,USP2,VEZF1,WDR5,ZNF423,ZNF516,ZNF703",
+            "Analysis": "Sterol homeostasis is a biological pathway involved in the regulation of sterol levels, including cholesterol and other lipid molecules, which are critical for cellular function and membrane integrity. Dysregulation of lipid metabolism has been implicated in neurodegenerative diseases, including Alzheimer's disease (AD). Cholesterol metabolism, in particular, plays a role in amyloid precursor protein (APP) processing and amyloid-beta (A\u03b2) aggregation, which are hallmark features of AD pathology.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Sterol Homeostasis ",
+                    "Enriched Genes": "ABCG8,NPC1L1,NR1H3,NR1D1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "miRNA processing",
+            "Significant": 6.0,
+            "Genes": "AAR2,AGO2,AMPD2,ARMC1,ATXN1,BUD31,C7orf50,CACTIN,CELF1,CELF2,CHERP,CIRBP,CPEB4,CPSF6,CSDE1,CTPS1,DAZAP1,DDX17,DDX46,DDX55,DENND2C,DHX34,DMPK,DNAJB6,DROSHA,ESRP1,FUS,GIGYF1,GMPR,GYG2,HFM1,IGHMBP2,LDLRAD4,LITAF,LRSAM1,MATR3,MBNL2,MEX3D,MOV10L1,MSI2,MTMR3,MTMR6,NANOS1,NOB1,PABPC1L2A,PABPC3,PAPOLG,PIWIL1,PLD6,PUF60,R3HDM2,RAB35,RALY,RBFOX2,RBM14,RBMX2,RRP8,RXFP2,SBF1,SF3B3,SNRPE,STAU1,SYF2,TARDBP,TDRD5,TRIM2,TRIM3,TRIM71,UBAC1,UTP20,VSTM2L,WWP2,YTHDF1,ZC3H4,ZRSR2",
+            "Candidate": "AAR2,AGO2,AMPD2,ARMC1,ATXN1,BUD31,C7orf50,CACTIN,CELF1,CELF2,CHERP,CIRBP,CPEB4,CPSF6,CSDE1,CTPS1,DAZAP1,DDX17,DDX46,DDX55,DENND2C,DHX34,DMPK,DNAJB6,DROSHA,ESRP1,FUS,GIGYF1,GMPR,GYG2,HFM1,IGHMBP2,LDLRAD4,LITAF,LRSAM1,MATR3,MBNL2,MEX3D,MOV10L1,MSI2,MTMR3,MTMR6,NANOS1,NOB1,PABPC1L2A,PABPC3,PAPOLG,PIWIL1,PLD6,PUF60,R3HDM2,RAB35,RALY,RBFOX2,RBM14,RBMX2,RRP8,RXFP2,SBF1,SF3B3,SNRPE,STAU1,SYF2,TARDBP,TDRD5,TRIM2,TRIM3,TRIM71,UBAC1,UTP20,VSTM2L,WWP2,YTHDF1,ZC3H4,ZRSR2",
+            "Analysis": "The pathway \"miRNA processing\" is moderately relevant to the background topic of hypomethylated genes in differentially methylated regions (DMRs) for studying Alzheimer\u2019s disease (AD). miRNA processing is a critical biological process involved in the regulation of gene expression at the post-transcriptional level. Dysregulation of miRNA biogenesis and function has been implicated in neurodegenerative diseases, including Alzheimer\u2019s disease, as miRNAs play a role in neuronal development, synaptic plasticity, and the regulation of genes associated with neuroinflammation and amyloid-beta metabolism. However, without specific evidence from the provided articles or direct links between the genes in this pathway and hypomethylation in DMRs related to Alzheimer\u2019s, the relevance remains moderate. Further studies are needed to establish a stronger connection between miRNA processing and the epigenetic mechanisms underlying Alzheimer\u2019s disease.",
+            "Pathway": [
+                {
+                    "Enriched Term": "miRNA Processing ",
+                    "Enriched Genes": "TRIM71,AGO2,DROSHA",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Autophagosome Organization",
+            "Significant": 6.0,
+            "Genes": "AGER,ANXA6,AP5Z1,ARHGEF3,ATG7,BNIP3,BRSK2,CALM3,CAMKK1,CAMKK2,CDC34,CLDN18,CLDN3,CRB2,DAPK1,DCXR,DPYSL2,DSP,DYRK1A,FLI1,FOXK1,GPR37,HPRT1,HSP90AA1,HUWE1,KEAP1,LETM1,LGMN,LPP,MAP1LC3B2,MGMT,MGRN1,MYBPH,MYH7,MYH9,NHLRC1,NOS3,OGT,PACRG,RCAN1,RNF126,RNF19A,ROCK1,SLC22A5,SLC35E2B,SLC47A1,SLC7A5,SLC9A7,SOX15,SPATA20,SPECC1,SPHK1,THAP3,TJP2,TMCO3,TNNI3,TNNI3K,TTR,WDR45B,WIPI2,ZNF831",
+            "Candidate": "AGER,ANXA6,AP5Z1,ARHGEF3,ATG7,BNIP3,BRSK2,CALM3,CAMKK1,CAMKK2,CDC34,CLDN18,CLDN3,CRB2,DAPK1,DCXR,DPYSL2,DSP,DYRK1A,FLI1,FOXK1,GPR37,HPRT1,HSP90AA1,HUWE1,KEAP1,LETM1,LGMN,LPP,MAP1LC3B2,MGMT,MGRN1,MYBPH,MYH7,MYH9,NHLRC1,NOS3,OGT,PACRG,RCAN1,RNF126,RNF19A,ROCK1,SLC22A5,SLC35E2B,SLC47A1,SLC7A5,SLC9A7,SOX15,SPATA20,SPECC1,SPHK1,THAP3,TJP2,TMCO3,TNNI3,TNNI3K,TTR,WDR45B,WIPI2,ZNF831",
+            "Analysis": "Autophagosome organization is a biological process involved in the formation and regulation of autophagosomes, which are essential for autophagy\u2014a cellular mechanism responsible for degrading and recycling cellular components. Autophagy has been implicated in neurodegenerative diseases, including Alzheimer\u2019s disease (AD), as it plays a role in clearing aggregated proteins and damaged organelles, processes that are disrupted in AD.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Autophagosome Organization ",
+                    "Enriched Genes": "WDR45B,MAP1LC3B2,WIPI2,ATG7",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of NF-kappaB Signaling Pathway",
+            "Significant": 6.0,
+            "Genes": "ACAD9,C3,CARD11,CD40,CFD,CORO1A,COX5B,COX7A2L,COX7B,COX8A,CPNE6,DERL3,ENSA,ESM1,HERC4,IL16,IRAK1,ITGAL,ITGAM,JAM3,KLHL6,LRBA,MEFV,MINK1,MPO,NDUFA3,NLRP3,PARVG,PC,PDK2,PPP2R2C,PPP2R5E,RASL10A,RER1,SEC16A,SERTAD4,THY1,TNIP2,TRAF3,TRAF3IP1,USP35",
+            "Candidate": "ACAD9,C3,CARD11,CD40,CFD,CORO1A,COX5B,COX7A2L,COX7B,COX8A,CPNE6,DERL3,ENSA,ESM1,HERC4,IL16,IRAK1,ITGAL,ITGAM,JAM3,KLHL6,LRBA,MEFV,MINK1,MPO,NDUFA3,NLRP3,PARVG,PC,PDK2,PPP2R2C,PPP2R5E,RASL10A,RER1,SEC16A,SERTAD4,THY1,TNIP2,TRAF3,TRAF3IP1,USP35",
+            "Analysis": "The Regulation of NF-kappaB Signaling Pathway is moderately relevant to the background topic of hypomethylated genes in differentially methylated regions (DMRs) associated with Alzheimer\u2019s disease. NF-kappaB signaling is a critical pathway involved in inflammation, immune response, and cellular stress, all of which are implicated in Alzheimer\u2019s disease pathogenesis. Dysregulation of NF-kappaB signaling has been linked to neuroinflammation and oxidative stress, which are key contributors to neuronal damage and cognitive decline in Alzheimer\u2019s disease.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of I-kappaB kinase/NF-kappaB Signaling ",
+                    "Enriched Genes": "CD40,IRAK1,TRAF3,TNIP2,CARD11",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Adrenergic receptor signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ADCY1,ADCY7,ADORA2A,ADRA1B,ADRA2B,ADRA2C,ADRB2,ARHGEF16,ARHGEF17,ARHGEF4,AVPR1B,DGKZ,EFHD1,GHRL,GNA11,GNAQ,GNAZ,GNG4,GPR39,GRK4,GRK7,KCNIP3,OPN1LW,PLCH2,PRKCH,PROKR2,RASD2,RCVRN,RGS3,SLC29A4,TBXA2R",
+            "Candidate": "ADCY1,ADCY7,ADORA2A,ADRA1B,ADRA2B,ADRA2C,ADRB2,ARHGEF16,ARHGEF17,ARHGEF4,AVPR1B,DGKZ,EFHD1,GHRL,GNA11,GNAQ,GNAZ,GNG4,GPR39,GRK4,GRK7,KCNIP3,OPN1LW,PLCH2,PRKCH,PROKR2,RASD2,RCVRN,RGS3,SLC29A4,TBXA2R",
+            "Analysis": "The Adrenergic receptor signaling pathway is moderately relevant to the background topic of hypomethylated genes in differentially methylated regions (DMRs) associated with Alzheimer\u2019s disease. Alzheimer\u2019s disease is characterized by neurodegeneration, synaptic dysfunction, and altered neurotransmitter signaling. Adrenergic receptors play a role in neurotransmitter signaling, particularly in the regulation of norepinephrine and epinephrine, which are involved in cognitive functions such as attention and memory. Dysregulation of adrenergic signaling has been implicated in neuroinflammation and oxidative stress, both of which are key mechanisms in Alzheimer\u2019s pathology.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Adrenergic Receptor Signaling Pathway ",
+                    "Enriched Genes": "ADRB2,ADRA1B,ADRA2C,ADRA2B",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Endocytosis",
+            "Significant": 6.0,
+            "Genes": "ABCA4,ABI3,ACTR3B,ACTR3C,ACTRT2,ATP8A2,BAIAP2,BIN3,CNGB1,COTL1,CRISPLD2,DCAF11,EHD2,FER1L6,FMN2,KIAA1522,MYOF,NAV2,NYX,RAD50,RBM15,RBM15B,RPA3,RPA4,SNX18,SPIRE1,TNK2,TYRO3,WAS,WIPF1",
+            "Candidate": "ABCA4,ABI3,ACTR3B,ACTR3C,ACTRT2,ATP8A2,BAIAP2,BIN3,CNGB1,COTL1,CRISPLD2,DCAF11,EHD2,FER1L6,FMN2,KIAA1522,MYOF,NAV2,NYX,RAD50,RBM15,RBM15B,RPA3,RPA4,SNX18,SPIRE1,TNK2,TYRO3,WAS,WIPF1",
+            "Analysis": "Endocytosis is a cellular process that involves the internalization of molecules and particles from the extracellular space into the cell. While the pathway itself is not directly implicated in Alzheimer's disease (AD), it has moderate relevance to the background topic due to its indirect association with mechanisms that may contribute to AD pathology.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Endocytosis ",
+                    "Enriched Genes": "EHD2,SNX18,BIN3,TYRO3",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

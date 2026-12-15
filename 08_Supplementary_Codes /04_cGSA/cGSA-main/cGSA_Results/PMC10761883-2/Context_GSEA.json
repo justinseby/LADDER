@@ -1,0 +1,378 @@
+{
+    "PGR,PGF,GFRA1,CRYAB,CALB2,VEGFA,KRT19,NR4A3,JUN,NRG1,CDKN1A,FOS,HSPB6,LYZ,RET": {
+        "MAPK signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "JUN,FOS,PGF,VEGFA",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 5.495265062300043e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Focal adhesion ": {
+            "ID": "N/A ",
+            "Genes": "JUN,PGF,VEGFA",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00040420606236584686,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "ErbB signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,NRG1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 3.1354001770611786e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Fluid shear stress and atherosclerosis ": {
+            "ID": "N/A ",
+            "Genes": "JUN,FOS,VEGFA",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.00015290592299372138,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Estrogen signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "JUN,KRT19,PGR,FOS",
+            "Significant Score (Context)": "3.25",
+            "P-value (Enrichment)": 2.4832493894992125e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Rheumatoid arthritis ": {
+            "ID": "N/A ",
+            "Genes": "JUN,FOS,VEGFA",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.1354001770611786e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Oxytocin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,FOS",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00019031971331993049,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Kaposi sarcoma-associated herpesvirus infection ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,FOS,VEGFA",
+            "Significant Score (Context)": "0.50",
+            "P-value (Enrichment)": 1.6450371296738713e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Pathways in cancer ": {
+            "ID": "hsa05200 ",
+            "Genes": "RET,JUN,CDKN1A,FOS,PGF,VEGFA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5337856059906773e-07,
+            "Source": "KEGG_2016"
+        },
+        "Breast cancer ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,PGR,FOS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5902792528446823e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Renal cell carcinoma ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,VEGFA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6610279367976186e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "ErbB signaling pathway Homo sapiens ": {
+            "ID": "hsa04012 ",
+            "Genes": "JUN,CDKN1A,NRG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.483147239421051e-05,
+            "Source": "KEGG_2016"
+        },
+        "Colorectal cancer ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,FOS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.604458726652097e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Relaxin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "JUN,FOS,VEGFA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011795960560694895,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hepatitis B ": {
+            "ID": "hsa05161 ",
+            "Genes": "JUN,CDKN1A,FOS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001625837259590953,
+            "Source": "KEGG_2016"
+        },
+        "Thyroid cancer ": {
+            "ID": "N/A ",
+            "Genes": "RET,CDKN1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00034439345847537867,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Bladder cancer ": {
+            "ID": "N/A ",
+            "Genes": "CDKN1A,VEGFA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004232945005062969,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Bladder cancer Homo sapiens ": {
+            "ID": "hsa05219 ",
+            "Genes": "CDKN1A,VEGFA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004232945005062969,
+            "Source": "KEGG_2016"
+        },
+        "Human T-cell leukemia virus 1 infection ": {
+            "ID": "N/A ",
+            "Genes": "JUN,CDKN1A,FOS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000740918952400662,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "HTLV-I infection ": {
+            "ID": "hsa05166 ",
+            "Genes": "JUN,CDKN1A,FOS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008607050040907421,
+            "Source": "KEGG_2016"
+        }
+    },
+    "LRP1B,KCNJ2,APBA1,USH2A,GRIN2A,DLG2,SCN7A,SCN8A,CACNA2D2,KCNJ5,ZNF536": {
+        "Oxytocin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "KCNJ5,CACNA2D2,KCNJ2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 7.05970803273336e-05,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "NDUFA4L2,PGK1,SLC2A1,LDHA,ENO2,TUBA4A,TXNIP,NDRG1,SLC1A2,BNIP3,SLC7A8": {
+        "Glycolysis / Gluconeogenesis ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,PGK1,ENO2",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 5.815869812131874e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "HIF-1 signaling pathway Homo sapiens ": {
+            "ID": "hsa04066 ",
+            "Genes": "LDHA,SLC2A1,PGK1,ENO2",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 2.128988901640024e-07,
+            "Source": "KEGG_2016"
+        },
+        "HIF-1 signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,SLC2A1,PGK1,ENO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2135277812887712e-07,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glycolysis / Gluconeogenesis Homo sapiens ": {
+            "ID": "hsa00010 ",
+            "Genes": "LDHA,PGK1,ENO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.815869812131874e-06,
+            "Source": "KEGG_2016"
+        },
+        "Central carbon metabolism in cancer ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,SLC2A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005441932684144313,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Biosynthesis of amino acids Homo sapiens ": {
+            "ID": "hsa01230 ",
+            "Genes": "PGK1,ENO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007269171181885319,
+            "Source": "KEGG_2016"
+        }
+    },
+    "ZNF467,DKK1,HK2,PPARG,ANGPTL4,CYP1A1,SERPINE1,NR3C2,TRIB3,SFRP2": {
+        "PPAR signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PPARG,ANGPTL4",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0007856794992100311,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PPAR signaling pathway Homo sapiens ": {
+            "ID": "hsa03320 ",
+            "Genes": "PPARG,ANGPTL4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005185109646488796,
+            "Source": "KEGG_2016"
+        }
+    },
+    "SQLE,SCD,MSMO1,CYP51A1,DBI,CYP4V2,FDPS,HMGCR,DHCR7": {
+        "Steroid biosynthesis Homo sapiens ": {
+            "ID": "hsa00100 ",
+            "Genes": "SQLE,CYP51A1,MSMO1,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.128189281043049e-11,
+            "Source": "KEGG_2016"
+        },
+        "Steroid biosynthesis ": {
+            "ID": "N/A ",
+            "Genes": "SQLE,MSMO1,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.08286341584802e-08,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Metabolic pathways ": {
+            "ID": "hsa01100 ",
+            "Genes": "SQLE,FDPS,CYP51A1,MSMO1,HMGCR,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.989151507572869e-06,
+            "Source": "KEGG_2016"
+        },
+        "Terpenoid backbone biosynthesis Homo sapiens ": {
+            "ID": "hsa00900 ",
+            "Genes": "FDPS,HMGCR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.138640590652375e-05,
+            "Source": "KEGG_2016"
+        },
+        "Terpenoid backbone biosynthesis ": {
+            "ID": "N/A ",
+            "Genes": "FDPS,HMGCR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.531742813205312e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PPAR signaling pathway Homo sapiens ": {
+            "ID": "hsa03320 ",
+            "Genes": "SCD,DBI",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00041573510553512564,
+            "Source": "KEGG_2016"
+        }
+    },
+    "MYH11,KY,TNNT3,FBXO32,PAK3,TBX18,MYH3,HAS2,IQGAP2": {},
+    "MB,RXRG,PPARD,CRABP2,CKMT1B,CKMT1A": {
+        "PPAR signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "RXRG,PPARD",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.00026480482854578146,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Arginine and proline metabolism ": {
+            "ID": "N/A ",
+            "Genes": "CKMT1A,CKMT1B",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 8.764936747808933e-05,
+            "Source": "KEGG_2019_Human"
+        },
+        "PPAR signaling pathway Homo sapiens ": {
+            "ID": "hsa03320 ",
+            "Genes": "RXRG,PPARD",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017438628883467062,
+            "Source": "KEGG_2016"
+        }
+    },
+    "PFKFB3,PFKFB4,PNCK": {
+        "AMPK signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PFKFB4,PFKFB3",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.0001176379715392772,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Fructose and mannose metabolism ": {
+            "ID": "hsa00051 ",
+            "Genes": "PFKFB4,PFKFB3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.432436142121351e-06,
+            "Source": "KEGG_2016"
+        },
+        "AMPK signaling pathway Homo sapiens ": {
+            "ID": "hsa04152 ",
+            "Genes": "PFKFB4,PFKFB3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011392596638677496,
+            "Source": "KEGG_2016"
+        }
+    },
+    "TGFBR3,INHBA": {},
+    "ALDH3B2,ACSS1": {
+        "Glycolysis / Gluconeogenesis ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3B2,ACSS1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 1.1054866170668237e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glycolysis / Gluconeogenesis Homo sapiens ": {
+            "ID": "hsa00010 ",
+            "Genes": "ALDH3B2,ACSS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1054866170668237e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "ALDH1L2,MTHFD2": {
+        "One Carbon Pool by Folate ": {
+            "ID": "N/A ",
+            "Genes": "MTHFD2,ALDH1L2",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 8.54963160827488e-07,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "One carbon pool by folate ": {
+            "ID": "hsa00670 ",
+            "Genes": "MTHFD2,ALDH1L2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.499603962554258e-07,
+            "Source": "KEGG_2016"
+        }
+    },
+    "COL9A2,THBS4": {
+        "Focal adhesion ": {
+            "ID": "N/A ",
+            "Genes": "COL9A2,THBS4",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 9.850592779948979e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "PI3K-Akt signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "COL9A2,THBS4",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.000317736058555685,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "ECM-receptor interaction ": {
+            "ID": "hsa04512 ",
+            "Genes": "COL9A2,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6604871199052748e-05,
+            "Source": "KEGG_2016"
+        },
+        "PI3K-Akt signaling pathway Homo sapiens ": {
+            "ID": "hsa04151 ",
+            "Genes": "COL9A2,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00028985532130738185,
+            "Source": "KEGG_2016"
+        },
+        "Human papillomavirus infection ": {
+            "ID": "N/A ",
+            "Genes": "COL9A2,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003231062025336629,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "DPYD,CYB5R1": {},
+    "NGF,SORCS2": {},
+    "TENM1,TPBG": {},
+    "PRSS3": {}
+}

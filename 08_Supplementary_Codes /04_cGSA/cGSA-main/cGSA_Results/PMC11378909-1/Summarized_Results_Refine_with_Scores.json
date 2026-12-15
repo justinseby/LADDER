@@ -1,0 +1,32 @@
+{
+    "PMC11378909-1": [
+        {
+            "Phenotype": "Chromatin organization",
+            "Significant": 7.5,
+            "Genes": "AFF4,AMER1,ANKRD42,ASH1L,ASXL2,ATP11C,BAZ2A,BOD1L1,BRWD3,CCNT1,CDK13,CHD6,CHD7,CHD9,CSTF2,EPB41L5,EZH1,HIPK1,KAT6B,KDM1B,KDM7A,KMT2A,KMT2C,KMT2D,LANCL1,MBD5,MED1,MED12L,MED13L,MED14,MED21,MYSM1,NCOR1,NR1D2,NSD1,OGT,PBRM1,PEX1,PHC1,PHF6,PHF8,PJA2,REST,RNF111,RNMT,SETD7,SFMBT2,SMARCA2,SMARCC1,SPEN,TBRG1,TET1,TET3,TRIM33,UBN2,UBXN7,USP37,ZBTB43,ZMYND11,ZNF215,ZNF318,ZNF384,ZNF740,ZNF81",
+            "Candidate": "AFF4,AMER1,ANKRD42,ASH1L,ASXL2,ATP11C,BAZ2A,BOD1L1,BRWD3,CCNT1,CDK13,CHD6,CHD7,CHD9,CSTF2,EPB41L5,EZH1,HIPK1,KAT6B,KDM1B,KDM7A,KMT2A,KMT2C,KMT2D,LANCL1,MBD5,MED1,MED12L,MED13L,MED14,MED21,MYSM1,NCOR1,NR1D2,NSD1,OGT,PBRM1,PEX1,PHC1,PHF6,PHF8,PJA2,REST,RNF111,RNMT,SETD7,SFMBT2,SMARCA2,SMARCC1,SPEN,TBRG1,TET1,TET3,TRIM33,UBN2,UBXN7,USP37,ZBTB43,ZMYND11,ZNF215,ZNF318,ZNF384,ZNF740,ZNF81",
+            "Analysis": "Chromatin organization is a highly relevant pathway to the background topic, as it directly impacts transcriptional regulation, which is the central focus of the study. The phosphorylation of Thr4 on the RNA polymerase II C-terminal domain (CTD) is known to influence transcriptional processes, including elongation, termination, and chromatin remodeling. Genes within the chromatin organization pathway, such as KMT2A, KMT2C, KMT2D, EZH1, and NSD1, are involved in histone modification and chromatin remodeling, which are critical for transcriptional regulation. Additionally, components like SMARCA2 and SMARCC1 are part of the SWI/SNF complex, which modulates chromatin accessibility during transcription. The presence of MED1, MED12L, MED13L, and other Mediator complex subunits further underscores the pathway's relevance, as the Mediator complex bridges transcription factors and RNA polymerase II, directly linking chromatin organization to transcriptional control. While no PubMed articles were provided, the biological functions of these genes strongly suggest that chromatin organization plays a significant role in the transcriptional changes observed upon 52X T4A-CTD expression. This pathway's involvement in transcriptional regulation and chromatin dynamics justifies the high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chromatin Organization ",
+                    "Enriched Genes": "SMARCC1,PBRM1,PHC1,CHD7,SETD7,CHD6,TET1,BAZ2A,SMARCA2,MYSM1,REST,KAT6B,EZH1",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "DNA Damage Response",
+            "Significant": 6.5,
+            "Genes": "ACTL10,ANAPC1,ARL10,ASPM,ATM,ATP13A3,ATR,ATRX,ATXN7,BTAF1,CBX5,CDC14B,CENPE,CENPF,CEP152,CEP350,CFAP97,DYRK2,FOXN2,G2E3,HELB,HLTF,KNTC1,LARP4,LIG3,MBTD1,MKI67,MMS22L,MON2,MOSPD2,MTMR9,MYBL1,NEMF,NPAT,PIAS1,PIAS3,PIKFYVE,POLA1,POLI,POLK,PRKDC,PTAR1,RAD54B,RBL2,RECQL,RIC1,RICTOR,RNF144A,SATB2,SEC14L1,SENP7,SH3PXD2B,SHPRH,SMC1A,SMC2,SMC4,SMC5,SMG1,SNX30,TEP1,TNKS,TRIM66,TRRAP,TTC3,TTF2,UBE2V1,USP34,ZDHHC23,ZNF518B,ZNF618,ZNF764",
+            "Candidate": "ACTL10,ANAPC1,ARL10,ASPM,ATM,ATP13A3,ATR,ATRX,ATXN7,BTAF1,CBX5,CDC14B,CENPE,CENPF,CEP152,CEP350,CFAP97,DYRK2,FOXN2,G2E3,HELB,HLTF,KNTC1,LARP4,LIG3,MBTD1,MKI67,MMS22L,MON2,MOSPD2,MTMR9,MYBL1,NEMF,NPAT,PIAS1,PIAS3,PIKFYVE,POLA1,POLI,POLK,PRKDC,PTAR1,RAD54B,RBL2,RECQL,RIC1,RICTOR,RNF144A,SATB2,SEC14L1,SENP7,SH3PXD2B,SHPRH,SMC1A,SMC2,SMC4,SMC5,SMG1,SNX30,TEP1,TNKS,TRIM66,TRRAP,TTC3,TTF2,UBE2V1,USP34,ZDHHC23,ZNF518B,ZNF618,ZNF764",
+            "Analysis": "The background topic focuses on understanding how Thr4 phosphorylation affects transcription, particularly through the GO analysis of negatively regulated genes upon 52X T4A-CTD expression. Thr4 phosphorylation is a critical post-translational modification of the RNA polymerase II C-terminal domain (CTD), which is known to regulate transcriptional processes, including elongation, termination, and RNA processing. The DNA Damage Response (DDR) pathway is highly relevant to transcriptional regulation, as it coordinates cellular responses to DNA damage, including repair, checkpoint activation, and transcriptional modulation to maintain genomic stability.",
+            "Pathway": [
+                {
+                    "Enriched Term": "DNA Damage Response ",
+                    "Enriched Genes": "SHPRH,SMG1,CBX5,DYRK2,TRRAP,PRKDC,ATRX,RECQL,SMC5,SMC1A,POLA1,HELB,HLTF,POLI,ATM,ATR",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

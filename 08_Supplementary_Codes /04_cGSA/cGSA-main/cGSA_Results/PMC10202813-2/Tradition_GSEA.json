@@ -1,0 +1,266 @@
+{
+    "UCHL1,TP53,CDKN2A,UBE2T,UBE2K": [
+        {
+            "term": "Protein K48-linked Ubiquitination (GO:0070936)",
+            "p-value": 0.00011993218478089633,
+            "overlapping genes": "UBE2T,UBE2K",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Protein Serine/Threonine Kinase Activity (GO:0071901)",
+            "p-value": 0.00015677309135435125,
+            "overlapping genes": "UCHL1,CDKN2A",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Small GTPase Mediated Signal Transduction (GO:0007264)",
+            "p-value": 0.00030740049563306946,
+            "overlapping genes": "CDKN2A,TP53",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Growth (GO:0045926)",
+            "p-value": 0.00037667628875319285,
+            "overlapping genes": "CDKN2A,TP53",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cell Growth (GO:0030308)",
+            "p-value": 0.0003827627510597186,
+            "overlapping genes": "CDKN2A,TP53",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Ras Protein Signal Transduction (GO:0007265)",
+            "p-value": 0.0005075389505379983,
+            "overlapping genes": "CDKN2A,TP53",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "NRAS,FGF1,SH3BP1,RAC1,MYO9B": [
+        {
+            "term": "Regulation Of Endothelial Cell Migration (GO:0010594)",
+            "p-value": 8.178271421907209e-07,
+            "overlapping genes": "SH3BP1,RAC1,FGF1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Ras Protein Signal Transduction (GO:0007265)",
+            "p-value": 3.61680055013445e-06,
+            "overlapping genes": "NRAS,MYO9B,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Phagocytosis, Engulfment (GO:0006911)",
+            "p-value": 2.1689044409521838e-05,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lamellipodium Organization (GO:0097581)",
+            "p-value": 2.1689044409521838e-05,
+            "overlapping genes": "MYO9B,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Semaphorin-Plexin Signaling Pathway (GO:0071526)",
+            "p-value": 2.796026355283031e-05,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Intracellular Signal Transduction (GO:1902531)",
+            "p-value": 3.170994352977021e-05,
+            "overlapping genes": "SH3BP1,MYO9B,FGF1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Actin Filament-Based Process (GO:0032970)",
+            "p-value": 0.00011993218478089633,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Rho Protein Signal Transduction (GO:0035023)",
+            "p-value": 0.00013047092716623584,
+            "overlapping genes": "MYO9B,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Ras Protein Signal Transduction (GO:0046578)",
+            "p-value": 0.0001414500157223739,
+            "overlapping genes": "SH3BP1,MYO9B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Endothelial Cell Migration (GO:0010595)",
+            "p-value": 0.00017702535507589228,
+            "overlapping genes": "RAC1,FGF1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Actin Cytoskeleton Organization (GO:0032956)",
+            "p-value": 0.00020293664218794575,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Epithelial Cell Migration (GO:0010634)",
+            "p-value": 0.0002211842446071416,
+            "overlapping genes": "RAC1,FGF1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Small GTPase Mediated Signal Transduction (GO:0007264)",
+            "p-value": 0.00030740049563306946,
+            "overlapping genes": "NRAS,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cytoskeleton Organization (GO:0051493)",
+            "p-value": 0.00031846364469203213,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Small GTPase Mediated Signal Transduction (GO:0051056)",
+            "p-value": 0.0003411696763350154,
+            "overlapping genes": "SH3BP1,MYO9B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cell Motility (GO:2000145)",
+            "p-value": 0.0003706380001080789,
+            "overlapping genes": "RAC1,FGF1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Actin Filament Organization (GO:0007015)",
+            "p-value": 0.0005075389505379983,
+            "overlapping genes": "SH3BP1,RAC1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "SELL,B2M,PTPRC": [
+        {
+            "term": "Positive Regulation Of T Cell Activation (GO:0050870)",
+            "p-value": 8.476791556629031e-05,
+            "overlapping genes": "PTPRC,B2M",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Receptor Binding (GO:1900122)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "B2M",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Antigen Receptor-Mediated Signaling Pathway (GO:0050854)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "PTPRC",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "BLK,LY9": [
+        {
+            "term": "T-helper 17 Cell Lineage Commitment (GO:0072540)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "LY9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "T-helper 17 Cell Differentiation (GO:0072539)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "LY9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "T-helper Cell Lineage Commitment (GO:0002295)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "LY9",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "BCL2L11,BRAF": [
+        {
+            "term": "Positive Regulation Of IRE1-mediated Unfolded Protein Response (GO:1903896)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "BCL2L11",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ATP6V1H,ATP6AP2": [
+        {
+            "term": "Golgi Lumen Acidification (GO:0061795)",
+            "p-value": 1.7998829899568792e-07,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Endosomal Lumen Acidification (GO:0048388)",
+            "p-value": 2.7498382601798786e-07,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Lysosomal Lumen Acidification (GO:0007042)",
+            "p-value": 7.649659004283399e-07,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Lysosomal Lumen pH (GO:0035751)",
+            "p-value": 1.499946378857215e-06,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Vacuolar Acidification (GO:0007035)",
+            "p-value": 2.029935198701854e-06,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Intracellular pH Reduction (GO:0051452)",
+            "p-value": 2.479926993546474e-06,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Proton Transmembrane Transport (GO:1902600)",
+            "p-value": 5.879887297967333e-06,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Endosome Organization (GO:0007032)",
+            "p-value": 6.889880401515602e-06,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Monoatomic Cation Transmembrane Transport (GO:0098655)",
+            "p-value": 0.00019670300466910452,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Inorganic Cation Transmembrane Transport (GO:0098662)",
+            "p-value": 0.00020093310403293676,
+            "overlapping genes": "ATP6AP2,ATP6V1H",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Angiotensin Levels In Blood (GO:0002002)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "ATP6AP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Angiotensin Maturation (GO:0002003)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "ATP6AP2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ]
+}

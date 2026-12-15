@@ -1,0 +1,70 @@
+{
+    "GRM4,CXCL12,FBXO24,SV2C,FZD8,GRM5": [
+        {
+            "term": "G Protein-Coupled Glutamate Receptor Signaling Pathway (GO:0007216)",
+            "p-value": 4.94329760563244e-06,
+            "overlapping genes": "GRM5,GRM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Glutamate Receptor Signaling Pathway (GO:0007215)",
+            "p-value": 4.4429068974856796e-05,
+            "overlapping genes": "GRM5,GRM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Synaptic Transmission, Glutamatergic (GO:0051966)",
+            "p-value": 0.00011059129575543731,
+            "overlapping genes": "GRM5,GRM4",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Modulation Of Chemical Synaptic Transmission (GO:0050804)",
+            "p-value": 0.000553719165407441,
+            "overlapping genes": "GRM5,GRM4",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "ETS2,TEX15,CBX6,SALL4,AEN": [],
+    "SH3BGRL2,MAOA,ALDH2,PRDX1,ASS1": [],
+    "DSCAM,COL6A5,AQP1,ELAVL2,ADAMTS9": [],
+    "S1PR1,GADD45B,SHB,IL23R": [
+        {
+            "term": "Regulation Of NK T Cell Activation (GO:0051133)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IL23R",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of T-helper 17 Cell Lineage Commitment (GO:2000328)",
+            "p-value": 0.0009996772392850861,
+            "overlapping genes": "IL23R",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CYP1B1,CEBPG,EXD1": [
+        {
+            "term": "Negative Regulation Of DNA-binding Transcription Factor Activity (GO:0043433)",
+            "p-value": 0.00016458175008521891,
+            "overlapping genes": "CEBPG,CYP1B1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cytokine Production (GO:0001819)",
+            "p-value": 0.0007575028287438703,
+            "overlapping genes": "CEBPG,CYP1B1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "DNAH8": [
+        {
+            "term": "Cilium-Dependent Cell Motility (GO:0060285)",
+            "p-value": 0.0009999772468562472,
+            "overlapping genes": "DNAH8",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CRX": [],
+    "G0S2": [],
+    "": []
+}

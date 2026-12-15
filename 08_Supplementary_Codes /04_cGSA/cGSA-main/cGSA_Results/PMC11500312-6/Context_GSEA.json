@@ -1,0 +1,884 @@
+{
+    "TGOLN2,RAP1B,STXBP5,ACTG2,SORBS2,LAMB2,TES,FLNA,VASP,PDLIM3,NPTN,DAB1,MYH11,FBXO2,SH3PXD2A,ITGA3,SPEG,CNN1,FBXL22,SVIL,MYLK,LMOD1,ITGB8,FBLIM1,SYNPO2,CTTNBP2,NEBL,FERMT1,MYOZ3,LUZP1,RAB8B,ACTN1,FLNC,TNS1,TMOD1,TPM1,ITGB1,SORBS1,INPP5F,PRKD3,SYNM": {
+        "Focal adhesion ": {
+            "ID": "N/A ",
+            "Genes": "VASP,ITGB1,RAP1B,ITGA3,LAMB2,ACTN1,FLNA,ITGB8,FLNC,MYLK",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 6.4973235519612465e-12,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Rap1 signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "VASP,ITGB1,RAP1B,PRKD3",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0008668343582281395,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Tight junction ": {
+            "ID": "N/A ",
+            "Genes": "VASP,ITGB1,ACTN1,MYH11,RAB8B",
+            "Significant Score (Context)": "6.75",
+            "P-value (Enrichment)": 2.2462861663064928e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Leukocyte transendothelial migration ": {
+            "ID": "N/A ",
+            "Genes": "VASP,ITGB1,RAP1B,ACTN1",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 8.913365689402294e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Regulation of actin cytoskeleton ": {
+            "ID": "hsa04810 ",
+            "Genes": "ITGB1,ITGA3,ACTN1,ITGB8,MYLK",
+            "Significant Score (Context)": "3.25",
+            "P-value (Enrichment)": 7.330324379582324e-05,
+            "Source": "KEGG_2016"
+        },
+        "Arrhythmogenic right ventricular cardiomyopathy (ARVC) ": {
+            "ID": "hsa05412 ",
+            "Genes": "ITGB1,ITGA3,ACTN1,ITGB8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5761866435004378e-05,
+            "Source": "KEGG_2016"
+        },
+        "ECM-receptor interaction ": {
+            "ID": "hsa04512 ",
+            "Genes": "ITGB1,ITGA3,LAMB2,ITGB8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.367778636549741e-05,
+            "Source": "KEGG_2016"
+        },
+        "Hypertrophic cardiomyopathy (HCM) ": {
+            "ID": "hsa05410 ",
+            "Genes": "ITGB1,ITGA3,TPM1,ITGB8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4839909675411377e-05,
+            "Source": "KEGG_2016"
+        },
+        "Dilated cardiomyopathy (DCM) ": {
+            "ID": "N/A ",
+            "Genes": "ITGB1,ITGA3,TPM1,ITGB8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.41840258213885e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Dilated cardiomyopathy ": {
+            "ID": "hsa05414 ",
+            "Genes": "ITGB1,ITGA3,TPM1,ITGB8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.41840258213885e-05,
+            "Source": "KEGG_2016"
+        },
+        "Platelet activation ": {
+            "ID": "hsa04611 ",
+            "Genes": "VASP,ITGB1,RAP1B,MYLK",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011207906557803009,
+            "Source": "KEGG_2016"
+        },
+        "Small cell lung cancer Homo sapiens ": {
+            "ID": "hsa05222 ",
+            "Genes": "ITGB1,ITGA3,LAMB2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007271534271965667,
+            "Source": "KEGG_2016"
+        },
+        "Small cell lung cancer ": {
+            "ID": "N/A ",
+            "Genes": "ITGB1,ITGA3,LAMB2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008847150611611767,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Rap1 signaling pathway Homo sapiens ": {
+            "ID": "hsa04015 ",
+            "Genes": "VASP,ITGB1,RAP1B,PRKD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008980899125552603,
+            "Source": "KEGG_2016"
+        }
+    },
+    "TNKS,DUSP1,ZNF512,USP34,NOTCH1,APBB1,MAP3K7,GLI2,SPOP,ZNF516,MYOCD,PRDM2,SMAD3,GLI3,ISL1,PELI2,NEDD9,SMAD9,TCF12,TEAD1,RGMA,BCL11A,RNF165,NR3C1,SMAD2,HOXD13,TUBG2,SSBP2,TCF7L2,USP2,FRMD6,IL17RA": {
+        "TGF-beta signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,SMAD3,SMAD9,RGMA",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.3080371377282044e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hedgehog signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "SPOP,GLI3,GLI2",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 4.712393618801196e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hippo signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,TCF7L2,SMAD3,FRMD6,TEAD1,GLI2",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 1.753991812404376e-07,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Adherens junction ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,TCF7L2,SMAD3,MAP3K7",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 5.143298572401034e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Pathways in cancer ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,TCF7L2,SMAD3,NOTCH1,GLI3,GLI2",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.00017853738489290074,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Colorectal cancer ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,TCF7L2,SMAD3",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.0003722435361919255,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hippo signaling pathway Homo sapiens ": {
+            "ID": "hsa04390 ",
+            "Genes": "SMAD2,TCF7L2,SMAD3,FRMD6,TEAD1,GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3965651241994593e-07,
+            "Source": "KEGG_2016"
+        },
+        "Signaling pathways regulating pluripotency of stem cells ": {
+            "ID": "N/A ",
+            "Genes": "SMAD2,SMAD3,SMAD9,ISL1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.528168147907704e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Basal cell carcinoma ": {
+            "ID": "hsa05217 ",
+            "Genes": "TCF7L2,GLI3,GLI2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.223912694790273e-05,
+            "Source": "KEGG_2016"
+        },
+        "Colorectal cancer Homo sapiens ": {
+            "ID": "hsa05210 ",
+            "Genes": "SMAD2,TCF7L2,SMAD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013196375883050329,
+            "Source": "KEGG_2016"
+        }
+    },
+    "JPH2,PTGFRN,RYR1,RAB34,ANK2,SLC8A1,CACHD1,PPP3CB,CACNB2,PDZRN4,NTN1,CACNB4,TRPC1,ATP1B3,TSPAN2,KCNS1,PLCB1,ATP1B1,ATP2B4,TRPC4,KCNG1,PPP1CB,HCN4,CALM2,COG2,CACNA1C,KCNIP3,COG6,PPP1R3C,MPDZ,KCNQ3,DSCAML1": {
+        "Calcium signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "RYR1,PPP3CB,ATP2B4,CACNA1C,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 1.659392629199086e-08,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Apelin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "RYR1,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 6.715515499064611e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Calcium signaling pathway Homo sapiens ": {
+            "ID": "hsa04020 ",
+            "Genes": "RYR1,PPP3CB,ATP2B4,CACNA1C,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 1.1842674044130209e-08,
+            "Source": "KEGG_2016"
+        },
+        "Axon guidance ": {
+            "ID": "N/A ",
+            "Genes": "PPP3CB,TRPC4,TRPC1,NTN1",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.00018737224817079999,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Oxytocin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PPP1CB,RYR1,CACNB2,PPP3CB,CACNB4,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 9.252071045300949e-11,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Mineral absorption ": {
+            "ID": "N/A ",
+            "Genes": "ATP1B3,ATP1B1,SLC8A1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 4.712393618801196e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glucagon signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PPP3CB,PLCB1,CALM2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0005736585756319541,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Thyroid hormone signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "ATP1B3,ATP1B1,PLCB1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0008133772444094446,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Adrenergic signaling in cardiomyocytes ": {
+            "ID": "N/A ",
+            "Genes": "PPP1CB,CACNB2,CACNB4,ATP2B4,ATP1B3,CACNA1C,ATP1B1,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0305529497582448e-14,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "cGMP-PKG signaling pathway Homo sapiens ": {
+            "ID": "hsa04022 ",
+            "Genes": "PPP1CB,PPP3CB,ATP2B4,ATP1B3,CACNA1C,ATP1B1,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.7774212679835025e-12,
+            "Source": "KEGG_2016"
+        },
+        "cGMP-PKG signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "PPP1CB,PPP3CB,ATP2B4,ATP1B3,CACNA1C,ATP1B1,PLCB1,CALM2,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.9324183682596e-12,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Cardiac muscle contraction ": {
+            "ID": "N/A ",
+            "Genes": "CACNB2,CACNB4,ATP1B3,CACNA1C,ATP1B1,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.41769025629657e-09,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Aldosterone synthesis and secretion ": {
+            "ID": "N/A ",
+            "Genes": "ATP2B4,ATP1B3,CACNA1C,ATP1B1,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.233983313355554e-08,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "cAMP signaling pathway ": {
+            "ID": "hsa04024 ",
+            "Genes": "PPP1CB,HCN4,ATP2B4,ATP1B3,CACNA1C,ATP1B1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3680618078093707e-08,
+            "Source": "KEGG_2016"
+        },
+        "Long-term potentiation ": {
+            "ID": "hsa04720 ",
+            "Genes": "PPP1CB,PPP3CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.30303696358923e-08,
+            "Source": "KEGG_2016"
+        },
+        "Salivary secretion ": {
+            "ID": "N/A ",
+            "Genes": "ATP2B4,ATP1B3,ATP1B1,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4689468641231072e-07,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Pancreatic secretion ": {
+            "ID": "hsa04972 ",
+            "Genes": "TRPC1,ATP2B4,ATP1B3,ATP1B1,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.1677838577073214e-07,
+            "Source": "KEGG_2016"
+        },
+        "Endocrine and other factor-regulated calcium reabsorption ": {
+            "ID": "hsa04961 ",
+            "Genes": "ATP1B3,ATP1B1,PLCB1,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.170251020869961e-07,
+            "Source": "KEGG_2016"
+        },
+        "Dopaminergic synapse ": {
+            "ID": "hsa04728 ",
+            "Genes": "PPP1CB,PPP3CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8082160922832538e-06,
+            "Source": "KEGG_2016"
+        },
+        "Renin secretion ": {
+            "ID": "hsa04924 ",
+            "Genes": "PPP3CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.205060697151062e-06,
+            "Source": "KEGG_2016"
+        },
+        "Amphetamine addiction ": {
+            "ID": "hsa05031 ",
+            "Genes": "PPP1CB,PPP3CB,CACNA1C,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.8534292001119924e-06,
+            "Source": "KEGG_2016"
+        },
+        "Arrhythmogenic right ventricular cardiomyopathy (ARVC) ": {
+            "ID": "N/A ",
+            "Genes": "CACNB2,CACNB4,CACNA1C,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.143298572401034e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Gastric acid secretion ": {
+            "ID": "N/A ",
+            "Genes": "ATP1B3,ATP1B1,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.739532854634919e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hypertrophic cardiomyopathy (HCM) ": {
+            "ID": "hsa05410 ",
+            "Genes": "CACNB2,CACNB4,CACNA1C,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.074466864496503e-06,
+            "Source": "KEGG_2016"
+        },
+        "Insulin secretion ": {
+            "ID": "hsa04911 ",
+            "Genes": "ATP1B3,CACNA1C,ATP1B1,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.976349568233886e-06,
+            "Source": "KEGG_2016"
+        },
+        "Dilated cardiomyopathy (DCM) ": {
+            "ID": "N/A ",
+            "Genes": "CACNB2,CACNB4,CACNA1C,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2519421742349124e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Dilated cardiomyopathy ": {
+            "ID": "hsa05414 ",
+            "Genes": "CACNB2,CACNB4,CACNA1C,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2519421742349124e-05,
+            "Source": "KEGG_2016"
+        },
+        "Circadian entrainment ": {
+            "ID": "hsa04713 ",
+            "Genes": "RYR1,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5511021216036517e-05,
+            "Source": "KEGG_2016"
+        },
+        "Glutamatergic synapse ": {
+            "ID": "N/A ",
+            "Genes": "PPP3CB,TRPC1,CACNA1C,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1827481744123995e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glutamatergic synapse Homo sapiens ": {
+            "ID": "hsa04724 ",
+            "Genes": "PPP3CB,TRPC1,CACNA1C,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1827481744123995e-05,
+            "Source": "KEGG_2016"
+        },
+        "Vascular smooth muscle contraction ": {
+            "ID": "hsa04270 ",
+            "Genes": "PPP1CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.891851050311683e-05,
+            "Source": "KEGG_2016"
+        },
+        "Mineral absorption Homo sapiens ": {
+            "ID": "hsa04978 ",
+            "Genes": "ATP1B3,ATP1B1,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.353695372167986e-05,
+            "Source": "KEGG_2016"
+        },
+        "Alzheimer's disease ": {
+            "ID": "hsa05010 ",
+            "Genes": "PPP3CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001437600267410364,
+            "Source": "KEGG_2016"
+        },
+        "Alzheimer disease ": {
+            "ID": "N/A ",
+            "Genes": "PPP3CB,CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016818181788226695,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Thyroid hormone synthesis ": {
+            "ID": "hsa04918 ",
+            "Genes": "ATP1B3,ATP1B1,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019748957670473097,
+            "Source": "KEGG_2016"
+        },
+        "Protein digestion and absorption ": {
+            "ID": "N/A ",
+            "Genes": "ATP1B3,ATP1B1,SLC8A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003976487991203561,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "GnRH signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003976487991203561,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "GnRH signaling pathway Homo sapiens ": {
+            "ID": "hsa04912 ",
+            "Genes": "CACNA1C,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004107591691476826,
+            "Source": "KEGG_2016"
+        },
+        "Inflammatory mediator regulation of TRP channels ": {
+            "ID": "hsa04750 ",
+            "Genes": "PPP1CB,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005103697478646543,
+            "Source": "KEGG_2016"
+        },
+        "Glucagon signaling pathway Homo sapiens ": {
+            "ID": "hsa04922 ",
+            "Genes": "PPP3CB,PLCB1,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005573903863740034,
+            "Source": "KEGG_2016"
+        },
+        "Proximal tubule bicarbonate reclamation ": {
+            "ID": "N/A ",
+            "Genes": "ATP1B3,ATP1B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005615516558705586,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "MAPK signaling pathway Homo sapiens ": {
+            "ID": "hsa04010 ",
+            "Genes": "CACNB2,PPP3CB,CACNB4,CACNA1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007008607351248147,
+            "Source": "KEGG_2016"
+        },
+        "Cholinergic synapse ": {
+            "ID": "hsa04725 ",
+            "Genes": "KCNQ3,CACNA1C,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007338987763574515,
+            "Source": "KEGG_2016"
+        },
+        "Serotonergic synapse ": {
+            "ID": "hsa04726 ",
+            "Genes": "TRPC1,CACNA1C,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007532807768702958,
+            "Source": "KEGG_2016"
+        },
+        "Oocyte meiosis ": {
+            "ID": "N/A ",
+            "Genes": "PPP1CB,PPP3CB,CALM2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008340667801594474,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Thyroid hormone signaling pathway Homo sapiens ": {
+            "ID": "hsa04919 ",
+            "Genes": "ATP1B3,ATP1B1,PLCB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008764448031866927,
+            "Source": "KEGG_2016"
+        }
+    },
+    "FTO,PLRG1,CIR1,PRPF8,ZC3H13,CWC27,CWF19L2,ASB2,WDR36,RPRD1A,DIS3,FMN2,SLU7,SF3A3,DDX24,WBP4,CWC22,DNTTIP2,DIS3L,ZMYND11": {
+        "Spliceosome ": {
+            "ID": "N/A ",
+            "Genes": "SF3A3,PLRG1,PRPF8,SLU7",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 8.091408435927662e-06,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "GPR161,ADCY5,GNAO1,RGS12,ABI2,AKAP11,PDE4D,GNAL,GNB5,MRAS,ADRA1A,PRKAR1A,PTGER3,RASD2,GAB1,SOS2,LPAR1,DOCK1,TMTC1": {
+        "Ras signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "MRAS,GAB1,GNB5,SOS2",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 6.0638009255706456e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Regulation of actin cytoskeleton ": {
+            "ID": "N/A ",
+            "Genes": "MRAS,ABI2,LPAR1,SOS2,DOCK1",
+            "Significant Score (Context)": "7.85",
+            "P-value (Enrichment)": 1.4750098221788744e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Estrogen signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "GNAO1,SOS2,ADCY5",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0002634297727696221,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Calcium signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "GNAL,PTGER3,ADRA1A",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0007198841496938087,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Apelin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "MRAS,GNB5,ADCY5",
+            "Significant Score (Context)": "6.75",
+            "P-value (Enrichment)": 0.00028723056705748764,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Rap1 signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "GNAO1,MRAS,LPAR1,ADCY5",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 3.970868177739759e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Gap junction ": {
+            "ID": "N/A ",
+            "Genes": "LPAR1,SOS2,ADCY5",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 7.07683312265202e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Human cytomegalovirus infection ": {
+            "ID": "N/A ",
+            "Genes": "GNAO1,PTGER3,GNB5,SOS2,ADCY5",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.2548635038630933e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Phospholipase D signaling pathway ": {
+            "ID": "hsa04072 ",
+            "Genes": "MRAS,GAB1,LPAR1,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.934459145636879e-07,
+            "Source": "KEGG_2016"
+        },
+        "Morphine addiction ": {
+            "ID": "hsa05032 ",
+            "Genes": "GNAO1,PDE4D,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.47507895175361e-06,
+            "Source": "KEGG_2016"
+        },
+        "Dopaminergic synapse ": {
+            "ID": "hsa04728 ",
+            "Genes": "GNAO1,GNAL,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.939035036932155e-06,
+            "Source": "KEGG_2016"
+        },
+        "Relaxin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "GNAO1,GNB5,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.312975229234165e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Alcoholism ": {
+            "ID": "hsa05034 ",
+            "Genes": "GNAO1,GNB5,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.164910024179525e-05,
+            "Source": "KEGG_2016"
+        },
+        "Pathways in cancer ": {
+            "ID": "hsa05200 ",
+            "Genes": "PTGER3,LPAR1,GNB5,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7774995625147568e-05,
+            "Source": "KEGG_2016"
+        },
+        "Rap1 signaling pathway Homo sapiens ": {
+            "ID": "hsa04015 ",
+            "Genes": "GNAO1,MRAS,LPAR1,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.121228217204078e-05,
+            "Source": "KEGG_2016"
+        },
+        "Ras signaling pathway Homo sapiens ": {
+            "ID": "hsa04014 ",
+            "Genes": "MRAS,GAB1,GNB5,SOS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.478927533876401e-05,
+            "Source": "KEGG_2016"
+        },
+        "Gap junction Homo sapiens ": {
+            "ID": "hsa04540 ",
+            "Genes": "LPAR1,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.579168539215986e-05,
+            "Source": "KEGG_2016"
+        },
+        "GABAergic synapse ": {
+            "ID": "hsa04727 ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.579168539215986e-05,
+            "Source": "KEGG_2016"
+        },
+        "Circadian entrainment ": {
+            "ID": "hsa04713 ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.519884552274388e-05,
+            "Source": "KEGG_2016"
+        },
+        "Estrogen signaling pathway Homo sapiens ": {
+            "ID": "hsa04915 ",
+            "Genes": "GNAO1,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010761876633780606,
+            "Source": "KEGG_2016"
+        },
+        "Retrograde endocannabinoid signaling ": {
+            "ID": "hsa04723 ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011420639697998602,
+            "Source": "KEGG_2016"
+        },
+        "Cholinergic synapse ": {
+            "ID": "hsa04725 ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015110201089851824,
+            "Source": "KEGG_2016"
+        },
+        "Serotonergic synapse ": {
+            "ID": "hsa04726 ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015516765092196469,
+            "Source": "KEGG_2016"
+        },
+        "Glutamatergic synapse ": {
+            "ID": "N/A ",
+            "Genes": "GNAO1,GNB5,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016351125314987072,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Calcium signaling pathway Homo sapiens ": {
+            "ID": "hsa04020 ",
+            "Genes": "GNAL,PTGER3,ADRA1A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006247299348274398,
+            "Source": "KEGG_2016"
+        },
+        "Chemokine signaling pathway ": {
+            "ID": "hsa04062 ",
+            "Genes": "GNB5,SOS2,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006979894132697786,
+            "Source": "KEGG_2016"
+        },
+        "cAMP signaling pathway ": {
+            "ID": "hsa04024 ",
+            "Genes": "PDE4D,PTGER3,ADCY5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008359490917359946,
+            "Source": "KEGG_2016"
+        },
+        "Proteoglycans in cancer ": {
+            "ID": "N/A ",
+            "Genes": "MRAS,GAB1,SOS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008855159793401512,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "CYP20A1,CAPN6,PGM1,ALDH9A1,ACSS3,SUCLG1,PECR,CAST,ANXA6,GYG1,LDHB,SOD3,PGM5,ACOX2,CYP7B1,HADHA,ZAK,GPX3": {
+        "Glycolysis / Gluconeogenesis ": {
+            "ID": "N/A ",
+            "Genes": "LDHB,PGM1,ALDH9A1",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 2.8283417729648286e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Pyruvate metabolism ": {
+            "ID": "N/A ",
+            "Genes": "LDHB,ALDH9A1",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0005275811191520497,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Propanoate metabolism ": {
+            "ID": "N/A ",
+            "Genes": "LDHB,HADHA,ACSS3,SUCLG1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 1.4227600216636344e-08,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Propanoate metabolism Homo sapiens ": {
+            "ID": "hsa00640 ",
+            "Genes": "LDHB,HADHA,ACSS3,SUCLG1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6251039465799796e-08,
+            "Source": "KEGG_2016"
+        },
+        "Metabolic pathways ": {
+            "ID": "hsa01100 ",
+            "Genes": "LDHB,HADHA,ACSS3,ACOX2,SUCLG1,PGM1,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.977587236751642e-05,
+            "Source": "KEGG_2016"
+        },
+        "Primary bile acid biosynthesis ": {
+            "ID": "N/A ",
+            "Genes": "ACOX2,CYP7B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.11177629974979e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Biosynthesis of unsaturated fatty acids Homo sapiens ": {
+            "ID": "hsa01040 ",
+            "Genes": "PECR,HADHA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000191392045018297,
+            "Source": "KEGG_2016"
+        },
+        "beta-Alanine metabolism ": {
+            "ID": "hsa00410 ",
+            "Genes": "HADHA,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00035027247768592,
+            "Source": "KEGG_2016"
+        },
+        "Tryptophan metabolism ": {
+            "ID": "hsa00380 ",
+            "Genes": "HADHA,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005847441918510701,
+            "Source": "KEGG_2016"
+        },
+        "Pyruvate metabolism Homo sapiens ": {
+            "ID": "hsa00620 ",
+            "Genes": "LDHB,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005847441918510701,
+            "Source": "KEGG_2016"
+        },
+        "Fatty acid degradation ": {
+            "ID": "hsa00071 ",
+            "Genes": "HADHA,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007076805583778768,
+            "Source": "KEGG_2016"
+        },
+        "Valine, leucine and isoleucine degradation Homo sapiens ": {
+            "ID": "hsa00280 ",
+            "Genes": "HADHA,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008420348934468774,
+            "Source": "KEGG_2016"
+        },
+        "Fatty acid metabolism Homo sapiens ": {
+            "ID": "hsa01212 ",
+            "Genes": "PECR,HADHA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008420348934468774,
+            "Source": "KEGG_2016"
+        },
+        "Lysine degradation ": {
+            "ID": "hsa00310 ",
+            "Genes": "HADHA,ALDH9A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009877327017010398,
+            "Source": "KEGG_2016"
+        }
+    },
+    "HSPA13,HSPB8,ATXN1,FEM1B,LRRK1,REEP2,BAG2,ST13,PARK2,FBXO7,DNAJB5,FAS,REEP1,BAG5,ATG5,DNAJC18,COPS2": {},
+    "IPO5,KPNA3,PRDM11,WRN,IPO11,PRDM5,REV3L,ETV6,KPNA5,ZNF292,SMARCA1,SETDB2,SETBP1,RCBTB2,MPHOSPH8,ZNF219": {},
+    "CELSR2,VANGL2,FAT3,FZD10,C10orf25,PRICKLE2,ROR2,DCHS1,ZDHHC15,ROR1,WNT5B,DAZAP2,ZNF391,PCSK9,WLS,DCHS2": {
+        "Wnt signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "VANGL2,WNT5B,PRICKLE2,ROR1,FZD10,ROR2",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.7879718580530197e-09,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Hippo signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "WNT5B,DCHS1,FZD10",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 0.0002558839342148572,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Wnt signaling pathway Homo sapiens ": {
+            "ID": "hsa04310 ",
+            "Genes": "VANGL2,WNT5B,PRICKLE2,FZD10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.148364433733182e-06,
+            "Source": "KEGG_2016"
+        },
+        "Basal cell carcinoma ": {
+            "ID": "hsa05217 ",
+            "Genes": "WNT5B,FZD10",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008692599027475671,
+            "Source": "KEGG_2016"
+        }
+    },
+    "TUBA1A,DYNC1I1,ELP4,KIF5B,NDE1,NEFL,DES": {},
+    "CNOT7,KIAA0430,EIF4ENIF1,CSDE1,PABPC4L,DCP1B": {
+        "RNA degradation ": {
+            "ID": "hsa03018 ",
+            "Genes": "CNOT7,PABPC4L,DCP1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.088205758812529e-06,
+            "Source": "KEGG_2016"
+        }
+    },
+    "ARHGEF19,ARHGEF4,IGSF9B,ARHGEF17,ARHGEF9": {},
+    "BBS2,PCM1,PIBF1,SSX2IP": {},
+    "FAM92A1,DZIP1,CIB2": {},
+    "LPCAT2,PCYT1B,MGLL": {
+        "Glycerophospholipid metabolism ": {
+            "ID": "hsa00564 ",
+            "Genes": "PCYT1B,LPCAT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.676774316612702e-05,
+            "Source": "KEGG_2016"
+        },
+        "Metabolic pathways ": {
+            "ID": "hsa01100 ",
+            "Genes": "PCYT1B,LPCAT2,MGLL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023720420505670165,
+            "Source": "KEGG_2016"
+        },
+        "Phosphonate and phosphinate metabolism ": {
+            "ID": "N/A ",
+            "Genes": "PCYT1B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "C16orf62,COMMD8": {},
+    "EFR3A,TTC7A": {},
+    "LRRC49,TBC1D19": {},
+    "FER,FCER1A": {},
+    "FCN2,MASP1": {},
+    "LRFN5,ATCAY": {},
+    "SIX2,EYA4": {},
+    "ARID4A,FADS1": {},
+    "SUPT3H,TAF9B": {},
+    "BNIP3L,STEAP3": {},
+    "SDHD": {}
+}

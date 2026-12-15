@@ -1,0 +1,88 @@
+{
+    "PMC9205785-2": [
+        {
+            "Phenotype": "Actin cytoskeleton organization",
+            "Significant": 6.0,
+            "Genes": "ACTA2,ACTC1,ANKRD1,ANKRD23,CASQ1,CHODL,CKMT2,CMYA5,CSRP3,DRP2,DTNA,FOXS1,IGFN1,KLHL40,KY,LMOD2,LMOD3,LRRC39,MB,MYH1,MYH2,MYH8,MYL1,MYLK2,MYLPF,MYOM2,MYOT,MYOZ1,PPP1R3A,PVALB,S100A1,SMTNL2,TCAP,TNNC1,TNNC2,TNNT1,TNNT3",
+            "Candidate": "ACTA2,ACTC1,ANKRD1,ANKRD23,CASQ1,CHODL,CKMT2,CMYA5,CSRP3,DRP2,DTNA,FOXS1,IGFN1,KLHL40,KY,LMOD2,LMOD3,LRRC39,MB,MYH1,MYH2,MYH8,MYL1,MYLK2,MYLPF,MYOM2,MYOT,MYOZ1,PPP1R3A,PVALB,S100A1,SMTNL2,TCAP,TNNC1,TNNC2,TNNT1,TNNT3",
+            "Analysis": "The pathway \"Actin cytoskeleton organization\" is moderately relevant to the background topic of studying rheumatoid arthritis (RA) through gene ontology enrichment analysis of downregulated genes between responders and nonresponders to rituximab. Actin cytoskeleton organization plays a critical role in cellular processes such as migration, adhesion, and intracellular trafficking, which are essential for immune cell function and inflammatory responses. Rheumatoid arthritis is characterized by chronic inflammation and immune dysregulation, where actin cytoskeleton dynamics may indirectly influence the behavior of immune cells, such as T cells, B cells, and macrophages, in the synovial tissue. However, the pathway does not directly address the mechanisms of rituximab response or the specific immune pathways involved in RA pathogenesis. Without strong evidence or direct associations from PubMed articles, the relevance remains moderate, as the pathway's functions are indirectly related to the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Actin Cytoskeleton ",
+                    "Enriched Genes": "ACTC1,MYOT,ANKRD23,MYOZ1,LMOD2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Antigen Processing and Presentation",
+            "Significant": 6.0,
+            "Genes": "ACHE,ANKRD55,ASB10,ASB12,ASB15,ASB2,ASB5,BIRC7,CIDEA,CIDEC,CLEC1B,EEF1A2,EFNA3,FBXL22,FBXO40,GALR1,GPRIN2,HCN1,HSPB3,IP6K3,KIR2DL1,LGR5,MUC5B,NNAT,RSAD2,SLAMF1,TNFRSF17",
+            "Candidate": "ACHE,ANKRD55,ASB10,ASB12,ASB15,ASB2,ASB5,BIRC7,CIDEA,CIDEC,CLEC1B,EEF1A2,EFNA3,FBXL22,FBXO40,GALR1,GPRIN2,HCN1,HSPB3,IP6K3,KIR2DL1,LGR5,MUC5B,NNAT,RSAD2,SLAMF1,TNFRSF17",
+            "Analysis": "The pathway \"Antigen Processing and Presentation\" is moderately relevant to the background topic of studying downregulated genes between responders and nonresponders to rituximab in rheumatoid arthritis (RA). This pathway is primarily involved in the immune system's ability to present antigens to T cells, a critical process in adaptive immunity. Rheumatoid arthritis is an autoimmune disease characterized by dysregulated immune responses, including aberrant antigen presentation. However, the genes listed in this pathway, such as ACHE, ANKRD55, and TNFRSF17, do not have direct, well-established roles in RA pathogenesis or rituximab response. While the pathway's general function in immune regulation provides an indirect connection to the background topic, the lack of specific evidence or strong associations with the genes provided limits the confidence score to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Class I MHC Mediated Antigen Processing And Presentation ",
+                    "Enriched Genes": "FBXO40,ASB10,ASB5,ASB12,ASB2,ASB15,FBXL22",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Regulation of transcription by RNA polymerase II",
+            "Significant": 6.0,
+            "Genes": "CA3,CA8,CA9,CIPC,DLX1,ETV4,FABP7,FOXD3,HOXD10,LEFTY1,LGALS7,LGALS7B,LOXHD1,MYOD1,NR0B1,NR2E3,PEG10,RBM24,RIPPLY2,RORC,RRAD,SOSTDC1,TBX4",
+            "Candidate": "CA3,CA8,CA9,CIPC,DLX1,ETV4,FABP7,FOXD3,HOXD10,LEFTY1,LGALS7,LGALS7B,LOXHD1,MYOD1,NR0B1,NR2E3,PEG10,RBM24,RIPPLY2,RORC,RRAD,SOSTDC1,TBX4",
+            "Analysis": "The pathway \"Regulation of transcription by RNA polymerase II\" is moderately relevant to the background topic of studying downregulated genes between responders and nonresponders to rituximab in rheumatoid arthritis (RA). This pathway involves the regulation of gene expression, which is a fundamental process in cellular responses, including immune regulation and inflammation. Rheumatoid arthritis is characterized by dysregulated immune responses and chronic inflammation, and transcriptional regulation plays a critical role in modulating these processes. However, without specific evidence linking the genes in this pathway (e.g., CA3, CA8, CA9, etc.) to rituximab response or RA pathogenesis, the relevance remains indirect. The pathway's general role in transcriptional regulation supports its moderate relevance to the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Transcription By RNA Polymerase II ",
+                    "Enriched Genes": "DLX1,FOXD3,LEFTY1,RIPPLY2,MYOD1,RORC,NR0B1,NR2E3,ETV4,HOXD10,TBX4",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Extracellular Matrix Degradation",
+            "Significant": 6.0,
+            "Genes": "ACAN,APOD,COL2A1,COL7A1,CRISP3,FLRT3,HBG1,HP,IL36B,IL36RN,KLK11,KLK7,MMP10,SAA2,SERPINA12,SERPINB2,SERPINB7",
+            "Candidate": "ACAN,APOD,COL2A1,COL7A1,CRISP3,FLRT3,HBG1,HP,IL36B,IL36RN,KLK11,KLK7,MMP10,SAA2,SERPINA12,SERPINB2,SERPINB7",
+            "Analysis": "The pathway \"Extracellular Matrix Degradation\" is moderately relevant to the background topic of studying rheumatoid arthritis (RA) through gene ontology and pathway enrichment analysis of downregulated genes between responders and nonresponders to rituximab. Rheumatoid arthritis is characterized by chronic inflammation and joint damage, which involves the breakdown of the extracellular matrix (ECM) in cartilage and connective tissues. ECM degradation is a hallmark of RA progression, as matrix metalloproteinases (MMPs) and other proteolytic enzymes contribute to tissue destruction and remodeling.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Degradation Of Extracellular Matrix ",
+                    "Enriched Genes": "ACAN,KLK7,MMP10",
+                    "Database": "GO_Cellular_Component_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine-mediated signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ADRA2C,CCL19,CHRM2,CXCL11,CXCL13,GLP1R,PCSK2,PIP,PKIA,RAMP1,TAC1",
+            "Candidate": "ADRA2C,CCL19,CHRM2,CXCL11,CXCL13,GLP1R,PCSK2,PIP,PKIA,RAMP1,TAC1",
+            "Analysis": "The Chemokine-mediated signaling pathway is moderately relevant to the background topic of studying rheumatoid arthritis (RA) through Gene Ontology/pathway enrichment analysis of downregulated genes between responders and nonresponders to rituximab. Chemokines are small signaling proteins that play critical roles in immune cell recruitment and inflammation, which are central mechanisms in RA pathogenesis. Dysregulation of chemokine signaling can contribute to the chronic inflammation and joint damage observed in RA.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine-Mediated Signaling Pathway ",
+                    "Enriched Genes": "CXCL11,CCL19,CXCL13",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "regulation of autophagy",
+            "Significant": 6.0,
+            "Genes": "IGFBP1,IRGM,NPY5R,PRKAA2",
+            "Candidate": "IGFBP1,IRGM,NPY5R,PRKAA2",
+            "Analysis": "The pathway \"regulation of autophagy\" is moderately relevant to the background topic of studying rheumatoid arthritis (RA) through Gene Ontology/pathway enrichment analysis of downregulated genes between responders and nonresponders to rituximab. Autophagy is a cellular process involved in the degradation and recycling of cellular components, and its dysregulation has been implicated in autoimmune diseases, including RA. Autophagy can influence immune cell function, inflammation, and the survival of synovial fibroblasts, which are key players in RA pathogenesis.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Autophagy ",
+                    "Enriched Genes": "PRKAA2,IRGM",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,18 @@
+{
+    "PMC11500312-4": [
+        {
+            "Phenotype": "Glutathione metabolism",
+            "Significant": 6.0,
+            "Genes": "ADHFE1,ALDH4A1,ANPEP,BLVRB,COL25A1,GGT7,GSTO2,LDHD,PC,SELENBP1",
+            "Candidate": "ADHFE1,ALDH4A1,ANPEP,BLVRB,COL25A1,GGT7,GSTO2,LDHD,PC,SELENBP1",
+            "Analysis": "Glutathione metabolism is a critical pathway involved in maintaining cellular redox homeostasis and detoxification of reactive oxygen species (ROS). In the context of prostate cancer, oxidative stress and redox imbalances are known to play significant roles in tumor progression and therapy resistance. However, the direct involvement of glutathione metabolism in distinguishing ERG fusion-negative (path A) and ERG fusion-positive (path C) prostate cancer subtypes is not well-established. While the pathway's general role in cancer biology is relevant, its specific contribution to the mechanisms underlying the background topic remains indirect. Without strong evidence or specific gene associations linking this pathway to the ERG fusion status in prostate cancer, the relevance is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Glutathione metabolism ",
+                    "Enriched Genes": "GGT7,GSTO2,ANPEP",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

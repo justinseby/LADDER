@@ -1,0 +1,7 @@
+.env
+*.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+05_Error_Analysis/ncbi_generif_data/generifs_basic.gz

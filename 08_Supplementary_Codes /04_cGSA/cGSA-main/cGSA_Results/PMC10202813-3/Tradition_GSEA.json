@@ -1,0 +1,394 @@
+{
+    "GBP1,HERC5,IFIT2,CHI3L1,ISG15,MX1,IFIT3,OAS3,DDX60,OASL,IFIT1": [
+        {
+            "term": "Defense Response To Symbiont (GO:0140546)",
+            "p-value": 1.2022039442809008e-15,
+            "overlapping genes": "OAS3,MX1,ISG15,IFIT1,DDX60,IFIT3,IFIT2,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Defense Response To Virus (GO:0051607)",
+            "p-value": 8.822550227917701e-15,
+            "overlapping genes": "OAS3,MX1,ISG15,IFIT1,DDX60,IFIT3,IFIT2,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Viral Genome Replication (GO:0045071)",
+            "p-value": 4.9134880502169e-11,
+            "overlapping genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Viral Process (GO:0048525)",
+            "p-value": 1.0165924492461511e-10,
+            "overlapping genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Viral Genome Replication (GO:0045069)",
+            "p-value": 1.6478400058859694e-10,
+            "overlapping genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Antiviral Innate Immune Response (GO:0140374)",
+            "p-value": 7.984199386562024e-09,
+            "overlapping genes": "MX1,IFIT1,IFIT3,IFIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Type I Interferon (GO:0034340)",
+            "p-value": 1.0376182555940051e-08,
+            "overlapping genes": "MX1,ISG15,IFIT1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Ribonuclease Activity (GO:0060700)",
+            "p-value": 2.7474478975315667e-06,
+            "overlapping genes": "OAS3,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Interleukin-27-Mediated Signaling Pathway (GO:0070106)",
+            "p-value": 2.7474478975315667e-06,
+            "overlapping genes": "MX1,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Nuclease Activity (GO:0032069)",
+            "p-value": 4.119955371667932e-06,
+            "overlapping genes": "OAS3,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of RIG-I Signaling Pathway (GO:1900246)",
+            "p-value": 9.87909375255386e-06,
+            "overlapping genes": "DDX60,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Type I Interferon-Mediated Signaling Pathway (GO:0060339)",
+            "p-value": 2.8762512286659284e-05,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Cytokine (GO:0034097)",
+            "p-value": 3.791010722161929e-05,
+            "overlapping genes": "MX1,CHI3L1,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of RIG-I Signaling Pathway (GO:0039535)",
+            "p-value": 4.187352980469567e-05,
+            "overlapping genes": "DDX60,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Type I Interferon-Mediated Signaling Pathway (GO:0060338)",
+            "p-value": 0.00014385734571119708,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Defense Response To Bacterium (GO:0042742)",
+            "p-value": 0.00016243239077689544,
+            "overlapping genes": "OAS3,ISG15,GBP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Interferon-Beta Production (GO:0032728)",
+            "p-value": 0.0001714937660463913,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Pattern Recognition Receptor Signaling Pathway (GO:0062208)",
+            "p-value": 0.000201528095808739,
+            "overlapping genes": "DDX60,OASL",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Interferon-Beta Production (GO:0032648)",
+            "p-value": 0.000332063883264561,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Innate Immune Response (GO:0045824)",
+            "p-value": 0.00035922676978951407,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cytokine-Mediated Signaling Pathway (GO:0001960)",
+            "p-value": 0.00046255538662928324,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Type I Interferon Production (GO:0032481)",
+            "p-value": 0.0005441932684144313,
+            "overlapping genes": "OAS3,ISG15",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Cytokine Stimulus (GO:0071345)",
+            "p-value": 0.000544487568184882,
+            "overlapping genes": "CHI3L1,IFIT1,GBP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Protein Binding (GO:0032091)",
+            "p-value": 0.0006693872237504711,
+            "overlapping genes": "IFIT1,IFIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Response To Interleukin-1 (GO:0070555)",
+            "p-value": 0.0009576257501889189,
+            "overlapping genes": "CHI3L1,GBP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Binding (GO:0051100)",
+            "p-value": 0.0009801323593554442,
+            "overlapping genes": "IFIT1,IFIT2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "FMO1,ALDH1A3,ALDH1A1": [
+        {
+            "term": "Retinoid Metabolic Process (GO:0001523)",
+            "p-value": 1.1685043230960355e-05,
+            "overlapping genes": "ALDH1A3,ALDH1A1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Gamma-Aminobutyric Acid Metabolic Process (GO:0009448)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "ALDH1A1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sulfur Amino Acid Catabolic Process (GO:0000098)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "FMO1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "LHX9,DLX2,ID2": [
+        {
+            "term": "Negative Regulation Of DNA-templated Transcription (GO:0045892)",
+            "p-value": 0.00013423264673025043,
+            "overlapping genes": "DLX2,ID2,LHX9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Neuron Differentiation (GO:0030182)",
+            "p-value": 0.0002219013641168065,
+            "overlapping genes": "ID2,LHX9",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cell Differentiation (GO:0045595)",
+            "p-value": 0.0002761553041234095,
+            "overlapping genes": "DLX2,ID2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Differentiation (GO:0045597)",
+            "p-value": 0.0005929519411515202,
+            "overlapping genes": "DLX2,ID2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "His-Purkinje System Development (GO:0003164)",
+            "p-value": 0.0007498314718703743,
+            "overlapping genes": "ID2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Locomotor Rhythm (GO:0045475)",
+            "p-value": 0.0008997538788767587,
+            "overlapping genes": "ID2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CASP14,BTN3A2,BTN3A3": [
+        {
+            "term": "T Cell Mediated Immunity (GO:0002456)",
+            "p-value": 2.84821068744046e-06,
+            "overlapping genes": "BTN3A3,BTN3A2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains (GO:0002460)",
+            "p-value": 3.792250913340651e-06,
+            "overlapping genes": "BTN3A3,BTN3A2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "T Cell Receptor Signaling Pathway (GO:0050852)",
+            "p-value": 6.676774316612702e-05,
+            "overlapping genes": "BTN3A3,BTN3A2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Antigen Receptor-Mediated Signaling Pathway (GO:0050851)",
+            "p-value": 0.00013307839201618518,
+            "overlapping genes": "BTN3A3,BTN3A2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cytokine Production (GO:0001817)",
+            "p-value": 0.00020677455407598996,
+            "overlapping genes": "BTN3A3,BTN3A2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "GDNF,CD86": [
+        {
+            "term": "Positive Regulation Of Animal Organ Morphogenesis (GO:0110110)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Morphogenesis Of A Branching Structure (GO:0060688)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Population Proliferation (GO:0008284)",
+            "p-value": 0.0005820287024554536,
+            "overlapping genes": "CD86,GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Catecholamine Secretion (GO:0033605)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Enteric Nervous System Development (GO:0048484)",
+            "p-value": 0.000599909243874975,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Dopamine Uptake Involved In Synaptic Transmission (GO:0051584)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of T-helper 2 Cell Differentiation (GO:0045628)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "CD86",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Epithelial Tube Formation (GO:1905278)",
+            "p-value": 0.0006998773712248138,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "CD40 Signaling Pathway (GO:0023035)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "CD86",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Commissural Neuron Axon Guidance (GO:0071679)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "GDNF",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cellular Process (GO:0048522)",
+            "p-value": 0.0008806282507761117,
+            "overlapping genes": "CD86,GDNF",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CMPK2,C1QB": [
+        {
+            "term": "Humoral Immune Response Mediated By Circulating Immunoglobulin (GO:0002455)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "C1QB",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell Junction Disassembly (GO:0150146)",
+            "p-value": 0.0004999362185987752,
+            "overlapping genes": "C1QB",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Synapse Pruning (GO:0098883)",
+            "p-value": 0.0007998405838081707,
+            "overlapping genes": "C1QB",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CHRNG,CHRNB4": [
+        {
+            "term": "Anterograde Trans-Synaptic Signaling (GO:0098916)",
+            "p-value": 9.850592779948979e-05,
+            "overlapping genes": "CHRNB4,CHRNG",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Chemical Synaptic Transmission (GO:0007268)",
+            "p-value": 0.00018564274798258055,
+            "overlapping genes": "CHRNB4,CHRNG",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "TULP1": [
+        {
+            "term": "Detection Of Light Stimulus Involved In Sensory Perception (GO:0050962)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Detection Of Light Stimulus Involved In Visual Perception (GO:0050908)",
+            "p-value": 0.0005499852259717758,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Eye Photoreceptor Cell Differentiation (GO:0001754)",
+            "p-value": 0.0005999842544083076,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Eye Photoreceptor Cell Development (GO:0042462)",
+            "p-value": 0.0006499833083207112,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Photoreceptor Cell Development (GO:0042461)",
+            "p-value": 0.0006999823856154149,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Detection Of Visible Light (GO:0009584)",
+            "p-value": 0.0008499797390404818,
+            "overlapping genes": "TULP1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "CCDC114": [],
+    "UCN2": [],
+    "COMP": [],
+    "": []
+}

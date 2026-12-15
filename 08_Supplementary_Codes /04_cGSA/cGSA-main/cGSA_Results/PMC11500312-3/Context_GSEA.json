@@ -1,0 +1,160 @@
+{
+    "CMBL,RDH5,ALDH2,WFS1,PRPS2,CYP2U1,ALDH3A2,C2orf43,ADH1C,CYB5R2,CYP1B1,ATAD1,GALM,PYGL,BDH2": {
+        "Pyruvate metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0003633691227089321,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Histidine metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.00014352676264691865,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Glycerolipid metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.0009365269021087002,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Ascorbate and aldarate metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00018229184189191621,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Arginine and proline metabolism ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0006299020654549659,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Valine, leucine and isoleucine degradation ": {
+            "ID": "N/A ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0007898229967825743,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Metabolic pathways Homo sapiens ": {
+            "ID": "hsa01100 ",
+            "Genes": "PRPS2,ALDH3A2,BDH2,ADH1C,CYP2U1,ALDH2,GALM,PYGL,CMBL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.651768687737283e-08,
+            "Source": "KEGG_2016"
+        },
+        "Glycolysis / Gluconeogenesis ": {
+            "ID": "hsa00010 ",
+            "Genes": "ALDH3A2,ADH1C,ALDH2,GALM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.526691604694605e-07,
+            "Source": "KEGG_2016"
+        },
+        "Tryptophan metabolism ": {
+            "ID": "hsa00380 ",
+            "Genes": "ALDH3A2,ALDH2,CYP1B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3160919751159305e-06,
+            "Source": "KEGG_2016"
+        },
+        "Fatty acid degradation ": {
+            "ID": "hsa00071 ",
+            "Genes": "ALDH3A2,ADH1C,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4371893792277165e-06,
+            "Source": "KEGG_2016"
+        },
+        "Histidine metabolism Homo sapiens ": {
+            "ID": "hsa00340 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014352676264691865,
+            "Source": "KEGG_2016"
+        },
+        "beta-Alanine metabolism ": {
+            "ID": "hsa00410 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024108009623731251,
+            "Source": "KEGG_2016"
+        },
+        "Pentose and glucuronate interconversions ": {
+            "ID": "hsa00040 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003259186256199044,
+            "Source": "KEGG_2016"
+        },
+        "Valine, leucine and isoleucine degradation Homo sapiens ": {
+            "ID": "hsa00280 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005805264461589512,
+            "Source": "KEGG_2016"
+        },
+        "Lysine degradation ": {
+            "ID": "hsa00310 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006812468428374356,
+            "Source": "KEGG_2016"
+        },
+        "Glycerolipid metabolism Homo sapiens ": {
+            "ID": "hsa00561 ",
+            "Genes": "ALDH3A2,ALDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008763853887510972,
+            "Source": "KEGG_2016"
+        }
+    },
+    "GLIPR2,SOCS2,SEMA3E,MMP28,CD36,IGF1,HHIPL2,EFHD2,ITM2C,ITPK1,DISP1": {},
+    "SYNGR1,SLC1A3,GPM6B,JAM3,RYR2,DLGAP1,EEF2K,LPHN2,CALM1": {
+        "Oxytocin signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "RYR2,EEF2K,CALM1",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.634976024093082e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Circadian entrainment ": {
+            "ID": "hsa04713 ",
+            "Genes": "RYR2,CALM1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007864571801133145,
+            "Source": "KEGG_2016"
+        }
+    },
+    "EAF2,CDK6,FOXN1,MME": {},
+    "PTEN,YBX2,PLAG1": {},
+    "IL17RE,IKBKE,TNFRSF19": {
+        "Cytokine-cytokine receptor interaction ": {
+            "ID": "N/A ",
+            "Genes": "TNFRSF19,IL17RE",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0006311439554291481,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "IL-17 signaling pathway ": {
+            "ID": "N/A ",
+            "Genes": "IL17RE,IKBKE",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 6.124306026562043e-05,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "RASSF6,MST4": {},
+    "AGPAT1,METTL7A": {},
+    "CPEB3,BTG3": {},
+    "CHMP1A": {},
+    "TMEM107": {},
+    "ALAD": {},
+    "HPS1": {},
+    "ANXA4": {},
+    "": {}
+}

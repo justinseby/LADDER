@@ -1,0 +1,18 @@
+{
+    "PMC11285963-1": [
+        {
+            "Phenotype": "Cellular Response to Cytokine Stimulus",
+            "Significant": 6.0,
+            "Genes": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Candidate": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Analysis": "The pathway \"Cellular Response to Cytokine Stimulus\" involves genes such as CCL19, CCL21, CXCL12, CXCL13, and CXCL17, which are known to play roles in immune signaling and inflammatory responses. Cytokines are critical mediators in the tumor microenvironment, influencing cancer progression, immune evasion, and metastasis. In the context of pancreatic cancer, cytokine signaling can contribute to the recruitment of immune cells, modulation of stromal interactions, and promotion of tumor growth. However, the direct involvement of these specific genes in pancreatic cancer mechanisms, particularly in relation to SPOP and its associated pathways, is not explicitly established. While cytokine signaling is broadly relevant to cancer biology, the lack of direct evidence connecting this pathway to SPOP-mediated processes in pancreatic cancer suggests a moderate relevance.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Cytokine Stimulus ",
+                    "Enriched Genes": "CXCL12,CCL21,CCL19",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

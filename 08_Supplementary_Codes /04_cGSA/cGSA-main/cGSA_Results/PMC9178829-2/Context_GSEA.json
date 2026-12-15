@@ -1,0 +1,2598 @@
+{
+    "PLOD1,APEX1,HIST1H1E,GINS2,UBR3,HIST1H2BJ,HIST1H1C,MYCBP2,HIST1H2BD,RRM2,CHD1,WT1,UCK2,HELLS,MYOF,SHFM1,CTR9,AHCTF1,L3MBTL3,NCAPG2,SMYD3,TOP1,GMDS,GATAD2A,TDRD3,RPA1,SESN3,HDAC2,BCL11A,INO80C,SATB1,UGDH,TOP2B,IRF8,RAD51,RCC1,PTMA,DNMT3A,ZEB2,MCM3,POLE4,E2F7,SMC3,ZNF217,PIWIL4,ANP32E": {
+        "Cell Cycle ": {
+            "ID": "R-HSA-1640170 ",
+            "Genes": "POLE4,GINS2,AHCTF1,RRM2,RAD51,NCAPG2,MCM3,RCC1,SMC3",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 1.5086698472304931e-05,
+            "Source": "Reactome_2022"
+        },
+        "DNA Methylation ": {
+            "ID": "GO:0006306 ",
+            "Genes": "HELLS,DNMT3A,GATAD2A",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 1.262892516653142e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0006355 ",
+            "Genes": "INO80C,L3MBTL3,HDAC2,BCL11A,SATB1,DNMT3A,CHD1,GATAD2A,ZEB2,WT1,IRF8,ZNF217,E2F7",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.00028026533346241255,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Chromosome ": {
+            "ID": "GO:0000228 ",
+            "Genes": "INO80C,GINS2,RAD51,NCAPG2,ANP32E,MCM3,RCC1,TOP1,CHD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.959321005284647e-13,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Nucleus ": {
+            "ID": "GO:0005634 ",
+            "Genes": "TOP2B,PIWIL4,AHCTF1,L3MBTL3,HDAC2,SATB1,NCAPG2,MYCBP2,SMC3,CHD1,RCC1,SMYD3,GINS2,HELLS,BCL11A,DNMT3A,RPA1,TDRD3,GATAD2A,POLE4,UGDH,ZEB2,RAD51,WT1,APEX1,ANP32E,MCM3,IRF8,ZNF217,TOP1,PTMA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.310543888393653e-11,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Intracellular Membrane-Bounded Organelle ": {
+            "ID": "GO:0043231 ",
+            "Genes": "TOP2B,PIWIL4,AHCTF1,L3MBTL3,HDAC2,SATB1,NCAPG2,MYCBP2,SMC3,CHD1,RCC1,SMYD3,GINS2,HELLS,BCL11A,MYOF,DNMT3A,RPA1,TDRD3,GATAD2A,POLE4,UGDH,ZEB2,RAD51,WT1,APEX1,ANP32E,MCM3,IRF8,ZNF217,TOP1,PTMA",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.571559366169904e-10,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "E2F Targets ": {
+            "ID": "N/A ",
+            "Genes": "POLE4,HELLS,RRM2,RPA1,ANP32E,MCM3,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.4629243628747584e-07,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "DNA-templated DNA Replication ": {
+            "ID": "GO:0006261 ",
+            "Genes": "POLE4,GINS2,RAD51,RPA1,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.180207617367874e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0000122 ",
+            "Genes": "ZEB2,HDAC2,BCL11A,WT1,SATB1,DNMT3A,CTR9,IRF8,ZNF217,E2F7,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.117770496440782e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "SUMO E3 Ligases SUMOylate Target Proteins ": {
+            "ID": "R-HSA-3108232 ",
+            "Genes": "TOP2B,HDAC2,SATB1,DNMT3A,TOP1,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.277888259985564e-06,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045892 ",
+            "Genes": "ZEB2,L3MBTL3,HDAC2,BCL11A,WT1,SATB1,DNMT3A,CTR9,IRF8,ZNF217,E2F7,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.373799507240833e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Binding ": {
+            "ID": "GO:0003677 ",
+            "Genes": "HDAC2,RAD51,WT1,SATB1,APEX1,DNMT3A,RPA1,MCM3,TOP1,SMC3,CHD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4935389990187377e-06,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "SUMOylation ": {
+            "ID": "R-HSA-2990846 ",
+            "Genes": "TOP2B,HDAC2,SATB1,DNMT3A,TOP1,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7916611275544026e-06,
+            "Source": "Reactome_2022"
+        },
+        "DNA Metabolic Process ": {
+            "ID": "GO:0006259 ",
+            "Genes": "INO80C,TOP2B,RAD51,APEX1,RPA1,MCM3,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.9505155519405825e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Alkylation ": {
+            "ID": "GO:0006305 ",
+            "Genes": "HELLS,DNMT3A,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.081244277864436e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Unwinding Involved In DNA Replication ": {
+            "ID": "GO:0006268 ",
+            "Genes": "GINS2,RAD51,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.262892516653142e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chromatin Remodeling ": {
+            "ID": "GO:0006338 ",
+            "Genes": "INO80C,HDAC2,SATB1,TOP1,CHD1,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3149814406943238e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Telomere Maintenance ": {
+            "ID": "GO:0000723 ",
+            "Genes": "INO80C,RAD51,APEX1,RPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7906276332319495e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Methylation-Dependent Protein Binding ": {
+            "ID": "GO:0140034 ",
+            "Genes": "L3MBTL3,NCAPG2,CHD1,TDRD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7906276332319495e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Cell Cycle, Mitotic ": {
+            "ID": "R-HSA-69278 ",
+            "Genes": "POLE4,GINS2,AHCTF1,RRM2,NCAPG2,MCM3,RCC1,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2548367634947436e-05,
+            "Source": "Reactome_2022"
+        },
+        "Chromatin Organization ": {
+            "ID": "GO:0006325 ",
+            "Genes": "INO80C,HDAC2,SATB1,TOP1,CHD1,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2703533506805406e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Condensed Nuclear Chromosome ": {
+            "ID": "GO:0000794 ",
+            "Genes": "RAD51,NCAPG2,RCC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.582697146416054e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Chromosome ": {
+            "ID": "GO:0005694 ",
+            "Genes": "RAD51,RCC1,TOP1,SMC3,CHD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.643083829523754e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Homologous recombination Homo sapiens ": {
+            "ID": "hsa03440 ",
+            "Genes": "RAD51,SHFM1,RPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.989655738992562e-05,
+            "Source": "KEGG_2016"
+        },
+        "PluriNetWork Mus musculus ": {
+            "ID": "WP1763 ",
+            "Genes": "HELLS,HDAC2,SATB1,DNMT3A,CTR9,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.5200261124987675e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Retinoblastoma (RB) in Cancer Homo sapiens ": {
+            "ID": "WP2446 ",
+            "Genes": "RRM2,RPA1,MCM3,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.4146563940086794e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Single-Stranded DNA Binding ": {
+            "ID": "GO:0003697 ",
+            "Genes": "RAD51,RPA1,MCM3,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.96903317169676e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "DNA replication ": {
+            "ID": "hsa03030 ",
+            "Genes": "POLE4,RPA1,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.708514227466355e-05,
+            "Source": "KEGG_2016"
+        },
+        "Double-Stranded DNA Binding ": {
+            "ID": "GO:0003690 ",
+            "Genes": "RAD51,WT1,SATB1,APEX1,IRF8,TOP1,SMC3,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001043675017690115,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Positive Regulation Of DNA Metabolic Process ": {
+            "ID": "GO:0051054 ",
+            "Genes": "INO80C,GINS2,RAD51,WT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011018759941759529,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Duplex Unwinding ": {
+            "ID": "GO:0032508 ",
+            "Genes": "GINS2,RAD51,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011416545919261595,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Transcription By RNA Polymerase II ": {
+            "ID": "GO:0006357 ",
+            "Genes": "HDAC2,BCL11A,SATB1,DNMT3A,CTR9,CHD1,GATAD2A,ZEB2,WT1,APEX1,IRF8,ZNF217,PTMA,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012158848864943603,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Double-Strand Break Repair Via Homologous Recombination ": {
+            "ID": "GO:0000724 ",
+            "Genes": "GINS2,RAD51,RPA1,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012252147327908446,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Topological Change ": {
+            "ID": "GO:0006265 ",
+            "Genes": "TOP2B,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00014363165889914778,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of RNA Biosynthetic Process ": {
+            "ID": "GO:1902680 ",
+            "Genes": "GINS2,TOP2B",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018439901560229468,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "CMG Complex ": {
+            "ID": "GO:0071162 ",
+            "Genes": "GINS2,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023016142338620166,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "DNA-binding Transcription Repressor Activity, RNA Polymerase II-specific ": {
+            "ID": "GO:0001227 ",
+            "Genes": "ZEB2,BCL11A,SATB1,IRF8,ZNF217",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023198208923449535,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Unwinding Of DNA ": {
+            "ID": "R-HSA-176974 ",
+            "Genes": "GINS2,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002808966966300349,
+            "Source": "Reactome_2022"
+        },
+        "Double-Strand Break Repair Via Break-Induced Replication ": {
+            "ID": "GO:0000727 ",
+            "Genes": "GINS2,MCM3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002808966966300349,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Conformation Change ": {
+            "ID": "GO:0071103 ",
+            "Genes": "TOP2B,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00033658272069457453,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Condensed Chromosome ": {
+            "ID": "GO:0000793 ",
+            "Genes": "RAD51,NCAPG2,RCC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00035545632563819505,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Nuclear Lumen ": {
+            "ID": "GO:0031981 ",
+            "Genes": "TOP2B,ZEB2,L3MBTL3,RAD51,APEX1,MCM3,TOP1,CHD1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003616365241715308,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Homologous recombination Mus musculus ": {
+            "ID": "WP1258 ",
+            "Genes": "RAD51,RPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003971974518746659,
+            "Source": "WikiPathways_2016"
+        },
+        "Regulation Of Cell Fate Commitment ": {
+            "ID": "GO:0010453 ",
+            "Genes": "HDAC2,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003971974518746659,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Telomere Organization ": {
+            "ID": "GO:0032200 ",
+            "Genes": "INO80C,APEX1,RPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00041050937015427744,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045893 ",
+            "Genes": "INO80C,ZEB2,HDAC2,WT1,APEX1,CTR9,IRF8,PTMA,E2F7,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00043230852725982706,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Fate Specification ": {
+            "ID": "GO:0042659 ",
+            "Genes": "HDAC2,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046271891745299534,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "S Phase ": {
+            "ID": "R-HSA-69242 ",
+            "Genes": "POLE4,GINS2,MCM3,SMC3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005073190377801853,
+            "Source": "Reactome_2022"
+        },
+        "Methylated Histone Binding ": {
+            "ID": "GO:0035064 ",
+            "Genes": "NCAPG2,CHD1,TDRD3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005832900407260156,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Negative Regulation Of Nucleic Acid-Templated Transcription ": {
+            "ID": "GO:1903507 ",
+            "Genes": "L3MBTL3,HDAC2,WT1,DNMT3A,ZNF217,GATAD2A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005879569457175091,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "DNA Replication ": {
+            "ID": "GO:0006260 ",
+            "Genes": "POLE4,RPA1,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006326999222538149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cis-Regulatory Region Sequence-Specific DNA Binding ": {
+            "ID": "GO:0000987 ",
+            "Genes": "ZEB2,BCL11A,WT1,SATB1,DNMT3A,IRF8,ZNF217,TOP1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007669916386385306,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "DNA replication Homo sapiens ": {
+            "ID": "P00017 ",
+            "Genes": "TOP2B,TOP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008631631629479798,
+            "Source": "Panther_2016"
+        },
+        "RNA Polymerase II Cis-Regulatory Region Sequence-Specific DNA Binding ": {
+            "ID": "GO:0000978 ",
+            "Genes": "ZEB2,BCL11A,WT1,SATB1,DNMT3A,IRF8,ZNF217,TOP1,E2F7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008948457336435509,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Chromatin DNA Binding ": {
+            "ID": "GO:0031490 ",
+            "Genes": "HDAC2,APEX1,RCC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009197904606068105,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "DAAM1,SDHC,ENAH,KRAS,YWHAZ,WWOX,EZR,DPYSL3,ANGPT1,HGF,PIK3R1,ARHGAP30,EFHD2,ARPC5L,RAC1,RAP1A,IFNAR1,QDPR,ACTR2,RALGPS2,RHOU,ALDH1L1,TIMM9,PLEKHG3,PIK3CB,CD4,MARCKSL1,ARHGAP35,FCGR2A,CSF1R,PRKCD,CORO1C,WDR1,EPHB2,ITGA4": {
+        "PI3K-Akt signaling pathway Homo sapiens ": {
+            "ID": "hsa04151 ",
+            "Genes": "CSF1R,ITGA4,ANGPT1,HGF,KRAS,PIK3R1,PIK3CB,RAC1,YWHAZ,IFNAR1",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 2.2886472830603197e-10,
+            "Source": "KEGG_2016"
+        },
+        "Ras signaling pathway Homo sapiens ": {
+            "ID": "hsa04014 ",
+            "Genes": "CSF1R,RAP1A,ANGPT1,HGF,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 4.399860777740171e-09,
+            "Source": "KEGG_2016"
+        },
+        "Proteoglycans in cancer ": {
+            "ID": "hsa05205 ",
+            "Genes": "HGF,KRAS,PIK3R1,PIK3CB,RAC1,EZR",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 1.2895771634101496e-06,
+            "Source": "KEGG_2016"
+        },
+        "Actin Filament Organization ": {
+            "ID": "GO:0007015 ",
+            "Genes": "ENAH,MARCKSL1,DPYSL3,RAC1,CORO1C",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 4.922686712854457e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cytoskeleton Organization ": {
+            "ID": "GO:0051493 ",
+            "Genes": "PRKCD,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 4.5736354231326825e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation of actin cytoskeleton ": {
+            "ID": "hsa04810 ",
+            "Genes": "ENAH,ITGA4,ARPC5L,KRAS,PIK3R1,PIK3CB,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.61583532964313e-11,
+            "Source": "KEGG_2016"
+        },
+        "Fc gamma R-mediated phagocytosis ": {
+            "ID": "hsa04666 ",
+            "Genes": "MARCKSL1,FCGR2A,PRKCD,ARPC5L,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.258944936598793e-10,
+            "Source": "KEGG_2016"
+        },
+        "Leukocyte transendothelial migration ": {
+            "ID": "hsa04670 ",
+            "Genes": "RAP1A,ITGA4,PIK3R1,PIK3CB,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2191397116040061e-09,
+            "Source": "KEGG_2016"
+        },
+        "Renal cell carcinoma Homo sapiens ": {
+            "ID": "hsa05211 ",
+            "Genes": "RAP1A,HGF,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5405926752922476e-09,
+            "Source": "KEGG_2016"
+        },
+        "Rap1 signaling pathway Homo sapiens ": {
+            "ID": "hsa04015 ",
+            "Genes": "CSF1R,RAP1A,ANGPT1,HGF,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.4758749479903498e-09,
+            "Source": "KEGG_2016"
+        },
+        "Regulation of Actin Cytoskeleton Mus musculus ": {
+            "ID": "WP523 ",
+            "Genes": "ENAH,KRAS,PIK3R1,PIK3CB,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.955289788175957e-09,
+            "Source": "WikiPathways_2016"
+        },
+        "XPodNet - protein-protein interactions in the podocyte expanded by STRING Mus musculus ": {
+            "ID": "WP2309 ",
+            "Genes": "ENAH,ACTR2,CSF1R,ANGPT1,PRKCD,ARPC5L,PIK3R1,PIK3CB,RAC1,EZR,EPHB2,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.171219615545028e-09,
+            "Source": "WikiPathways_2016"
+        },
+        "Regulation of Actin Cytoskeleton Homo sapiens ": {
+            "ID": "WP51 ",
+            "Genes": "ENAH,KRAS,PIK3R1,PIK3CB,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.538648752987609e-09,
+            "Source": "WikiPathways_2016"
+        },
+        "Regulation Of Protein Phosphorylation ": {
+            "ID": "GO:0001932 ",
+            "Genes": "CSF1R,CD4,ANGPT1,HGF,KRAS,RAC1,EPHB2,CORO1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.476003136175298e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Focal Adhesion ": {
+            "ID": "GO:0005925 ",
+            "Genes": "ENAH,ACTR2,ITGA4,ARPC5L,KRAS,RAC1,EZR,YWHAZ,CORO1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5685876939886323e-08,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Cell-Substrate Junction ": {
+            "ID": "GO:0030055 ",
+            "Genes": "ENAH,ACTR2,ITGA4,ARPC5L,KRAS,RAC1,EZR,YWHAZ,CORO1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8715197130393823e-08,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway ": {
+            "ID": "GO:0007169 ",
+            "Genes": "CSF1R,CD4,ANGPT1,HGF,PIK3R1,PIK3CB,RAC1,EPHB2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5281802298016807e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Focal Adhesion-PI3K-Akt-mTOR-signaling pathway Mus musculus ": {
+            "ID": "WP2841 ",
+            "Genes": "CSF1R,ITGA4,ANGPT1,HGF,KRAS,PIK3R1,PIK3CB,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.173899549082438e-08,
+            "Source": "WikiPathways_2016"
+        },
+        "PodNet: protein-protein interactions in the podocyte Mus musculus ": {
+            "ID": "WP2310 ",
+            "Genes": "ENAH,ACTR2,ANGPT1,PIK3R1,PIK3CB,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.391522678239863e-08,
+            "Source": "WikiPathways_2016"
+        },
+        "Focal adhesion ": {
+            "ID": "hsa04510 ",
+            "Genes": "RAP1A,ITGA4,HGF,PIK3R1,PIK3CB,RAC1,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.111815968041739e-08,
+            "Source": "KEGG_2016"
+        },
+        "Neurotrophin signaling pathway Homo sapiens ": {
+            "ID": "hsa04722 ",
+            "Genes": "RAP1A,PRKCD,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.790946788655852e-08,
+            "Source": "KEGG_2016"
+        },
+        "Alpha6-Beta4 Integrin Signaling Pathway Mus musculus ": {
+            "ID": "WP488 ",
+            "Genes": "PRKCD,PIK3R1,PIK3CB,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.624477709779874e-08,
+            "Source": "WikiPathways_2016"
+        },
+        "Signaling By Rho GTPases ": {
+            "ID": "R-HSA-194315 ",
+            "Genes": "PLEKHG3,ACTR2,ARHGAP30,DAAM1,PRKCD,EFHD2,RHOU,PIK3R1,YWHAZ,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.907688150264394e-08,
+            "Source": "Reactome_2022"
+        },
+        "Osteoclast differentiation ": {
+            "ID": "hsa04380 ",
+            "Genes": "CSF1R,FCGR2A,PIK3R1,PIK3CB,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0225789864655465e-07,
+            "Source": "KEGG_2016"
+        },
+        "Positive Regulation Of Protein Modification Process ": {
+            "ID": "GO:0031401 ",
+            "Genes": "CSF1R,CD4,ANGPT1,HGF,PRKCD,KRAS,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0685622360701445e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Role Of Phospholipids In Phagocytosis ": {
+            "ID": "R-HSA-2029485 ",
+            "Genes": "FCGR2A,PRKCD,PIK3CB,PIK3R1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1427550793472641e-07,
+            "Source": "Reactome_2022"
+        },
+        "IL-5 Signaling Pathway Mus musculus ": {
+            "ID": "WP151 ",
+            "Genes": "PRKCD,KRAS,PIK3R1,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1732437933080235e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 ": {
+            "ID": "R-HSA-9716542 ",
+            "Genes": "PLEKHG3,ACTR2,ARHGAP30,DAAM1,PRKCD,EFHD2,RHOU,PIK3R1,YWHAZ,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2451108985400432e-07,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of ERK1 And ERK2 Cascade ": {
+            "ID": "GO:0070372 ",
+            "Genes": "CSF1R,CD4,RAP1A,ANGPT1,EZR,EPHB2,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.8547975109982142e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Axon guidance mediated by netrin Homo sapiens ": {
+            "ID": "P00009 ",
+            "Genes": "RHOU,PIK3CB,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.084444326282279e-07,
+            "Source": "Panther_2016"
+        },
+        "Positive Regulation Of Lamellipodium Organization ": {
+            "ID": "GO:1902745 ",
+            "Genes": "ACTR2,PIK3R1,RAC1,CORO1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3902882035078546e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sphingosine-1-Phosphate Receptor Signaling Pathway ": {
+            "ID": "GO:0003376 ",
+            "Genes": "PIK3CB,RAC1,EZR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7325566219435143e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Integrin signalling pathway Homo sapiens ": {
+            "ID": "P00034 ",
+            "Genes": "RAP1A,ITGA4,ARPC5L,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.752980173263912e-07,
+            "Source": "Panther_2016"
+        },
+        "Chemokine signaling pathway Mus musculus ": {
+            "ID": "WP2292 ",
+            "Genes": "RAP1A,PRKCD,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.8319262576348635e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Fcgamma Receptor (FCGR) Dependent Phagocytosis ": {
+            "ID": "R-HSA-2029480 ",
+            "Genes": "ACTR2,FCGR2A,PRKCD,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.0610715946750797e-07,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Plasma Membrane Bounded Cell Projection Assembly ": {
+            "ID": "GO:0120034 ",
+            "Genes": "ACTR2,DPYSL3,PIK3R1,RAC1,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.3003314897030115e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Actin Cytoskeleton Organization ": {
+            "ID": "GO:0032956 ",
+            "Genes": "CSF1R,PRKCD,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.085682623566811e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "IL-3 Signaling Pathway Mus musculus ": {
+            "ID": "WP373 ",
+            "Genes": "RAP1A,KRAS,PIK3R1,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.995048428639353e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Focal Adhesion Mus musculus ": {
+            "ID": "WP85 ",
+            "Genes": "RAP1A,ITGA4,HGF,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.500176497406876e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Chemokine signaling pathway Homo sapiens ": {
+            "ID": "hsa04062 ",
+            "Genes": "RAP1A,PRKCD,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.987143281869546e-07,
+            "Source": "KEGG_2016"
+        },
+        "AGE-RAGE signaling pathway in diabetic complications ": {
+            "ID": "hsa04933 ",
+            "Genes": "PRKCD,KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.554491466732453e-07,
+            "Source": "KEGG_2016"
+        },
+        "Focal Adhesion Homo sapiens ": {
+            "ID": "WP306 ",
+            "Genes": "RAP1A,ITGA4,HGF,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.03897088379826e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Platelet activation ": {
+            "ID": "hsa04611 ",
+            "Genes": "FCGR2A,RAP1A,PIK3R1,PIK3CB,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1806323948367922e-06,
+            "Source": "KEGG_2016"
+        },
+        "Interferon type I signaling pathways Homo sapiens ": {
+            "ID": "WP585 ",
+            "Genes": "RAP1A,PIK3R1,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3349431338000573e-06,
+            "Source": "WikiPathways_2016"
+        },
+        "VEGF signaling pathway Homo sapiens ": {
+            "ID": "P00056 ",
+            "Genes": "PRKCD,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3349431338000573e-06,
+            "Source": "Panther_2016"
+        },
+        "Axon Guidance ": {
+            "ID": "R-HSA-422475 ",
+            "Genes": "ENAH,ACTR2,DPYSL3,PIK3R1,PIK3CB,EZR,EPHB2,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.473275270780783e-06,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Phosphorylation ": {
+            "ID": "GO:0042327 ",
+            "Genes": "CSF1R,CD4,ANGPT1,HGF,KRAS,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.728492347277533e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Tie2 Signaling ": {
+            "ID": "R-HSA-210993 ",
+            "Genes": "ANGPT1,PIK3CB,PIK3R1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.2825551383464033e-06,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Protein Phosphorylation ": {
+            "ID": "GO:0001934 ",
+            "Genes": "CSF1R,CD4,RAP1A,ANGPT1,HGF,KRAS,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.4120176024671368e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nervous System Development ": {
+            "ID": "R-HSA-9675108 ",
+            "Genes": "ENAH,ACTR2,DPYSL3,PIK3R1,PIK3CB,EZR,EPHB2,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5519319123754486e-06,
+            "Source": "Reactome_2022"
+        },
+        "Natural killer cell mediated cytotoxicity ": {
+            "ID": "hsa04650 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5883613008255946e-06,
+            "Source": "KEGG_2016"
+        },
+        "Colorectal cancer Homo sapiens ": {
+            "ID": "hsa05210 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.078040689370286e-06,
+            "Source": "KEGG_2016"
+        },
+        "Phosphatidylinositol-Mediated Signaling ": {
+            "ID": "GO:0048015 ",
+            "Genes": "CSF1R,PIK3R1,PIK3CB,EZR",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.078040689370286e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Angiogenesis Homo sapiens ": {
+            "ID": "N/A ",
+            "Genes": "ANGPT1,PRKCD,PIK3R1,PIK3CB,EPHB2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.5971092158310525e-06,
+            "Source": "Panther_2016"
+        },
+        "Platelet Activation, Signaling And Aggregation ": {
+            "ID": "R-HSA-76002 ",
+            "Genes": "RAP1A,WDR1,PRKCD,PIK3R1,PIK3CB,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.713825740983412e-06,
+            "Source": "Reactome_2022"
+        },
+        "Ras Protein Signal Transduction ": {
+            "ID": "GO:0007265 ",
+            "Genes": "RAP1A,KRAS,RAC1,ARHGAP35,RALGPS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.922686712854457e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Pancreatic cancer Homo sapiens ": {
+            "ID": "hsa05212 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.242655837511443e-06,
+            "Source": "KEGG_2016"
+        },
+        "Hepatitis B Homo sapiens ": {
+            "ID": "hsa05161 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,YWHAZ,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.266094181444622e-06,
+            "Source": "KEGG_2016"
+        },
+        "Hemostasis ": {
+            "ID": "R-HSA-109582 ",
+            "Genes": "RAP1A,ITGA4,ANGPT1,WDR1,PRKCD,PIK3R1,PIK3CB,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.338922055901369e-06,
+            "Source": "Reactome_2022"
+        },
+        "RHOA GTPase Cycle ": {
+            "ID": "R-HSA-8980692 ",
+            "Genes": "PLEKHG3,ARHGAP30,DAAM1,PIK3R1,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.444700095327333e-06,
+            "Source": "Reactome_2022"
+        },
+        "Rac1/Pak1/p38/MMP-2 pathway Homo sapiens ": {
+            "ID": "WP3303 ",
+            "Genes": "ANGPT1,KRAS,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.568616272786662e-06,
+            "Source": "WikiPathways_2016"
+        },
+        "CDC42 GTPase Cycle ": {
+            "ID": "R-HSA-9013148 ",
+            "Genes": "PLEKHG3,ARHGAP30,DAAM1,PIK3R1,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.816156786554988e-06,
+            "Source": "Reactome_2022"
+        },
+        "Fc epsilon RI signaling pathway Homo sapiens ": {
+            "ID": "hsa04664 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.909325614872254e-06,
+            "Source": "KEGG_2016"
+        },
+        "Regulation Of Actin Filament-Based Process ": {
+            "ID": "GO:0032970 ",
+            "Genes": "PRKCD,RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.636684022510129e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Melanoma Homo sapiens ": {
+            "ID": "hsa05218 ",
+            "Genes": "HGF,KRAS,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.0241920744999725e-06,
+            "Source": "KEGG_2016"
+        },
+        "B cell receptor signaling pathway Homo sapiens ": {
+            "ID": "hsa04662 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.849050401126895e-06,
+            "Source": "KEGG_2016"
+        },
+        "Positive Regulation Of Lamellipodium Assembly ": {
+            "ID": "GO:0010592 ",
+            "Genes": "ACTR2,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.487879898496904e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Migration ": {
+            "ID": "GO:0030334 ",
+            "Genes": "PLEKHG3,CSF1R,HGF,DPYSL3,RAC1,EPHB2,CORO1C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.582682099499458e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "EGF/EGFR Signaling Pathway Homo sapiens ": {
+            "ID": "WP437 ",
+            "Genes": "RAP1A,PRKCD,KRAS,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.007076917832032e-06,
+            "Source": "WikiPathways_2016"
+        },
+        "RHO GTPase Cycle ": {
+            "ID": "R-HSA-9012999 ",
+            "Genes": "PLEKHG3,ARHGAP30,DAAM1,EFHD2,RHOU,PIK3R1,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.52437584510595e-06,
+            "Source": "Reactome_2022"
+        },
+        "Bacterial invasion of epithelial cells ": {
+            "ID": "hsa05100 ",
+            "Genes": "ARPC5L,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0222898415225615e-05,
+            "Source": "KEGG_2016"
+        },
+        "Regulation Of Cell Size ": {
+            "ID": "GO:0008361 ",
+            "Genes": "RAC1,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0996829706783878e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Intracellular Signal Transduction ": {
+            "ID": "GO:1902531 ",
+            "Genes": "PLEKHG3,CSF1R,ARHGAP30,RHOU,EZR,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1517079337252895e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Immune System ": {
+            "ID": "R-HSA-168256 ",
+            "Genes": "ACTR2,CSF1R,ITGA4,PRKCD,PIK3R1,PIK3CB,YWHAZ,ENAH,CD4,FCGR2A,RAP1A,RHOU,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.25170273299757e-05,
+            "Source": "Reactome_2022"
+        },
+        "Signaling Pathways in Glioblastoma Homo sapiens ": {
+            "ID": "WP2261 ",
+            "Genes": "PRKCD,KRAS,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3088484137267635e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Inflammation mediated by chemokine and cytokine signaling pathway Homo sapiens ": {
+            "ID": "P00031 ",
+            "Genes": "ARPC5L,KRAS,PIK3CB,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7965780234252188e-05,
+            "Source": "Panther_2016"
+        },
+        "Cytokine Signaling In Immune System ": {
+            "ID": "R-HSA-1280215 ",
+            "Genes": "CSF1R,CD4,PRKCD,RHOU,PIK3R1,PIK3CB,YWHAZ,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2473008760410505e-05,
+            "Source": "Reactome_2022"
+        },
+        "Alpha 6 Beta 4 signaling pathway Homo sapiens ": {
+            "ID": "WP244 ",
+            "Genes": "PRKCD,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5837459999609953e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Regulation Of Lamellipodium Assembly ": {
+            "ID": "GO:0010591 ",
+            "Genes": "ACTR2,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.5837459999609953e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Estrogen signaling pathway Homo sapiens ": {
+            "ID": "hsa04915 ",
+            "Genes": "PRKCD,KRAS,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6285392409194206e-05,
+            "Source": "KEGG_2016"
+        },
+        "FGF signaling pathway Homo sapiens ": {
+            "ID": "P00021 ",
+            "Genes": "PRKCD,PIK3CB,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6285392409194206e-05,
+            "Source": "Panther_2016"
+        },
+        "Viral carcinogenesis ": {
+            "ID": "hsa05203 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7234937105681736e-05,
+            "Source": "KEGG_2016"
+        },
+        "Choline metabolism in cancer ": {
+            "ID": "hsa05231 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8439137193114294e-05,
+            "Source": "KEGG_2016"
+        },
+        "Toll-like Receptor Signaling Pathway Homo sapiens ": {
+            "ID": "WP75 ",
+            "Genes": "PIK3R1,PIK3CB,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9563257841657443e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "T cell receptor signaling pathway Homo sapiens ": {
+            "ID": "hsa04660 ",
+            "Genes": "CD4,KRAS,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.190885577182428e-05,
+            "Source": "KEGG_2016"
+        },
+        "Negative Regulation Of MAPK Cascade ": {
+            "ID": "GO:0043409 ",
+            "Genes": "PRKCD,PIK3CB,EZR,EPHB2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3131488509457534e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Signal Transduction ": {
+            "ID": "R-HSA-162582 ",
+            "Genes": "PLEKHG3,WWOX,ACTR2,ANGPT1,PRKCD,PIK3R1,PIK3CB,YWHAZ,ARHGAP35,ARHGAP30,RAP1A,DAAM1,EFHD2,RHOU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.316461321028817e-05,
+            "Source": "Reactome_2022"
+        },
+        "Substrate Adhesion-Dependent Cell Spreading ": {
+            "ID": "GO:0034446 ",
+            "Genes": "ITGA4,PIK3R1,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.3690862840617556e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Toll-like receptor signaling pathway Homo sapiens ": {
+            "ID": "hsa04620 ",
+            "Genes": "PIK3R1,PIK3CB,RAC1,IFNAR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.438812033341101e-05,
+            "Source": "KEGG_2016"
+        },
+        "EGF receptor signaling pathway Homo sapiens ": {
+            "ID": "P00018 ",
+            "Genes": "PRKCD,PIK3CB,RAC1,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.836789932350506e-05,
+            "Source": "Panther_2016"
+        },
+        "DNA Damage Response (only ATM dependent) Homo sapiens ": {
+            "ID": "WP710 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.120194109154663e-05,
+            "Source": "WikiPathways_2016"
+        },
+        "Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0007264 ",
+            "Genes": "ARHGAP30,KRAS,RAC1,RALGPS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.267502342730027e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RHOU GTPase Cycle ": {
+            "ID": "R-HSA-9013420 ",
+            "Genes": "ARHGAP30,RHOU,PIK3R1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.296859355298207e-05,
+            "Source": "Reactome_2022"
+        },
+        "Aldosterone-regulated sodium reabsorption ": {
+            "ID": "hsa04960 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.296859355298207e-05,
+            "Source": "KEGG_2016"
+        },
+        "Hepatocyte Growth Factor Receptor Signaling Pathway ": {
+            "ID": "GO:0048012 ",
+            "Genes": "HGF,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4429068974856796e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "TCR Signaling ": {
+            "ID": "R-HSA-202403 ",
+            "Genes": "ENAH,CD4,PIK3R1,PIK3CB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.895533803578435e-05,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Small GTPase Mediated Signal Transduction ": {
+            "ID": "GO:0051056 ",
+            "Genes": "PLEKHG3,ARHGAP30,RHOU,ARHGAP35",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.233694045271831e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "PI3 kinase pathway Homo sapiens ": {
+            "ID": "P00048 ",
+            "Genes": "PIK3R1,PIK3CB,YWHAZ",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.37815089227543e-05,
+            "Source": "Panther_2016"
+        },
+        "Sphingolipid signaling pathway Homo sapiens ": {
+            "ID": "hsa04071 ",
+            "Genes": "KRAS,PIK3R1,PIK3CB,RAC1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.5886180869093865e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "PTGES3,ARRB1,HSPH1,TBC1D4,RAB14,TUBB,OSBP,SSR1,YWHAG,CLPB,PPP2R2B,FKBP5,DNAJC6,TUBA1C,RAB7A,HK2,EDC3,DNAJB5,KANK1,PIN4,TRAP1,FKBP4,EDEM3,VASH1,LMAN1,TBC1D5,EEA1,HSPA8,SAMM50,HM13": {
+        "Response To Unfolded Protein ": {
+            "ID": "GO:0006986 ",
+            "Genes": "HSPA8,HSPH1,DNAJB5",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 3.869184698386548e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endocytosis ": {
+            "ID": "hsa04144 ",
+            "Genes": "EEA1,HSPA8,DNAJC6,ARRB1,RAB7A",
+            "Significant Score (Context)": "0.50",
+            "P-value (Enrichment)": 3.8312136777230846e-05,
+            "Source": "KEGG_2016"
+        },
+        "Attenuation Phase ": {
+            "ID": "R-HSA-3371568 ",
+            "Genes": "HSPA8,HSPH1,PTGES3,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.007467015815436e-08,
+            "Source": "Reactome_2022"
+        },
+        "HSF1-dependent Transactivation ": {
+            "ID": "R-HSA-3371571 ",
+            "Genes": "HSPA8,HSPH1,PTGES3,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3425646887914085e-07,
+            "Source": "Reactome_2022"
+        },
+        "Vesicle-mediated Transport ": {
+            "ID": "R-HSA-5653656 ",
+            "Genes": "HSPA8,LMAN1,HSPH1,TBC1D4,RAB14,DNAJC6,ARRB1,YWHAG,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.504557382732621e-07,
+            "Source": "Reactome_2022"
+        },
+        "HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand ": {
+            "ID": "R-HSA-3371497 ",
+            "Genes": "HSPA8,PTGES3,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.929419183318652e-07,
+            "Source": "Reactome_2022"
+        },
+        "Membrane Trafficking ": {
+            "ID": "R-HSA-199991 ",
+            "Genes": "HSPA8,LMAN1,TBC1D4,RAB14,DNAJC6,ARRB1,YWHAG,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0189695543729744e-06,
+            "Source": "Reactome_2022"
+        },
+        "Protein processing in endoplasmic reticulum Homo sapiens ": {
+            "ID": "hsa04141 ",
+            "Genes": "EDEM3,HSPA8,LMAN1,HSPH1,SSR1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.875820911711661e-06,
+            "Source": "KEGG_2016"
+        },
+        "Chaperone Cofactor-Dependent Protein Refolding ": {
+            "ID": "GO:0051085 ",
+            "Genes": "HSPA8,DNAJB5,PTGES3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.693467051855666e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "HSF1 Activation ": {
+            "ID": "R-HSA-3371511 ",
+            "Genes": "HSPH1,PTGES3,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0838203563114573e-05,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Heat Stress ": {
+            "ID": "R-HSA-3371556 ",
+            "Genes": "HSPA8,HSPH1,PTGES3,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4021132937600505e-05,
+            "Source": "Reactome_2022"
+        },
+        "'De Novo' Post-Translational Protein Folding ": {
+            "ID": "GO:0051084 ",
+            "Genes": "HSPA8,DNAJB5,PTGES3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4667388373374561e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lysosome Vesicle Biogenesis ": {
+            "ID": "R-HSA-432720 ",
+            "Genes": "HSPA8,DNAJC6,ARRB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.765973730172786e-05,
+            "Source": "Reactome_2022"
+        },
+        "Carboxyterminal Post-Translational Modifications Of Tubulin ": {
+            "ID": "R-HSA-8955332 ",
+            "Genes": "TUBA1C,TUBB,VASH1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.123742232540663e-05,
+            "Source": "Reactome_2022"
+        },
+        "Cytosolic Transport ": {
+            "ID": "GO:0016482 ",
+            "Genes": "EEA1,RAB14,TBC1D5,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.738839765870185e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Translocation Of SLC2A4 (GLUT4) To Plasma Membrane ": {
+            "ID": "R-HSA-1445148 ",
+            "Genes": "TBC1D4,RAB14,YWHAG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.0410277673587905e-05,
+            "Source": "Reactome_2022"
+        },
+        "Golgi Associated Vesicle Biogenesis ": {
+            "ID": "R-HSA-432722 ",
+            "Genes": "HSPA8,DNAJC6,ARRB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.579668048421145e-05,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Responses To Stress ": {
+            "ID": "R-HSA-2262752 ",
+            "Genes": "HSPA8,HSPH1,PTGES3,HM13,SSR1,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.64229388895043e-05,
+            "Source": "Reactome_2022"
+        },
+        "Phagosome ": {
+            "ID": "hsa04145 ",
+            "Genes": "EEA1,TUBA1C,TUBB,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.926243617729319e-05,
+            "Source": "KEGG_2016"
+        },
+        "Cellular Responses To Stimuli ": {
+            "ID": "R-HSA-8953897 ",
+            "Genes": "HSPA8,HSPH1,PTGES3,HM13,SSR1,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.621961696399877e-05,
+            "Source": "Reactome_2022"
+        },
+        "Post-translational Protein Modification ": {
+            "ID": "R-HSA-597592 ",
+            "Genes": "EDEM3,HSPA8,LMAN1,TUBA1C,RAB14,TUBB,ARRB1,VASH1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013327771873124407,
+            "Source": "Reactome_2022"
+        },
+        "Parkin-Ubiquitin Proteasomal System pathway Homo sapiens ": {
+            "ID": "WP2359 ",
+            "Genes": "HSPA8,TUBA1C,TUBB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001557712966089567,
+            "Source": "WikiPathways_2016"
+        },
+        "trans-Golgi Network Vesicle Budding ": {
+            "ID": "R-HSA-199992 ",
+            "Genes": "HSPA8,DNAJC6,ARRB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016247922795874684,
+            "Source": "Reactome_2022"
+        },
+        "ESR-mediated Signaling ": {
+            "ID": "R-HSA-8939211 ",
+            "Genes": "KANK1,PTGES3,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001711440168089335,
+            "Source": "Reactome_2022"
+        },
+        "Phagolysosome Assembly ": {
+            "ID": "GO:0001845 ",
+            "Genes": "RAB14,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019572323532665868,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Phagosome Maturation ": {
+            "ID": "GO:0090382 ",
+            "Genes": "RAB14,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002256241583974691,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of HSF1-mediated Heat Shock Response ": {
+            "ID": "R-HSA-3371453 ",
+            "Genes": "HSPA8,HSPH1,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00024010698183621828,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Proteins ": {
+            "ID": "R-HSA-392499 ",
+            "Genes": "EDEM3,HSPA8,LMAN1,TUBA1C,RAB14,TUBB,SSR1,ARRB1,VASH1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00028350048235303095,
+            "Source": "Reactome_2022"
+        },
+        "RAC2 GTPase Cycle ": {
+            "ID": "R-HSA-9013404 ",
+            "Genes": "LMAN1,SAMM50,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002964872570289822,
+            "Source": "Reactome_2022"
+        },
+        "Retrograde Transport, Endosome To Golgi ": {
+            "ID": "GO:0042147 ",
+            "Genes": "LMAN1,TBC1D5,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003723028623192989,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Potential Therapeutics For SARS ": {
+            "ID": "R-HSA-9679191 ",
+            "Genes": "PTGES3,TUBB,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000408270562863074,
+            "Source": "Reactome_2022"
+        },
+        "Estrogen signaling pathway ": {
+            "ID": "hsa04915 ",
+            "Genes": "HSPA8,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004334480544214506,
+            "Source": "KEGG_2016"
+        },
+        "Positive Regulation Of Receptor Internalization ": {
+            "ID": "GO:0002092 ",
+            "Genes": "TBC1D5,ARRB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004931459174352375,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Post-chaperonin Tubulin Folding Pathway ": {
+            "ID": "R-HSA-389977 ",
+            "Genes": "TUBA1C,TUBB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005396091866801571,
+            "Source": "Reactome_2022"
+        },
+        "Signaling By Nuclear Receptors ": {
+            "ID": "R-HSA-9006931 ",
+            "Genes": "KANK1,PTGES3,FKBP4,FKBP5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005861232570856864,
+            "Source": "Reactome_2022"
+        },
+        "Early Endosome To Late Endosome Transport ": {
+            "ID": "GO:0045022 ",
+            "Genes": "EEA1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005881163648560729,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Vesicle-Mediated Transport Between Endosomal Compartments ": {
+            "ID": "GO:0098927 ",
+            "Genes": "EEA1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006386616282018391,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Formation Of Tubulin Folding Intermediates By CCT/TriC ": {
+            "ID": "R-HSA-389960 ",
+            "Genes": "TUBA1C,TUBB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006912391650978139,
+            "Source": "Reactome_2022"
+        },
+        "Protein Targeting To Lysosome ": {
+            "ID": "GO:0006622 ",
+            "Genes": "HSPA8,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006912391650978139,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Estrogen-dependent Gene Expression ": {
+            "ID": "R-HSA-9018519 ",
+            "Genes": "KANK1,PTGES3,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000741561428426721,
+            "Source": "Reactome_2022"
+        },
+        "Prefoldin Mediated Transfer Of Substrate To CCT/TriC ": {
+            "ID": "R-HSA-389957 ",
+            "Genes": "TUBA1C,TUBB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008024678708939625,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of Cytoskeleton Organization ": {
+            "ID": "GO:0051494 ",
+            "Genes": "KANK1,FKBP4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008024678708939625,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Lytic Vacuole Membrane ": {
+            "ID": "GO:0098852 ",
+            "Genes": "HSPA8,RAB14,ARRB1,RAB7A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008479771366319767,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Rough Endoplasmic Reticulum ": {
+            "ID": "GO:0005791 ",
+            "Genes": "RAB14,HM13",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009217562235923957,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Sealing Of Nuclear Envelope (NE) By ESCRT-III ": {
+            "ID": "R-HSA-9668328 ",
+            "Genes": "TUBA1C,TUBB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009844083630700538,
+            "Source": "Reactome_2022"
+        }
+    },
+    "DDX10,CTPS1,MRPL3,RPIA,PWP1,ESF1,POLR1B,TFB1M,CFDP1,MRPS2,EBNA1BP2,DDX54,DHX37,UTP3,MTG1,BRD3,UTP14A,CCDC124,RRP12,MRPS28,LAS1L,PES1,RPL3,WDR43,NHP2,TWISTNB,MAK16,BMS1,RIOK1,BYSL": {
+        "rRNA Processing ": {
+            "ID": "R-HSA-72312 ",
+            "Genes": "RPL3,UTP3,TFB1M,WDR43,BYSL,EBNA1BP2,LAS1L,BMS1,PES1,NHP2,DHX37,RIOK1,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.506653068900166e-19,
+            "Source": "Reactome_2022"
+        },
+        "Ribosome Biogenesis ": {
+            "ID": "GO:0042254 ",
+            "Genes": "EBNA1BP2,UTP3,BMS1,PES1,DHX37,DDX54,DDX10,ESF1,RIOK1,RRP12,WDR43,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3346310659178352e-18,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "rRNA Processing In Nucleus And Cytosol ": {
+            "ID": "R-HSA-8868773 ",
+            "Genes": "EBNA1BP2,RPL3,LAS1L,UTP3,BMS1,PES1,NHP2,DHX37,RIOK1,UTP14A,WDR43,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.6564552142199232e-17,
+            "Source": "Reactome_2022"
+        },
+        "RNA Binding ": {
+            "ID": "GO:0003723 ",
+            "Genes": "MRPS28,RPL3,UTP3,MAK16,CCDC124,DDX54,DDX10,TFB1M,WDR43,BYSL,MRPL3,EBNA1BP2,LAS1L,BMS1,PES1,NHP2,DHX37,ESF1,RRP12,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2445795683459304e-16,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Major Pathway Of rRNA Processing In Nucleolus And Cytosol ": {
+            "ID": "R-HSA-6791226 ",
+            "Genes": "EBNA1BP2,RPL3,LAS1L,UTP3,BMS1,PES1,DHX37,RIOK1,UTP14A,WDR43,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.019683798182891e-15,
+            "Source": "Reactome_2022"
+        },
+        "Nucleolus ": {
+            "ID": "GO:0005730 ",
+            "Genes": "RPL3,UTP3,MAK16,DDX54,PWP1,WDR43,BYSL,EBNA1BP2,POLR1B,BMS1,PES1,DHX37,RRP12,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.167793408637516e-12,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Metabolism Of RNA ": {
+            "ID": "R-HSA-8953854 ",
+            "Genes": "RPL3,UTP3,TFB1M,WDR43,BYSL,EBNA1BP2,LAS1L,BMS1,PES1,NHP2,DHX37,RIOK1,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.919374452735414e-12,
+            "Source": "Reactome_2022"
+        },
+        "Ribonucleoprotein Complex Biogenesis ": {
+            "ID": "GO:0022613 ",
+            "Genes": "EBNA1BP2,UTP3,BMS1,PES1,DHX37,RIOK1,WDR43,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.060581146286056e-12,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Nuclear Lumen ": {
+            "ID": "GO:0031981 ",
+            "Genes": "RPL3,UTP3,MAK16,DDX54,PWP1,WDR43,BYSL,EBNA1BP2,BMS1,PES1,DHX37,RRP12,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8346021318048957e-11,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "rRNA Metabolic Process ": {
+            "ID": "GO:0016072 ",
+            "Genes": "EBNA1BP2,PES1,DDX54,DDX10,ESF1,RRP12,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.965894108111326e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "ncRNA Processing ": {
+            "ID": "GO:0034470 ",
+            "Genes": "EBNA1BP2,PES1,DDX54,DDX10,ESF1,RRP12,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1692252677215784e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "rRNA Modification In Nucleus And Cytosol ": {
+            "ID": "R-HSA-6790901 ",
+            "Genes": "UTP3,BMS1,NHP2,DHX37,UTP14A,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.16496618003917e-10,
+            "Source": "Reactome_2022"
+        },
+        "Intracellular Non-Membrane-Bounded Organelle ": {
+            "ID": "GO:0043232 ",
+            "Genes": "RPL3,UTP3,MAK16,DDX54,PWP1,WDR43,BYSL,EBNA1BP2,POLR1B,BMS1,PES1,DHX37,RRP12,UTP14A",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.041199091948217e-10,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Preribosome, Large Subunit Precursor ": {
+            "ID": "GO:0030687 ",
+            "Genes": "EBNA1BP2,LAS1L,PES1,MAK16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2398699446767975e-08,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Myc Targets V2 ": {
+            "ID": "N/A ",
+            "Genes": "LAS1L,PES1,RRP12,WDR43,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3178212298270905e-08,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Small-Subunit Processome ": {
+            "ID": "GO:0032040 ",
+            "Genes": "UTP3,BMS1,DHX37,UTP14A,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.480064129694878e-08,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Maturation Of SSU-rRNA From Tricistronic rRNA Transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA) ": {
+            "ID": "GO:0000462 ",
+            "Genes": "UTP3,BMS1,DHX37,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0966705019735981e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ribosomal Small Subunit Biogenesis ": {
+            "ID": "GO:0042274 ",
+            "Genes": "UTP3,BMS1,DHX37,RIOK1,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5198846538399078e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ribosome biogenesis in eukaryotes ": {
+            "ID": "hsa03008 ",
+            "Genes": "BMS1,NHP2,RIOK1,UTP14A,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.032869649156419e-07,
+            "Source": "KEGG_2016"
+        },
+        "Maturation Of SSU-rRNA ": {
+            "ID": "GO:0030490 ",
+            "Genes": "UTP3,DHX37,RIOK1,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.929419183318652e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ribosomal Large Subunit Biogenesis ": {
+            "ID": "GO:0042273 ",
+            "Genes": "EBNA1BP2,LAS1L,PES1,MAK16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2343718066518857e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maturation Of 5.8S rRNA ": {
+            "ID": "GO:0000460 ",
+            "Genes": "LAS1L,PES1,MAK16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.683001407154634e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Maturation Of LSU-rRNA ": {
+            "ID": "GO:0000470 ",
+            "Genes": "LAS1L,PES1,MAK16",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.412288311774752e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chromosome ": {
+            "ID": "GO:0005694 ",
+            "Genes": "EBNA1BP2,POLR1B,BMS1,PES1,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.210202920587403e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "snoRNA Binding ": {
+            "ID": "GO:0030515 ",
+            "Genes": "NHP2,DHX37,BYSL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.330577067114537e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Mitochondrial Translation ": {
+            "ID": "GO:0032543 ",
+            "Genes": "MRPS28,MRPL3,MTG1,MRPS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.3468623785191383e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Mitochondrial Gene Expression ": {
+            "ID": "GO:0140053 ",
+            "Genes": "MRPS28,MRPL3,MTG1,MRPS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.639950769981478e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Translation ": {
+            "ID": "GO:0006412 ",
+            "Genes": "MRPS28,MRPL3,RPL3,MTG1,MRPS2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3575024406909657e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of rRNA Processing ": {
+            "ID": "GO:2000234 ",
+            "Genes": "RIOK1,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.779048997398821e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of rRNA Processing ": {
+            "ID": "GO:2000232 ",
+            "Genes": "RIOK1,WDR43",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002256241583974691,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "rRNA Modification ": {
+            "ID": "GO:0000154 ",
+            "Genes": "NHP2,TFB1M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029169286205301905,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Pyrimidine metabolism Homo sapiens ": {
+            "ID": "hsa00240 ",
+            "Genes": "POLR1B,TWISTNB,CTPS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005149106542529526,
+            "Source": "KEGG_2016"
+        }
+    },
+    "SNRPA1,RBM17,THOC2,API5,SRSF4,HNRNPA1L2,CSTF3,CSTF2,HNRNPL,HNRNPU,PAN3,SNRPD1,SYNCRIP,RIF1,PHACTR3,DDX1,KHDRBS1,RBFOX2,PPM1B,AEN,PCBP1,LRRFIP1,POLR2D,CCND2,PNN,HNRNPM,CWC22,PPP1CB": {
+        "mRNA processing Mus musculus ": {
+            "ID": "N/A ",
+            "Genes": "RBM17,RBFOX2,CSTF3,DDX1,CSTF2,HNRNPU,HNRNPL,HNRNPM,SYNCRIP,SNRPD1,PCBP1,SRSF4,SNRPA1,HNRNPA1L2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.788867530398177e-17,
+            "Source": "WikiPathways_2016"
+        },
+        "Processing Of Capped Intron-Containing Pre-mRNA ": {
+            "ID": "R-HSA-72203 ",
+            "Genes": "HNRNPL,RBM17,HNRNPM,CSTF3,PCBP1,CWC22,POLR2D,CSTF2,HNRNPU,SRSF4,SNRPA1,THOC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9196035453295508e-16,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Splicing - Major Pathway ": {
+            "ID": "R-HSA-72163 ",
+            "Genes": "HNRNPL,RBM17,HNRNPM,CSTF3,PCBP1,CWC22,POLR2D,CSTF2,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.609045789136059e-16,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Splicing ": {
+            "ID": "R-HSA-72172 ",
+            "Genes": "HNRNPL,RBM17,HNRNPM,CSTF3,PCBP1,CWC22,POLR2D,CSTF2,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.469842686018203e-16,
+            "Source": "Reactome_2022"
+        },
+        "mRNA Processing Homo sapiens ": {
+            "ID": "WP411 ",
+            "Genes": "HNRNPL,RBM17,HNRNPM,SNRPD1,CSTF3,DDX1,CSTF2,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.849626767329794e-16,
+            "Source": "WikiPathways_2016"
+        },
+        "RNA Binding ": {
+            "ID": "GO:0003723 ",
+            "Genes": "KHDRBS1,RBFOX2,API5,CSTF3,DDX1,CSTF2,HNRNPU,THOC2,HNRNPL,HNRNPM,PNN,SYNCRIP,SNRPD1,PCBP1,CWC22,SRSF4,SNRPA1,LRRFIP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1227393689768593e-14,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Metabolism Of RNA ": {
+            "ID": "R-HSA-8953854 ",
+            "Genes": "RBM17,CSTF3,DDX1,CSTF2,HNRNPU,THOC2,HNRNPL,HNRNPM,PAN3,PCBP1,CWC22,POLR2D,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.6956036221519397e-14,
+            "Source": "Reactome_2022"
+        },
+        "Spliceosome Homo sapiens ": {
+            "ID": "hsa03040 ",
+            "Genes": "RBM17,HNRNPM,SNRPD1,PCBP1,HNRNPU,SRSF4,SNRPA1,THOC2,HNRNPA1L2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2846016878957023e-13,
+            "Source": "KEGG_2016"
+        },
+        "mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0000398 ",
+            "Genes": "RBM17,HNRNPM,PNN,SYNCRIP,SNRPD1,DDX1,CWC22,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.5330152858571275e-13,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Binding ": {
+            "ID": "GO:0003729 ",
+            "Genes": "HNRNPL,HNRNPM,KHDRBS1,SYNCRIP,RBFOX2,CSTF3,PCBP1,CSTF2,HNRNPU,THOC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.777866842225644e-12,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "RNA Splicing, Via Transesterification Reactions With Bulged Adenosine As Nucleophile ": {
+            "ID": "GO:0000377 ",
+            "Genes": "HNRNPM,PNN,SYNCRIP,SNRPD1,CWC22,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.812286713442338e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA Processing ": {
+            "ID": "GO:0006397 ",
+            "Genes": "HNRNPM,PNN,SYNCRIP,SNRPD1,CWC22,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.896804901060169e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0048024 ",
+            "Genes": "HNRNPL,KHDRBS1,RBFOX2,CWC22,HNRNPU,SRSF4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.1774639304165155e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "RNA Processing ": {
+            "ID": "GO:0006396 ",
+            "Genes": "HNRNPL,SYNCRIP,SNRPD1,CSTF3,HNRNPU,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.817149053037996e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Myc Targets V1 ": {
+            "ID": "N/A ",
+            "Genes": "SYNCRIP,SNRPD1,PCBP1,CSTF2,HNRNPU,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.9091224315646995e-07,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Nucleus ": {
+            "ID": "GO:0005634 ",
+            "Genes": "KHDRBS1,RBFOX2,API5,CSTF3,DDX1,HNRNPU,AEN,PPP1CB,HNRNPL,HNRNPM,SYNCRIP,PPM1B,CCND2,SNRPD1,PCBP1,CWC22,POLR2D,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.659122938798863e-07,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Regulation Of Alternative mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0000381 ",
+            "Genes": "HNRNPL,KHDRBS1,RBFOX2,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.58161405601616e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "mRNA 3-End Processing ": {
+            "ID": "R-HSA-72187 ",
+            "Genes": "CSTF3,CSTF2,SRSF4,THOC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2374254621998772e-06,
+            "Source": "Reactome_2022"
+        },
+        "RNA Polymerase II Transcription Termination ": {
+            "ID": "R-HSA-73856 ",
+            "Genes": "CSTF3,CSTF2,SRSF4,THOC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.216284951205422e-06,
+            "Source": "Reactome_2022"
+        },
+        "Intracellular Membrane-Bounded Organelle ": {
+            "ID": "GO:0043231 ",
+            "Genes": "KHDRBS1,RBFOX2,API5,CSTF3,DDX1,HNRNPU,AEN,PPP1CB,HNRNPL,HNRNPM,SYNCRIP,PPM1B,CCND2,SNRPD1,PCBP1,CWC22,POLR2D,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.7868546039575274e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "FGFR2 Alternative Splicing ": {
+            "ID": "R-HSA-6803529 ",
+            "Genes": "HNRNPM,RBFOX2,POLR2D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.2523853685402596e-06,
+            "Source": "Reactome_2022"
+        },
+        "mRNA surveillance pathway ": {
+            "ID": "hsa03015 ",
+            "Genes": "PPP1CB,PNN,CSTF3,CSTF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.552009505133064e-06,
+            "Source": "KEGG_2016"
+        },
+        "U2-type Catalytic Step 2 Spliceosome ": {
+            "ID": "GO:0071007 ",
+            "Genes": "SNRPD1,CWC22,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.762358661369576e-06,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "RNA Splicing ": {
+            "ID": "GO:0008380 ",
+            "Genes": "SYNCRIP,SNRPD1,SRSF4,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0138630140100076e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Poly-Purine Tract Binding ": {
+            "ID": "GO:0070717 ",
+            "Genes": "KHDRBS1,DDX1,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0758923892568841e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "RNA Metabolic Process ": {
+            "ID": "GO:0016070 ",
+            "Genes": "HNRNPL,SYNCRIP,RBFOX2,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6600860796253223e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "U2-type Precatalytic Spliceosome ": {
+            "ID": "GO:0071005 ",
+            "Genes": "SNRPD1,CWC22,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.336127763984538e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Precatalytic Spliceosome ": {
+            "ID": "GO:0071011 ",
+            "Genes": "SNRPD1,CWC22,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.1866896435765375e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "CRD-mediated mRNA Stabilization ": {
+            "ID": "GO:0070934 ",
+            "Genes": "SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.446285096382201e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Spliceosomal Complex Assembly ": {
+            "ID": "GO:0000245 ",
+            "Genes": "SNRPD1,DDX1,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.793314199420903e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Nuclear-Transcribed mRNA Catabolic Process, Deadenylation-Dependent Decay ": {
+            "ID": "GO:1900152 ",
+            "Genes": "SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00010314312743213957,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Signaling By FGFR2 ": {
+            "ID": "R-HSA-5654738 ",
+            "Genes": "HNRNPM,RBFOX2,POLR2D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001373733037266288,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Cytoplasmic Translation ": {
+            "ID": "GO:2000767 ",
+            "Genes": "SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017021266102889025,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Alternative mRNA Splicing, Via Spliceosome ": {
+            "ID": "GO:0000380 ",
+            "Genes": "RBM17,HNRNPM",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00022406816820398208,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Signaling By FGFR ": {
+            "ID": "R-HSA-190236 ",
+            "Genes": "HNRNPM,RBFOX2,POLR2D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00023265822015182004,
+            "Source": "Reactome_2022"
+        },
+        "U2-type Spliceosomal Complex ": {
+            "ID": "GO:0005684 ",
+            "Genes": "SNRPD1,CWC22,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000266079246909741,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Processing Of Intronless Pre-mRNAs ": {
+            "ID": "R-HSA-77595 ",
+            "Genes": "CSTF3,CSTF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003535487787187227,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Translation ": {
+            "ID": "GO:0045727 ",
+            "Genes": "KHDRBS1,SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004546678412522693,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "U2-type Prespliceosome Assembly ": {
+            "ID": "GO:1903241 ",
+            "Genes": "SNRPD1,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004695576526465923,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Nuclear-Transcribed mRNA Catabolic Process, Deadenylation-Dependent Decay ": {
+            "ID": "GO:1900151 ",
+            "Genes": "SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004695576526465923,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cytoplasmic Translation ": {
+            "ID": "GO:2000765 ",
+            "Genes": "SYNCRIP,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005118017005884158,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "U2 snRNP ": {
+            "ID": "GO:0005686 ",
+            "Genes": "SNRPD1,SNRPA1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005558250949695229,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "poly(A) Binding ": {
+            "ID": "GO:0008143 ",
+            "Genes": "KHDRBS1,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005558250949695229,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Poly-Pyrimidine Tract Binding ": {
+            "ID": "GO:0008187 ",
+            "Genes": "KHDRBS1,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005558250949695229,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Gene Expression ": {
+            "ID": "GO:0010467 ",
+            "Genes": "HNRNPL,SYNCRIP,HNRNPU,THOC2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007273133297536216,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Processing Of Capped Intronless Pre-mRNA ": {
+            "ID": "R-HSA-75067 ",
+            "Genes": "CSTF3,CSTF2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007496181542888011,
+            "Source": "Reactome_2022"
+        },
+        "Nucleic Acid Metabolic Process ": {
+            "ID": "GO:0090304 ",
+            "Genes": "RBFOX2,DDX1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008024678708939625,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "pre-mRNA Binding ": {
+            "ID": "GO:0036002 ",
+            "Genes": "HNRNPL,HNRNPU",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008024678708939625,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "BCKDHB,LDHA,TXN2,TRIM71,KIF4B,MUT,MKI67,RMI2,SHCBP1,BCAT1,MDH2,CYCS": {
+        "Oxidative Phosphorylation ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,MDH2,CYCS",
+            "Significant Score (Context)": "3.50",
+            "P-value (Enrichment)": 0.00020276702349047898,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Fatty Acid Metabolism ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,MDH2,BCKDHB",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00010099610269135403,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Pyruvate metabolism Homo sapiens ": {
+            "ID": "hsa00620 ",
+            "Genes": "LDHA,MDH2",
+            "Significant Score (Context)": "0.50",
+            "P-value (Enrichment)": 0.00025416386531107297,
+            "Source": "KEGG_2016"
+        },
+        "Amino Acid metabolism Mus musculus ": {
+            "ID": "N/A ",
+            "Genes": "LDHA,MDH2,BCAT1,MUT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.0173372606546822e-07,
+            "Source": "WikiPathways_2016"
+        },
+        "Propanoate metabolism Homo sapiens ": {
+            "ID": "hsa00640 ",
+            "Genes": "LDHA,BCKDHB,MUT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.104697819497437e-07,
+            "Source": "KEGG_2016"
+        },
+        "Cysteine and methionine metabolism ": {
+            "ID": "hsa00270 ",
+            "Genes": "LDHA,MDH2,BCAT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.3085331794581057e-06,
+            "Source": "KEGG_2016"
+        },
+        "Valine, leucine and isoleucine degradation Homo sapiens ": {
+            "ID": "hsa00280 ",
+            "Genes": "BCKDHB,BCAT1,MUT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8109961512523434e-06,
+            "Source": "KEGG_2016"
+        },
+        "Branched-Chain Amino Acid Metabolic Process ": {
+            "ID": "GO:0009081 ",
+            "Genes": "BCKDHB,BCAT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.450012056424365e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Metabolic pathways Homo sapiens ": {
+            "ID": "hsa01100 ",
+            "Genes": "LDHA,MDH2,BCKDHB,CYCS,BCAT1,MUT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.731288473938174e-05,
+            "Source": "KEGG_2016"
+        },
+        "Branched-chain Amino Acid Catabolism ": {
+            "ID": "R-HSA-70895 ",
+            "Genes": "BCKDHB,BCAT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.886279771921025e-05,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Neural Precursor Cell Proliferation ": {
+            "ID": "GO:2000177 ",
+            "Genes": "TRIM71,SHCBP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.572389207798609e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Citric Acid (TCA) Cycle And Respiratory Electron Transport ": {
+            "ID": "R-HSA-1428517 ",
+            "Genes": "LDHA,MDH2,CYCS",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001107686908813774,
+            "Source": "Reactome_2022"
+        },
+        "Glyoxylate and dicarboxylate metabolism Homo sapiens ": {
+            "ID": "hsa00630 ",
+            "Genes": "MDH2,MUT",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001236647340066097,
+            "Source": "KEGG_2016"
+        },
+        "Regulation Of Chromosome Segregation ": {
+            "ID": "GO:0051983 ",
+            "Genes": "RMI2,MKI67",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001236647340066097,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Detoxification Of Reactive Oxygen Species ": {
+            "ID": "R-HSA-3299685 ",
+            "Genes": "CYCS,TXN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001831680104570772,
+            "Source": "Reactome_2022"
+        },
+        "Fibroblast Growth Factor Receptor Signaling Pathway ": {
+            "ID": "GO:0008543 ",
+            "Genes": "TRIM71,SHCBP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002415360833479079,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glycolysis and Gluconeogenesis Mus musculus ": {
+            "ID": "WP157 ",
+            "Genes": "LDHA,MDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036658213136612,
+            "Source": "WikiPathways_2016"
+        },
+        "Glycolysis and Gluconeogenesis Homo sapiens ": {
+            "ID": "WP534 ",
+            "Genes": "LDHA,MDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003820541066945404,
+            "Source": "WikiPathways_2016"
+        },
+        "Cell Cycle G1/S Phase Transition ": {
+            "ID": "GO:0044843 ",
+            "Genes": "TRIM71,BCAT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00043035527752799174,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Pyruvate Metabolism And Citric Acid (TCA) Cycle ": {
+            "ID": "R-HSA-71406 ",
+            "Genes": "LDHA,MDH2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004641239039697884,
+            "Source": "Reactome_2022"
+        },
+        "Cellular Response To Fibroblast Growth Factor Stimulus ": {
+            "ID": "GO:0044344 ",
+            "Genes": "TRIM71,SHCBP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004814776145385075,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Metabolism ": {
+            "ID": "R-HSA-1430728 ",
+            "Genes": "LDHA,MDH2,BCKDHB,CYCS,BCAT1,TXN2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006141673844394659,
+            "Source": "Reactome_2022"
+        },
+        "G1/S Transition Of Mitotic Cell Cycle ": {
+            "ID": "GO:0000082 ",
+            "Genes": "TRIM71,BCAT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006315308572079307,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "UBE2M,KCTD10,HACE1,NAA60,UBE2E2,NAA15,CUL3,GLIS3,PSMD12,ZFAND3": {
+        "Ubiquitin-Like Protein Transferase Activity ": {
+            "ID": "GO:0019787 ",
+            "Genes": "HACE1,KCTD10,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.726562457682542e-08,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Antigen Processing: Ubiquitination And Proteasome Degradation ": {
+            "ID": "R-HSA-983168 ",
+            "Genes": "PSMD12,HACE1,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.9516721099745436e-07,
+            "Source": "Reactome_2022"
+        },
+        "Protein Modification By Small Protein Conjugation ": {
+            "ID": "GO:0032446 ",
+            "Genes": "HACE1,KCTD10,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.5419250236120374e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Class I MHC Mediated Antigen Processing And Presentation ": {
+            "ID": "R-HSA-983169 ",
+            "Genes": "PSMD12,HACE1,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 5.474623201829809e-07,
+            "Source": "Reactome_2022"
+        },
+        "Ubiquitin-Protein Transferase Activity ": {
+            "ID": "GO:0004842 ",
+            "Genes": "HACE1,KCTD10,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.379480914659077e-07,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "N-terminal Peptidyl-Methionine Acetylation ": {
+            "ID": "GO:0017196 ",
+            "Genes": "NAA60,NAA15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.71859981396871e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein K48-linked Ubiquitination ": {
+            "ID": "GO:0070936 ",
+            "Genes": "HACE1,CUL3,UBE2E2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.841001830223267e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Adaptive Immune System ": {
+            "ID": "R-HSA-1280218 ",
+            "Genes": "PSMD12,HACE1,CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.4100541596308461e-05,
+            "Source": "Reactome_2022"
+        },
+        "Peptidyl-Methionine Modification ": {
+            "ID": "GO:0018206 ",
+            "Genes": "NAA60,NAA15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.749845371523095e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "N-terminal Protein Amino Acid Modification ": {
+            "ID": "GO:0031365 ",
+            "Genes": "NAA60,NAA15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.749845371523095e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquitin-Dependent Protein Catabolic Process ": {
+            "ID": "GO:0006511 ",
+            "Genes": "PSMD12,HACE1,KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.146253234236727e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "N-terminal Protein Amino Acid Acetylation ": {
+            "ID": "GO:0006474 ",
+            "Genes": "NAA60,NAA15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.354311916028365e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Rho Protein Signal Transduction ": {
+            "ID": "GO:0035024 ",
+            "Genes": "KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.047775949307404e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquitin mediated proteolysis ": {
+            "ID": "hsa04120 ",
+            "Genes": "CUL3,UBE2E2,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.6427073387120595e-05,
+            "Source": "KEGG_2016"
+        },
+        "Notch Binding ": {
+            "ID": "GO:0005112 ",
+            "Genes": "KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.173695322587491e-05,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Protein Acetylation ": {
+            "ID": "GO:0006473 ",
+            "Genes": "NAA60,NAA15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.069521855500593e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Modification-Dependent Protein Catabolic Process ": {
+            "ID": "GO:0019941 ",
+            "Genes": "HACE1,KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.945547614747293e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Ras Protein Signal Transduction ": {
+            "ID": "GO:0046580 ",
+            "Genes": "KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001251535470990176,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Proteasomal Protein Catabolic Process ": {
+            "ID": "GO:0010498 ",
+            "Genes": "PSMD12,KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001488188143233327,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Polyubiquitination ": {
+            "ID": "GO:0000209 ",
+            "Genes": "HACE1,CUL3,UBE2E2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016113364990214826,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neddylation ": {
+            "ID": "R-HSA-8951664 ",
+            "Genes": "PSMD12,CUL3,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001854023355140706,
+            "Source": "Reactome_2022"
+        },
+        "Degradation Of DVL ": {
+            "ID": "R-HSA-4641258 ",
+            "Genes": "PSMD12,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00032944057318529184,
+            "Source": "Reactome_2022"
+        },
+        "NIK To Noncanonical NF-kB Signaling ": {
+            "ID": "R-HSA-5676590 ",
+            "Genes": "PSMD12,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00036641752551901487,
+            "Source": "Reactome_2022"
+        },
+        "Dectin-1 Mediated Noncanonical NF-kB Signaling ": {
+            "ID": "R-HSA-5607761 ",
+            "Genes": "PSMD12,UBE2M",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00040532855479229646,
+            "Source": "Reactome_2022"
+        },
+        "Positive Regulation Of Mitotic Cell Cycle Phase Transition ": {
+            "ID": "GO:1901992 ",
+            "Genes": "CUL3,UBE2E2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004323414002614042,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Proteasome-Mediated Ubiquitin-Dependent Protein Catabolic Process ": {
+            "ID": "GO:0043161 ",
+            "Genes": "PSMD12,KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004438730822253966,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of RAS By GAPs ": {
+            "ID": "R-HSA-5658442 ",
+            "Genes": "PSMD12,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046021034561651085,
+            "Source": "Reactome_2022"
+        },
+        "Regulation Of Rho Protein Signal Transduction ": {
+            "ID": "GO:0035023 ",
+            "Genes": "KCTD10,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005802192831152235,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Hedgehog On State ": {
+            "ID": "R-HSA-5632684 ",
+            "Genes": "PSMD12,CUL3",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007856794992100311,
+            "Source": "Reactome_2022"
+        }
+    },
+    "CYP11A1,DHCR7,ELOVL5": {
+        "Cholesterol Metabolic Process ": {
+            "ID": "GO:0008203 ",
+            "Genes": "CYP11A1,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.309310708503143e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Metabolism Of Lipids ": {
+            "ID": "R-HSA-556833 ",
+            "Genes": "ELOVL5,CYP11A1,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.88321751924866e-05,
+            "Source": "Reactome_2022"
+        },
+        "Metabolism Of Steroids ": {
+            "ID": "R-HSA-8957322 ",
+            "Genes": "CYP11A1,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00017354443810066556,
+            "Source": "Reactome_2022"
+        },
+        "mTORC1 Signaling ": {
+            "ID": "N/A ",
+            "Genes": "ELOVL5,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029653513283962846,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Estrogen Response Early ": {
+            "ID": "N/A ",
+            "Genes": "ELOVL5,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029653513283962846,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Estrogen Response Late ": {
+            "ID": "N/A ",
+            "Genes": "ELOVL5,DHCR7",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029653513283962846,
+            "Source": "MSigDB_Hallmark_2020"
+        },
+        "Glucocorticoid Biosynthetic Process ": {
+            "ID": "GO:0006704 ",
+            "Genes": "CYP11A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Elongation, Monounsaturated Fatty Acid ": {
+            "ID": "GO:0034625 ",
+            "Genes": "ELOVL5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Elongation, Polyunsaturated Fatty Acid ": {
+            "ID": "GO:0034626 ",
+            "Genes": "ELOVL5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Elongation, Saturated Fatty Acid ": {
+            "ID": "GO:0019367 ",
+            "Genes": "ELOVL5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Elongation, Unsaturated Fatty Acid ": {
+            "ID": "GO:0019368 ",
+            "Genes": "ELOVL5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Fatty Acid Elongase Activity ": {
+            "ID": "GO:0009922 ",
+            "Genes": "ELOVL5",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "CDCA7L,PSIP1,CDCA7": {
+        "mRNA 5'-Splice Site Recognition ": {
+            "ID": "GO:0000395 ",
+            "Genes": "PSIP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Supercoiled DNA Binding ": {
+            "ID": "GO:0097100 ",
+            "Genes": "PSIP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "APOBEC3G Mediated Resistance To HIV-1 ": {
+            "ID": "R-HSA-180689 ",
+            "Genes": "PSIP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "Reactome_2022"
+        }
+    },
+    "PHF14,ZNF618": {
+        "Positive Regulation Of Chromatin Binding ": {
+            "ID": "GO:0035563 ",
+            "Genes": "ZNF618",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Histone Reader Activity ": {
+            "ID": "GO:0140566 ",
+            "Genes": "PHF14",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Molecular_Function_2023"
+        },
+        "Regulation Of Chromatin Binding ": {
+            "ID": "GO:0035561 ",
+            "Genes": "ZNF618",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009997522177478497,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CBR4,ZNF407": {},
+    "KCNAB1,KCNQ5": {
+        "Voltage Gated Potassium Channels ": {
+            "ID": "R-HSA-1296072 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.514899612186688e-06,
+            "Source": "Reactome_2022"
+        },
+        "Voltage-Gated Potassium Channel Complex ": {
+            "ID": "GO:0008076 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.313986545409361e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Potassium Channel Complex ": {
+            "ID": "GO:0034705 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6199870135159992e-05,
+            "Source": "GO_Cellular_Component_2023"
+        },
+        "Potassium Channels ": {
+            "ID": "R-HSA-1296071 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.57549165107305e-05,
+            "Source": "Reactome_2022"
+        },
+        "Potassium Ion Transport ": {
+            "ID": "GO:0006813 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.6905011867510704e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neuronal System ": {
+            "ID": "R-HSA-112316 ",
+            "Genes": "KCNQ5,KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003715325264295599,
+            "Source": "Reactome_2022"
+        },
+        "Negative Regulation Of Potassium Ion Transmembrane Transporter Activity ": {
+            "ID": "GO:1901017 ",
+            "Genes": "KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Delayed Rectifier Potassium Channel Activity ": {
+            "ID": "GO:1902260 ",
+            "Genes": "KCNAB1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997988691311835,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "FDFT1,PDSS1": {
+        "Lipid Biosynthetic Process ": {
+            "ID": "GO:0008610 ",
+            "Genes": "PDSS1,FDFT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2424865305354247e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Terpenoid Metabolic Process ": {
+            "ID": "GO:0006721 ",
+            "Genes": "FDFT1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Ubiquinol Biosynthesis ": {
+            "ID": "R-HSA-2142789 ",
+            "Genes": "PDSS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "Reactome_2022"
+        },
+        "Isoprenoid Biosynthetic Process ": {
+            "ID": "GO:0008299 ",
+            "Genes": "PDSS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Isoprenoid Metabolic Process ": {
+            "ID": "GO:0006720 ",
+            "Genes": "PDSS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Prenyltransferase Activity ": {
+            "ID": "GO:0004659 ",
+            "Genes": "PDSS1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    },
+    "MIPEP,IMMP2L": {
+        "Mitochondrial Protein Processing ": {
+            "ID": "GO:0034982 ",
+            "Genes": "MIPEP,IMMP2L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.2498611195874508e-07,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Peptide Metabolic Process ": {
+            "ID": "GO:0006518 ",
+            "Genes": "MIPEP,IMMP2L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.699875995947906e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Protein Targeting To Mitochondrion ": {
+            "ID": "GO:0006626 ",
+            "Genes": "MIPEP,IMMP2L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.554872296725852e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Endopeptidase Activity ": {
+            "ID": "GO:0004175 ",
+            "Genes": "MIPEP,IMMP2L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002797300580006781,
+            "Source": "GO_Molecular_Function_2023"
+        }
+    }
+}

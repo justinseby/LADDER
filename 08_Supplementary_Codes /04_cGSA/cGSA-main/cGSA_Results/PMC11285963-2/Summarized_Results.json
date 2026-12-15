@@ -1,0 +1,40 @@
+{
+    "PMC11285963-2": [
+        {
+            "Phenotype": "ECM-receptor interaction",
+            "Genes": "B3GNT3,B3GNT7,COL14A1,COL17A1,EPHA2,ITGB4,ITGB6,LAD1,LAMB3,LAMC2,OGN,SDC1",
+            "Candidate": "B3GNT3,B3GNT7,COL17A1,EPHA2,FUT3,ITGB4,ITGB6,LAMB3,LAMC2,MMP7,OGN,PLEC,SDC1",
+            "Pathway": [
+                {
+                    "Enriched Term": "ECM-receptor interaction ",
+                    "Enriched Genes": "LAMB3,ITGB4,SDC1,LAMC2,ITGB6",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PPAR signaling pathway",
+            "Genes": "FABP4,HMGA1,LGALS3,LGALS4,MMP7,MUC1,MUC5AC,PDK4,PPARG,SERPINB5,SLC2A1",
+            "Candidate": "FABP4,HMGA1,LGALS3,LGALS4,MMP7,MUC1,MUC4,MUC5AC,PDK4,PPARG,SDC1,SERPINB5,SLC2A1,TFF1",
+            "Pathway": [
+                {
+                    "Enriched Term": "PPAR signaling pathway ",
+                    "Enriched Genes": "FABP4,PPARG",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine signaling pathway",
+            "Genes": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Candidate": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine signaling pathway ",
+                    "Enriched Genes": "CXCL12,CCL19,CXCL13",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "CDKN2C,NOSTRIN,ANG,DEF6,FBXL16,SLC26A3,DGKA,DTX2,HSPB1,SIGLEC1,VGLL3,SCIN,MT1G": [
+        {
+            "term": "Mineral absorption Homo sapiens hsa04978",
+            "p-value": 0.0004884058068615739,
+            "overlapping genes": "MT1G,SLC26A3",
+            "database": "KEGG_2016"
+        }
+    ],
+    "BLVRB,LDHD,ANPEP,COL25A1,PC,SELENBP1,ADHFE1,GSTO2,GGT7,ALDH4A1": [
+        {
+            "term": "Glutathione metabolism Homo sapiens hsa00480",
+            "p-value": 1.9636916511661936e-06,
+            "overlapping genes": "GGT7,GSTO2,ANPEP",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glutathione metabolism",
+            "p-value": 3.690415109656957e-06,
+            "overlapping genes": "GGT7,GSTO2,ANPEP",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pyruvate metabolism Homo sapiens hsa00620",
+            "p-value": 0.00017373245503849396,
+            "overlapping genes": "PC,LDHD",
+            "database": "KEGG_2016"
+        }
+    ],
+    "ESPN,DLG2,RAB27A,STXBP6,SYT1": [],
+    "SEPP1,FMO5,HSD17B6": [],
+    "ABHD14A,EHHADH": [],
+    "RILP,TRAPPC1": [],
+    "SEMA3F,SEMA4G": [
+        {
+            "term": "Axon guidance Homo sapiens hsa04360",
+            "p-value": 4.0005044152519945e-05,
+            "overlapping genes": "SEMA3F,SEMA4G",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Axon guidance",
+            "p-value": 8.055061451716536e-05,
+            "overlapping genes": "SEMA3F,SEMA4G",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "NCAPD3": [],
+    "SIRT4": [],
+    "C17orf59": [],
+    "AZGP1": []
+}

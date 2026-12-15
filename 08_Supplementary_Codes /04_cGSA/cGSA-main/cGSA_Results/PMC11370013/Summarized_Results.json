@@ -1,0 +1,28 @@
+{
+    "PMC11370013": [
+        {
+            "Phenotype": "IL-17 signaling pathway",
+            "Genes": "ALOX15B,EVX1,FOS,FOSB,FOXJ1,HOXA10,HOXA11,HOXA13,HOXA3,HOXA6,HOXA7,HOXA9,HOXB13,MAPK12,NR4A1,PGC,PRRX2,SIM2,SIX1,SP6,TRIB1",
+            "Candidate": "ALOX15B,EVX1,FOS,FOSB,FOXJ1,HOXA10,HOXA11,HOXA13,HOXA3,HOXA6,HOXA7,HOXA9,HOXB13,MAPK12,NR4A1,PGC,PRRX2,SIM2,SIX1,SP6,TRIB1",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "FOSB,FOS,MAPK12",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cell Cycle",
+            "Genes": "BIRC5,CDC6,CDKN2C,CDT1,ECT2,PKMYT1,RNASEH2A,TK1,TPX2",
+            "Candidate": "BIRC5,CDC6,CDKN2C,CDT1,ECT2,PKMYT1,RNASEH2A,TK1,TPX2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cell Cycle ",
+                    "Enriched Genes": "CDKN2C,CDC6,PKMYT1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        }
+    ]
+}

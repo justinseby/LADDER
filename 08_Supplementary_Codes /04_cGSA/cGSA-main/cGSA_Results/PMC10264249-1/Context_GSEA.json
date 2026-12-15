@@ -1,0 +1,102 @@
+{
+    "GNAI2,NFATC1,TNK2,RASAL1,SYK,TRIO,NLRC4,FCRL3,BRAF,DNM2,BAI2,OPRD1,PAK6,NFAT5,LYN,RABEP1,SH2B3,NR4A3,YWHAG,DYRK3,FAT1,SLC6A4,LCMT1,ULK2,GDPD1,SLC7A5,GAB1,ENOPH1,PPEF2,CSPG4,ARHGAP4,CDH9,FLRT2": {
+        "MORF ATF2 ": {
+            "ID": "N/A ",
+            "Genes": "NFAT5,TRIO,FLRT2,ULK2,SLC6A4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00019811699265794185,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF MAGEA9 ": {
+            "ID": "N/A ",
+            "Genes": "NFAT5,TRIO,FLRT2,ULK2,SLC6A4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006347452642045099,
+            "Source": "MSigDB_Computational"
+        },
+        "GNF2 LYN ": {
+            "ID": "N/A ",
+            "Genes": "LYN,SYK",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000903043260938429,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "MED12L,PDXK,OGG1,JMY,IPP,IKZF2,BRD1,ZNF512B,INO80,L3MBTL2,RTF1,KLF13,DNAJC9,PWWP2A,MB21D1,HIST1H2BB": {},
+    "PPA1,EMC1,METTL21A,COX19,ANKIB1,TOMM70A,PPAT,RCBTB1,RAB28,LARGE,APBB3,HUWE1,USP45,LRSAM1,RAB40B,EXT2": {},
+    "TSN,GTPBP4,DHX34,EXOSC7,PCBP3,CNOT2,TTBK2,GNL2,RPN1,CEBPZ": {
+        "MORF PRKDC ": {
+            "ID": "N/A ",
+            "Genes": "RPN1,CEBPZ,GNL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.641456980526665e-05,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF AATF ": {
+            "ID": "N/A ",
+            "Genes": "RPN1,CEBPZ,GNL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00012076257746739803,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF HDAC2 ": {
+            "ID": "N/A ",
+            "Genes": "RPN1,CEBPZ,GNL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00029344241030536774,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF BMI1 ": {
+            "ID": "N/A ",
+            "Genes": "PCBP3,RPN1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006963752277821239,
+            "Source": "MSigDB_Computational"
+        },
+        "MORF EIF4E ": {
+            "ID": "N/A ",
+            "Genes": "CEBPZ,GNL2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007673975284231675,
+            "Source": "MSigDB_Computational"
+        },
+        "MODULE 98 ": {
+            "ID": "N/A ",
+            "Genes": "CEBPZ,GNL2,TSN",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008153313306334484,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "PAX2,DACT2,SMAD3,MAN1A2,GPR63,BMPR1B,WNT5A": {},
+    "BSN,BET1L,RAB38,VPS33B": {
+        "TGFB UP.V1 DN ": {
+            "ID": "N/A ",
+            "Genes": "RAB38,BET1L",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005431486469978258,
+            "Source": "MSigDB_Oncogenic_Signatures"
+        }
+    },
+    "IVD,ACSL1,MRPL48": {
+        "MODULE 184 ": {
+            "ID": "N/A ",
+            "Genes": "ACSL1,IVD",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.084403864684326e-06,
+            "Source": "MSigDB_Computational"
+        },
+        "MODULE 221 ": {
+            "ID": "N/A ",
+            "Genes": "ACSL1,IVD",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.518791747577496e-06,
+            "Source": "MSigDB_Computational"
+        }
+    },
+    "MYBL2,ISY1": {},
+    "LCE1B": {},
+    "C6": {},
+    "ARSK": {},
+    "": {}
+}

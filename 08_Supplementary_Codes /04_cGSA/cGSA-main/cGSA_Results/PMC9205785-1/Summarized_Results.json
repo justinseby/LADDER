@@ -1,0 +1,28 @@
+{
+    "PMC9205785-1": [
+        {
+            "Phenotype": "Extracellular Matrix Organization",
+            "Genes": "ADAMTS3,BCHE,CA8,CASP14,CDSN,CHRND,CLEC3A,CLUL1,DRP2,DSG1,FERMT1,FOLR3,GDF6,GPC5,HAPLN1,HBG1,HES7,HHIP,HOXD13,HS6ST2,IBSP,IGFBP1,IL18RAP,IL36RN,KLK5,KRT14,KRT2,KRT73,KRT75,KRT77,KRT9,LBX1,LGALS7B,LOR,MATN3,MMP10,MMP7,MUC7,ORM1,PIP,RELN,SBSN,SCEL,SERPINA12,SERPINB2,SERPINB5,SERPINB7,SFRP5,SKOR1,SMR3B,TSPAN8,UPK3A,VGLL2,WNT16",
+            "Candidate": "ADAMTS3,BCHE,CA8,CASP14,CDSN,CHRND,CLEC3A,CLUL1,DRP2,DSG1,FERMT1,FOLR3,GDF6,GPC5,HAPLN1,HBG1,HES7,HHIP,HOXD13,HS6ST2,IBSP,IGFBP1,IL18RAP,IL36RN,KLK5,KRT14,KRT2,KRT73,KRT75,KRT77,KRT9,LBX1,LGALS7B,LOR,MATN3,MMP10,MMP7,MUC7,ORM1,PIP,RELN,SBSN,SCEL,SERPINA12,SERPINB2,SERPINB5,SERPINB7,SFRP5,SKOR1,SMR3B,TSPAN8,UPK3A,VGLL2,WNT16",
+            "Pathway": [
+                {
+                    "Enriched Term": "Extracellular Matrix Organization ",
+                    "Enriched Genes": "MMP7,ADAMTS3,IBSP,KLK5,MMP10,MATN3",
+                    "Database": "GO_Cellular_Component_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemokine-mediated signaling pathway",
+            "Genes": "ACKR2,AMPD1,CCL22,CCL27,CXCL11,MC4R,SSTR5,ST20-MTHFS,TAC1",
+            "Candidate": "ACKR2,AMPD1,CCL22,CCL27,CXCL11,IL6,MC4R,SSTR5,ST20-MTHFS,TAC1",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemokine-Mediated Signaling Pathway ",
+                    "Enriched Genes": "CXCL11,CCL22",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

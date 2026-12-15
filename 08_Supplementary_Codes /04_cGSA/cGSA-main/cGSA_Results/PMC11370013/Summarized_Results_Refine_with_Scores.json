@@ -1,0 +1,32 @@
+{
+    "PMC11370013": [
+        {
+            "Phenotype": "IL-17 signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ALOX15B,EVX1,FOS,FOSB,FOXJ1,HOXA10,HOXA11,HOXA13,HOXA3,HOXA6,HOXA7,HOXA9,HOXB13,MAPK12,NR4A1,PGC,PRRX2,SIM2,SIX1,SP6,TRIB1",
+            "Candidate": "ALOX15B,EVX1,FOS,FOSB,FOXJ1,HOXA10,HOXA11,HOXA13,HOXA3,HOXA6,HOXA7,HOXA9,HOXB13,MAPK12,NR4A1,PGC,PRRX2,SIM2,SIX1,SP6,TRIB1",
+            "Analysis": "The IL-17 signaling pathway is primarily involved in inflammatory and immune responses, which are critical components of the tumor immune microenvironment. IL-17 is known to play a role in promoting tumor progression by inducing pro-inflammatory cytokines, chemokines, and matrix metalloproteinases, which can contribute to tumor growth, angiogenesis, and metastasis. However, the direct involvement of the IL-17 signaling pathway in hepatocellular carcinoma (HCC) is not well-established, and there is limited evidence connecting the specific genes listed in the pathway to the tumor immune microenvironment in HCC. While some genes, such as FOS and MAPK12, are broadly associated with cellular signaling and immune responses, their specific roles in the context of super-enhancer-related genes and HCC remain unclear. Therefore, the pathway's relevance to the background topic is considered moderate, as it indirectly aligns with the immune-related aspects of the tumor microenvironment but lacks strong direct evidence or gene-specific associations.",
+            "Pathway": [
+                {
+                    "Enriched Term": "IL-17 signaling pathway ",
+                    "Enriched Genes": "FOSB,FOS,MAPK12",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cell Cycle",
+            "Significant": 6.0,
+            "Genes": "BIRC5,CDC6,CDKN2C,CDT1,ECT2,PKMYT1,RNASEH2A,TK1,TPX2",
+            "Candidate": "BIRC5,CDC6,CDKN2C,CDT1,ECT2,PKMYT1,RNASEH2A,TK1,TPX2",
+            "Analysis": "The \"Cell Cycle\" pathway is moderately relevant to the background topic, which focuses on the tumor immune microenvironment in hepatocellular carcinoma (HCC) through the analysis of super-enhancer-related genes (SERGs). The cell cycle is a fundamental biological process that regulates cell proliferation, and dysregulation of this pathway is a hallmark of cancer, including HCC. Aberrant expression of cell cycle-related genes can contribute to uncontrolled tumor growth and progression, which indirectly impacts the tumor immune microenvironment by altering the dynamics of immune cell infiltration and immune evasion mechanisms.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cell Cycle ",
+                    "Enriched Genes": "CDKN2C,CDC6,PKMYT1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        }
+    ]
+}

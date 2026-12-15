@@ -1,0 +1,79 @@
+{
+    "GRM4,CXCL12,FBXO24,SV2C,FZD8,GRM5": {
+        "G Protein-Coupled Glutamate Receptor Signaling Pathway ": {
+            "ID": "GO:0007216 ",
+            "Genes": "GRM5,GRM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.94329760563244e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Glutamate Receptor Signaling Pathway ": {
+            "ID": "GO:0007215 ",
+            "Genes": "GRM5,GRM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.4429068974856796e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Synaptic Transmission, Glutamatergic ": {
+            "ID": "GO:0051966 ",
+            "Genes": "GRM5,GRM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00011059129575543731,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Modulation Of Chemical Synaptic Transmission ": {
+            "ID": "GO:0050804 ",
+            "Genes": "GRM5,GRM4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000553719165407441,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "ETS2,TEX15,CBX6,SALL4,AEN": {},
+    "SH3BGRL2,MAOA,ALDH2,PRDX1,ASS1": {},
+    "DSCAM,COL6A5,AQP1,ELAVL2,ADAMTS9": {},
+    "S1PR1,GADD45B,SHB,IL23R": {
+        "Regulation Of NK T Cell Activation ": {
+            "ID": "GO:0051133 ",
+            "Genes": "IL23R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T-helper 17 Cell Lineage Commitment ": {
+            "ID": "GO:2000328 ",
+            "Genes": "IL23R",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009996772392850861,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CYP1B1,CEBPG,EXD1": {
+        "Negative Regulation Of DNA-binding Transcription Factor Activity ": {
+            "ID": "GO:0043433 ",
+            "Genes": "CEBPG,CYP1B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016458175008521891,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cytokine Production ": {
+            "ID": "GO:0001819 ",
+            "Genes": "CEBPG,CYP1B1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007575028287438703,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "DNAH8": {
+        "Cilium-Dependent Cell Motility ": {
+            "ID": "GO:0060285 ",
+            "Genes": "DNAH8",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009999772468562472,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CRX": {},
+    "G0S2": {},
+    "": {}
+}

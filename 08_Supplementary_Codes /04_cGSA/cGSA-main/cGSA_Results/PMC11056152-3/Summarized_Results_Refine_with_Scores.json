@@ -1,0 +1,32 @@
+{
+    "PMC11056152-3": [
+        {
+            "Phenotype": "Epithelial to Mesenchymal Transition",
+            "Significant": 6.0,
+            "Genes": "ABCA12,ADAMTS10,ADAMTSL4,ADAMTSL5,CARD14,CDH11,COL11A1,COL5A3,COL6A3,HSPG2,ITGA2,KLK5,LAMB1,NID2,RELN,THBS2,TNXB,TXNDC16,ZNF469",
+            "Candidate": "ABCA12,ADAMTS10,ADAMTSL4,ADAMTSL5,CARD14,CDH11,COL11A1,COL5A3,COL6A3,HSPG2,ITGA2,KLK5,LAMB1,NID2,RELN,THBS2,TNXB,TXNDC16,ZNF469",
+            "Analysis": "The Epithelial to Mesenchymal Transition (EMT) pathway is a critical biological process involved in tissue remodeling, wound healing, and embryonic development. It is also implicated in pathological conditions such as fibrosis and cancer metastasis. Williams\u2013Beuren Syndrome (WBS) is a genetic disorder characterized by cardiovascular abnormalities, including supravalvar aortic stenosis (SVAS), which is caused by elastin (ELN) haploinsufficiency. While the EMT pathway is not directly linked to WBS or SVAS in the absence of specific PubMed articles, it may have indirect relevance. EMT involves extracellular matrix (ECM) remodeling and changes in cell adhesion, processes that are also critical in vascular development and integrity. Several genes in the EMT pathway, such as COL11A1, COL6A3, and LAMB1, are associated with ECM components, which could potentially influence vascular structure and function. However, without direct evidence or specific genes in the pathway being strongly linked to WBS or SVAS, the relevance of this pathway to the background topic remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Epithelial Mesenchymal Transition ",
+                    "Enriched Genes": "ITGA2,COL5A3,COL11A1,CDH11,COL6A3,THBS2,NID2",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "inflammatory response",
+            "Significant": 6.0,
+            "Genes": "LIF,OSMR",
+            "Candidate": "HGF,LIF,OSMR",
+            "Analysis": "The inflammatory response pathway, involving genes LIF and OSMR, has a moderate relevance to the background topic of studying Williams\u2013Beuren Syndrome (WBS) through pathway analysis in the context of no Supravalvar aortic stenosis (SVAS). WBS is a multisystem genetic disorder often associated with cardiovascular abnormalities, including SVAS, and is linked to the deletion of genes in the 7q11.23 region. While the inflammatory response is not directly implicated in the etiology of WBS or SVAS, inflammation can play a secondary role in vascular remodeling and disease progression. For instance, cytokines and signaling molecules involved in inflammation may influence vascular smooth muscle cell behavior, which is relevant to SVAS pathology. However, without direct evidence or strong associations between the inflammatory response pathway and WBS in the current context, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Inflammatory Response ",
+                    "Enriched Genes": "LIF,OSMR",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

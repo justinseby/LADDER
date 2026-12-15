@@ -1,0 +1,102 @@
+{
+    "PMC11500312-6": [
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Significant": 7.5,
+            "Genes": "APBB1,BCL11A,DUSP1,FRMD6,GLI2,GLI3,HOXD13,IL17RA,ISL1,MAP3K7,MYOCD,NEDD9,NOTCH1,NR3C1,PELI2,PRDM2,RGMA,RNF165,SMAD2,SMAD3,SMAD9,SPOP,SSBP2,TCF12,TCF7L2,TEAD1,TNKS,TUBG2,USP2,USP34,ZNF512,ZNF516",
+            "Candidate": "APBB1,BCL11A,DUSP1,FRMD6,GLI2,GLI3,HOXD13,IL17RA,ISL1,MAP3K7,MYOCD,NEDD9,NOTCH1,NR3C1,PELI2,PRDM2,RGMA,RNF165,SMAD2,SMAD3,SMAD9,SPOP,SSBP2,TCF12,TCF7L2,TEAD1,TNKS,TUBG2,USP2,USP34,ZNF512,ZNF516",
+            "Analysis": "The TGF-beta signaling pathway is highly relevant to prostate cancer, particularly in the context of ERG fusion-positive and ERG fusion-negative subtypes. TGF-beta signaling is known to play a dual role in cancer, acting as a tumor suppressor in early stages and promoting tumor progression and metastasis in advanced stages. In prostate cancer, dysregulation of TGF-beta signaling has been implicated in epithelial-to-mesenchymal transition (EMT), a process critical for cancer metastasis. Genes such as SMAD2, SMAD3, and SMAD9, which are central mediators of TGF-beta signaling, are directly involved in transcriptional regulation of EMT-related genes. Additionally, NOTCH1 and MAP3K7, also present in the pathway, have been associated with prostate cancer progression and resistance to therapy. The presence of these genes in the pathway strengthens its relevance to the background topic. Furthermore, the TGF-beta pathway's role in modulating the tumor microenvironment, immune evasion, and angiogenesis further supports its importance in prostate cancer biology. While no direct evidence from PubMed articles is provided, the pathway's well-established roles in cancer biology and its involvement in processes critical to prostate cancer progression justify a high relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "TGF-beta signaling pathway ",
+                    "Enriched Genes": "SMAD2,SMAD3,SMAD9,RGMA",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Focal adhesion",
+            "Significant": 6.5,
+            "Genes": "ACTG2,ACTN1,CNN1,CTTNBP2,DAB1,FBLIM1,FBXL22,FBXO2,FERMT1,FLNA,FLNC,INPP5F,ITGA3,ITGB1,ITGB8,LAMB2,LMOD1,LUZP1,MYH11,MYLK,MYOZ3,NEBL,NPTN,PDLIM3,PRKD3,RAB8B,RAP1B,SH3PXD2A,SORBS1,SORBS2,SPEG,STXBP5,SVIL,SYNM,SYNPO2,TES,TGOLN2,TMOD1,TNS1,TPM1,VASP",
+            "Candidate": "ACTG2,ACTN1,CNN1,CTTNBP2,DAB1,FBLIM1,FBXL22,FBXO2,FERMT1,FLNA,FLNC,INPP5F,ITGA3,ITGB1,ITGB8,LAMB2,LMOD1,LUZP1,MYH11,MYLK,MYOZ3,NEBL,NPTN,PDLIM3,PRKD3,RAB8B,RAP1B,SH3PXD2A,SORBS1,SORBS2,SPEG,STXBP5,SVIL,SYNM,SYNPO2,TES,TGOLN2,TMOD1,TNS1,TPM1,VASP",
+            "Analysis": "Focal adhesion is a critical pathway involved in cell adhesion, migration, and communication with the extracellular matrix (ECM). These processes are highly relevant to cancer biology, including prostate cancer, as they influence tumor progression, metastasis, and the tumor microenvironment. In the context of prostate cancer, the distinction between ERG fusion-positive and ERG fusion-negative subtypes may involve differential regulation of cell adhesion and ECM interactions, which are central to the Focal adhesion pathway. Genes such as ITGA3, ITGB1, and ITGB8, which are part of this pathway, are known to play roles in integrin signaling and cell-ECM interactions, processes that are often dysregulated in cancer. Additionally, proteins like FLNA and FLNC contribute to cytoskeletal dynamics, which are essential for cell motility and invasion, key features of cancer metastasis. While no direct evidence from PubMed articles is provided, the pathway's general functions and its involvement in mechanisms relevant to prostate cancer justify a slightly above-moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Focal adhesion ",
+                    "Enriched Genes": "VASP,ITGB1,RAP1B,ITGA3,LAMB2,ACTN1,FLNA,ITGB8,FLNC,MYLK",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Calcium signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ANK2,ATP1B1,ATP1B3,ATP2B4,CACHD1,CACNA1C,CACNB2,CACNB4,CALM2,COG2,COG6,DSCAML1,HCN4,JPH2,KCNG1,KCNIP3,KCNQ3,KCNS1,MPDZ,NTN1,PDZRN4,PLCB1,PPP1CB,PPP1R3C,PPP3CB,PTGFRN,RAB34,RYR1,SLC8A1,TRPC1,TRPC4,TSPAN2",
+            "Candidate": "ANK2,ATP1B1,ATP1B3,ATP2B4,CACHD1,CACNA1C,CACNB2,CACNB4,CALM2,COG2,COG6,DSCAML1,HCN4,JPH2,KCNG1,KCNIP3,KCNQ3,KCNS1,MPDZ,NTN1,PDZRN4,PLCB1,PPP1CB,PPP1R3C,PPP3CB,PTGFRN,RAB34,RYR1,SLC8A1,TRPC1,TRPC4,TSPAN2",
+            "Analysis": "The Calcium signaling pathway plays a critical role in various cellular processes, including cell proliferation, apoptosis, and signal transduction. In the context of prostate cancer, calcium signaling has been implicated in tumor progression and metastasis, as calcium ions regulate key pathways involved in cancer cell survival and motility. However, the direct association between the Calcium signaling pathway and the ERG fusion-positive or ERG fusion-negative prostate cancer subtypes is not well-established. While some genes in the pathway, such as CACNA1C and RYR1, are known to influence calcium dynamics, their specific roles in prostate cancer remain unclear. Given the lack of direct evidence and the moderate relevance of calcium signaling to general cancer mechanisms, the pathway is assigned a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Calcium signaling pathway ",
+                    "Enriched Genes": "RYR1,PPP3CB,ATP2B4,CACNA1C,PLCB1,CALM2,SLC8A1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Spliceosome",
+            "Significant": 6.0,
+            "Genes": "ASB2,CIR1,CWC22,CWC27,CWF19L2,DDX24,DIS3,DIS3L,DNTTIP2,FMN2,FTO,PLRG1,PRPF8,RPRD1A,SF3A3,SLU7,WBP4,WDR36,ZC3H13,ZMYND11",
+            "Candidate": "ASB2,CIR1,CWC22,CWC27,CWF19L2,DDX24,DIS3,DIS3L,DNTTIP2,FMN2,FTO,PLRG1,PRPF8,RPRD1A,SF3A3,SLU7,WBP4,WDR36,ZC3H13,ZMYND11",
+            "Analysis": "The spliceosome pathway is primarily involved in pre-mRNA splicing, a critical process in gene expression regulation. In the context of prostate cancer, particularly in distinguishing ERG fusion-negative and ERG fusion-positive pathways, alternative splicing has been implicated in cancer progression and the generation of oncogenic variants. However, there is no direct evidence provided here linking the spliceosome pathway or its specific genes to prostate cancer mechanisms. The relevance of this pathway to the background topic is therefore considered moderate, as alternative splicing is a general mechanism that could indirectly influence cancer-related processes, but no specific associations or strong evidence are available to elevate its significance further.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Spliceosome ",
+                    "Enriched Genes": "SF3A3,PLRG1,PRPF8,SLU7",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Ras signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ABI2,ADCY5,ADRA1A,AKAP11,DOCK1,GAB1,GNAL,GNAO1,GNB5,GPR161,LPAR1,MRAS,PDE4D,PRKAR1A,PTGER3,RASD2,RGS12,SOS2,TMTC1",
+            "Candidate": "ABI2,ADCY5,ADRA1A,AKAP11,DOCK1,GAB1,GNAL,GNAO1,GNB5,GPR161,LPAR1,MRAS,PDE4D,PRKAR1A,PTGER3,RASD2,RGS12,SOS2,TMTC1",
+            "Analysis": "The Ras signaling pathway is a critical pathway involved in various cellular processes, including cell proliferation, differentiation, and survival. In the context of prostate cancer, Ras signaling has been implicated in tumorigenesis and progression, particularly through its role in modulating androgen receptor signaling and other pathways relevant to cancer biology. However, the direct association between the Ras signaling pathway and the ERG fusion-positive or ERG fusion-negative prostate cancer subtypes is not strongly established. While some genes in the pathway, such as SOS2 and MRAS, are known to play roles in Ras-mediated signaling and may indirectly influence prostate cancer mechanisms, there is no direct evidence linking the pathway to the specific gene module 4 identified in the study. Therefore, the relevance of the Ras signaling pathway to the background topic is considered moderate, reflecting its general importance in cancer biology but lacking specific evidence for direct involvement in the described prostate cancer subtypes.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Ras signaling pathway ",
+                    "Enriched Genes": "MRAS,GAB1,GNB5,SOS2",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Glycolytic process",
+            "Significant": 6.0,
+            "Genes": "ACOX2,ACSS3,ALDH9A1,ANXA6,CAPN6,CAST,CYP20A1,CYP7B1,GPX3,GYG1,HADHA,LDHB,PECR,PGM1,PGM5,SOD3,SUCLG1,ZAK",
+            "Candidate": "ACOX2,ACSS3,ALDH9A1,ANXA6,CAPN6,CAST,CYP20A1,CYP7B1,GPX3,GYG1,HADHA,LDHB,PECR,PGM1,PGM5,SOD3,SUCLG1,ZAK",
+            "Analysis": "The glycolytic process is a fundamental metabolic pathway involved in the breakdown of glucose to produce energy in the form of ATP. While glycolysis is not directly implicated in the specific mechanisms of ERG fusion-positive or ERG fusion-negative prostate cancer, metabolic reprogramming, including alterations in glycolysis, is a hallmark of cancer cells. Prostate cancer cells often exhibit changes in energy metabolism to support rapid proliferation and survival under hypoxic conditions. However, the genes listed in the pathway, such as ACOX2, ACSS3, and LDHB, are not directly known to be associated with prostate cancer or ERG fusion status. Without direct evidence or strong functional associations, the relevance of the glycolytic process to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Glycolysis / Gluconeogenesis ",
+                    "Enriched Genes": "LDHB,PGM1,ALDH9A1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Wnt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "C10orf25,CELSR2,DAZAP2,DCHS1,DCHS2,FAT3,FZD10,PCSK9,PRICKLE2,ROR1,ROR2,VANGL2,WLS,WNT5B,ZDHHC15,ZNF391",
+            "Candidate": "C10orf25,CELSR2,DAZAP2,DCHS1,DCHS2,FAT3,FZD10,PCSK9,PRICKLE2,ROR1,ROR2,VANGL2,WLS,WNT5B,ZDHHC15,ZNF391",
+            "Analysis": "The Wnt signaling pathway is a critical regulator of various cellular processes, including cell proliferation, differentiation, and migration, which are often dysregulated in cancer, including prostate cancer. While no specific PubMed articles were provided to directly link this pathway to the background topic of ERG fusion-positive and ERG fusion-negative prostate cancer, the Wnt pathway has been implicated in prostate cancer progression and metastasis in general. Dysregulation of Wnt signaling can lead to aberrant activation of \u03b2-catenin, which is known to promote tumorigenesis in prostate cancer. Additionally, some genes in the pathway, such as FZD10 and WNT5B, have been associated with cancer-related processes, although their specific roles in ERG fusion-positive or -negative prostate cancer remain unclear. Given the indirect relevance of the Wnt signaling pathway to the background topic, a moderate relevance score is assigned.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Wnt signaling pathway ",
+                    "Enriched Genes": "VANGL2,WNT5B,PRICKLE2,ROR1,FZD10,ROR2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        }
+    ]
+}

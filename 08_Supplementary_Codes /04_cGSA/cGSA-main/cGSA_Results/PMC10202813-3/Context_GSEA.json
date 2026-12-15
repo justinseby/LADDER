@@ -1,0 +1,456 @@
+{
+    "GBP1,HERC5,IFIT2,CHI3L1,ISG15,MX1,IFIT3,OAS3,DDX60,OASL,IFIT1": {
+        "Response To Type I Interferon ": {
+            "ID": "GO:0034340 ",
+            "Genes": "MX1,ISG15,IFIT1",
+            "Significant Score (Context)": "8.25",
+            "P-value (Enrichment)": 1.0376182555940051e-08,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Defense Response To Virus ": {
+            "ID": "GO:0051607 ",
+            "Genes": "OAS3,MX1,ISG15,IFIT1,DDX60,IFIT3,IFIT2,OASL",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 8.822550227917701e-15,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Type I Interferon-Mediated Signaling Pathway ": {
+            "ID": "GO:0060338 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.00014385734571119708,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cellular Response To Cytokine Stimulus ": {
+            "ID": "GO:0071345 ",
+            "Genes": "CHI3L1,IFIT1,GBP1",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 0.000544487568184882,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Type I Interferon Production ": {
+            "ID": "GO:0032481 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.0005441932684144313,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Defense Response To Symbiont ": {
+            "ID": "GO:0140546 ",
+            "Genes": "OAS3,MX1,ISG15,IFIT1,DDX60,IFIT3,IFIT2,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.2022039442809008e-15,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Viral Genome Replication ": {
+            "ID": "GO:0045071 ",
+            "Genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.9134880502169e-11,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Viral Process ": {
+            "ID": "GO:0048525 ",
+            "Genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.0165924492461511e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Viral Genome Replication ": {
+            "ID": "GO:0045069 ",
+            "Genes": "OAS3,MX1,ISG15,IFIT1,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.6478400058859694e-10,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Antiviral Innate Immune Response ": {
+            "ID": "GO:0140374 ",
+            "Genes": "MX1,IFIT1,IFIT3,IFIT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 7.984199386562024e-09,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Ribonuclease Activity ": {
+            "ID": "GO:0060700 ",
+            "Genes": "OAS3,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7474478975315667e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Interleukin-27-Mediated Signaling Pathway ": {
+            "ID": "GO:0070106 ",
+            "Genes": "MX1,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.7474478975315667e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Nuclease Activity ": {
+            "ID": "GO:0032069 ",
+            "Genes": "OAS3,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.119955371667932e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of RIG-I Signaling Pathway ": {
+            "ID": "GO:1900246 ",
+            "Genes": "DDX60,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.87909375255386e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Type I Interferon-Mediated Signaling Pathway ": {
+            "ID": "GO:0060339 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.8762512286659284e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Cytokine ": {
+            "ID": "GO:0034097 ",
+            "Genes": "MX1,CHI3L1,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.791010722161929e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of RIG-I Signaling Pathway ": {
+            "ID": "GO:0039535 ",
+            "Genes": "DDX60,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.187352980469567e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Defense Response To Bacterium ": {
+            "ID": "GO:0042742 ",
+            "Genes": "OAS3,ISG15,GBP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016243239077689544,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Interferon-Beta Production ": {
+            "ID": "GO:0032728 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0001714937660463913,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Pattern Recognition Receptor Signaling Pathway ": {
+            "ID": "GO:0062208 ",
+            "Genes": "DDX60,OASL",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000201528095808739,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Interferon-Beta Production ": {
+            "ID": "GO:0032648 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000332063883264561,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Innate Immune Response ": {
+            "ID": "GO:0045824 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00035922676978951407,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Cytokine-Mediated Signaling Pathway ": {
+            "ID": "GO:0001960 ",
+            "Genes": "OAS3,ISG15",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00046255538662928324,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Protein Binding ": {
+            "ID": "GO:0032091 ",
+            "Genes": "IFIT1,IFIT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006693872237504711,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Response To Interleukin-1 ": {
+            "ID": "GO:0070555 ",
+            "Genes": "CHI3L1,GBP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009576257501889189,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Negative Regulation Of Binding ": {
+            "ID": "GO:0051100 ",
+            "Genes": "IFIT1,IFIT2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0009801323593554442,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "FMO1,ALDH1A3,ALDH1A1": {
+        "Retinoid Metabolic Process ": {
+            "ID": "GO:0001523 ",
+            "Genes": "ALDH1A3,ALDH1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.1685043230960355e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Gamma-Aminobutyric Acid Metabolic Process ": {
+            "ID": "GO:0009448 ",
+            "Genes": "ALDH1A1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Sulfur Amino Acid Catabolic Process ": {
+            "ID": "GO:0000098 ",
+            "Genes": "FMO1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "LHX9,DLX2,ID2": {
+        "Negative Regulation Of DNA-templated Transcription ": {
+            "ID": "GO:0045892 ",
+            "Genes": "DLX2,ID2,LHX9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013423264673025043,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Neuron Differentiation ": {
+            "ID": "GO:0030182 ",
+            "Genes": "ID2,LHX9",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002219013641168065,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cell Differentiation ": {
+            "ID": "GO:0045595 ",
+            "Genes": "DLX2,ID2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0002761553041234095,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Differentiation ": {
+            "ID": "GO:0045597 ",
+            "Genes": "DLX2,ID2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005929519411515202,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "His-Purkinje System Development ": {
+            "ID": "GO:0003164 ",
+            "Genes": "ID2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007498314718703743,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Locomotor Rhythm ": {
+            "ID": "GO:0045475 ",
+            "Genes": "ID2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008997538788767587,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CASP14,BTN3A2,BTN3A3": {
+        "T Cell Mediated Immunity ": {
+            "ID": "GO:0002456 ",
+            "Genes": "BTN3A3,BTN3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.84821068744046e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Adaptive Immune Response Based On Somatic Recombination Of Immune Receptors Built From Immunoglobulin Superfamily Domains ": {
+            "ID": "GO:0002460 ",
+            "Genes": "BTN3A3,BTN3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.792250913340651e-06,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "T Cell Receptor Signaling Pathway ": {
+            "ID": "GO:0050852 ",
+            "Genes": "BTN3A3,BTN3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 6.676774316612702e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Antigen Receptor-Mediated Signaling Pathway ": {
+            "ID": "GO:0050851 ",
+            "Genes": "BTN3A3,BTN3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00013307839201618518,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Cytokine Production ": {
+            "ID": "GO:0001817 ",
+            "Genes": "BTN3A3,BTN3A2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00020677455407598996,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "GDNF,CD86": {
+        "Positive Regulation Of Animal Organ Morphogenesis ": {
+            "ID": "GO:0110110 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Morphogenesis Of A Branching Structure ": {
+            "ID": "GO:0060688 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cell Population Proliferation ": {
+            "ID": "GO:0008284 ",
+            "Genes": "CD86,GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005820287024554536,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Catecholamine Secretion ": {
+            "ID": "GO:0033605 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Enteric Nervous System Development ": {
+            "ID": "GO:0048484 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.000599909243874975,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of Dopamine Uptake Involved In Synaptic Transmission ": {
+            "ID": "GO:0051584 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Regulation Of T-helper 2 Cell Differentiation ": {
+            "ID": "GO:0045628 ",
+            "Genes": "CD86",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Epithelial Tube Formation ": {
+            "ID": "GO:1905278 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006998773712248138,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "CD40 Signaling Pathway ": {
+            "ID": "GO:0023035 ",
+            "Genes": "CD86",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Commissural Neuron Axon Guidance ": {
+            "ID": "GO:0071679 ",
+            "Genes": "GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Positive Regulation Of Cellular Process ": {
+            "ID": "GO:0048522 ",
+            "Genes": "CD86,GDNF",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008806282507761117,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CMPK2,C1QB": {
+        "Humoral Immune Response Mediated By Circulating Immunoglobulin ": {
+            "ID": "GO:0002455 ",
+            "Genes": "C1QB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Cell Junction Disassembly ": {
+            "ID": "GO:0150146 ",
+            "Genes": "C1QB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0004999362185987752,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Synapse Pruning ": {
+            "ID": "GO:0098883 ",
+            "Genes": "C1QB",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0007998405838081707,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CHRNG,CHRNB4": {
+        "Anterograde Trans-Synaptic Signaling ": {
+            "ID": "GO:0098916 ",
+            "Genes": "CHRNB4,CHRNG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 9.850592779948979e-05,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Chemical Synaptic Transmission ": {
+            "ID": "GO:0007268 ",
+            "Genes": "CHRNB4,CHRNG",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00018564274798258055,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "TULP1": {
+        "Detection Of Light Stimulus Involved In Sensory Perception ": {
+            "ID": "GO:0050962 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Detection Of Light Stimulus Involved In Visual Perception ": {
+            "ID": "GO:0050908 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005499852259717758,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Eye Photoreceptor Cell Differentiation ": {
+            "ID": "GO:0001754 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0005999842544083076,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Eye Photoreceptor Cell Development ": {
+            "ID": "GO:0042462 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006499833083207112,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Photoreceptor Cell Development ": {
+            "ID": "GO:0042461 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0006999823856154149,
+            "Source": "GO_Biological_Process_2023"
+        },
+        "Detection Of Visible Light ": {
+            "ID": "GO:0009584 ",
+            "Genes": "TULP1",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0008499797390404818,
+            "Source": "GO_Biological_Process_2023"
+        }
+    },
+    "CCDC114": {},
+    "UCN2": {},
+    "COMP": {},
+    "": {}
+}

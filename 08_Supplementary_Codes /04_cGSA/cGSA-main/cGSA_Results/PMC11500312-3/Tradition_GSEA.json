@@ -1,0 +1,200 @@
+{
+    "CMBL,RDH5,ALDH2,WFS1,PRPS2,CYP2U1,ALDH3A2,C2orf43,ADH1C,CYB5R2,CYP1B1,ATAD1,GALM,PYGL,BDH2": [
+        {
+            "term": "Metabolic pathways Homo sapiens hsa01100",
+            "p-value": 4.651768687737283e-08,
+            "overlapping genes": "PRPS2,ALDH3A2,BDH2,ADH1C,CYP2U1,ALDH2,GALM,PYGL,CMBL",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycolysis / Gluconeogenesis Homo sapiens hsa00010",
+            "p-value": 1.526691604694605e-07,
+            "overlapping genes": "ALDH3A2,ADH1C,ALDH2,GALM",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Tryptophan metabolism Homo sapiens hsa00380",
+            "p-value": 3.3160919751159305e-06,
+            "overlapping genes": "ALDH3A2,ALDH2,CYP1B1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid degradation Homo sapiens hsa00071",
+            "p-value": 4.4371893792277165e-06,
+            "overlapping genes": "ALDH3A2,ADH1C,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Tryptophan metabolism",
+            "p-value": 5.784335087745088e-06,
+            "overlapping genes": "ALDH3A2,ALDH2,CYP1B1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glycolysis / Gluconeogenesis",
+            "p-value": 1.588461919798428e-05,
+            "overlapping genes": "ALDH3A2,ALDH2,GALM",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Histidine metabolism",
+            "p-value": 0.00014352676264691865,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Histidine metabolism Homo sapiens hsa00340",
+            "p-value": 0.00014352676264691865,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Ascorbate and aldarate metabolism",
+            "p-value": 0.00018229184189191621,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Ascorbate and aldarate metabolism Homo sapiens hsa00053",
+            "p-value": 0.00018229184189191621,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "beta-Alanine metabolism Homo sapiens hsa00410",
+            "p-value": 0.00024108009623731251,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "beta-Alanine metabolism",
+            "p-value": 0.00025704084175112637,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pentose and glucuronate interconversions Homo sapiens hsa00040",
+            "p-value": 0.0003259186256199044,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Pyruvate metabolism",
+            "p-value": 0.0003633691227089321,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Pyruvate metabolism Homo sapiens hsa00620",
+            "p-value": 0.00040282030348904685,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Valine, leucine and isoleucine degradation Homo sapiens hsa00280",
+            "p-value": 0.0005805264461589512,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Fatty acid degradation",
+            "p-value": 0.0006299020654549659,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arginine and proline metabolism",
+            "p-value": 0.0006299020654549659,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Arginine and proline metabolism Homo sapiens hsa00330",
+            "p-value": 0.0006299020654549659,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Lysine degradation Homo sapiens hsa00310",
+            "p-value": 0.0006812468428374356,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Valine, leucine and isoleucine degradation",
+            "p-value": 0.0007898229967825743,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Lysine degradation",
+            "p-value": 0.0008763853887510972,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Glycerolipid metabolism Homo sapiens hsa00561",
+            "p-value": 0.0008763853887510972,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Glycerolipid metabolism",
+            "p-value": 0.0009365269021087002,
+            "overlapping genes": "ALDH3A2,ALDH2",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "GLIPR2,SOCS2,SEMA3E,MMP28,CD36,IGF1,HHIPL2,EFHD2,ITM2C,ITPK1,DISP1": [],
+    "SYNGR1,SLC1A3,GPM6B,JAM3,RYR2,DLGAP1,EEF2K,LPHN2,CALM1": [
+        {
+            "term": "Oxytocin signaling pathway",
+            "p-value": 3.634976024093082e-05,
+            "overlapping genes": "RYR2,EEF2K,CALM1",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Oxytocin signaling pathway Homo sapiens hsa04921",
+            "p-value": 3.924054320624836e-05,
+            "overlapping genes": "RYR2,EEF2K,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian entrainment Homo sapiens hsa04713",
+            "p-value": 0.0007864571801133145,
+            "overlapping genes": "RYR2,CALM1",
+            "database": "KEGG_2016"
+        },
+        {
+            "term": "Circadian entrainment",
+            "p-value": 0.0008536491010186947,
+            "overlapping genes": "RYR2,CALM1",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "EAF2,CDK6,FOXN1,MME": [],
+    "PTEN,YBX2,PLAG1": [],
+    "IL17RE,IKBKE,TNFRSF19": [
+        {
+            "term": "IL-17 signaling pathway",
+            "p-value": 6.124306026562043e-05,
+            "overlapping genes": "IL17RE,IKBKE",
+            "database": "KEGG_2019_Mouse"
+        },
+        {
+            "term": "Cytokine-cytokine receptor interaction",
+            "p-value": 0.0006311439554291481,
+            "overlapping genes": "TNFRSF19,IL17RE",
+            "database": "KEGG_2019_Mouse"
+        }
+    ],
+    "RASSF6,MST4": [],
+    "AGPAT1,METTL7A": [],
+    "CPEB3,BTG3": [],
+    "CHMP1A": [],
+    "TMEM107": [],
+    "ALAD": [],
+    "HPS1": [],
+    "ANXA4": [],
+    "": []
+}

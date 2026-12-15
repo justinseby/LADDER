@@ -1,0 +1,51 @@
+{
+    "ZNF467,MYT1,SOX4,EN2,NKX6-1,INSM1,RCC2,DLX1,BEND3,PTK6,PAX1,DLL3,NKX2-2,PRAME,TP53INP1": {
+        "Maturity onset diabetes of the young ": {
+            "ID": "hsa04950 ",
+            "Genes": "NKX6-1,NKX2-2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00016886178864621807,
+            "Source": "KEGG_2016"
+        }
+    },
+    "DIRAS2,ALOX15,PLXNB3,SRCIN1,CACNA1D,GRIN3A,PPP3R2,APBA2,CDR2L,RGS10": {
+        "Amphetamine addiction ": {
+            "ID": "hsa05031 ",
+            "Genes": "GRIN3A,PPP3R2,CACNA1D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.239876739569354e-06,
+            "Source": "KEGG_2016"
+        },
+        "Glutamatergic synapse ": {
+            "ID": "N/A ",
+            "Genes": "GRIN3A,PPP3R2,CACNA1D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 2.1021319019149436e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Renin secretion ": {
+            "ID": "hsa04924 ",
+            "Genes": "PPP3R2,CACNA1D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00044616894757922194,
+            "Source": "KEGG_2016"
+        }
+    },
+    "THEG,NUP210": {},
+    "NVL,REXO2": {
+        "Ribosome biogenesis in eukaryotes ": {
+            "ID": "hsa03008 ",
+            "Genes": "NVL,REXO2",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.957988173794021e-05,
+            "Source": "KEGG_2016"
+        }
+    },
+    "UBE2E3,TMEM45B": {},
+    "OTP,FOXB2": {},
+    "LMNB1": {},
+    "F5": {},
+    "LPCAT1": {},
+    "VAX1": {},
+    "": {}
+}

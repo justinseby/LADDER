@@ -1,0 +1,64 @@
+{
+    "PMC10761883-1": [
+        {
+            "Phenotype": "Regulation of Angiogenesis",
+            "Genes": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Candidate": "CALB2,CDKN1A,CRYAB,FOS,GFRA1,HSPB6,JUN,KRT19,LYZ,NR4A3,NRG1,PGF,PGR,RET,VEGFA",
+            "Pathway": [
+                {
+                    "Enriched Term": "Regulation Of Angiogenesis ",
+                    "Enriched Genes": "HSPB6,NRG1,PGF,VEGFA",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cellular Response to Hypoxia",
+            "Genes": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Candidate": "BNIP3,ENO2,LDHA,NDRG1,NDUFA4L2,PGK1,SLC1A2,SLC2A1,SLC7A8,TUBA4A,TXNIP",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Hypoxia ",
+                    "Enriched Genes": "BNIP3,PGK1,NDRG1",
+                    "Database": "GO_Molecular_Function_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cholesterol Metabolic Process",
+            "Genes": "CYP1A1,CYP4V2,CYP51A1,DBI,DHCR7,FDPS,HMGCR,MSMO1,SCD,SQLE",
+            "Candidate": "CYP1A1,CYP51A1,DBI,DHCR7,FDPS,HMGCR,IDI1,MSMO1,SCD,SQLE",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cholesterol Metabolic Process ",
+                    "Enriched Genes": "SQLE,CYP51A1,MSMO1,HMGCR,DHCR7",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Positive Regulation of Angiogenesis",
+            "Genes": "ANGPTL4,DKK1,HK2,NR3C2,PPARG,SERPINE1,SFRP2,TRIB3,ZNF467",
+            "Candidate": "ANGPTL4,DKK1,FOS,HK2,JUN,PPARG,SERPINE1,SFRP2,TRIB3",
+            "Pathway": [
+                {
+                    "Enriched Term": "Positive Regulation Of Angiogenesis ",
+                    "Enriched Genes": "SFRP2,SERPINE1,ANGPTL4,HK2",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Nerve Growth Factor Signaling Pathway",
+            "Genes": "NGF,SORCS2",
+            "Candidate": "NGF,SORCS2",
+            "Pathway": [
+                {
+                    "Enriched Term": "Nerve Growth Factor Signaling Pathway ",
+                    "Enriched Genes": "NGF",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

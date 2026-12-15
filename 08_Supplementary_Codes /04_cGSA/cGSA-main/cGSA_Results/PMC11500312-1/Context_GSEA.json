@@ -1,0 +1,107 @@
+{
+    "TERT,BIRC5,MELK,CDC25C,PTTG1,CDCA5,AURKB,CHTF18,CDKN3,MYBL2,FOXM1,EZH2,UBE2C,SKA3,PLK1,CCNA2,KIF4A,PBK,RRM2": {
+        "Cell cycle ": {
+            "ID": "N/A ",
+            "Genes": "CCNA2,PTTG1,PLK1,CDC25C",
+            "Significant Score (Context)": "9.25",
+            "P-value (Enrichment)": 4.915185489397692e-06,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Cellular senescence ": {
+            "ID": "N/A ",
+            "Genes": "CCNA2,MYBL2,FOXM1",
+            "Significant Score (Context)": "8.50",
+            "P-value (Enrichment)": 0.0006765258615787958,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Oocyte meiosis ": {
+            "ID": "N/A ",
+            "Genes": "PTTG1,PLK1,CDC25C",
+            "Significant Score (Context)": "2.50",
+            "P-value (Enrichment)": 0.00017214160102457053,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Progesterone-mediated oocyte maturation ": {
+            "ID": "N/A ",
+            "Genes": "CCNA2,PLK1,CDC25C",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 8.104295474585264e-05,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "HIST1H3J,HIST1H4B,HIST1H4D,HIST1H4E,CENPM,HIST3H2A,KAT2A,CENPA,HJURP,HIST3H2BB,HIST1H2AM": {
+        "Systemic lupus erythematosus ": {
+            "ID": "hsa05322 ",
+            "Genes": "HIST1H2AM,HIST3H2A,HIST1H4B,HIST1H3J,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.7599135177849354e-13,
+            "Source": "KEGG_2016"
+        },
+        "Alcoholism Homo sapiens ": {
+            "ID": "hsa05034 ",
+            "Genes": "HIST1H2AM,HIST3H2A,HIST1H4B,HIST1H3J,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 1.308796751614081e-12,
+            "Source": "KEGG_2016"
+        },
+        "Viral carcinogenesis ": {
+            "ID": "hsa05203 ",
+            "Genes": "KAT2A,HIST1H4B,HIST3H2BB,HIST1H4D,HIST1H4E",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 4.734530966541693e-08,
+            "Source": "KEGG_2016"
+        },
+        "Alcoholism ": {
+            "ID": "N/A ",
+            "Genes": "HIST3H2A,HIST1H4B,HIST1H4D",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.00015095012783525785,
+            "Source": "KEGG_2019_Mouse"
+        }
+    },
+    "ASPN,PDIA2,THBS4,COMP": {
+        "Focal adhesion ": {
+            "ID": "N/A ",
+            "Genes": "COMP,THBS4",
+            "Significant Score (Context)": "7.50",
+            "P-value (Enrichment)": 0.0005833090926591922,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "ECM-receptor interaction ": {
+            "ID": "hsa04512 ",
+            "Genes": "COMP,THBS4",
+            "Significant Score (Context)": "6.50",
+            "P-value (Enrichment)": 9.910029218076973e-05,
+            "Source": "KEGG_2016"
+        },
+        "Malaria ": {
+            "ID": "N/A ",
+            "Genes": "COMP,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5169529965184864e-05,
+            "Source": "KEGG_2019_Mouse"
+        },
+        "Malaria Homo sapiens ": {
+            "ID": "hsa05144 ",
+            "Genes": "COMP,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 3.5169529965184864e-05,
+            "Source": "KEGG_2016"
+        },
+        "Phagosome ": {
+            "ID": "hsa04145 ",
+            "Genes": "COMP,THBS4",
+            "Significant Score (Context)": "0.00",
+            "P-value (Enrichment)": 0.0003498651799126191,
+            "Source": "KEGG_2016"
+        }
+    },
+    "DLX1,DLX2,ZIC5": {},
+    "HOXC6,HOXC5,HOXC4": {},
+    "ARHGDIG,RAC3": {},
+    "LMX1B,MNX1": {},
+    "F12,ANGPTL3": {},
+    "PKP3,LRRC56": {},
+    "SLC45A2,SLC7A11": {},
+    "STX19,CPLX1": {}
+}

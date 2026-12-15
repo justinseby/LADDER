@@ -1,0 +1,60 @@
+{
+    "PMC10264249-2": [
+        {
+            "Phenotype": "B cell receptor signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ATF7,BATF3,BTK,CD22,DRD4,FCRL3,FGFR1,GAB1,GNAI2,GYS1,MAP3K2,MAPK1,NFATC1,OPRD1,PIK3AP1,PPP2R1B,PRKACA,PTPN22,PTPRJ,RAP1A,RASAL1,RASAL2,SGSM3,SH3BP2,SIK2,ST6GAL1,STRN3,SYK,SYT5,TFEB,TRAF1,ULK2",
+            "Candidate": "ATF7,BATF3,BTK,CD22,DRD4,FCRL3,FGFR1,GAB1,GNAI2,GYS1,MAP3K2,MAPK1,NFATC1,OPRD1,PIK3AP1,PPP2R1B,PRKACA,PTPN22,PTPRJ,RAP1A,RASAL1,RASAL2,SGSM3,SH3BP2,SIK2,ST6GAL1,STRN3,SYK,SYT5,TFEB,TRAF1,ULK2",
+            "Analysis": "The B cell receptor signaling pathway plays a critical role in the activation and regulation of B cells, which are essential components of the adaptive immune system. While acute lymphoblastic leukemia (ALL) primarily involves aberrations in lymphoid progenitor cells, the pathway's relevance to the background topic lies in its potential indirect association with nucleosome occupancy (NO) and somatic structural variants (SVs). Structural variants can disrupt regulatory regions or genes involved in immune signaling, potentially affecting pathways like the B cell receptor signaling pathway. However, the direct involvement of this pathway in the functional characterization of SVs and NO in ALL is not strongly established. Without specific evidence or PubMed articles linking this pathway to the background topic, its relevance is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "B cell receptor signaling pathway ",
+                    "Enriched Genes": "SYK,BTK,MAPK1,NFATC1,PIK3AP1,CD22",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "TGF-beta signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ADIPOR1,ANKRD52,DUSP14,ETV4,GDF15,HOXB7,LEF1,LHX2,NCOR2,NLRP7,NR4A1,PPP6R3,RUNX3,SKIL,SLC9A3R2,SMAD4,SMAD7,STK40,TAB1,TCF3,TGFBR1,WNT5A,WNT7B,WNT9A,YAP1,ZBTB16,ZKSCAN7",
+            "Candidate": "ADIPOR1,ANKRD52,DUSP14,ETV4,GDF15,HOXB7,LEF1,LHX2,NCOR2,NLRP7,NR4A1,PPP6R3,RUNX3,SKIL,SLC9A3R2,SMAD4,SMAD7,STK40,TAB1,TCF3,TGFBR1,WNT5A,WNT7B,WNT9A,YAP1,ZBTB16,ZKSCAN7",
+            "Analysis": "The TGF-beta signaling pathway plays a critical role in various cellular processes, including cell growth, differentiation, apoptosis, and immune regulation. In the context of acute lymphoblastic leukemia (ALL), structural variants (SVs) and nucleosome occupancy (NO) are key factors influencing gene expression and chromatin dynamics. While the TGF-beta pathway is not directly implicated in the functional characterization of SVs or NO in ALL, it has indirect relevance due to its involvement in cancer biology, particularly in tumor progression, immune evasion, and microenvironment modulation. Genes such as SMAD4, SMAD7, and TGFBR1 are central to the pathway and are known to mediate TGF-beta signaling, which can influence chromatin remodeling and transcriptional regulation. However, without direct evidence or strong associations linking this pathway to the specific mechanisms of SVs and NO in ALL, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "TGF-beta signaling pathway Homo sapiens ",
+                    "Enriched Genes": "SMAD4,GDF15,TAB1,SKIL,TGFBR1,SMAD7",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "DNA Damage Response",
+            "Significant": 6.0,
+            "Genes": "CSNK1G2,CSNK2A1,CTR9,DNAJC9,GINS2,GTF2E1,MCM2,MCM3,NAP1L1,PMS1,PMS2,PTGES3L-AARSD1,RAD50,RAD51,RAD9A,RMDN3,RPA1,RTF1,TCEA2,TCEANC,TCEANC2,XRCC1,YWHAG,ZKSCAN2",
+            "Candidate": "CSNK1G2,CSNK2A1,CTR9,DNAJC9,GINS2,GTF2E1,MCM2,MCM3,NAP1L1,PMS1,PMS2,PTGES3L-AARSD1,RAD50,RAD51,RAD9A,RMDN3,RPA1,RTF1,TCEA2,TCEANC,TCEANC2,XRCC1,YWHAG,ZKSCAN2",
+            "Analysis": "The DNA Damage Response pathway is moderately relevant to the background topic of acute lymphoblastic leukemia (ALL) and the investigation of somatic structural variants (SVs) in cancer, particularly in relation to nucleosome occupancy (NO). This pathway encompasses genes involved in the detection, signaling, and repair of DNA damage, which are critical processes in maintaining genomic stability. Structural variants, such as deletions, duplications, and translocations, can disrupt these processes, leading to genomic instability\u2014a hallmark of cancer, including ALL.",
+            "Pathway": [
+                {
+                    "Enriched Term": "DNA Damage Response Homo sapiens ",
+                    "Enriched Genes": "RAD50,RAD51,RAD9A",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        },
+        {
+            "Phenotype": "G1/S transition of mitotic cell cycle",
+            "Significant": 6.0,
+            "Genes": "ARF4,ARFGAP3,CCDC12,CCND2,CDKN2A,E2F5,ERGIC3,FAT1,ISY1,ISY1-RAB43,L3MBTL2,MACROD2,MGA,MXD3,MYB,MYBL2,PGR,RAB23,RABEP1,RERE,SAP130,SURF4,TBC1D24,TFDP1",
+            "Candidate": "ARF4,ARFGAP3,CCDC12,CCND2,CDKN2A,E2F5,EFTUD2,ERGIC3,ISY1,ISY1-RAB43,L3MBTL2,LEF1,MGA,MYB,MYBL2,NCOR2,PGR,RAB23,RABEP1,RERE,RUNX3,SAP130,SMAD4,TBC1D24,TFDP1",
+            "Analysis": "The G1/S transition of the mitotic cell cycle is a critical regulatory checkpoint in cell division, where cells commit to DNA replication and subsequent mitosis. This pathway is highly relevant to cancer biology, as dysregulation of the cell cycle is a hallmark of cancer. Acute lymphoblastic leukemia (ALL) is characterized by uncontrolled proliferation of lymphoblasts, and structural variants (SVs) in cancer often target genes involved in cell cycle regulation. Several genes in this pathway, such as CDKN2A, CCND2, and MYBL2, are known to play roles in cell cycle control and have been implicated in various cancers, including leukemia. However, without specific evidence linking these genes or the pathway directly to the interplay between SVs and nucleosome occupancy in ALL, the relevance remains moderate. The pathway's indirect association with the background topic through its role in cell cycle regulation justifies a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Mitotic G1 Phase And G1/S Transition ",
+                    "Enriched Genes": "TFDP1,CCND2,CDKN2A,MYBL2,E2F5",
+                    "Database": "Reactome_2022"
+                }
+            ]
+        }
+    ]
+}

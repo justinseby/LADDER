@@ -1,0 +1,149 @@
+{
+    "PMC11500312-10": [
+        {
+            "Phenotype": "Wnt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ABCA8,ALDH1A2,AMOTL2,ARHGAP10,ARHGAP23,ASH2L,ASXL3,ATP11C,AXIN2,BAI2,BNC2,C9orf3,CBX7,CCBE1,CCDC85A,CYP26B1,CYP27A1,DAB2IP,DACT3,DCHS1,DCHS2,DIRC3,DKK3,DUSP18,ELF4,EMILIN1,ETS2,EYA1,EYA4,EZH1,FAT3,FAT4,FBXL7,FOXC1,FOXF1,FOXN3,FOXP2,FRMD6,FST,FZD1,FZD10,FZD7,GDF5,GLI2,GLI3,GLIS3,GPR161,HCFC2,HECTD2,HHIP,HIVEP2,HOXA7,HOXB2,ISL1,KAT2B,KLF5,KLF8,KLF9,LIX1L,LRP4,MAK16,MAML2,MECOM,MEF2A,MEF2C,MEIS1,MEIS2,MTMR7,MTMR8,MTMR9,MYOCD,NACAD,NES,NKD1,NOG,NOTCH1,NRG1,PBX1,PCDH18,PHF19,POU2AF1,POU2F2,PRICKLE1,PRICKLE2,PRRG4,PRRX1,PRRX2,PSIP1,PTPN21,PTPRU,RARB,RBP1,RGMA,ROR1,ROR2,RSPO1,RSPO3,RUNDC3B,RUNX2,SATB1,SETBP1,SFRP1,SMAD3,SMARCD3,SNAI2,SOX5,SRF,TAF3,TBL1X,TCF21,TCF4,TCF7,TCF7L1,TCF7L2,TEAD1,TEAD3,TNKS,TSHZ2,TSPAN11,TWIST2,USP27X,USP44,VANGL2,VGLL3,WFIKKN2,WLS,WNT16,WWC3,WWTR1,YAP1,ZAK,ZEB1,ZEB2,ZFP36L1,ZFPM2,ZNF423",
+            "Candidate": "ABCA8,ALDH1A2,AMOTL2,ARHGAP10,ARHGAP23,ASH2L,ASXL3,ATP11C,AXIN2,BAI2,BNC2,C9orf3,CBX7,CCBE1,CCDC85A,CYP26B1,CYP27A1,DAB2IP,DACT3,DCHS1,DCHS2,DIRC3,DKK3,DUSP18,ELF4,EMILIN1,ETS2,EYA1,EYA4,EZH1,FAT3,FAT4,FBXL7,FOXC1,FOXF1,FOXN3,FOXP2,FRMD6,FST,FZD1,FZD10,FZD7,GDF5,GLI2,GLI3,GLIS3,GPR161,HCFC2,HECTD2,HHIP,HIVEP2,HOXA7,HOXB2,ISL1,KAT2B,KLF5,KLF8,KLF9,LIX1L,LRP4,MAK16,MAML2,MECOM,MEF2A,MEF2C,MEIS1,MEIS2,MTMR7,MTMR8,MTMR9,MYOCD,NACAD,NES,NKD1,NOG,NOTCH1,NRG1,PBX1,PCDH18,PHF19,POU2AF1,POU2F2,PRICKLE1,PRICKLE2,PRRG4,PRRX1,PRRX2,PSIP1,PTPN21,PTPRU,RARB,RBP1,RGMA,ROR1,ROR2,RSPO1,RSPO3,RUNDC3B,RUNX2,SATB1,SETBP1,SFRP1,SMAD3,SMARCD3,SNAI2,SOX5,SRF,TAF3,TBL1X,TCF21,TCF4,TCF7,TCF7L1,TCF7L2,TEAD1,TEAD3,TNKS,TSHZ2,TSPAN11,TWIST2,USP27X,USP44,VANGL2,VGLL3,WFIKKN2,WLS,WNT16,WWC3,WWTR1,YAP1,ZAK,ZEB1,ZEB2,ZFP36L1,ZFPM2,ZNF423",
+            "Analysis": "The Wnt signaling pathway is a critical regulator of cellular processes such as proliferation, differentiation, and apoptosis, which are highly relevant to cancer biology, including prostate cancer. In the context of ERG fusion-positive prostate cancer, aberrant Wnt signaling has been implicated in tumor progression and metastasis. The pathway includes genes such as AXIN2, FZD7, and TCF7L2, which are known to play roles in Wnt signaling and have been associated with cancer-related mechanisms. However, without specific PubMed articles to provide direct evidence linking the Wnt signaling pathway to the gene module 2 identified in paths C and D of the study, the relevance remains moderate. The pathway's general involvement in oncogenic processes and its indirect association with prostate cancer mechanisms justify a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Wnt signaling pathway ",
+                    "Enriched Genes": "FZD1,TCF7L2,TCF7L1,SMAD3,FZD7,TCF7,PRICKLE2,FZD10,AXIN2,PRICKLE1,WNT16,NKD1,SFRP1,VANGL2,RSPO3,ROR1,ROR2,TBL1X,RSPO1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PI3K-Akt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "AHR,ALDH1L2,ANGPT1,BACH2,BDNF,CAV1,CAV2,CCND2,CD200,CD244,CD40,CD59,CDK6,CFH,CLEC9A,CLIP3,CTF1,CYLD,CYP11A1,DDR2,DDX19A,DOCK3,DYNC1LI2,EBF1,EDA2R,EFEMP2,EFNA5,EID3,EPAS1,EPHA2,EPS8,ESPNL,FAIM2,FAS,FCER1A,FEZ2,FGF10,FGF2,FGF7,FGFR1,FGFR2,FOSL2,FOXO1,FOXO4,GLRB,HIF3A,HLF,HSD11B1,IKBKE,IL1R2,IL27RA,IL4R,IL6R,IL6ST,INPP5D,IRAK3,JAK1,JAK2,KIT,KITLG,KLHL4,KSR1,LEPR,LMO4,LONRF3,LRP1B,LRRC2,LTBP4,LY75,MAP3K14,MAP7D3,MAST4,MET,MITF,MS4A2,MTR,NDN,NEDD4,NGFR,NMI,NR3C1,NR3C2,NRG2,NTRK2,NTRK3,OSR2,PAQR8,PDGFC,PDGFRA,PELI2,PER2,PGF,PGR,PGRMC1,PIK3R1,PPARGC1A,PPARGC1B,PTCHD1,PTEN,PTRF,PTX3,QPRT,RAB3GAP1,RAP1A,RHBDL3,RNASEL,SDC3,SDPR,SH3BGR,SH3BGRL,SHF,SOCS3,SORCS2,SOS1,SPRY1,SPRY2,SPRY3,SPTBN1,STAT5A,STAT5B,STAT6,TGFB3,TGFBR2,TGFBR3,TINAGL1,TLR3,TLR4,TNFAIP3,TNFRSF1A,TRAF3IP2,TRAF6,TRIM6,TSLP,TTLL5,ZNF578,ZNF711",
+            "Candidate": "AHR,ALDH1L2,ANGPT1,BACH2,BDNF,CAV1,CAV2,CCND2,CD200,CD244,CD40,CD59,CDK6,CFH,CLEC9A,CLIP3,CTF1,CYLD,CYP11A1,DDR2,DDX19A,DOCK3,DYNC1LI2,EBF1,EDA2R,EFEMP2,EFNA5,EID3,EPAS1,EPHA2,EPS8,ESPNL,FAIM2,FAS,FCER1A,FEZ2,FGF10,FGF2,FGF7,FGFR1,FGFR2,FOSL2,FOXO1,FOXO4,GLRB,HIF3A,HLF,HSD11B1,IKBKE,IL1R2,IL27RA,IL4R,IL6R,IL6ST,INPP5D,IRAK3,JAK1,JAK2,KIT,KITLG,KLHL4,KSR1,LEPR,LMO4,LONRF3,LRP1B,LRRC2,LTBP4,LY75,MAP3K14,MAP7D3,MAST4,MET,MITF,MS4A2,MTR,NDN,NEDD4,NGFR,NMI,NR3C1,NR3C2,NRG2,NTRK2,NTRK3,OSR2,PAQR8,PDGFC,PDGFRA,PELI2,PER2,PGF,PGR,PGRMC1,PIK3R1,PPARGC1A,PPARGC1B,PTCHD1,PTEN,PTRF,PTX3,QPRT,RAB3GAP1,RAP1A,RHBDL3,RNASEL,SDC3,SDPR,SH3BGR,SH3BGRL,SHF,SOCS3,SORCS2,SOS1,SPRY1,SPRY2,SPRY3,SPTBN1,STAT5A,STAT5B,STAT6,TGFB3,TGFBR2,TGFBR3,TINAGL1,TLR3,TLR4,TNFAIP3,TNFRSF1A,TRAF3IP2,TRAF6,TRIM6,TSLP,TTLL5,ZNF578,ZNF711",
+            "Analysis": "The PI3K-Akt signaling pathway is a critical regulator of cell survival, proliferation, and metabolism, which are processes often dysregulated in cancer, including prostate cancer. In the context of ERG fusion-positive prostate cancer, the pathway may indirectly contribute to tumorigenesis by supporting cellular mechanisms that favor cancer progression, such as resistance to apoptosis and enhanced cell growth. However, without specific evidence or PubMed articles directly linking this pathway to ERG fusion-positive prostate cancer, the relevance remains moderate. The pathway's general involvement in oncogenic processes provides a plausible connection, but the lack of direct evidence limits the confidence score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "PI3K-Akt signaling pathway ",
+                    "Enriched Genes": "PTEN,PIK3R1,EFNA5,FGF2,FGF7,CCND2,PDGFC,JAK2,IL6R,JAK1,PDGFRA,NGFR,IL4R,ANGPT1,PGF,KITLG,CDK6,KIT,SOS1,TLR4,MET,FGFR2,EPHA2,FGF10,FGFR1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Focal adhesion",
+            "Significant": 6.0,
+            "Genes": "ACTA2,ACTB,ACTC1,ACTG2,ACTN1,ADAMTS5,ANKRD53,ANXA4,ARHGAP1,ARHGAP24,ARHGEF10L,ARHGEF17,ARL4D,ASB2,BTN2A1,C2orf43,CAP1,CAP2,CD36,CDH17,CDH3,CFL2,CLIC4,CLIC6,CNN1,CNN2,CNTN1,COL13A1,COL21A1,COL4A4,COL4A6,COL6A2,CORO1C,CORO2B,CSPG4,CSRP1,CX3CL1,DAAM2,DCN,DES,DMD,DPT,DSTN,DTNA,DUSP19,EFEMP1,EGFLAM,EHBP1L1,FABP3,FAM107A,FBLIM1,FBLN1,FBXL22,FERMT2,FHL1,FHL2,FHOD3,FILIP1,FLNA,FLNC,FMN2,FREM2,GFPT2,GFRA1,GJC1,GLIS1,GSN,ILK,INPP5F,IQGAP1,IQSEC3,ISCU,ITGA1,ITGA2,ITGA5,ITGA7,ITGA9,ITGB1,ITGB1BP2,ITGB3,ITGB4,ITGB8,JAZF1,KLF12,KLHL30,KY,L1CAM,LDB3,LIMS2,LMO3,LMOD1,LPCAT2,LPHN2,LPHN3,LPP,MASP1,MATN2,MMP16,MOCOS,MSN,MYH11,MYL9,MYO9B,MYOM1,MYOZ3,NCAM1,NEURL1B,NEXN,NID2,NPTN,PAK3,PALLD,PARVA,PCYT1B,PDLIM1,PDLIM3,PDLIM4,PDLIM7,PDPN,PHYHIP,PIP5K1B,PIP5K1C,PKP2,PLAG1,PLCD3,PLEKHG3,PLEKHG5,PPP1R12A,PPP1R12B,PRKD3,PSTPIP2,PTPRZ1,RASL11B,RASL12,RHOB,RHOBTB2,RND2,RND3,RSPO2,RSU1,SCUBE3,SERPINB1,SERPING1,SGCA,SGCB,SGCE,SH3PXD2B,SMTN,SNTB2,SORBS1,SOX15,SPEG,SPON1,STARD8,SVIL,SYNE1,SYNM,SYNPO,SYNPO2,TAGLN,TES,TGFB1I1,TIMP2,TIMP3,TJP2,TLL1,TLN1,TNC,TPM1,TPM2,TRIP6,UGP2,VCL,VPS37A,WDR1,ZBTB38,ZNF154,ZNF185,ZNF660,ZNF853,ZYX",
+            "Candidate": "ACTA2,ACTB,ACTC1,ACTG2,ACTN1,ADAMTS5,ANXA4,ARHGAP1,ARHGAP24,ARHGEF10L,ARL4D,ASB2,B3GALTL,BTN2A1,C2orf43,CAP1,CAP2,CAV1,CD36,CDH17,CDH3,CFL2,CLIC4,CLIC6,CNN1,CNN2,CNTN1,COL13A1,COL4A4,COL4A6,COL6A2,CORO1C,CORO2B,CSPG4,CSRP1,CX3CL1,DAAM2,DCN,DES,DMD,DSE,DST,DSTN,DTNA,DUSP19,EFEMP1,EGFLAM,EHBP1L1,FAM107A,FBLIM1,FBLN1,FBXL22,FERMT2,FGFR1,FHL1,FHL2,FHOD3,FILIP1,FLNA,FLNC,FMN2,GFPT2,GFRA1,GJA1,GJC1,GSN,ILK,INPP5F,IQGAP1,IQSEC3,ISCU,ITGA1,ITGA2,ITGA5,ITGA7,ITGA9,ITGB1,ITGB1BP2,ITGB3,ITGB4,ITGB8,JAZF1,KLF12,KLHL30,KY,L1CAM,LDB3,LGALS3,LIMS2,LMO3,LMOD1,LPCAT2,LPHN2,LPHN3,LPP,MASP1,MET,MMP16,MPDZ,MSN,MYH11,MYL9,MYO9B,MYOM1,MYOZ3,NCAM1,NEURL1B,NEXN,NID2,NOTCH1,NPTN,PAK3,PALLD,PARVA,PCYT1B,PDLIM1,PDLIM3,PDLIM4,PDLIM7,PDPN,PHYHIP,PIP5K1B,PIP5K1C,PKP2,PLCD3,PLEKHG3,PLEKHG5,PPP1R12A,PPP1R12B,PRKCA,PRNP,PSTPIP2,PTPRZ1,RASL12,RHOB,RHOBTB2,RND2,RND3,RSPO2,RSU1,SERPINB1,SERPING1,SGCA,SGCB,SGCE,SH3PXD2B,SMTN,SNTB2,SORBS1,SPEG,SPON1,STARD8,SVIL,SYNE1,SYNM,SYNPO,SYNPO2,TAGLN,TES,TGFB1I1,TGFBR2,TIMP2,TIMP3,TJP2,TLL1,TLN1,TPM1,TPM2,TRIP6,UGP2,VCL,VPS37A,WDR1,ZNF853,ZYX",
+            "Analysis": "Focal adhesion is a critical pathway involved in cell adhesion, migration, and signal transduction, which are essential processes in cancer progression, including prostate cancer. The pathway encompasses integrins (e.g., ITGA1, ITGA2, ITGB1) and associated signaling molecules that regulate the extracellular matrix and cytoskeletal dynamics, both of which are implicated in tumor invasion and metastasis. In the context of ERG fusion-positive prostate cancer, focal adhesion may indirectly contribute to the altered cellular architecture and enhanced migratory capacity observed in cancer cells. However, without specific evidence or PubMed articles linking this pathway directly to ERG fusion-positive prostate cancer, the relevance remains moderate.",
+            "Pathway": [
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "PPP1R12A,ACTN1,ILK,ACTB,ZYX,FLNA,FLNC,PIP5K1C,TLN1,PAK3,PPP1R12B,MYL9,VCL",
+                    "Enriched Term": "Focal adhesion "
+                },
+                {
+                    "Database": "KEGG_2019_Mouse",
+                    "Enriched Genes": "ITGB1,ITGB4,ITGA2,ITGB3,ITGA1,TNC,PARVA,COL6A2,COL4A4,COL4A6,ITGA7,ITGB8,ITGA5,ITGA9",
+                    "Enriched Term": "Focal adhesion "
+                }
+            ]
+        },
+        {
+            "Phenotype": "Peroxisome",
+            "Significant": 6.0,
+            "Genes": "ABCD2,ACOX2,ACSL4,AMPH,ANP32E,APOBEC3C,APOBEC3D,APOBEC3G,ARHGAP22,BCL2,BNIP2,C7,CDC42EP3,CDC42EP4,CLU,COX7A1,CRYAB,CTTNBP2,DDHD2,DIRAS3,DNAJB4,DNAJB5,DNAJC15,DNAJC18,DNM3,EFHD2,EPM2A,FNBP1,GPR124,HMGCLL1,HSPA4L,HSPB2,HSPB6,HSPB7,HSPB8,IER5,IGF2,IGFBP4,ITSN1,KIAA1161,KPNA3,LARGE,LRRK2,MFN2,MST4,MTM1,NDP,NFATC4,NOSTRIN,NYNRIN,OSBPL11,PAPPA,PFKP,PGBD1,PGM5,PHACTR2,PLAGL1,PPM1L,PPP1R3B,PPP1R3C,PPP2CB,PPP2R2B,PPP3CC,PRNP,PYGL,PYGM,RAB38,RASL11A,RCAN1,RCAN2,RCBTB2,RERG,RHOQ,SEC23A,SEPT10,SERTAD4,SH3GLB1,SLC2A4,SLMAP,SNX18,SNX7,SPARCL1,SPG20,STK38L,STOM,TOR1AIP1,TRIP10,TTC28,WIPF3,XPO7",
+            "Candidate": "ABCD2,ACOX2,ACSL4,AMPH,ANP32E,APOBEC3C,APOBEC3D,APOBEC3G,ARHGAP22,BCL2,BNIP2,C7,CDC42EP3,CDC42EP4,CLU,COX7A1,CRYAB,CTTNBP2,DDHD2,DIRAS3,DNAJB4,DNAJB5,DNAJC15,DNAJC18,DNM3,EFHD2,EPM2A,FNBP1,GPR124,HMGCLL1,HSPA4L,HSPB2,HSPB6,HSPB7,HSPB8,IER5,IGF2,IGFBP4,ITSN1,KIAA1161,KPNA3,LARGE,LRRK2,MFN2,MST4,MTM1,NDP,NFATC4,NOSTRIN,NYNRIN,OSBPL11,PAPPA,PFKP,PGBD1,PGM5,PHACTR2,PLAGL1,PPM1L,PPP1R3B,PPP1R3C,PPP2CB,PPP2R2B,PPP3CC,PRNP,PYGL,PYGM,RAB38,RASL11A,RCAN1,RCAN2,RCBTB2,RERG,RHOQ,SEC23A,SEPT10,SERTAD4,SH3GLB1,SLC2A4,SLMAP,SNX18,SNX7,SPARCL1,SPG20,STK38L,STOM,TOR1AIP1,TRIP10,TTC28,WIPF3,XPO7",
+            "Analysis": "The Peroxisome pathway is primarily involved in lipid metabolism, reactive oxygen species (ROS) detoxification, and other metabolic processes. While the background topic focuses on KEGG pathways enriched in gene module 2 from ERG fusion-positive prostate cancer, there is no direct evidence linking the Peroxisome pathway to prostate cancer or ERG fusion events. However, peroxisomal functions, such as lipid metabolism and ROS regulation, may have indirect relevance to cancer biology, as dysregulated lipid metabolism and oxidative stress are common features in cancer progression. Additionally, some genes in the pathway, such as BCL2 and LRRK2, are known to play roles in apoptosis and cellular signaling, which could be tangentially related to cancer mechanisms. Given the lack of direct evidence and the moderate indirect relevance, the confidence score is set to 6.00.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Peroxisome ",
+                    "Enriched Genes": "ABCD2,ACOX2,ACSL4,HMGCLL1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Ras signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ADCY5,ADRA1A,ADRA1D,AFAP1L2,AGPAT4,AKAP6,ATP10D,AVPR1A,CERK,CYB5R2,CYB5R3,DPYD,DPYSL2,DPYSL3,DRD1,EDNRA,EDNRB,FAM124A,GIPC2,GNA14,GNAI2,GNAL,GNAO1,GNAZ,GNB5,GNG11,GNG12,GNG2,GPLD1,GPRC5B,GRK5,HRH2,ITM2C,JAM3,LPAR1,LPCAT4,LPIN1,LYST,MAT2B,METTL7A,MPDZ,MRVI1,NACC2,NPR2,P2RY12,PCM1,PDE2A,PDE4A,PDE4D,PDE5A,PDE7B,PFKFB3,PLA2G4A,PLD1,PLEKHA1,PLEKHA2,PPAP2B,PRKAB2,PRKCA,PRKCB,PRKCE,PRKCQ,PRKG1,PTGER2,PTGER3,PTGIS,PTGS1,PTH1R,RASD2,RGS2,RGS7BP,RGS9,SCRN1,SH3PXD2A,SP100,SPTLC3,SSFA2,SSTR2,TMTC1,TNIK,TRPC1,TRPC3,TRPC4,TRPC6,VIPR2",
+            "Candidate": "ADCY5,ADRA1A,ADRA1D,AFAP1L2,AGPAT4,AKAP6,ATP10D,AVPR1A,CERK,CYB5R2,CYB5R3,DPYD,DPYSL2,DPYSL3,DRD1,EDNRA,EDNRB,FAM124A,GIPC2,GNA14,GNAI2,GNAL,GNAO1,GNAZ,GNB5,GNG11,GNG12,GNG2,GPLD1,GPRC5B,GRK5,HRH2,ITM2C,JAM3,LPAR1,LPCAT4,LPIN1,LYST,MAT2B,METTL7A,MPDZ,MRVI1,NACC2,NPR2,P2RY12,PCM1,PDE2A,PDE4A,PDE4D,PDE5A,PDE7B,PFKFB3,PLA2G4A,PLD1,PLEKHA1,PLEKHA2,PPAP2B,PRKAB2,PRKCA,PRKCB,PRKCE,PRKCQ,PRKG1,PTGER2,PTGER3,PTGIS,PTGS1,PTH1R,RASD2,RGS2,RGS7BP,RGS9,SCRN1,SH3PXD2A,SP100,SPTLC3,SSFA2,SSTR2,TMTC1,TNIK,TRPC1,TRPC3,TRPC4,TRPC6,VIPR2",
+            "Analysis": "The Ras signaling pathway is a critical pathway involved in various cellular processes, including cell proliferation, differentiation, and survival. In the context of prostate cancer, particularly ERG fusion-positive cases, Ras signaling may have indirect relevance. While the pathway itself is not directly implicated in prostate cancer pathogenesis, its downstream effects on cell growth and survival could contribute to tumor progression. Additionally, some genes in the pathway, such as PRKCA and PRKCB, are known to play roles in cancer-related signaling cascades, but their specific involvement in ERG fusion-positive prostate cancer is not well-established. Without direct evidence or strong associations from the literature, the relevance of the Ras signaling pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Ras signaling pathway ",
+                    "Enriched Genes": "GNG2,PRKCB,PLA2G4A,PRKCA,GNB5,GNG12,PLD1,GNG11",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Calcium signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ABCC9,ABCG4,ANK2,ATP1A2,ATP1B2,ATP2B4,C4orf3,CACHD1,CACNA1C,CACNA1H,CACNA2D3,CACNA2D4,CACNB4,CALD1,CALM1,CAMK1G,CAMK2G,CASQ2,CECR1,CLDN11,DGKA,EFNB1,ERC1,FYCO1,GJA1,GJC2,GJD3,GRIK5,JPH2,KCNA2,KCNAB1,KCNB1,KCNH2,KCNIP3,KCNJ5,KCNJ8,KCNMA1,KCNMB1,KCNQ4,KCNQ5,KCNS2,MAP1A,MAP1B,MAP1LC3B,NT5E,PCP4,PDZRN4,PLN,POPDC2,PTGFRN,RABGAP1L,RIMS3,RYR2,SCN2B,SCN5A,SCN7A,SLC1A3,SLC38A5,SLC8A1,SORCS1,SYDE1,TECPR2,TSPAN2,ZCCHC14",
+            "Candidate": "ABCC9,ABCG4,ANK2,ATP1A2,ATP1B2,ATP2B4,C4orf3,CACHD1,CACNA1C,CACNA1H,CACNA2D3,CACNA2D4,CACNB4,CALD1,CALM1,CAMK1G,CAMK2G,CASQ2,CECR1,CLDN11,DGKA,EFNB1,ERC1,FYCO1,GJA1,GJC2,GJD3,GRIK5,JPH2,KCNA2,KCNAB1,KCNB1,KCNH2,KCNIP3,KCNJ5,KCNJ8,KCNMA1,KCNMB1,KCNQ4,KCNQ5,KCNS2,MAP1A,MAP1B,MAP1LC3B,NT5E,PCP4,PDZRN4,PLN,POPDC2,PTGFRN,RABGAP1L,RIMS3,RYR2,SCN2B,SCN5A,SCN7A,SLC1A3,SLC38A5,SLC8A1,SORCS1,SYDE1,TECPR2,TSPAN2,ZCCHC14",
+            "Analysis": "The Calcium signaling pathway plays a critical role in various cellular processes, including cell proliferation, apoptosis, and signal transduction. While the pathway is not directly implicated in prostate cancer or ERG fusion-positive pathways based on the provided background, calcium signaling is known to influence tumor progression and metastasis in several cancers. Dysregulation of calcium channels and transporters, such as CACNA1C and RYR2, has been associated with altered cellular homeostasis and cancer cell behavior. However, without specific evidence linking this pathway to prostate cancer or ERG fusion-positive mechanisms, the relevance remains moderate. Further studies are needed to establish a stronger connection.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Calcium signaling pathway ",
+                    "Enriched Genes": "RYR2,PLN,ATP2B4,CACNA1C,CALM1,CAMK2G,CAMK1G,SLC8A1,CACNA1H",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Axon guidance",
+            "Significant": 6.0,
+            "Genes": "EIF4E3,EIF4EBP2,EPHA4,FLRT2,GLDN,MRAS,NTN1,PARD6G,PLXNA2,RASGRF2,RASGRP2,RASSF5,RGL1,ROBO1,SEMA3A,SEMA3C,SEMA3D,SEMA3E,SEMA5A,SEMA6D,SPRED1,UNC5B,UNC5C",
+            "Candidate": "EFNA5,EFNB1,EIF4E3,EIF4EBP2,EPHA4,FLRT2,GLDN,MCAM,MRAS,NTN1,PARD6G,PLXNA2,RAP1A,RASGRF2,RASGRP2,RASSF5,RGL1,ROBO1,SEMA3A,SEMA3C,SEMA3D,SEMA3E,SPRED1,UNC5B,UNC5C",
+            "Analysis": "Axon guidance is a critical biological process involved in the development of the nervous system, where it directs the growth of axons to their appropriate targets. While this pathway is not directly associated with prostate cancer, there are potential indirect links that warrant moderate relevance. For instance, axon guidance molecules, such as semaphorins (e.g., SEMA3A, SEMA3C, SEMA3D, SEMA3E, SEMA5A, SEMA6D) and ephrin receptors (e.g., EPHA4), have been implicated in processes like cell migration, invasion, and tumor microenvironment modulation, which are relevant to cancer progression. Additionally, RAS-related genes (e.g., MRAS, RASGRF2, RASGRP2, RASSF5) in the pathway are known to play roles in signal transduction and cellular proliferation, which are critical in oncogenesis. However, without direct evidence linking axon guidance to ERG fusion-positive prostate cancer, the relevance remains moderate. Further studies are needed to explore whether axon guidance molecules contribute to the specific mechanisms of prostate cancer progression.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Axon guidance ",
+                    "Enriched Genes": "SEMA5A,EPHA4,SEMA3C,UNC5B,SEMA3D,SEMA6D,SEMA3A,PARD6G,UNC5C,SEMA3E,NTN1,ROBO1,PLXNA2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemical carcinogenesis",
+            "Significant": 6.0,
+            "Genes": "ABCG2,ACACB,ACSS3,ADH1B,ADH1C,ALDH1B1,ALDH2,AOC3,AOX1,CES1,CYP1B1,CYP27C1,DERA,GSTM4,GSTM5,GSTP1,HSD17B6,NCS1,PCDH7,VAT1L",
+            "Candidate": "ABCG2,ACACB,ACSS3,ADH1B,ADH1C,ALDH1B1,ALDH2,AOC3,AOX1,CES1,CYP1B1,CYP27C1,DERA,GSTM4,GSTM5,GSTP1,HSD17B6,NCS1,PCDH7,VAT1L",
+            "Analysis": "The pathway \"Chemical carcinogenesis\" primarily involves genes associated with the metabolism of xenobiotics, detoxification, and enzymatic processes that mitigate chemical-induced damage. Prostate cancer, particularly ERG fusion-positive cases, is influenced by genetic and environmental factors, including exposure to carcinogens. While the pathway does not directly address the molecular mechanisms of ERG fusion or prostate cancer progression, it is indirectly relevant due to its role in processing carcinogenic compounds that may contribute to cancer initiation. Genes such as CYP1B1 and GSTP1 are known to play roles in detoxification and oxidative stress, which are implicated in cancer biology. However, the lack of direct evidence or strong associations between this pathway and the specific context of ERG fusion-positive prostate cancer limits its relevance to a moderate level.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemical Carcinogenesis ",
+                    "Enriched Genes": "GSTM4,GSTP1,CYP1B1,GSTM5",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Glycosaminoglycan biosynthetic process",
+            "Significant": 6.0,
+            "Genes": "GLCE,HS3ST3A1,HS3ST3B1,UST",
+            "Candidate": "CHST11,CHST3,DSE,GLCE,UST",
+            "Analysis": "The glycosaminoglycan biosynthetic process involves the synthesis of glycosaminoglycans (GAGs), which are essential components of the extracellular matrix and play roles in cell signaling, adhesion, and proliferation. In the context of prostate cancer, particularly ERG fusion-positive cases, alterations in the extracellular matrix and cell signaling pathways are known to contribute to tumor progression and metastasis. While there is no direct evidence linking the genes GLCE, HS3ST3A1, HS3ST3B1, and UST to prostate cancer or ERG fusion-positive pathways, the indirect relevance of glycosaminoglycan biosynthesis to tumor microenvironment remodeling and cancer progression suggests moderate relevance to the background topic.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Glycosaminoglycan biosynthesis ",
+                    "Enriched Genes": "HS3ST3B1,HS3ST3A1,GLCE,UST",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Hedgehog signaling pathway",
+            "Significant": 6.0,
+            "Genes": "BOC,GAS1",
+            "Candidate": "BOC,GAS1",
+            "Analysis": "The Hedgehog signaling pathway is a critical regulator of various cellular processes, including cell proliferation, differentiation, and tissue patterning. While the pathway is not directly implicated in the ERG fusion-positive subtype of prostate cancer, it has been associated with tumorigenesis and cancer progression in other contexts. Hedgehog signaling can influence the tumor microenvironment and stromal interactions, which are relevant to prostate cancer biology. However, the genes BOC and GAS1, which are part of this pathway, do not have strong evidence linking them specifically to ERG fusion-positive prostate cancer. Therefore, the pathway's relevance to the background topic is considered moderate, as it may indirectly contribute to mechanisms underlying prostate cancer progression.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Hedgehog signaling pathway ",
+                    "Enriched Genes": "BOC,GAS1",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3313 @@
+{
+    "CDC37,GSTP1,PRDX6,RPN2,MOGS,PDCD5,HSP90AB1,ACO2,FKBP4,GLO1,OAT,EEF1G,AK2,NUDC,PSAT1,GPI,ABCD3,MTHFD1,FAF2,HSPA1A,PLIN2,HSPA9,PSMD12,NME2,HSPA5,TPD52L1,PRPS1,CAD,SARS,HSPA1B,ALDH1L1,CS,DNAJA1,PSMA1,ETFB,PRDX2,GARS,PHGDH,UGGT1,UBE2N,TCEB2,SPG20,MDH2,PSMC2,PARK7,BAG6,HSPE1,KARS,GSTO1,PSMC1,GLUD2,CKB,PSMA5,ADRM1,AKR1B1,TXN,CCT7,VAT1,PRPSAP2,HADHA,PSMC4,PPA1,ATIC,ACAT1,AHCY,AIP,BASP1,TKT,DDOST,TARS,TMX1,VCP,PGK1,OTUB1,P4HB,PFKFB3,AARS,ACSL4,PSMD3,TUBB4A,AGPS,PSMA3,HSPA6,TRIM21,TIMM44,UBE2M,PSMD2,DNAJB1,IARS,PAICS,CCT6A,PSMD13,PSMB1,RNF126,HSPD1,HSP90B1,USP9X,HSPA8,HSD17B4,ALDH3A2,PFKM,TUBB6,PDIA3,PSMD1,SERPINH1,SYAP1,TXNDC5,CCT8,PDIA4,NME1-NME2,PLBD2,SH3GLB1,ABCD1,PSMD6,CCT2,FARSA,ATP2A3,ACLY,AHSA1,PSMA4,PYGL,STIP1,HSP90AA1,PSMB5,DLD,DNAJC10,SNCA,TRIM4,SCP2,ATP5A1,ENO1,WARS,HSPB1,DARS,PTGES3,PSMD8,CCT5,PSMD7,TUBA1B,RUVBL2,CALU,ST13,PSMA7,CANX,PSMB4,IMPDH2,GLUD1,PDIA6,PSMA6,CCT3,PGAM1,HSPA4,TUBB4B,PFAS,PFKL,DNAJB11,DNAJC7,CBR1,RNF219,TRAP1,NDRG1,DNAJA2,CKAP4,PSMC5,MDH1,GANAB,CCT4,PSMC6,PRDX1,PSMB2,ADCK3,NPEPPS,ALDOA,PEBP1,CACYBP,ACSL3,PSMD11,TCP1,UBC,UCHL1,IDH2,G6PD,PPIA,FASN,TPI1,HSDL2,NME1,UBA1,PSMA2,GART,CAND1,PRKCSH,GNB1,HSD17B10,RARS,LDHA,CLPB,PSMB3,LDHB,UBB,PSMD4,LSS,PSMC3,PSMB6,PGAM2,CALR,PFKP,TPD52L2,TXNDC12,RCN1": [
+        {
+            "term": "AUF1 (hnRNP D0) Binds And Destabilizes mRNA R-HSA-450408",
+            "p-value": 1.5564567041030694e-52,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,HSPB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Role Of GTSE1 In G2/M Progression After G2 Checkpoint R-HSA-8852276",
+            "p-value": 1.541895664051678e-48,
+            "overlapping genes": "PSMD12,HSP90AB1,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSP90AA1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Activated PAK-2p34 By Proteasome Mediated Degradation R-HSA-211733",
+            "p-value": 7.95713545198953e-48,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hh Mutants Are Degraded By ERAD R-HSA-5362768",
+            "p-value": 9.070458424118468e-48,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Autodegradation Of E3 Ubiquitin Ligase COP1 R-HSA-349425",
+            "p-value": 4.748008718989164e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GSK3B And BTRC:CUL1-mediated-degradation Of NFE2L2 R-HSA-9762114",
+            "p-value": 4.748008718989164e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ubiquitin Mediated Degradation Of Phosphorylated Cdc25A R-HSA-69601",
+            "p-value": 4.748008718989164e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ubiquitin-dependent Degradation Of Cyclin D R-HSA-75815",
+            "p-value": 4.748008718989164e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Vpu Mediated Degradation Of CD4 R-HSA-180534",
+            "p-value": 4.748008718989164e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hedgehog Ligand Biogenesis R-HSA-5358346",
+            "p-value": 5.591724702616024e-47,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,P4HB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hh Mutants Abrogate Ligand Secretion R-HSA-5387390",
+            "p-value": 9.32333936127615e-47,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "NIK To Noncanonical NF-kB Signaling R-HSA-5676590",
+            "p-value": 9.32333936127615e-47,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Apoptosis R-HSA-169911",
+            "p-value": 1.1125551861891931e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Vif-mediated Degradation Of APOBEC3G R-HSA-180585",
+            "p-value": 2.541542838581637e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Negative Regulation Of NOTCH4 Signaling R-HSA-9604323",
+            "p-value": 2.541542838581637e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Defective CFTR Causes Cystic Fibrosis R-HSA-5678895",
+            "p-value": 3.994828441417876e-46,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of RUNX3 Expression And Activity R-HSA-8941858",
+            "p-value": 5.668998330372222e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SCF-beta-TrCP Mediated Degradation Of Emi1 R-HSA-174113",
+            "p-value": 5.668998330372222e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Degradation Of AXIN R-HSA-4641257",
+            "p-value": 5.668998330372222e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "FBXL7 Down-Regulates AURKA During Mitotic Entry And In Early Mitosis R-HSA-8854050",
+            "p-value": 5.668998330372222e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Dectin-1 Mediated Noncanonical NF-kB Signaling R-HSA-5607761",
+            "p-value": 8.052759371071056e-46,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Degradation Of DVL R-HSA-4641258",
+            "p-value": 1.2363858004318419e-45,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Stabilization Of P53 R-HSA-69541",
+            "p-value": 2.6399298353638252e-45,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nuclear Events Mediated By NFE2L2 R-HSA-9759194",
+            "p-value": 2.654226373804999e-45,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,UBC,PHGDH,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,TKT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "KEAP1-NFE2L2 Pathway R-HSA-9755511",
+            "p-value": 1.7617061425586656e-44,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PRDX1,PSMD3,UBC,PSMB1,PHGDH,TRIM21,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,TKT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SCF(Skp2)-mediated Degradation Of P27/P21 R-HSA-187577",
+            "p-value": 2.288186340100705e-44,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Degradation Of GLI1 By Proteasome R-HSA-5610780",
+            "p-value": 2.288186340100705e-44,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Degradation Of GLI2 By Proteasome R-HSA-5610783",
+            "p-value": 2.288186340100705e-44,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GLI3 Is Processed To GLI3R By Proteasome R-HSA-5610785",
+            "p-value": 2.288186340100705e-44,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cross-presentation Of Soluble Exogenous Antigens (Endosomes) R-HSA-1236978",
+            "p-value": 8.473235094624692e-44,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMB6,PSMD8,PSMB4,PSMD6,PSMB5,PSMD7,PSMB2,PSMD4,PSMB3,PSMD2,PSMB1,PSMD3,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ABC Transporter Disorders R-HSA-5619084",
+            "p-value": 1.257885411895322e-43,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,ABCD1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Asymmetric Localization Of PCP Proteins R-HSA-4608870",
+            "p-value": 1.6997522004881822e-43,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Autodegradation Of Cdh1 By Cdh1:APC/C R-HSA-174084",
+            "p-value": 3.2168324544890756e-43,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements R-HSA-450531",
+            "p-value": 3.758047117255454e-43,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,HSPB1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Ornithine Decarboxylase (ODC) R-HSA-350562",
+            "p-value": 4.415281593749451e-43,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Oxygen-dependent Proline Hydroxylation Of Hypoxia-inducible Factor Alpha R-HSA-1234176",
+            "p-value": 6.002675038632214e-43,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of RAS By GAPs R-HSA-5658442",
+            "p-value": 1.105107762954027e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "p53-Dependent G1 DNA Damage Response R-HSA-69563",
+            "p-value": 1.105107762954027e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of NF-kappaB In B Cells R-HSA-1169091",
+            "p-value": 2.008444023398423e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC/C:Cdc20 Mediated Degradation Of Securin R-HSA-174154",
+            "p-value": 3.6053355666648283e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of PTEN Stability And Activity R-HSA-8948751",
+            "p-value": 3.6053355666648283e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1/S DNA Damage Checkpoints R-HSA-69615",
+            "p-value": 3.6053355666648283e-42,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Orc1 Removal From Chromatin R-HSA-68949",
+            "p-value": 1.1217059247433403e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "FCERI Mediated NF-kB Activation R-HSA-2871837",
+            "p-value": 1.5898534147214093e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Downstream Signaling Events Of B Cell Receptor (BCR) R-HSA-1168372",
+            "p-value": 2.593982099767229e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ER-Phagosome Pathway R-HSA-1236974",
+            "p-value": 3.8051785541811705e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PDIA3,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,CALR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CDK-mediated Phosphorylation And Removal Of Cdc6 R-HSA-69017",
+            "p-value": 5.676815959900924e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cdc20:Phospho-APC/C Mediated Degradation Of Cyclin A R-HSA-174184",
+            "p-value": 5.676815959900924e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of RUNX2 Expression And Activity R-HSA-8939902",
+            "p-value": 5.676815959900924e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK6/MAPK4 Signaling R-HSA-5687128",
+            "p-value": 5.853652252077145e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,HSPB1,PSMA7,PSMD8,PSMB6,DNAJB1,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC/C:Cdh1 Mediated Degradation Of Cdc20 And APC/C:Cdh1 Targets In Late Mitosis/Early G1 R-HSA-174178",
+            "p-value": 9.5536193670399e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC:Cdc20 Mediated Degradation Of Cell Cycle Proteins Before Cycle Checkpoint Satisfied R-HSA-179419",
+            "p-value": 9.5536193670399e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Response To Hypoxia R-HSA-1234174",
+            "p-value": 9.5536193670399e-41,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ABC-family Proteins Mediated Transport R-HSA-382556",
+            "p-value": 1.2808958875864868e-40,
+            "overlapping genes": "PSMD12,VCP,PSMD11,ABCD3,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,ABCD1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Polyamines R-HSA-351202",
+            "p-value": 1.347880475633776e-40,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins R-HSA-176409",
+            "p-value": 2.631548159325797e-40,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of APC/C And APC/C:Cdc20 Mediated Degradation Of Mitotic Proteins R-HSA-176814",
+            "p-value": 4.309967539508484e-40,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "UCH Proteinases R-HSA-5689603",
+            "p-value": 4.620673651806471e-40,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,UCHL1,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,ADRM1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CLEC7A (Dectin-1) Signaling R-HSA-5607764",
+            "p-value": 2.191966792114682e-39,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of APC/C Activators Between G1/S And Early Anaphase R-HSA-176408",
+            "p-value": 2.858205117400819e-39,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By NOTCH4 R-HSA-9013694",
+            "p-value": 4.499999591266709e-39,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cyclin E Associated Events During G1/S Transition R-HSA-69202",
+            "p-value": 7.034394610118379e-39,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Response To Chemical Stress R-HSA-9711123",
+            "p-value": 1.2555107450251547e-38,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,GSTP1,PSMA7,PSMD8,PSMB6,PRDX2,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PRDX1,PSMD3,UBC,PSMB1,PHGDH,TRIM21,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,P4HB,TKT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Antigen processing-Cross Presentation R-HSA-1236975",
+            "p-value": 1.3795616927008054e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PDIA3,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,CALR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cyclin A:Cdk2-associated Events At S Phase Entry R-HSA-69656",
+            "p-value": 1.6839164054104718e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Degradation Of Beta-Catenin By Destruction Complex R-HSA-195253",
+            "p-value": 1.6839164054104718e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Downstream TCR Signaling R-HSA-202424",
+            "p-value": 1.7325163174826557e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hedgehog On State R-HSA-5632684",
+            "p-value": 2.579758747741946e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "APC/C-mediated Degradation Of Cell Cycle Proteins R-HSA-174143",
+            "p-value": 5.94206273986833e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PCP/CE Pathway R-HSA-4086400",
+            "p-value": 8.937023900880775e-38,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TNFR2 Non-Canonical NF-kB Pathway R-HSA-5668541",
+            "p-value": 1.6350398355190869e-37,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Switching Of Origins To A Post-Replicative State R-HSA-69052",
+            "p-value": 1.98711467721276e-37,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Responses To Stress R-HSA-2262752",
+            "p-value": 3.718877037570539e-37,
+            "overlapping genes": "HSP90AB1,PSMD8,PSMD6,PSMD7,PSMD4,PSMD2,PSMD3,PHGDH,TRIM21,HSP90AA1,PDIA6,PSMA5,PSMA6,PSMA3,PSMA4,PSMA1,DNAJC7,PSMA2,DNAJB11,TKT,FKBP4,VCP,PSMD12,PSMD11,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PRDX2,STIP1,DNAJB1,PSMB4,PSMB5,PSMB2,UBB,PSMB3,PRDX1,PSMB1,UBC,SERPINH1,HSPA9,HSPA8,HSPA5,ST13,HSPA4,PTGES3,HSPA6,DNAJA1,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,PSMC2,DNAJA2,CALR,P4HB,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Responses To Stimuli R-HSA-8953897",
+            "p-value": 1.1109237203041002e-36,
+            "overlapping genes": "HSP90AB1,PSMD8,PSMD6,PSMD7,PSMD4,PSMD2,PSMD3,PHGDH,TRIM21,HSP90AA1,PDIA6,PSMA5,PSMA6,PSMA3,PSMA4,PSMA1,DNAJC7,PSMA2,DNAJB11,TKT,FKBP4,VCP,PSMD12,PSMD11,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PRDX2,STIP1,DNAJB1,PSMB4,PSMB5,PSMB2,UBB,PSMB3,PRDX1,PSMB1,UBC,SERPINH1,HSPA9,HSPA8,HSPA5,ST13,HSPA4,PTGES3,HSPA6,DNAJA1,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,PSMC2,DNAJA2,CALR,P4HB,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Regulation By RUNX3 R-HSA-8878159",
+            "p-value": 1.3342158126330566e-36,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By B Cell Receptor (BCR) R-HSA-983705",
+            "p-value": 3.5339614831819096e-36,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RUNX1 Regulates Transcription Of Genes Involved In Differentiation Of HSCs R-HSA-8939236",
+            "p-value": 3.944209198282422e-36,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hedgehog Off State R-HSA-5610787",
+            "p-value": 3.944209198282422e-36,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-1 Signaling R-HSA-9020702",
+            "p-value": 1.7105579430134833e-35,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TCR Signaling R-HSA-202403",
+            "p-value": 3.1406136454657206e-35,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Hedgehog R-HSA-5358351",
+            "p-value": 1.7022826912155073e-34,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,P4HB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Assembly Of Pre-Replicative Complex R-HSA-68867",
+            "p-value": 2.072902600343278e-34,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "C-type Lectin Receptors (CLRs) R-HSA-5621481",
+            "p-value": 7.818052120354244e-34,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Fc Epsilon Receptor (FCERI) Signaling R-HSA-2454202",
+            "p-value": 1.598864218691808e-33,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Host Interactions Of HIV Factors R-HSA-162909",
+            "p-value": 1.598864218691808e-33,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Synthesis Of DNA R-HSA-69239",
+            "p-value": 2.9149725296203056e-33,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Regulation By RUNX2 R-HSA-8878166",
+            "p-value": 2.9149725296203056e-33,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Transition R-HSA-69275",
+            "p-value": 7.809714724168287e-33,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,HSP90AA1,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic G2-G2/M Phases R-HSA-453274",
+            "p-value": 1.1564379212792568e-32,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,HSP90AA1,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism R-HSA-1430728",
+            "p-value": 2.0900317390261983e-32,
+            "overlapping genes": "ALDH1L1,HSP90AB1,PRKCSH,AKR1B1,ENO1,PYGL,ETFB,PFAS,PSMD8,PSMD6,PSMD7,ATIC,PSMD4,PSMD2,PSMD3,PHGDH,ABCD1,CBR1,HSP90AA1,TPI1,GSTO1,PGAM2,NME2,ACSL4,ACSL3,PSMA5,ALDH3A2,PSMA6,HADHA,ACLY,PSMA3,PSMA4,MTHFD1,PSMA1,PPA1,PSMA2,AGPS,PLIN2,TKT,GART,PSMD12,OAT,AHCY,PFKFB3,PSMD11,PSMD13,GSTP1,GLO1,AK2,HSD17B4,HSD17B10,PSMA7,PSMB6,LDHB,LDHA,PSMB4,PSMB5,PSMB2,UBB,PSMB3,PSMB1,UBC,PGK1,CKB,TRAP1,MDH1,MDH2,PTGES3,IDH2,PAICS,CS,GLUD1,PSMC5,GLUD2,PFKL,PSMC6,PSMC3,PSMC4,PSAT1,PSMC1,FASN,IMPDH2,PSMC2,GNB1,ACO2,PFKM,PFKP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Replication Pre-Initiation R-HSA-69002",
+            "p-value": 2.5202225315353194e-32,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Beta-catenin Independent WNT Signaling R-HSA-3858494",
+            "p-value": 3.1764840299308316e-32,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,GNB1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1/S Transition R-HSA-69206",
+            "p-value": 4.214574731223823e-32,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Checkpoints R-HSA-69481",
+            "p-value": 1.2694430862695118e-31,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-1 Family Signaling R-HSA-446652",
+            "p-value": 3.084030225118214e-31,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PTEN Regulation R-HSA-6807070",
+            "p-value": 4.823168777487147e-31,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disorders Of Transmembrane Transporters R-HSA-5619115",
+            "p-value": 1.5632117612570043e-30,
+            "overlapping genes": "PSMD12,VCP,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,ABCD1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Anaphase R-HSA-68882",
+            "p-value": 2.0825927682491215e-30,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,NUDC,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Metaphase And Anaphase R-HSA-2555396",
+            "p-value": 2.4296943816955535e-30,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,NUDC,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic G1 Phase And G1/S Transition R-HSA-453279",
+            "p-value": 2.9371339754990606e-30,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ub-specific Processing Proteases R-HSA-5689880",
+            "p-value": 6.067469518972796e-30,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,USP9X,ADRM1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2,OTUB1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Class I MHC Mediated Antigen Processing And Presentation R-HSA-983169",
+            "p-value": 1.0473069742847485e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,NPEPPS,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,TRIM4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,TRIM21,PDIA3,HSPA5,PSMA5,PSMA6,PSMC5,RNF126,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,CANX,UBE2N,UBA1,CALR,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Separation Of Sister Chromatids R-HSA-2467813",
+            "p-value": 1.2273108905464973e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,NUDC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Replication R-HSA-69306",
+            "p-value": 1.600659624752517e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Programmed Cell Death R-HSA-5357801",
+            "p-value": 1.950849927340995e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSP90AA1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,CDC37,FASN,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "S Phase R-HSA-69242",
+            "p-value": 5.34839902358865e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Apoptosis R-HSA-109581",
+            "p-value": 5.472829328660335e-29,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,FASN,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deubiquitination R-HSA-5688426",
+            "p-value": 8.612142617031068e-29,
+            "overlapping genes": "VCP,PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,UCHL1,PSMB4,PSMD7,PSMB5,PSMD4,TRIM4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,USP9X,ADRM1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,OTUB1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553",
+            "p-value": 1.6983880949874272e-28,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,UBB,PSMB2,PSMB3,PSMD2,PSMD3,UBC,PSMB1,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Antigen Processing: Ubiquitination And Proteasome Degradation R-HSA-983168",
+            "p-value": 1.7252280843467693e-28,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,NPEPPS,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,TRIM4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,TRIM21,PSMA5,PSMA6,PSMC5,RNF126,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,UBE2N,UBA1,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Innate Immune System R-HSA-168249",
+            "p-value": 1.345148699011992e-27,
+            "overlapping genes": "HSP90AB1,PRKCSH,FAF2,PYGL,PSMD8,PSMD6,PSMD7,PSMD4,TRIM4,PSMD2,PSMD3,TRIM21,CCT2,HSP90AA1,NME2,CKAP4,DDOST,PSMA5,PSMA6,ACLY,PSMA3,PSMA4,PSMA1,PSMA2,PPIA,VCP,PSMD12,PSMD11,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PSMB4,PSMB5,CAND1,PSMB2,UBB,PSMB3,PSMB1,UBC,CCT8,TXNDC5,VAT1,HSPA8,HSPA6,TUBB4B,PSMC5,PFKL,PSMC6,PSMC3,PSMC4,PSMC1,IMPDH2,PSMC2,UBE2N,HSPA1B,HSPA1A,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Neddylation R-HSA-8951664",
+            "p-value": 1.5885646496474387e-27,
+            "overlapping genes": "VCP,PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,CAND1,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By NOTCH R-HSA-157118",
+            "p-value": 3.708162898019303e-27,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,ATP2A3,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TCF Dependent Signaling In Response To WNT R-HSA-201681",
+            "p-value": 3.380850738936921e-26,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Regulation By RUNX1 R-HSA-8878171",
+            "p-value": 8.436594196347747e-26,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Interleukins R-HSA-449147",
+            "p-value": 1.5501029333499498e-25,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,HSP90B1,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA9,HSPA8,HSP90AA1,GSTO1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,TCP1,CANX,UBE2N,P4HB,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HIV Infection R-HSA-162906",
+            "p-value": 1.6499344482248924e-25,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Proteins R-HSA-392499",
+            "p-value": 1.724854817636894e-25,
+            "overlapping genes": "PRKCSH,PARK7,ETFB,PSMD8,PSMD6,UCHL1,TUBA1B,TUBB6,PSMD7,PSMD4,TRIM4,PSMD2,PSMD3,CCT3,PDIA3,CCT2,MOGS,PDIA6,CKAP4,DDOST,PSMA5,EEF1G,PSMA6,PSMA3,RCN1,PSMA4,PSMA1,PPA1,PSMA2,TCP1,CANX,OTUB1,VCP,PSMD12,PSMD11,RPN2,PSMD13,PSMA7,HSP90B1,PSMB6,PSMB4,GANAB,PSMB5,CAND1,PSMB2,UBB,PSMB3,PSMB1,UBC,CCT8,CCT7,UGGT1,CCT5,SNCA,CCT4,HSPA8,USP9X,ADRM1,TUBB4B,TUBB4A,CCT6A,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,PSMC2,GNB1,CALU,UBE2N,UBA1,CALR,P4HB,FARSA,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By ROBO Receptors R-HSA-376176",
+            "p-value": 1.766171879322579e-25,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMA3,PSMC5,PSMA4,PSMC6,PSMA1,PSMC3,PSMA2,PSMC4,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Amino Acids And Derivatives R-HSA-71291",
+            "p-value": 1.053895628869683e-24,
+            "overlapping genes": "PSMD12,OAT,AHCY,PSMD11,PSMD13,HSD17B10,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,PSMB3,PSMD2,PSMD3,PSMB1,PHGDH,CKB,PSMA5,GLUD1,PSMA6,PSMC5,GLUD2,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSAT1,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle Checkpoints R-HSA-69620",
+            "p-value": 2.03561920309756e-24,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,NUDC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "M Phase R-HSA-68886",
+            "p-value": 4.66858960058547e-24,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,NUDC,HSP90AA1,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-translational Protein Modification R-HSA-597592",
+            "p-value": 1.9064944220892738e-23,
+            "overlapping genes": "PRKCSH,PARK7,ETFB,PSMD8,PSMD6,UCHL1,TUBA1B,TUBB6,PSMD7,PSMD4,TRIM4,PSMD2,PSMD3,PDIA3,MOGS,PDIA6,CKAP4,DDOST,PSMA5,PSMA6,PSMA3,RCN1,PSMA4,PSMA1,PSMA2,CANX,OTUB1,VCP,PSMD12,PSMD11,RPN2,PSMD13,PSMA7,HSP90B1,PSMB6,PSMB4,GANAB,PSMB5,CAND1,PSMB2,UBB,PSMB3,PSMB1,UBC,UGGT1,HSPA8,USP9X,ADRM1,TUBB4B,TUBB4A,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,PSMC2,CALU,UBE2N,UBA1,CALR,P4HB,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK Family Signaling Cascades R-HSA-5683057",
+            "p-value": 2.3750963531891389e-23,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PEBP1,HSPB1,PSMA7,PSMD8,PSMB6,DNAJB1,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAF/MAP Kinase Cascade R-HSA-5673001",
+            "p-value": 2.9735351257698535e-23,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PEBP1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK1/MAPK3 Signaling R-HSA-5684996",
+            "p-value": 5.789149940621343e-23,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PEBP1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202",
+            "p-value": 1.978781289292452e-22,
+            "overlapping genes": "VCP,PSMD12,PSMD11,PSMD13,PEBP1,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,ATIC,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSP90AA1,PSMA5,EEF1G,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,CDC37,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Infectious Disease R-HSA-5663205",
+            "p-value": 2.531101004846999e-22,
+            "overlapping genes": "HSP90AB1,PRKCSH,ENO1,PSMD8,PSMD6,PSMD7,PSMD4,TRIM4,PSMD2,PSMD3,HSP90AA1,MOGS,DDOST,PSMA5,PSMA6,PSMA3,PSMA4,PSMA1,PSMA2,CANX,FKBP4,PPIA,VCP,PSMD12,PSMD11,RPN2,PSMD13,HSD17B4,PSMA7,PSMB6,PSMB4,GANAB,PSMB5,PSMB2,UBB,PSMB3,PSMB1,UBC,PGK1,PTGES3,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,IMPDH2,PSMC2,GNB1,UBE2N,CALR,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PIP3 Activates AKT Signaling R-HSA-1257604",
+            "p-value": 3.0057434648239253e-22,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By WNT R-HSA-195721",
+            "p-value": 3.506930521950656e-22,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,GNB1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Immune System R-HSA-168256",
+            "p-value": 3.316140024640442e-21,
+            "overlapping genes": "HSP90AB1,PRKCSH,FAF2,PYGL,PSMD8,NPEPPS,PSMD6,PSMD7,PSMD4,TRIM4,PSMD2,PSMD3,TRIM21,PDIA3,CCT2,HSP90AA1,GSTO1,NME2,CKAP4,DDOST,PSMA5,PSMA6,ACLY,RNF126,PSMA3,PSMA4,PSMA1,PSMA2,TCP1,CANX,PPIA,VCP,PSMD12,PSMD11,PSMD13,GSTP1,PSMA7,HSP90B1,PSMB6,PSMB4,PSMB5,CAND1,PSMB2,UBB,PSMB3,PSMB1,UBC,CCT8,TXNDC5,VAT1,HSPA9,HSPA8,HSPA5,HSPA6,TUBB4B,PSMC5,PFKL,PSMC6,PSMC3,PSMC4,PSMC1,IMPDH2,PSMC2,UBE2N,UBA1,CALR,P4HB,HSPA1B,HSPA1A,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Neutrophil Degranulation R-HSA-6798695",
+            "p-value": 5.478553119811169e-21,
+            "overlapping genes": "VCP,PSMD12,PSMD11,HSP90AB1,PSMD13,PRKCSH,GSTP1,FAF2,PYGL,PSMD6,PSMD7,CAND1,PSMD2,PSMD3,PSMB1,CCT8,TXNDC5,VAT1,CCT2,HSPA8,HSP90AA1,HSPA6,NME2,TUBB4B,CKAP4,DDOST,PSMA5,ACLY,PFKL,PSMC3,PSMA2,IMPDH2,PSMC2,PPIA,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intracellular Signaling By Second Messengers R-HSA-9006925",
+            "p-value": 1.4245088458513446e-20,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle, Mitotic R-HSA-69278",
+            "p-value": 2.543134058003856e-20,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,NUDC,HSP90AA1,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cytokine Signaling In Immune System R-HSA-1280215",
+            "p-value": 2.8224942732766276e-20,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,HSP90B1,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,TRIM21,HSPA9,HSPA8,HSP90AA1,GSTO1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,TCP1,CANX,UBE2N,P4HB,PPIA,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adaptive Immune System R-HSA-1280218",
+            "p-value": 1.4052945716973153e-19,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,PSMA7,PSMD8,PSMB6,NPEPPS,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,TRIM4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,TRIM21,PDIA3,HSPA5,PSMA5,PSMA6,PSMC5,RNF126,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,CANX,UBE2N,UBA1,CALR,PPIA,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 8.546874171696434e-19,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,TUBA1B,PSMB4,TUBB6,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,RUVBL2,PSMD3,PSMB1,UBC,NUDC,HSP90AA1,TUBB4B,TUBB4A,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Formation Of Tubulin Folding Intermediates By CCT/TriC R-HSA-389960",
+            "p-value": 1.1100914567181987e-17,
+            "overlapping genes": "CCT3,CCT6A,CCT2,TUBA1B,TUBB6,TCP1,CCT8,CCT7,TUBB4B,TUBB4A,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Axon Guidance R-HSA-422475",
+            "p-value": 8.429765870052295e-17,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,HSP90AA1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disease R-HSA-1643685",
+            "p-value": 1.794896124860567e-16,
+            "overlapping genes": "HSP90AB1,PRKCSH,PEBP1,ENO1,PSMD8,PSMD6,PSMD7,ATIC,PSMD4,TRIM4,PSMD2,PSMD3,ABCD1,HSP90AA1,MOGS,DDOST,PSMA5,EEF1G,PSMA6,PSMA3,PSMA4,PSMA1,PSMA2,CDC37,CANX,FKBP4,PPIA,VCP,PSMD12,AHCY,PSMD11,RPN2,PSMD13,HSD17B4,PSMA7,PSMB6,PRDX2,PSMB4,GANAB,PSMB5,PSMB2,UBB,PSMB3,PRDX1,PSMB1,UBC,PGK1,PTGES3,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,IMPDH2,PSMC2,GNB1,UBE2N,CALR,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Response To Heat Stress R-HSA-3371556",
+            "p-value": 3.085418064788858e-16,
+            "overlapping genes": "HSPA9,HSPA8,VCP,HSP90AA1,HSP90AB1,HSPA5,HSPA4,ST13,PTGES3,HSPA6,DNAJB1,UBB,DNAJC7,SERPINH1,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nervous System Development R-HSA-9675108",
+            "p-value": 3.5384754486694497e-16,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,HSP90AA1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cooperation Of Prefoldin And TriC/CCT In Actin And Tubulin Folding R-HSA-389958",
+            "p-value": 3.824921510997221e-16,
+            "overlapping genes": "CCT3,CCT6A,CCT2,TUBA1B,TUBB6,TCP1,CCT8,CCT7,TUBB4B,TUBB4A,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transport Of Small Molecules R-HSA-382551",
+            "p-value": 4.85259448010093e-16,
+            "overlapping genes": "VCP,PSMD12,PSMD11,ABCD3,PSMD13,ATP2A3,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,CAND1,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,ABCD1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,GNB1,P4HB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Attenuation Phase R-HSA-3371568",
+            "p-value": 8.842757186805575e-16,
+            "overlapping genes": "DNAJB1,HSPA8,HSP90AA1,HSP90AB1,UBB,PTGES3,HSPA6,SERPINH1,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Prefoldin Mediated Transfer Of Substrate To CCT/TriC R-HSA-389957",
+            "p-value": 2.4132041128937145e-15,
+            "overlapping genes": "CCT3,CCT6A,CCT2,TUBB6,TCP1,CCT8,CCT7,TUBB4B,TUBB4A,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HSF1 Activation R-HSA-3371511",
+            "p-value": 3.852527755881077e-15,
+            "overlapping genes": "DNAJB1,VCP,HSP90AA1,HSP90AB1,UBB,PTGES3,HSPA6,SERPINH1,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Folding Of Actin By CCT/TriC R-HSA-390450",
+            "p-value": 5.7104207927322025e-15,
+            "overlapping genes": "CCT3,CCT6A,CCT2,TCP1,CCT8,CCT7,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of RNA R-HSA-8953854",
+            "p-value": 1.859911004445294e-14,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,HSPB1,HSD17B10,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "N-glycan Trimming In ER And Calnexin/Calreticulin Cycle R-HSA-532668",
+            "p-value": 4.397718300978341e-14,
+            "overlapping genes": "PDIA3,VCP,GANAB,UBB,PRKCSH,PSMC1,UBC,CANX,MOGS,CALR,UGGT1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HSF1-dependent Transactivation R-HSA-3371571",
+            "p-value": 6.275014332668188e-14,
+            "overlapping genes": "DNAJB1,HSPA8,HSP90AA1,HSP90AB1,UBB,PTGES3,HSPA6,SERPINH1,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand R-HSA-3371497",
+            "p-value": 1.2339917073597218e-13,
+            "overlapping genes": "DNAJA1,DNAJB1,STIP1,HSPA8,HSP90AA1,HSP90AB1,PTGES3,DNAJA2,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of HSF1-mediated Heat Shock Response R-HSA-3371453",
+            "p-value": 2.602297877902367e-12,
+            "overlapping genes": "HSPA9,HSPA8,HSPA5,HSPA4,ST13,HSPA6,DNAJB1,DNAJC7,UBB,SERPINH1,FKBP4,HSPA1B,HSPA1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chaperonin-mediated Protein Folding R-HSA-390466",
+            "p-value": 1.0488324260302405e-11,
+            "overlapping genes": "CCT3,CCT2,TUBB4B,TUBB4A,CCT6A,TUBA1B,TUBB6,TCP1,GNB1,CCT8,CCT7,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Folding R-HSA-391251",
+            "p-value": 2.4378563431115864e-11,
+            "overlapping genes": "CCT3,CCT2,TUBB4B,TUBB4A,CCT6A,TUBA1B,TUBB6,TCP1,GNB1,CCT8,CCT7,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cooperation Of PDCL (PhLP1) And TRiC/CCT In G-protein Beta Folding R-HSA-6814122",
+            "p-value": 1.2596970129083668e-10,
+            "overlapping genes": "CCT3,CCT6A,CCT2,GNB1,TCP1,CCT8,CCT7,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Calnexin/calreticulin Cycle R-HSA-901042",
+            "p-value": 1.7166466890049842e-10,
+            "overlapping genes": "PDIA3,GANAB,UBB,PRKCSH,UBC,CANX,CALR,UGGT1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 5.668945387198006e-10,
+            "overlapping genes": "ABCD3,HSP90AB1,PRKCSH,FAF2,ATP2A3,PEBP1,HSPB1,PSMD8,PSMD6,TUBA1B,PSMD7,PSMD4,BASP1,PSMD2,PSMD3,CCT2,NUDC,HSP90AA1,CKAP4,PSMA5,ALDH3A2,PSMA6,PSMA3,PSMA4,PSMA1,PSMA2,CDC37,FKBP4,VCP,PSMD12,PSMD11,PSMD13,PSMA7,PSMB6,STIP1,DNAJB1,PSMB4,PSMB5,PSMB2,UBB,PSMB3,PSMB1,UBC,CKB,CCT7,USP9X,PTGES3,HSPE1,CCT6A,PSMC5,PSMC6,PSMC3,PSMC4,PSMC1,FASN,PSMC2,GNB1,P4HB,UBE2M",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chaperone Mediated Autophagy R-HSA-9613829",
+            "p-value": 8.787509342312632e-10,
+            "overlapping genes": "HSPA8,HSP90AA1,HSP90AB1,UBB,UBC,PLIN2,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Localization R-HSA-9609507",
+            "p-value": 2.121052280909171e-09,
+            "overlapping genes": "HSPA9,ABCD3,USP9X,HSD17B4,TIMM44,HSPD1,ALDH3A2,BAG6,CS,UBB,UBC,AGPS,ACO2,ABCD1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Association Of TriC/CCT With Target Proteins During Biosynthesis R-HSA-390471",
+            "p-value": 4.823384106591817e-09,
+            "overlapping genes": "CCT3,CCT6A,CCT2,TCP1,CCT8,CCT7,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Generic Transcription Pathway R-HSA-212436",
+            "p-value": 8.663454567280547e-09,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,NDRG1,PSMA7,HSPD1,PSMD8,PSMB6,PRDX2,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,UBC,USP9X,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,FASN,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Developmental Biology R-HSA-1266738",
+            "p-value": 2.677702157713447e-08,
+            "overlapping genes": "PSMD12,PSMD11,HSP90AB1,PSMD13,PSMA7,PSMD8,PSMB6,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PSMD3,PSMB1,UBC,HSPA8,HSP90AA1,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Purine Ribonucleoside Monophosphate Biosynthesis R-HSA-73817",
+            "p-value": 2.9379663075569236e-08,
+            "overlapping genes": "ATIC,IMPDH2,GART,PAICS,PFAS",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glucose Metabolism R-HSA-70326",
+            "p-value": 3.2473366179091954e-08,
+            "overlapping genes": "PFKL,TPI1,PFKFB3,MDH1,MDH2,PGAM2,PGK1,ENO1,PFKM,PFKP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Maturation Of Spike Protein R-HSA-9683686",
+            "p-value": 5.857710401012918e-08,
+            "overlapping genes": "GANAB,PRKCSH,CANX,MOGS",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Carbohydrates R-HSA-71387",
+            "p-value": 6.076694674149086e-08,
+            "overlapping genes": "TPI1,PFKFB3,MDH1,MDH2,PGAM2,AKR1B1,ENO1,PYGL,PFKL,UBB,UBC,PGK1,PHGDH,TKT,PFKM,PFKP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription R-HSA-73857",
+            "p-value": 1.0263424725494121e-07,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,NDRG1,PSMA7,HSPD1,PSMD8,PSMB6,PRDX2,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,UBC,USP9X,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,FASN,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "BBSome-mediated Cargo-Targeting To Cilium R-HSA-5620922",
+            "p-value": 1.0849940932305271e-07,
+            "overlapping genes": "CCT3,CCT2,TCP1,CCT8,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOBTB2 GTPase Cycle R-HSA-9013418",
+            "p-value": 1.0849940932305271e-07,
+            "overlapping genes": "CCT6A,CCT2,HSP90AA1,HSP90AB1,CDC37,CCT7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Aggrephagy R-HSA-9646399",
+            "p-value": 1.4340437670730556e-07,
+            "overlapping genes": "HSP90AA1,VCP,UBB,UBC,UBE2N,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nucleotide Biosynthesis R-HSA-8956320",
+            "p-value": 1.4624130648452849e-07,
+            "overlapping genes": "ATIC,IMPDH2,PAICS,PFAS,GART",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Late SARS-CoV-2 Infection Events R-HSA-9772573",
+            "p-value": 1.579332312394493e-07,
+            "overlapping genes": "GANAB,RPN2,UBB,PRKCSH,CANX,UBC,MOGS,DDOST",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPase Cycle R-HSA-9012999",
+            "p-value": 2.2423245319006503e-07,
+            "overlapping genes": "CCT2,NUDC,VCP,HSP90AA1,ABCD3,HSP90AB1,USP9X,PRKCSH,FAF2,HSPE1,CKAP4,CCT6A,ALDH3A2,STIP1,TUBA1B,BASP1,CDC37,CKB,CCT7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Selective Autophagy R-HSA-9663891",
+            "p-value": 2.3618334481224768e-07,
+            "overlapping genes": "HSPA8,HSP90AA1,VCP,UBB,UBC,UBE2N,PLIN2,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 3.980348950992667e-07,
+            "overlapping genes": "PSMD12,PSMD11,PSMD13,NDRG1,PSMA7,HSPD1,PSMD8,PSMB6,PRDX2,PSMD6,PSMB4,PSMD7,PSMB5,PSMD4,PSMB2,UBB,PSMB3,PSMD2,PRDX1,PSMD3,PSMB1,UBC,HSP90AA1,USP9X,PSMA5,PSMA6,PSMC5,PSMA3,PSMC6,PSMA4,PSMC3,PSMA1,PSMC4,PSMA2,PSMC1,FASN,PSMC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translation Of Structural Proteins R-HSA-9683701",
+            "p-value": 6.00260336408931e-07,
+            "overlapping genes": "GANAB,UBB,PRKCSH,UBC,CANX,MOGS",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycolysis R-HSA-70171",
+            "p-value": 6.241121976146165e-07,
+            "overlapping genes": "PFKL,TPI1,PFKFB3,PGAM2,PGK1,ENO1,PFKM,PFKP",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gluconeogenesis R-HSA-70263",
+            "p-value": 9.001973276721068e-07,
+            "overlapping genes": "TPI1,MDH1,MDH2,PGAM2,PGK1,ENO1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-1 Infection R-HSA-9678108",
+            "p-value": 1.1409023131320287e-06,
+            "overlapping genes": "VCP,GANAB,UBB,PRKCSH,CANX,UBC,MOGS",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Pyruvate Metabolism And Citric Acid (TCA) Cycle R-HSA-71406",
+            "p-value": 1.4837106039224825e-06,
+            "overlapping genes": "CS,LDHB,LDHA,MDH2,GLO1,IDH2,ACO2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOBTB GTPase Cycle R-HSA-9706574",
+            "p-value": 1.5706605457114272e-06,
+            "overlapping genes": "CCT6A,CCT2,HSP90AA1,HSP90AB1,CDC37,CCT7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV Infections R-HSA-9679506",
+            "p-value": 1.9311348507281667e-06,
+            "overlapping genes": "VCP,HSP90AA1,HSP90AB1,RPN2,PRKCSH,PTGES3,MOGS,DDOST,GANAB,TRIM4,UBB,IMPDH2,CANX,UBC,UBE2N,FKBP4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Organelle Biogenesis And Maintenance R-HSA-1852241",
+            "p-value": 7.2300524253554355e-06,
+            "overlapping genes": "CCT3,HSPA9,CCT2,HSP90AA1,IDH2,TUBB4B,TUBB4A,GLUD1,GLUD2,TCP1,CCT8,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Autophagy R-HSA-9612973",
+            "p-value": 8.469101747738181e-06,
+            "overlapping genes": "HSPA8,VCP,HSP90AA1,HSP90AB1,UBB,UBC,UBE2N,PLIN2,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Asparagine N-linked Glycosylation R-HSA-446203",
+            "p-value": 9.469536119739986e-06,
+            "overlapping genes": "PDIA3,VCP,RPN2,PRKCSH,MOGS,DDOST,GANAB,UBB,PSMC1,CANX,UBC,CALR,UGGT1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Infection R-HSA-9694516",
+            "p-value": 9.834879612065016e-06,
+            "overlapping genes": "VCP,HSP90AA1,HSP90AB1,RPN2,PRKCSH,MOGS,DDOST,GANAB,TRIM4,UBB,CANX,UBC,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Necroptotic Cell Death R-HSA-5675482",
+            "p-value": 1.1768916032440475e-05,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,FASN,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cargo Trafficking To Periciliary Membrane R-HSA-5620920",
+            "p-value": 1.3488233958546223e-05,
+            "overlapping genes": "CCT3,CCT2,TCP1,CCT8,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Fatty Acid Metabolism R-HSA-8978868",
+            "p-value": 1.5103949671860656e-05,
+            "overlapping genes": "ALDH3A2,ACLY,CBR1,HADHA,FASN,PTGES3,HSD17B4,ACSL4,ACSL3,ABCD1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RIPK1-mediated Regulated Necrosis R-HSA-5213460",
+            "p-value": 1.6553620976791752e-05,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,FASN,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Late Endosomal Microautophagy R-HSA-9615710",
+            "p-value": 1.6553620976791752e-05,
+            "overlapping genes": "HSPA8,UBB,UBC,PLIN2,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-12 Family Signaling R-HSA-447115",
+            "p-value": 2.1170671597136087e-05,
+            "overlapping genes": "HSPA9,GSTO1,CANX,TCP1,P4HB,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Macroautophagy R-HSA-1632852",
+            "p-value": 2.744342672735734e-05,
+            "overlapping genes": "HSPA8,VCP,HSP90AA1,UBB,UBC,UBE2N,PLIN2,PARK7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Constitutive Signaling By Ligand-Responsive EGFR Cancer Variants R-HSA-1236382",
+            "p-value": 3.220262534093411e-05,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Rho GTPases R-HSA-194315",
+            "p-value": 5.222232631594157e-05,
+            "overlapping genes": "CCT2,NUDC,VCP,HSP90AA1,ABCD3,HSP90AB1,USP9X,PRKCSH,FAF2,HSPE1,CKAP4,CCT6A,ALDH3A2,STIP1,TUBA1B,BASP1,CDC37,CKB,CCT7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ovarian Tumor Domain Proteases R-HSA-5689896",
+            "p-value": 5.239497484006415e-05,
+            "overlapping genes": "VCP,TRIM4,UBB,UBC,OTUB1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Citric Acid (TCA) Cycle And Respiratory Electron Transport R-HSA-1428517",
+            "p-value": 5.792495605853053e-05,
+            "overlapping genes": "CS,LDHB,TRAP1,LDHA,MDH2,GLO1,IDH2,ACO2,ETFB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Citric Acid Cycle (TCA Cycle) R-HSA-71403",
+            "p-value": 6.144753853233069e-05,
+            "overlapping genes": "CS,MDH2,IDH2,ACO2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Nucleotides R-HSA-15869",
+            "p-value": 6.438004753441216e-05,
+            "overlapping genes": "ATIC,IMPDH2,NME2,AK2,PFAS,GART,PAICS",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542",
+            "p-value": 7.230725239376509e-05,
+            "overlapping genes": "CCT2,NUDC,VCP,HSP90AA1,ABCD3,HSP90AB1,USP9X,PRKCSH,FAF2,HSPE1,CKAP4,CCT6A,ALDH3A2,STIP1,TUBA1B,BASP1,CDC37,CKB,CCT7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Response Of Mtb To Phagocytosis R-HSA-9637690",
+            "p-value": 7.448697026604308e-05,
+            "overlapping genes": "UBB,UBC,PGK1,ENO1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-chaperonin Tubulin Folding Pathway R-HSA-389977",
+            "p-value": 8.94295980904309e-05,
+            "overlapping genes": "TUBA1B,TUBB6,TUBB4B,TUBB4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ATF6 (ATF6-alpha) Activates Chaperone Genes R-HSA-381183",
+            "p-value": 9.149144037372248e-05,
+            "overlapping genes": "HSPA5,CALR,HSP90B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-12 Signaling R-HSA-9020591",
+            "p-value": 9.471006391315517e-05,
+            "overlapping genes": "HSPA9,GSTO1,TCP1,P4HB,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By EGFR In Cancer R-HSA-1643713",
+            "p-value": 0.00010643644424103065,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-translational Protein Phosphorylation R-HSA-8957275",
+            "p-value": 0.00012883999970919748,
+            "overlapping genes": "RCN1,PRKCSH,CALU,P4HB,PDIA6,CKAP4,HSP90B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Infection With Mycobacterium Tuberculosis R-HSA-9635486",
+            "p-value": 0.0001473060985704607,
+            "overlapping genes": "UBB,UBC,PGK1,ENO1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Ubiquitination R-HSA-8852135",
+            "p-value": 0.00014796827119871402,
+            "overlapping genes": "VCP,UBB,USP9X,UBC,UBE2N,UBA1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cilium Assembly R-HSA-5617833",
+            "p-value": 0.00015891326968352025,
+            "overlapping genes": "CCT3,CCT2,HSP90AA1,TCP1,CCT8,TUBB4B,TUBB4A,CCT5,CCT4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ATF6 (ATF6-alpha) Activates Chaperones R-HSA-381033",
+            "p-value": 0.00017694535457729753,
+            "overlapping genes": "HSPA5,CALR,HSP90B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Antigen Presentation: Folding, Assembly, Peptide Loading Of Class I MHC R-HSA-983170",
+            "p-value": 0.00019845722140515243,
+            "overlapping genes": "PDIA3,HSPA5,CANX,CALR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Downregulation Of ERBB2 Signaling R-HSA-8863795",
+            "p-value": 0.00022832755046115334,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Josephin Domain DUBs R-HSA-5689877",
+            "p-value": 0.00023410310675151907,
+            "overlapping genes": "VCP,UBB,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Synthesis Of Active Ubiquitin: Roles Of E1 And E2 Enzymes R-HSA-8866652",
+            "p-value": 0.0002613008244599698,
+            "overlapping genes": "UBB,USP9X,UBC,UBA1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sealing Of Nuclear Envelope (NE) By ESCRT-III R-HSA-9668328",
+            "p-value": 0.00029755990010294045,
+            "overlapping genes": "TUBA1B,TUBB6,TUBB4B,TUBB4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glutamate And Glutamine Metabolism R-HSA-8964539",
+            "p-value": 0.00030198220634264697,
+            "overlapping genes": "GLUD1,GLUD2,OAT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of IGF Transport And Uptake By IGFBPs R-HSA-381426",
+            "p-value": 0.00032323583151153335,
+            "overlapping genes": "RCN1,PRKCSH,CALU,P4HB,PDIA6,CKAP4,HSP90B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulated Necrosis R-HSA-5218859",
+            "p-value": 0.00032696875496816857,
+            "overlapping genes": "HSP90AA1,UBB,CDC37,FASN,UBC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Detoxification Of Reactive Oxygen Species R-HSA-3299685",
+            "p-value": 0.000427911456598242,
+            "overlapping genes": "PRDX2,GSTP1,PRDX1,P4HB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Innate Immune Responses To Cytosolic DNA R-HSA-3134975",
+            "p-value": 0.0004730348160633082,
+            "overlapping genes": "UBB,UBC,TRIM21",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gene And Protein Expression By JAK-STAT Signaling After Interleukin-12 Stimulation R-HSA-8950505",
+            "p-value": 0.00047918206649672385,
+            "overlapping genes": "HSPA9,GSTO1,TCP1,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Peroxisomal Protein Import R-HSA-9033241",
+            "p-value": 0.0005216557604645046,
+            "overlapping genes": "UBB,USP9X,AGPS,UBC,HSD17B4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Fatty acyl-CoA Biosynthesis R-HSA-75105",
+            "p-value": 0.0005946000294937174,
+            "overlapping genes": "ACLY,FASN,ACSL4,ACSL3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitochondrial Protein Import R-HSA-1268020",
+            "p-value": 0.0006027216803513163,
+            "overlapping genes": "HSPA9,CS,TIMM44,ACO2,HSPD1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Methylation R-HSA-8876725",
+            "p-value": 0.0006960868751744239,
+            "overlapping genes": "HSPA8,VCP,ETFB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Assembly Of HIV Virion R-HSA-175474",
+            "p-value": 0.0008288645143685381,
+            "overlapping genes": "UBB,UBC,PPIA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Integration Of Energy Metabolism R-HSA-163685",
+            "p-value": 0.0008471349995693924,
+            "overlapping genes": "ACLY,FASN,GNB1,ACSL4,ACSL3,TKT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Carboxyterminal Post-Translational Modifications Of Tubulin R-HSA-8955332",
+            "p-value": 0.0008823643267089621,
+            "overlapping genes": "TUBA1B,TUBB6,TUBB4B,TUBB4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TICAM1, RIP1-mediated IKK Complex Recruitment R-HSA-168927",
+            "p-value": 0.0009766920756002053,
+            "overlapping genes": "UBB,UBC,UBE2N",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By POLH R-HSA-110320",
+            "p-value": 0.0009766920756002053,
+            "overlapping genes": "VCP,UBB,UBC",
+            "database": "Reactome_2022"
+        }
+    ],
+    "GSTM2,PPM1G,COPG1,CLTC,PHKG2,ARAF,TMED9,GDI2,TUBB,DHCR7,ARF4,ACTR1B,YWHAE,PGRMC1,PHKB,ARF1,IRS4,RTN4,AMOT,RAB7A,RCN2,TUBA1A,GMPPA,RCC2,MARCKS,PKN2,PHKA1,RAB1B,PPP6C,RAB11B,TPM3,ARL1,COPA,PPP1CA,PPM1B,MPRIP,MYL6,HPRT1,RAF1,DSTN,RAB35,EMD,RDH11,MOB1A,NAMPT,MAP4,FLNA,RAB1A,PPP2R1A,SACM1L,MOB2,CYB5R3,PLIN3,ANXA6,PPP1R12A,MOB1B,TBCA,STMN1,TAGLN2,YWHAZ,RAB9B,CLASP2,KIF5B,RAB14,NSDHL,PPP1CB,VPS13A,TMED10,CAPNS1,DSP,CALD1,DCTN2,DPYS,CLINT1,MYH9,CRKL,CAMSAP3,TUBA4A,RHOA,CRMP1,RAB9A,CLTA,YWHAQ,PPP2R2A,LMAN2,RAP1B,TUBB2B,STK38,KIF11,CTTN,CKAP5,BRAF,HSD17B12,VAPA,PFN1,DYNC1LI1,CALM3,RAB3GAP2,ARL8A,KIF2C,CDK5,HAX1,RAB5C,PLG,COPZ1,TLN1,MYH10,DYNC1H1,YWHAH,CEP170,SCAMP3,COPG2,CALM1,CCDC88A,RAB2A,JUP,DPYSL3,DIAPH1,SEC22B,ANXA5,TFRC,RAB10,TRIP11,CAPZA1,PLS3,NSF,COPE,SAR1A,CFL1,IGF2R,ATP2A2,ARHGEF2,YWHAB,OPA1,RAB3GAP1,AP1B1,RAB18,CAPZB,MAP1B,PHKA2,DYNLL2,APRT,SCFD1,RAB8A,COPB2,ARF3,CMBL,PKN3,DYNC1I2,ACTB,C4A,CDC42,ARCN1,FAM114A2,ACTR1A,PCYT1A,COPB1,MARCKSL1,ARL8B,ESYT1,EZR,SAR1B,RAB11A,GAPDH,CDC42EP4,VPS13C,RAB21,STK38L,RAB5B,YWHAG,AP2B1,RAB2B,YKT6,RHOG,ATXN10,RAB6A,CALM2,PPP1CC,BCAP31,ANXA2,CNN3,PFN2,VAPB,PCMT1,DYNLL1,TUBB8,S100A11,C4B,ARHGDIA": [
+        {
+            "term": "Membrane Trafficking R-HSA-199991",
+            "p-value": 2.1272851801979455e-52,
+            "overlapping genes": "YWHAE,ARF3,ARF4,TFRC,YWHAB,CLTC,GDI2,CLTA,KIF11,CLINT1,PPP6C,ACTR1A,YWHAQ,CAPZB,KIF5B,YWHAG,RAB8A,YWHAH,NSF,TMED9,AP1B1,DYNLL1,YWHAZ,DYNLL2,COPZ1,DYNC1LI1,CTTN,RAB35,MYH9,PLIN3,KIF2C,SEC22B,RAB7A,RAB1A,COPB2,DYNC1I2,RAB5B,COPA,RAB5C,DCTN2,SAR1B,RAB1B,COPB1,RAB21,SCFD1,LMAN2,RAB6A,YKT6,DYNC1H1,AP2B1,IGF2R,RAB11A,ARCN1,RAB10,RAB14,CAPZA1,RAB18,RAB9A,TRIP11,RAB3GAP2,COPG2,COPG1,CALM1,COPE,RAB9B,RAB3GAP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Vesicle-mediated Transport R-HSA-5653656",
+            "p-value": 1.2234954345349232e-50,
+            "overlapping genes": "YWHAE,ARF3,ARF4,TFRC,YWHAB,CLTC,GDI2,CLTA,KIF11,CLINT1,PPP6C,ACTR1A,YWHAQ,CAPZB,KIF5B,YWHAG,RAB8A,YWHAH,NSF,TMED9,AP1B1,DYNLL1,YWHAZ,DYNLL2,COPZ1,DYNC1LI1,CTTN,RAB35,MYH9,PLIN3,KIF2C,SEC22B,RAB7A,RAB1A,COPB2,DYNC1I2,RAB5B,COPA,RAB5C,DCTN2,SAR1B,RAB1B,COPB1,RAB21,SCFD1,LMAN2,RAB6A,YKT6,DYNC1H1,AP2B1,IGF2R,RAB11A,ARCN1,RAB10,RAB14,CAPZA1,RAB18,RAB9A,TRIP11,RAB3GAP2,COPG2,COPG1,CALM1,COPE,RAB9B,RAB3GAP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intra-Golgi And Retrograde Golgi-to-ER Traffic R-HSA-6811442",
+            "p-value": 4.730798620122585e-39,
+            "overlapping genes": "ARF3,COPB2,ARF4,DYNC1I2,RAB1A,COPA,DCTN2,COPB1,RAB1B,KIF11,ACTR1A,CAPZB,KIF5B,RAB6A,YKT6,NSF,DYNC1H1,TMED9,DYNLL1,DYNLL2,IGF2R,COPZ1,ARCN1,DYNC1LI1,CAPZA1,RAB18,PLIN3,RAB3GAP2,RAB9A,TRIP11,KIF2C,COPG2,COPG1,SEC22B,COPE,RAB3GAP1,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Golgi-to-ER Retrograde Transport R-HSA-8856688",
+            "p-value": 2.8973567121469094e-37,
+            "overlapping genes": "ARF3,COPB2,ARF4,DYNC1I2,RAB1A,COPA,DCTN2,COPB1,RAB1B,KIF11,ACTR1A,CAPZB,KIF5B,RAB6A,NSF,DYNC1H1,TMED9,DYNLL1,DYNLL2,COPZ1,ARCN1,DYNC1LI1,CAPZA1,RAB18,RAB3GAP2,KIF2C,COPG2,COPG1,SEC22B,COPE,RAB3GAP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Rho GTPases, Miro GTPases And RHOBTB3 R-HSA-9716542",
+            "p-value": 1.567343012785518e-35,
+            "overlapping genes": "YWHAE,TFRC,YWHAB,CLTC,PPP1CB,PPP1CC,YWHAQ,CAPZB,PPP2R1A,KIF5B,ARHGDIA,EMD,YWHAG,YWHAH,PPP1R12A,TPM3,RHOG,DYNLL1,CKAP5,YWHAZ,DYNLL2,RHOA,DYNC1LI1,MYL6,CTTN,CDC42EP4,MYH9,PLIN3,KIF2C,ARHGEF2,PFN1,PFN2,RAB7A,DYNC1I2,PKN3,CDC42,SCFD1,STK38,FLNA,YKT6,MYH10,CLASP2,BCAP31,DYNC1H1,JUP,RCC2,DIAPH1,CCDC88A,VAPB,RAB9A,PKN2,ESYT1,CALM1,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Rho GTPases R-HSA-194315",
+            "p-value": 8.762652992582952e-33,
+            "overlapping genes": "YWHAE,TFRC,YWHAB,CLTC,PPP1CB,PPP1CC,YWHAQ,CAPZB,PPP2R1A,KIF5B,ARHGDIA,EMD,YWHAG,YWHAH,PPP1R12A,TPM3,RHOG,DYNLL1,CKAP5,YWHAZ,DYNLL2,RHOA,DYNC1LI1,MYL6,CTTN,CDC42EP4,MYH9,KIF2C,ARHGEF2,PFN1,PFN2,RAB7A,DYNC1I2,PKN3,CDC42,SCFD1,STK38,FLNA,YKT6,MYH10,CLASP2,BCAP31,DYNC1H1,JUP,RCC2,DIAPH1,CCDC88A,VAPB,PKN2,ESYT1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ER To Golgi Anterograde Transport R-HSA-199977",
+            "p-value": 1.488540118160683e-31,
+            "overlapping genes": "ARF3,COPB2,ARF4,DYNC1I2,RAB1A,COPA,DCTN2,SAR1B,COPB1,RAB1B,PPP6C,SCFD1,ACTR1A,CAPZB,LMAN2,YKT6,NSF,DYNC1H1,TMED9,DYNLL1,DYNLL2,COPZ1,ARCN1,DYNC1LI1,CAPZA1,COPG2,COPG1,SEC22B,COPE",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "COPI-mediated Anterograde Transport R-HSA-6807878",
+            "p-value": 5.881734264530773e-30,
+            "overlapping genes": "ARF3,NSF,ARF4,COPB2,DYNC1I2,RAB1A,DYNC1H1,TMED9,COPA,DCTN2,COPB1,RAB1B,DYNLL1,DYNLL2,COPZ1,ARCN1,DYNC1LI1,ACTR1A,CAPZB,CAPZA1,COPG2,COPG1,YKT6,COPE",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transport To Golgi And Subsequent Modification R-HSA-948021",
+            "p-value": 9.889640001533615e-29,
+            "overlapping genes": "ARF3,COPB2,ARF4,DYNC1I2,RAB1A,COPA,DCTN2,SAR1B,COPB1,RAB1B,PPP6C,SCFD1,ACTR1A,CAPZB,LMAN2,YKT6,NSF,DYNC1H1,TMED9,DYNLL1,DYNLL2,COPZ1,ARCN1,DYNC1LI1,CAPZA1,COPG2,COPG1,SEC22B,COPE",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPase Effectors R-HSA-195258",
+            "p-value": 1.6684521032047373e-28,
+            "overlapping genes": "YWHAE,DYNC1I2,YWHAB,PKN3,PPP1CB,CDC42,PPP1CC,YWHAQ,PPP2R1A,KIF5B,FLNA,MYH10,YWHAG,CLASP2,YWHAH,DYNC1H1,PPP1R12A,RCC2,RHOG,DYNLL1,CKAP5,YWHAZ,DYNLL2,RHOA,DYNC1LI1,DIAPH1,MYL6,CTTN,MYH9,KIF2C,PKN2,PFN1,CALM1,PFN2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Asparagine N-linked Glycosylation R-HSA-446203",
+            "p-value": 5.678096963124896e-23,
+            "overlapping genes": "ARF3,RAB1A,COPB2,ARF4,DYNC1I2,COPA,DCTN2,SAR1B,RAB1B,COPB1,PPP6C,ACTR1A,SCFD1,CAPZB,LMAN2,GMPPA,YKT6,NSF,DYNC1H1,TMED9,DYNLL1,DYNLL2,COPZ1,ARCN1,DYNC1LI1,CAPZA1,COPG2,COPG1,SEC22B,COPE",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signal Transduction R-HSA-162582",
+            "p-value": 5.193960923383194e-21,
+            "overlapping genes": "YWHAE,TFRC,YWHAB,CLTC,ARAF,IRS4,CLTA,ATP2A2,AMOT,CRKL,PPP1CB,PPP1CC,YWHAQ,CAPZB,PPP2R1A,KIF5B,ARHGDIA,STMN1,EMD,YWHAG,YWHAH,PPP1R12A,TPM3,RHOG,DYNLL1,CKAP5,YWHAZ,DYNLL2,RHOA,DYNC1LI1,MYL6,CTTN,CDC42EP4,MYH9,PLIN3,KIF2C,ARHGEF2,PFN1,TLN1,PFN2,RAB7A,DYNC1I2,PKN3,PLG,RTN4,RAP1B,CDC42,SCFD1,RDH11,STK38,FLNA,RAB6A,YKT6,MYH10,CLASP2,BCAP31,DYNC1H1,JUP,RCC2,BRAF,AP2B1,PPP1CA,MOB1B,MOB1A,DIAPH1,CCDC88A,CDK5,VAPA,VAPB,RAB9A,PKN2,ESYT1,CALM1,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAB Geranylgeranylation R-HSA-8873719",
+            "p-value": 9.38105931810116e-21,
+            "overlapping genes": "RAB2A,RAB2B,RAB1A,RAB5B,RAB5C,RAB1B,RAB11A,RAB21,RAB10,RAB14,RAB35,RAB18,RAB9A,RAB6A,RAB8A,RAB9B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "COPI-dependent Golgi-to-ER Retrograde Traffic R-HSA-6811434",
+            "p-value": 2.0555892387613857e-20,
+            "overlapping genes": "ARF3,NSF,ARF4,COPB2,RAB1A,TMED9,COPA,COPB1,RAB1B,KIF11,COPZ1,ARCN1,KIF5B,KIF2C,COPG2,COPG1,SEC22B,COPE",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MHC Class II Antigen Presentation R-HSA-2132295",
+            "p-value": 2.0327652965869062e-19,
+            "overlapping genes": "DYNC1I2,DYNC1H1,DCTN2,SAR1B,CLTC,AP1B1,CLTA,KIF11,AP2B1,DYNLL1,DYNLL2,DYNC1LI1,ACTR1A,ACTR1B,CAPZB,KIF5B,CAPZA1,KIF2C,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAB GEFs Exchange GTP For GDP On RABs R-HSA-8876198",
+            "p-value": 2.680570798314522e-19,
+            "overlapping genes": "YWHAE,RAB1A,RAB5B,RAB5C,RAB1B,GDI2,RAB21,RAB10,RAB14,RAB35,RAB18,RAB3GAP2,RAB9A,RAB6A,RAB8A,RAB3GAP1,RAB9B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-translational Protein Modification R-HSA-597592",
+            "p-value": 2.1984676637551683e-18,
+            "overlapping genes": "ARF3,ARF4,TUBB8,C4A,PPP6C,ACTR1A,TUBA1A,CAPZB,GMPPA,RAB8A,RAB2A,NSF,RAB2B,TMED9,TUBB,DYNLL1,DYNLL2,COPZ1,RHOA,DYNC1LI1,TUBB2B,RAB35,SEC22B,RAB7A,RAB1A,COPB2,DYNC1I2,RAB5B,COPA,RAB5C,DCTN2,SAR1B,RAB1B,COPB1,RAB21,SCFD1,LMAN2,RAB6A,YKT6,DYNC1H1,RAB11A,ARCN1,RAB10,RAB14,CAPZA1,RAB18,RAB9A,COPG2,COPG1,CALM1,COPE,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "COPI-independent Golgi-to-ER Retrograde Traffic R-HSA-6811436",
+            "p-value": 2.4620871215123694e-18,
+            "overlapping genes": "DYNC1I2,DYNC1H1,DCTN2,DYNLL1,DYNLL2,DYNC1LI1,ACTR1A,CAPZB,CAPZA1,RAB18,RAB3GAP2,RAB6A,RAB3GAP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Rab Regulation Of Trafficking R-HSA-9007101",
+            "p-value": 4.789893335074201e-18,
+            "overlapping genes": "YWHAE,RAB1A,RAB5B,RAB5C,RAB1B,GDI2,RAB11A,RAB21,RAB10,RAB14,RAB35,RAB18,RAB3GAP2,RAB9A,RAB6A,RAB8A,RAB3GAP1,RAB9B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate PKNs R-HSA-5625740",
+            "p-value": 5.444691312495565e-16,
+            "overlapping genes": "YWHAE,PPP1R12A,YWHAB,PKN3,YWHAZ,RHOA,PPP1CB,MYL6,YWHAQ,MYH9,PKN2,MYH10,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Proteins R-HSA-392499",
+            "p-value": 7.618808612745585e-16,
+            "overlapping genes": "ARF3,ARF4,TUBB8,C4A,PCMT1,PPP6C,ACTR1A,TUBA1A,CAPZB,KIF5B,GMPPA,RAB8A,RAB2A,NSF,RAB2B,TMED9,TUBB,DYNLL1,DYNLL2,TUBA4A,COPZ1,RHOA,DYNC1LI1,TUBB2B,RAB35,SEC22B,RAB7A,RAB1A,COPB2,DYNC1I2,RAB5B,COPA,RAB5C,DCTN2,SAR1B,RAB1B,COPB1,PLG,RAB21,SCFD1,LMAN2,RAB6A,YKT6,DYNC1H1,TBCA,RAB11A,ARCN1,RAB10,RAB14,CAPZA1,RAB18,RAB9A,COPG2,COPG1,CALM1,COPE,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate PAKs R-HSA-5627123",
+            "p-value": 1.4396394310500407e-15,
+            "overlapping genes": "CDC42,PPP1CB,MYL6,PPP1R12A,CTTN,FLNA,MYH9,PKN2,CALM1,MYH10",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 2.818815059952441e-15,
+            "overlapping genes": "YWHAE,RAB1A,DYNC1I2,DCTN2,YWHAB,RAB1B,PPP2R2A,PPP1CB,TUBB8,PPP1CC,PPP6C,ACTR1A,TUBA1A,YWHAQ,PPP2R1A,EMD,YWHAG,RAB8A,CLASP2,YWHAH,RAB2A,DYNC1H1,PPP1R12A,RCC2,TUBB,DYNLL1,CKAP5,YWHAZ,DYNLL2,TUBA4A,DYNC1LI1,TUBB2B,KIF2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of PLK1 Activity At G2/M Transition R-HSA-2565942",
+            "p-value": 3.5461076015489106e-15,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,PPP1R12A,DCTN2,TUBB,DYNLL1,CKAP5,TUBA4A,PPP1CB,ACTR1A,TUBA1A,PPP2R1A,RAB8A,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Neutrophil Degranulation R-HSA-6798695",
+            "p-value": 6.684403873532316e-15,
+            "overlapping genes": "RAB5B,RAB5C,COPB1,GDI2,RAP1B,PGRMC1,CYB5R3,ACTR1B,RAB6A,S100A11,DYNC1H1,ANXA2,JUP,TUBB,RHOG,DYNLL1,IGF2R,RHOA,APRT,RAB10,DYNC1LI1,DIAPH1,VAPA,RAB14,RAB18,ARL8A,RAB9B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate Formins R-HSA-5663220",
+            "p-value": 2.450431461615217e-14,
+            "overlapping genes": "DYNC1I2,DYNC1H1,RCC2,DYNLL1,CKAP5,DYNLL2,RHOA,CDC42,PPP1CC,DYNC1LI1,DIAPH1,PPP2R1A,KIF2C,PFN1,PFN2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "M Phase R-HSA-68886",
+            "p-value": 2.4809489402414527e-14,
+            "overlapping genes": "YWHAE,RAB1A,DYNC1I2,DCTN2,RAB1B,PPP2R2A,TUBB8,PPP1CC,ACTR1A,TUBA1A,PPP2R1A,EMD,YWHAG,CLASP2,RAB2A,DYNC1H1,RCC2,TUBB,DYNLL1,CKAP5,DYNLL2,TUBA4A,DYNC1LI1,TUBB2B,KIF2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translocation Of SLC2A4 (GLUT4) To Plasma Membrane R-HSA-1445148",
+            "p-value": 4.1048666280408144e-14,
+            "overlapping genes": "YWHAE,RAB10,YWHAQ,RAB14,YWHAB,MYH9,CALM1,YWHAZ,RAB8A,YWHAG,RAB11A,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Immune System R-HSA-168256",
+            "p-value": 4.2422117181776696e-14,
+            "overlapping genes": "YWHAB,CLTC,GDI2,CLTA,KIF11,CRKL,C4B,C4A,ACTR1A,ACTR1B,CAPZB,PPP2R1A,KIF5B,ANXA2,TUBB,AP1B1,RHOG,DYNLL1,YWHAZ,DYNLL2,RHOA,APRT,DYNC1LI1,PPM1B,MYH9,KIF2C,SEC22B,ARL8A,RAB7A,DYNC1I2,RAB5B,RAB5C,DCTN2,SAR1B,COPB1,RAP1B,CDC42,PGRMC1,CYB5R3,FLNA,RAB6A,S100A11,DYNC1H1,JUP,AP2B1,IGF2R,RAB10,DIAPH1,VAPA,RAB14,CAPZA1,RAB18,PKN2,CALM1,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle, Mitotic R-HSA-69278",
+            "p-value": 1.058261047130465e-13,
+            "overlapping genes": "YWHAE,RAB1A,DYNC1I2,DCTN2,RAB1B,PPP2R2A,PPP1CB,TUBB8,PPP1CC,ACTR1A,TUBA1A,PPP2R1A,EMD,YWHAG,RAB8A,CLASP2,RAB2A,DYNC1H1,PPP1R12A,RCC2,TUBB,DYNLL1,CKAP5,DYNLL2,TUBA4A,DYNC1LI1,TUBB2B,KIF2C",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Prometaphase R-HSA-68877",
+            "p-value": 1.899915959443069e-13,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,DCTN2,RCC2,TUBB,DYNLL1,CKAP5,DYNLL2,TUBA4A,PPP1CC,DYNC1LI1,ACTR1A,TUBA1A,PPP2R1A,KIF2C,YWHAG,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Anchoring Of Basal Body To Plasma Membrane R-HSA-5620912",
+            "p-value": 3.9292070306574875e-13,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,DCTN2,TUBB,DYNLL1,CKAP5,TUBA4A,RAB11A,ACTR1A,TUBA1A,PPP2R1A,RAB8A,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Loss Of Nlp From Mitotic Centrosomes R-HSA-380259",
+            "p-value": 1.9665206463238793e-12,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,ACTR1A,TUBA1A,DCTN2,PPP2R1A,TUBB,DYNLL1,CKAP5,YWHAG,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cilium Assembly R-HSA-5617833",
+            "p-value": 2.324159995776864e-12,
+            "overlapping genes": "YWHAE,ARF4,DYNC1I2,DYNC1H1,DCTN2,TUBB,DYNLL1,CKAP5,DYNLL2,TUBA4A,RAB11A,ACTR1A,TUBA1A,PPP2R1A,TRIP11,RAB8A,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "AURKA Activation By TPX2 R-HSA-8854518",
+            "p-value": 3.3440360426636726e-12,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,ACTR1A,TUBA1A,DCTN2,PPP2R1A,TUBB,DYNLL1,CKAP5,YWHAG,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Anaphase R-HSA-68882",
+            "p-value": 8.281333991871615e-12,
+            "overlapping genes": "DYNC1I2,DYNC1H1,RCC2,TUBB,PPP2R2A,DYNLL1,CKAP5,DYNLL2,TUBA4A,TUBB8,DYNC1LI1,PPP1CC,TUBB2B,TUBA1A,PPP2R1A,KIF2C,EMD,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Metaphase And Anaphase R-HSA-2555396",
+            "p-value": 8.901557629497702e-12,
+            "overlapping genes": "DYNC1I2,DYNC1H1,RCC2,TUBB,PPP2R2A,DYNLL1,CKAP5,DYNLL2,TUBA4A,TUBB8,DYNC1LI1,PPP1CC,TUBB2B,TUBA1A,PPP2R1A,KIF2C,EMD,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Innate Immune System R-HSA-168249",
+            "p-value": 9.186680086006035e-12,
+            "overlapping genes": "RAB5B,RAB5C,COPB1,GDI2,C4B,RAP1B,CDC42,C4A,PGRMC1,CYB5R3,ACTR1B,PPP2R1A,RAB6A,S100A11,DYNC1H1,ANXA2,JUP,TUBB,RHOG,DYNLL1,IGF2R,RHOA,APRT,RAB10,DYNC1LI1,DIAPH1,VAPA,RAB14,CAPZA1,RAB18,MYH9,PKN2,CALM1,ARL8A,RAB9B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Recruitment Of NuMA To Mitotic Centrosomes R-HSA-380320",
+            "p-value": 1.2280756919421866e-11,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,ACTR1A,TUBA1A,DCTN2,PPP2R1A,TUBB,DYNLL1,CKAP5,YWHAG,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Centrosome Maturation R-HSA-380287",
+            "p-value": 1.4298786691614491e-11,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,ACTR1A,TUBA1A,DCTN2,PPP2R1A,TUBB,DYNLL1,CKAP5,YWHAG,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Transition R-HSA-69275",
+            "p-value": 1.9090846383850762e-11,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,PPP1R12A,DCTN2,TUBB,PPP2R2A,DYNLL1,CKAP5,TUBA4A,PPP1CB,ACTR1A,TUBA1A,PPP2R1A,RAB8A,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic G2-G2/M Phases R-HSA-453274",
+            "p-value": 2.2539517350320973e-11,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,PPP1R12A,DCTN2,TUBB,PPP2R2A,DYNLL1,CKAP5,TUBA4A,PPP1CB,ACTR1A,TUBA1A,PPP2R1A,RAB8A,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPase Cycle R-HSA-9012999",
+            "p-value": 3.381390534109639e-11,
+            "overlapping genes": "BCAP31,TFRC,JUP,TPM3,PKN3,CLTC,RHOG,RHOA,CDC42,DIAPH1,CCDC88A,SCFD1,CAPZB,VAPB,CDC42EP4,ARHGDIA,STK38,PKN2,ARHGEF2,ESYT1,YKT6,EMD,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HSP90 Chaperone Cycle For Steroid Hormone Receptors (SHR) In Presence Of Ligand R-HSA-3371497",
+            "p-value": 6.387889135314341e-11,
+            "overlapping genes": "DYNC1I2,DYNC1H1,DYNC1LI1,ACTR1A,DCTN2,CAPZB,CAPZA1,DYNLL1,DYNLL2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Organelle Biogenesis And Maintenance R-HSA-1852241",
+            "p-value": 1.385116244050005e-10,
+            "overlapping genes": "YWHAE,ARF4,DYNC1I2,DYNC1H1,DCTN2,TUBB,DYNLL1,CKAP5,DYNLL2,TUBA4A,RAB11A,ACTR1A,TUBA1A,PPP2R1A,TRIP11,CALM1,YWHAG,RAB8A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of BH3-only Proteins R-HSA-114452",
+            "p-value": 2.6851598206641427e-10,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,DYNLL1,DYNLL2,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle Checkpoints R-HSA-69620",
+            "p-value": 8.859224010392065e-10,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,YWHAB,RCC2,DYNLL1,CKAP5,YWHAZ,DYNLL2,DYNC1LI1,PPP1CC,YWHAQ,PPP2R1A,KIF2C,YWHAG,CLASP2,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chk1/Chk2(Cds1) Mediated Inactivation Of Cyclin B:Cdk1 Complex R-HSA-75035",
+            "p-value": 1.068077447001647e-09,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Targets Host Intracellular Signaling And Regulatory Pathways R-HSA-9755779",
+            "p-value": 1.068077447001647e-09,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444",
+            "p-value": 1.245666040039163e-09,
+            "overlapping genes": "PPP1CC,DYNC1LI1,DYNC1I2,DYNC1H1,PPP2R1A,RCC2,KIF2C,DYNLL1,CKAP5,DYNLL2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Adaptive Immune System R-HSA-1280218",
+            "p-value": 1.4728903763793946e-09,
+            "overlapping genes": "DYNC1I2,DCTN2,SAR1B,YWHAB,CLTC,CLTA,KIF11,RAP1B,CDC42,ACTR1A,ACTR1B,CAPZB,PPP2R1A,KIF5B,DYNC1H1,AP1B1,AP2B1,DYNLL1,YWHAZ,DYNLL2,DYNC1LI1,CAPZA1,KIF2C,PKN2,CALM1,SEC22B,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOG GTPase Cycle R-HSA-9013408",
+            "p-value": 1.902776397056285e-09,
+            "overlapping genes": "CDC42,TFRC,VAPB,ARHGDIA,RHOG,PKN2,ESYT1,EMD,YKT6,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "EML4 And NUDC In Mitotic Spindle Formation R-HSA-9648025",
+            "p-value": 1.9669981497696196e-09,
+            "overlapping genes": "PPP1CC,DYNC1LI1,DYNC1I2,DYNC1H1,PPP2R1A,RCC2,KIF2C,DYNLL1,CKAP5,DYNLL2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of BAD And Translocation To Mitochondria R-HSA-111447",
+            "p-value": 3.06664426906585e-09,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Oncogenic MAPK Signaling R-HSA-6802957",
+            "p-value": 3.2257884348828936e-09,
+            "overlapping genes": "PPP1CB,RAP1B,PPP1CC,MPRIP,YWHAB,FAM114A2,ARAF,BRAF,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gain-of-function MRAS Complexes Activate RAF Signaling R-HSA-9726842",
+            "p-value": 3.9110672334405615e-09,
+            "overlapping genes": "PPP1CB,PPP1CC,YWHAB,ARAF,BRAF",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Resolution Of Sister Chromatid Cohesion R-HSA-2500257",
+            "p-value": 5.1070286699974725e-09,
+            "overlapping genes": "PPP1CC,DYNC1LI1,DYNC1I2,DYNC1H1,PPP2R1A,RCC2,KIF2C,DYNLL1,CKAP5,DYNLL2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Smooth Muscle Contraction R-HSA-445355",
+            "p-value": 5.9906275171779176e-09,
+            "overlapping genes": "MYL6,ANXA2,CALD1,TPM3,ANXA6,PKN2,CALM1,TLN1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic Spindle Checkpoint R-HSA-69618",
+            "p-value": 7.580120289839292e-09,
+            "overlapping genes": "PPP1CC,DYNC1LI1,DYNC1I2,DYNC1H1,PPP2R1A,RCC2,KIF2C,DYNLL1,CKAP5,DYNLL2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Semaphorin Interactions R-HSA-373755",
+            "p-value": 8.738350562831598e-09,
+            "overlapping genes": "MYL6,CDK5,DPYSL3,MYH9,CRMP1,PKN2,TLN1,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "COPII-mediated Vesicle Transport R-HSA-204005",
+            "p-value": 1.1555120040064677e-08,
+            "overlapping genes": "NSF,PPP6C,RAB1A,SCFD1,SAR1B,RAB1B,LMAN2,SEC22B,YKT6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOA GTPase Cycle R-HSA-8980692",
+            "p-value": 1.5770975356228244e-08,
+            "overlapping genes": "BCAP31,DIAPH1,SCFD1,TFRC,JUP,PKN3,VAPB,ARHGDIA,PKN2,ARHGEF2,YKT6,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate ROCKs R-HSA-5627117",
+            "p-value": 1.610976735344393e-08,
+            "overlapping genes": "PPP1CB,MYL6,PPP1R12A,MYH9,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate CIT R-HSA-5625900",
+            "p-value": 1.610976735344393e-08,
+            "overlapping genes": "PPP1CB,MYL6,PPP1R12A,MYH9,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAF Activation R-HSA-5673000",
+            "p-value": 1.659392629199086e-08,
+            "overlapping genes": "PPP1CB,PPP1CC,YWHAB,PPP2R1A,ARAF,BRAF,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Hemostasis R-HSA-109582",
+            "p-value": 2.927586743106248e-08,
+            "overlapping genes": "ANXA2,ANXA5,RHOG,ATP2A2,PLG,KIF11,YWHAZ,TUBA4A,RHOA,RAP1B,CDC42,CDK5,CAPZB,PPP2R1A,CAPZA1,KIF5B,FLNA,TAGLN2,KIF2C,PFN1,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Intrinsic Pathway For Apoptosis R-HSA-109606",
+            "p-value": 4.5664418698545046e-08,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,DYNLL1,DYNLL2,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disease R-HSA-1643685",
+            "p-value": 9.648880809446842e-08,
+            "overlapping genes": "YWHAE,DYNC1I2,FAM114A2,SAR1B,YWHAB,CLTC,ARAF,CLTA,PPP1CB,RAP1B,CDC42,PPP1CC,CAPNS1,YWHAQ,MPRIP,PPP2R1A,KIF5B,YWHAG,YWHAH,DYNC1H1,TPM3,TUBB,AP1B1,RHOG,BRAF,AP2B1,DYNLL1,YWHAZ,DYNLL2,APRT,DYNC1LI1,PPM1B,CDK5,MYH9,TRIP11,PKN2,HPRT1,TLN1,CALM1,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By BRAF And RAF1 Fusions R-HSA-6802952",
+            "p-value": 1.1985593736727335e-07,
+            "overlapping genes": "RAP1B,MPRIP,YWHAB,FAM114A2,ARAF,BRAF,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Diseases Of Signal Transduction By Growth Factor Receptors And Second Messengers R-HSA-5663202",
+            "p-value": 1.2124773174762596e-07,
+            "overlapping genes": "TPM3,FAM114A2,YWHAB,CLTC,ARAF,RHOG,BRAF,PPP1CB,RAP1B,PPP1CC,PPM1B,MPRIP,PPP2R1A,KIF5B,MYH9,TRIP11,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycogen Breakdown (Glycogenolysis) R-HSA-70221",
+            "p-value": 1.3352329665802984e-07,
+            "overlapping genes": "PHKG2,PHKA1,PHKB,CALM1,PHKA2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAC2 GTPase Cycle R-HSA-9013404",
+            "p-value": 1.3504184061592244e-07,
+            "overlapping genes": "CDC42,TFRC,VAPB,ARHGDIA,CDC42EP4,PKN2,ESYT1,EMD,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "EPH-Ephrin Signaling R-HSA-2682334",
+            "p-value": 1.9976706294818385e-07,
+            "overlapping genes": "CDC42,MYL6,CLTC,CLTA,MYH9,PKN2,AP2B1,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TBC/RABGAPs R-HSA-8854214",
+            "p-value": 2.0169813277031938e-07,
+            "overlapping genes": "RAB5B,RAB5C,RAB35,RAB6A,RAB8A,RAB11A,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOC GTPase Cycle R-HSA-9013106",
+            "p-value": 4.361301241040447e-07,
+            "overlapping genes": "DIAPH1,TFRC,JUP,PKN3,VAPB,ARHGDIA,PKN2,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nuclear Envelope (NE) Reassembly R-HSA-2995410",
+            "p-value": 5.38643697848802e-07,
+            "overlapping genes": "TUBB8,TUBB2B,TUBA1A,PPP2R1A,TUBB,PPP2R2A,EMD,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Separation Of Sister Chromatids R-HSA-2467813",
+            "p-value": 6.716046637416818e-07,
+            "overlapping genes": "PPP1CC,DYNC1LI1,DYNC1I2,DYNC1H1,PPP2R1A,RCC2,KIF2C,DYNLL1,CKAP5,DYNLL2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Golgi Associated Vesicle Biogenesis R-HSA-432722",
+            "p-value": 8.328927002361356e-07,
+            "overlapping genes": "RAB5C,TFRC,CLTC,AP1B1,CLTA,CLINT1,IGF2R",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Platelet Activation, Signaling And Aggregation R-HSA-76002",
+            "p-value": 9.387007920731116e-07,
+            "overlapping genes": "ANXA5,RHOG,PLG,YWHAZ,TUBA4A,RHOA,RAP1B,CDC42,FLNA,TAGLN2,PFN1,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Hippo R-HSA-2028269",
+            "p-value": 9.8748610629205e-07,
+            "overlapping genes": "YWHAE,MOB1B,MOB1A,YWHAB,AMOT",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By Receptor Tyrosine Kinases R-HSA-9006934",
+            "p-value": 1.1921924497152713e-06,
+            "overlapping genes": "JUP,YWHAB,CLTC,IRS4,CLTA,BRAF,PLG,AP2B1,RHOA,CRKL,RAP1B,CDC42,DIAPH1,CDK5,PPP2R1A,STMN1,PKN2,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By NTRK1 (TRKA) R-HSA-187037",
+            "p-value": 1.371168319237205e-06,
+            "overlapping genes": "CDK5,PPP2R1A,YWHAB,CLTC,CLTA,BRAF,AP2B1,RHOA,CRKL",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By RAF1 Mutants R-HSA-9656223",
+            "p-value": 1.4120166717126086e-06,
+            "overlapping genes": "RAP1B,YWHAB,ARAF,BRAF,CALM1,TLN1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHO GTPases Activate KTN1 R-HSA-5625970",
+            "p-value": 1.5517480783939993e-06,
+            "overlapping genes": "CDC42,KIF5B,RHOG,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-chaperonin Tubulin Folding Pathway R-HSA-389977",
+            "p-value": 2.0944157008182254e-06,
+            "overlapping genes": "TUBB2B,TUBA1A,TUBB,TBCA,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Paradoxical Activation Of RAF Signaling By Kinase Inactive BRAF R-HSA-6802955",
+            "p-value": 2.246316010438356e-06,
+            "overlapping genes": "RAP1B,YWHAB,ARAF,BRAF,CALM1,TLN1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Aggrephagy R-HSA-9646399",
+            "p-value": 2.625363310116281e-06,
+            "overlapping genes": "DYNC1H1,DYNC1I2,DYNC1LI1,DYNLL1,DYNLL2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycogen Metabolism R-HSA-8982491",
+            "p-value": 2.625363310116281e-06,
+            "overlapping genes": "PHKG2,PHKA1,PHKB,CALM1,PHKA2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Localization Of FOXO Transcription Factors R-HSA-9614399",
+            "p-value": 3.6038790657607e-06,
+            "overlapping genes": "YWHAQ,YWHAB,YWHAZ,YWHAG",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By NTRKs R-HSA-166520",
+            "p-value": 4.639244558336246e-06,
+            "overlapping genes": "CDK5,PPP2R1A,YWHAB,CLTC,CLTA,BRAF,AP2B1,RHOA,CRKL",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "trans-Golgi Network Vesicle Budding R-HSA-199992",
+            "p-value": 4.805932984730918e-06,
+            "overlapping genes": "RAB5C,TFRC,CLTC,AP1B1,CLTA,CLINT1,IGF2R",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Retrograde Transport At Trans-Golgi-Network R-HSA-6811440",
+            "p-value": 5.803384403105988e-06,
+            "overlapping genes": "NSF,PLIN3,RAB9A,RAB6A,IGF2R,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Apoptosis R-HSA-109581",
+            "p-value": 7.722341903443793e-06,
+            "overlapping genes": "YWHAE,BCAP31,YWHAQ,YWHAB,PKN2,DYNLL1,DYNLL2,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Axon Guidance R-HSA-422475",
+            "p-value": 9.28090289360389e-06,
+            "overlapping genes": "CLTC,CLTA,CRMP1,AP2B1,RHOA,CDC42,MYL6,CDK5,DPYSL3,MYH9,PKN2,PFN1,TLN1,EZR,MYH10,PFN2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOD GTPase Cycle R-HSA-9013405",
+            "p-value": 9.330939600466051e-06,
+            "overlapping genes": "DIAPH1,CAPZB,VAPB,ESYT1,EMD,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "EPHA-mediated Growth Cone Collapse R-HSA-3928663",
+            "p-value": 9.719571391208848e-06,
+            "overlapping genes": "MYL6,MYH9,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sealing Of Nuclear Envelope (NE) By ESCRT-III R-HSA-9668328",
+            "p-value": 9.946700049228724e-06,
+            "overlapping genes": "TUBB8,TUBB2B,TUBA1A,TUBB,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By High-Kinase Activity BRAF Mutants R-HSA-6802948",
+            "p-value": 1.3682600446957223e-05,
+            "overlapping genes": "RAP1B,YWHAB,ARAF,BRAF,TLN1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nervous System Development R-HSA-9675108",
+            "p-value": 1.7424730467127854e-05,
+            "overlapping genes": "CLTC,CLTA,CRMP1,AP2B1,RHOA,CDC42,MYL6,CDK5,DPYSL3,MYH9,PKN2,PFN1,TLN1,EZR,MYH10,PFN2,CLASP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gene And Protein Expression By JAK-STAT Signaling After Interleukin-12 Stimulation R-HSA-8950505",
+            "p-value": 1.843088766859508e-05,
+            "overlapping genes": "CDC42,RAP1B,ANXA2,CAPZA1,PKN2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOQ GTPase Cycle R-HSA-9013406",
+            "p-value": 1.95504149597325e-05,
+            "overlapping genes": "CDC42,TFRC,JUP,CDC42EP4,PKN2,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOH GTPase Cycle R-HSA-9013407",
+            "p-value": 2.1240411034109567e-05,
+            "overlapping genes": "TFRC,JUP,ARHGDIA,PKN2,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Selective Autophagy R-HSA-9663891",
+            "p-value": 2.3718516925194546e-05,
+            "overlapping genes": "DYNC1LI1,DYNC1I2,DYNC1H1,PLIN3,DYNLL1,DYNLL2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAP2K And MAPK Activation R-HSA-5674135",
+            "p-value": 2.4371997796155962e-05,
+            "overlapping genes": "RAP1B,YWHAB,ARAF,BRAF,TLN1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Platelet Degranulation R-HSA-114608",
+            "p-value": 2.513160651135117e-05,
+            "overlapping genes": "ANXA5,FLNA,TAGLN2,PLG,PFN1,TLN1,CALM1,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAC3 GTPase Cycle R-HSA-9013423",
+            "p-value": 2.87472505625794e-05,
+            "overlapping genes": "CDC42,TFRC,PKN2,ESYT1,EMD,YKT6,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Programmed Cell Death R-HSA-5357801",
+            "p-value": 2.9832621111852348e-05,
+            "overlapping genes": "YWHAE,BCAP31,YWHAQ,YWHAB,PKN2,DYNLL1,YWHAZ,DYNLL2,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sema4D Induced Cell Migration And Growth-Cone Collapse R-HSA-416572",
+            "p-value": 3.324598232338475e-05,
+            "overlapping genes": "MYL6,MYH9,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Response To Elevated Platelet Cytosolic Ca2+ R-HSA-76005",
+            "p-value": 3.3340776976383435e-05,
+            "overlapping genes": "ANXA5,FLNA,TAGLN2,PLG,PFN1,TLN1,CALM1,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Axonal Growth Inhibition (RHOA Activation) R-HSA-193634",
+            "p-value": 4.491745046863417e-05,
+            "overlapping genes": "ARHGDIA,RHOA,RTN4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOB GTPase Cycle R-HSA-9013026",
+            "p-value": 4.810383571686013e-05,
+            "overlapping genes": "DIAPH1,TFRC,JUP,PKN3,PKN2,ARHGEF2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RAC1 GTPase Cycle R-HSA-9013149",
+            "p-value": 5.074874600756505e-05,
+            "overlapping genes": "CDC42,TFRC,ARHGDIA,CDC42EP4,PKN2,ESYT1,EMD,YKT6,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-12 Signaling R-HSA-9020591",
+            "p-value": 5.755630137709034e-05,
+            "overlapping genes": "CDC42,RAP1B,ANXA2,CAPZA1,PKN2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Triglyceride Catabolism R-HSA-163560",
+            "p-value": 5.942953947362866e-05,
+            "overlapping genes": "PPP1CB,PPP1CC,PLIN3,PPP1CA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Clathrin-mediated Endocytosis R-HSA-8856828",
+            "p-value": 6.254552392427833e-05,
+            "overlapping genes": "RAB5B,RAB5C,TFRC,CTTN,CLTC,CLTA,AP2B1,IGF2R",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "p75NTR Regulates Axonogenesis R-HSA-193697",
+            "p-value": 6.69074109529646e-05,
+            "overlapping genes": "ARHGDIA,RHOA,RTN4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DARPP-32 Events R-HSA-180024",
+            "p-value": 7.07904681144202e-05,
+            "overlapping genes": "CDK5,PPP2R1A,CALM1,PPP1CA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Sema4D In Semaphorin Signaling R-HSA-400685",
+            "p-value": 7.07904681144202e-05,
+            "overlapping genes": "MYL6,MYH9,MYH10,RHOA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CDC42 GTPase Cycle R-HSA-9013148",
+            "p-value": 8.77428851237807e-05,
+            "overlapping genes": "CDC42,TFRC,JUP,ARHGDIA,CDC42EP4,PKN2,YKT6,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M DNA Damage Checkpoint R-HSA-69473",
+            "p-value": 8.937959471058017e-05,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOBTB3 ATPase Cycle R-HSA-9706019",
+            "p-value": 9.491724488428241e-05,
+            "overlapping genes": "PLIN3,RAB9A,RAB9B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Formation Of Tubulin Folding Intermediates By CCT/TriC R-HSA-389960",
+            "p-value": 9.813662260678322e-05,
+            "overlapping genes": "TUBB2B,TUBA1A,TUBB,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Muscle Contraction R-HSA-397014",
+            "p-value": 0.00010646704205993873,
+            "overlapping genes": "MYL6,ANXA2,TPM3,CALD1,ANXA6,ATP2A2,PKN2,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Infectious Disease R-HSA-5663205",
+            "p-value": 0.00011440097213652865,
+            "overlapping genes": "YWHAE,DYNC1I2,DYNC1H1,SAR1B,YWHAB,TUBB,CLTC,AP1B1,CLTA,AP2B1,DYNLL1,YWHAZ,DYNLL2,CDC42,DYNC1LI1,YWHAQ,MYH9,PKN2,CALM1,YWHAG,RAB7A,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TP53 Regulates Metabolic Genes R-HSA-5628897",
+            "p-value": 0.0001185867725905912,
+            "overlapping genes": "YWHAE,YWHAQ,YWHAB,YWHAZ,YWHAG,YWHAH",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "WNT5A-dependent Internalization Of FZD2, FZD5 And ROR2 R-HSA-5140745",
+            "p-value": 0.00012960384727651793,
+            "overlapping genes": "CLTC,CLTA,AP2B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Prefoldin Mediated Transfer Of Substrate To CCT/TriC R-HSA-389957",
+            "p-value": 0.000132434844520087,
+            "overlapping genes": "TUBB2B,TUBA1A,TUBB,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Recycling Pathway Of L1 R-HSA-437239",
+            "p-value": 0.000132434844520087,
+            "overlapping genes": "CLTC,CLTA,AP2B1,EZR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOJ GTPase Cycle R-HSA-9013409",
+            "p-value": 0.0001552869812283696,
+            "overlapping genes": "CDC42,TFRC,JUP,PKN2,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interleukin-12 Family Signaling R-HSA-447115",
+            "p-value": 0.0001552869812283696,
+            "overlapping genes": "CDC42,RAP1B,ANXA2,CAPZA1,PKN2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By ALK Fusions And Activated Point Mutants R-HSA-9725370",
+            "p-value": 0.00016951792031896166,
+            "overlapping genes": "PPM1B,TPM3,KIF5B,CLTC,MYH9",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Frs2-mediated Activation R-HSA-170968",
+            "p-value": 0.0001716041864774148,
+            "overlapping genes": "YWHAB,BRAF,CRKL",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "MAPK Family Signaling Cascades R-HSA-5683057",
+            "p-value": 0.000230266362395783,
+            "overlapping genes": "PPP1CB,RAP1B,CDC42,PPP1CC,PPP2R1A,YWHAB,ARAF,BRAF,PKN2,TLN1,CALM1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cooperation Of Prefoldin And TriC/CCT In Actin And Tubulin Folding R-HSA-389958",
+            "p-value": 0.00025509422612722505,
+            "overlapping genes": "TUBB2B,TUBA1A,TUBB,TUBA4A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Prolonged ERK Activation Events R-HSA-169893",
+            "p-value": 0.0002799965808303739,
+            "overlapping genes": "YWHAB,BRAF,CRKL",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Retrograde Neurotrophin Signaling R-HSA-177504",
+            "p-value": 0.0002799965808303739,
+            "overlapping genes": "CLTC,CLTA,AP2B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Golgi Cisternae Pericentriolar Stack Reorganization R-HSA-162658",
+            "p-value": 0.0002799965808303739,
+            "overlapping genes": "RAB2A,RAB1A,RAB1B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231",
+            "p-value": 0.000315100332906461,
+            "overlapping genes": "CDC42,CDK5,CAPZB,KIF5B,CAPZA1,KIF2C,KIF11",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "WNT5A-dependent Internalization Of FZD4 R-HSA-5099900",
+            "p-value": 0.00034756631714380156,
+            "overlapping genes": "CLTC,CLTA,AP2B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOV GTPase Cycle R-HSA-9013424",
+            "p-value": 0.00039977027959285194,
+            "overlapping genes": "CDC42,TPM3,CLTC,PKN2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Triglyceride Metabolism R-HSA-8979227",
+            "p-value": 0.00039977027959285194,
+            "overlapping genes": "PPP1CB,PPP1CC,PLIN3,PPP1CA",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "CRMPs In Sema3A Signaling R-HSA-399956",
+            "p-value": 0.0004248058808625417,
+            "overlapping genes": "CDK5,DPYSL3,CRMP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Rap1 Signaling R-HSA-392517",
+            "p-value": 0.0004248058808625417,
+            "overlapping genes": "RAP1B,YWHAB,YWHAZ",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "VLDLR Internalisation And Degradation R-HSA-8866427",
+            "p-value": 0.0004248058808625417,
+            "overlapping genes": "CLTC,CLTA,AP2B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Carboxyterminal Post-Translational Modifications Of Tubulin R-HSA-8955332",
+            "p-value": 0.0005952118579671206,
+            "overlapping genes": "TUBB8,TUBB2B,TUBA1A,TUBB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Negative Regulation Of MAPK Pathway R-HSA-5675221",
+            "p-value": 0.0005952118579671206,
+            "overlapping genes": "YWHAB,PPP2R1A,ARAF,BRAF",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "LDL Clearance R-HSA-8964038",
+            "p-value": 0.0006104483395915748,
+            "overlapping genes": "CLTC,CLTA,AP2B1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RHOF GTPase Cycle R-HSA-9035034",
+            "p-value": 0.0006530472872176161,
+            "overlapping genes": "DIAPH1,CAPZB,ESYT1,RAB7A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Initiation Of Nuclear Envelope (NE) Reformation R-HSA-2995383",
+            "p-value": 0.0007198841496938087,
+            "overlapping genes": "PPP2R1A,PPP2R2A,EMD",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Macroautophagy R-HSA-1632852",
+            "p-value": 0.0007538587426810617,
+            "overlapping genes": "DYNC1LI1,DYNC1I2,DYNC1H1,PLIN3,DYNLL1,DYNLL2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deregulated CDK5 Triggers Neurodegenerative Pathways In Alzheimers Disease Models R-HSA-8862803",
+            "p-value": 0.0009744387720923288,
+            "overlapping genes": "YWHAE,CAPNS1,CDK5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "VxPx Cargo-Targeting To Cilium R-HSA-5620916",
+            "p-value": 0.0009744387720923288,
+            "overlapping genes": "ARF4,RAB11A,RAB8A",
+            "database": "Reactome_2022"
+        }
+    ],
+    "EEF1A1,RPS25,RPL3,EIF3CL,RPS9,RPL23A,RPL8,RPL14,RPS7,PA2G4,SRP68,SRPRB,YARS,RPL36A-HNRNPH2,EIF4A1,EIF3I,RPL6,OLA1,EEF2,PKM,RPS27L,RPL11,RPL5,RPL22,RPL10A,RPL13A,RPL18A,RPLP0,RPS24,EIF3A,RPL26,RPS15,RPL35A,RPL12,RPL36AL,SRP54,RPLP1,RPL28,RPL15,RPS28,RPL29,ABCF1,RPL27A,RPL7,GSPT1,RPL32,RPL22L1,RPL18,EIF3E,CTPS1,RPS11,RPL37A,RPL23,SRP9,EIF2S3L,RPN1,TUFM,RPL9,RPS6,RPL17,RPL27,RPS5,RPL26L1,RPS14,RPS27,RPSA,RIOK1,RPL13,EXOSC8,EDF1,RPS13,RPS19,MARS,EIF2S3,EXOSC6,RPL36A,RPS8,APOL2,SRM,EIF2S1,RPL38,LARS,EIF4A2,RPL21,RPS3A,SRP72,RPS10-NUDT3,RPS3,RPL31,EIF3L,UBL4A,GSPT2,SRP14,EPRS,RPS15A,RPLP2,RPS20,RPS18,RPL10,SSBP1,EIF5AL1,RPS12,RPS10,RPS29,GNB2L1,RPS27A,EIF3C,RPL35,RPL17-C18orf32,RPS23,EIF5A2,RPL4,RPS4X,RPL30,GCN1L1,RPS26,EIF3D,RPS16,RPS2,RPL34,EEF1D,RPS17,UBA52,RPL19,RPL36,RPL24,AGL,EIF5A,RPL7A": [
+        {
+            "term": "L13a-mediated Translational Silencing Of Ceruloplasmin Expression R-HSA-156827",
+            "p-value": 2.8402629260820715e-170,
+            "overlapping genes": "EIF4A2,RPL4,EIF4A1,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "GTP Hydrolysis And Joining Of 60S Ribosomal Subunit R-HSA-72706",
+            "p-value": 1.1445406550728541e-169,
+            "overlapping genes": "EIF4A2,RPL4,EIF4A1,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cap-dependent Translation Initiation R-HSA-72737",
+            "p-value": 9.791689787714713e-166,
+            "overlapping genes": "EIF4A2,RPL4,EIF4A1,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Formation Of A Pool Of Free 40S Subunits R-HSA-72689",
+            "p-value": 3.749539810964352e-164,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,EIF3L,RPL27A,EIF3I,RPS20,EIF3E,RPL22L1,EIF3C,EIF3D,RPS24,EIF3A,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Eukaryotic Translation Elongation R-HSA-156842",
+            "p-value": 2.7035480800194802e-160,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,EEF1A1,EEF1D,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Peptide Chain Elongation R-HSA-156902",
+            "p-value": 3.2949363645236276e-160,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SRP-dependent Cotranslational Protein Targeting To Membrane R-HSA-1799339",
+            "p-value": 4.7349590269921594e-158,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,SRP54,RPL10A,RPL8,SRP14,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPN1,RPL11,RPL36A,RPS27L,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,RPS25,RPS28,RPS27,RPS29,RPL27A,SRPRB,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Eukaryotic Translation Termination R-HSA-72764",
+            "p-value": 4.587202956877778e-157,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nonsense Mediated Decay (NMD) Independent Of Exon Junction Complex (EJC) R-HSA-975956",
+            "p-value": 1.249612554427395e-155,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Response Of EIF2AK4 (GCN2) To Amino Acid Deficiency R-HSA-9633012",
+            "p-value": 9.642864676817707e-152,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translation R-HSA-72766",
+            "p-value": 6.227655301783336e-151,
+            "overlapping genes": "RPL4,EIF4A2,RPL5,EIF4A1,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,SRP54,SRP14,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,EEF1A1,EEF1D,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,EEF2,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,SRPRB,RPL22L1,RPS20,EIF3E,EIF3C,EIF3D,RPL26L1,RPS24,EIF3A,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Selenocysteine Synthesis R-HSA-2408557",
+            "p-value": 1.0051228975649537e-150,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Viral mRNA Translation R-HSA-192823",
+            "p-value": 1.0051228975649537e-150,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPL7A,RPS14,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPS3A,RPSA,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nonsense Mediated Decay (NMD) Enhanced By Exon Junction Complex (EJC) R-HSA-975957",
+            "p-value": 2.3187951579332135e-144,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Selenoamino Acid Metabolism R-HSA-2408522",
+            "p-value": 7.395271607653661e-138,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL10A,RPL8,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPL18A,RPS19,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPS20,RPL22L1,RPS24,RPL26L1,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Response To Starvation R-HSA-9711097",
+            "p-value": 1.2439407814726512e-129,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Influenza Viral RNA Transcription And Replication R-HSA-168273",
+            "p-value": 2.3395629618660963e-129,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of Expression Of SLITs And ROBOs R-HSA-9010553",
+            "p-value": 6.955285589330146e-126,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Major Pathway Of rRNA Processing In Nucleolus And Cytosol R-HSA-6791226",
+            "p-value": 2.0819483094671242e-125,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Influenza Infection R-HSA-168255",
+            "p-value": 1.519958328056489e-123,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "rRNA Processing In Nucleus And Cytosol R-HSA-8868773",
+            "p-value": 3.751281912492884e-123,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "rRNA Processing R-HSA-72312",
+            "p-value": 4.779034294303502e-121,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By ROBO Receptors R-HSA-376176",
+            "p-value": 8.981519681173752e-117,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Amino Acids And Derivatives R-HSA-71291",
+            "p-value": 2.7612818078418012e-92,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of RNA R-HSA-8953854",
+            "p-value": 7.236562383558761e-84,
+            "overlapping genes": "RPL4,EIF4A2,RPL5,EIF4A1,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RIOK1,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Axon Guidance R-HSA-422475",
+            "p-value": 7.2913046777233745e-84,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nervous System Development R-HSA-9675108",
+            "p-value": 3.322626848803707e-82,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Responses To Stress R-HSA-2262752",
+            "p-value": 5.4511380261970635e-81,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,SRPRB,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cellular Responses To Stimuli R-HSA-8953897",
+            "p-value": 2.6177949295514415e-80,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,EEF1A1,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,EXOSC6,RPS15A,EXOSC8,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,RPL35A,RPL23A,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,RPL27A,SRPRB,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Ribosomal Scanning And Start Codon Recognition R-HSA-72702",
+            "p-value": 1.7870457399457666e-74,
+            "overlapping genes": "EIF4A2,EIF4A1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translation Initiation Complex Formation R-HSA-72649",
+            "p-value": 1.7870457399457666e-74,
+            "overlapping genes": "EIF4A2,EIF4A1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Activation Upon Binding Of Cap-Binding Complex And eIFs, Subsequent Binding To 43S R-HSA-72662",
+            "p-value": 5.432165052668321e-74,
+            "overlapping genes": "EIF4A2,EIF4A1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Formation Of Ternary Complex, And Subsequently, 43S Complex R-HSA-72695",
+            "p-value": 9.938308207200541e-73,
+            "overlapping genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,EIF3L,RPS29,EIF3I,EIF3E,RPS20,EIF3C,EIF3D,EIF3A,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Proteins R-HSA-392499",
+            "p-value": 1.233236710716206e-70,
+            "overlapping genes": "RPL4,EIF4A2,RPL5,EIF4A1,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,SRP54,SRP14,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,EIF5AL1,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,EEF1A1,EEF1D,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,EIF5A2,RPL11,RPN1,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,SRP72,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,SRP68,EEF2,EIF2S1,RPS25,RPS28,EIF2S3,RPS27,RPS29,EIF3L,RPL27A,EIF3I,SRPRB,RPL22L1,RPS20,EIF3E,EIF3C,EIF3D,RPL26L1,RPS24,EIF3A,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Infectious Disease R-HSA-5663205",
+            "p-value": 6.029299822401687e-65,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Developmental Biology R-HSA-1266738",
+            "p-value": 6.085772443091085e-60,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,GSPT2,GSPT1,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Modulates Host Translation Machinery R-HSA-9754678",
+            "p-value": 4.212377068492755e-53,
+            "overlapping genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS15A,RPS16,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPS3A,RPSA,RPS25,RPS28,RPS27,RPS29,RPS20,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disease R-HSA-1643685",
+            "p-value": 4.6382482249176e-46,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,RPS3A,TUFM,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPN1,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,RPL35A,RPL23A,EEF2,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism R-HSA-1430728",
+            "p-value": 4.659804805033867e-42,
+            "overlapping genes": "RPL4,RPL5,RPL30,RPL3,RPL32,RPL31,RPL34,RPLP1,RPLP0,RPL8,RPL10A,RPL9,RPL6,RPL7,RPS15,RPS4X,RPS14,RPL7A,RPS17,RPS16,RPS19,RPL18A,RPL36AL,RPL36,RPL35,RPLP2,RPL38,RPS11,RPS10,RPS13,RPS12,RPS9,RPL21,RPS7,RPS8,RPL23,RPS5,RPL22,RPS6,RPL13A,RPSA,CTPS1,RPS3A,PKM,RPL37A,RPL27,RPL26,RPL29,RPL28,UBA52,RPL12,RPL11,RPL36A,RPS27L,RPS15A,RPL14,RPS3,RPL15,RPS2,RPL18,RPS27A,RPL19,UBL4A,AGL,RPL35A,RPL23A,RPS25,RPS28,RPS27,RPS29,RPL27A,RPL22L1,RPS20,RPL26L1,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2-host Interactions R-HSA-9705683",
+            "p-value": 4.8304857469963943e-33,
+            "overlapping genes": "RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Infection R-HSA-9694516",
+            "p-value": 6.587979198982418e-31,
+            "overlapping genes": "RPN1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,UBA52,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV Infections R-HSA-9679506",
+            "p-value": 3.2957971665593266e-27,
+            "overlapping genes": "RPN1,RPS27L,RPS15,RPS4X,RPS14,RPS17,RPS16,RPS15A,RPS19,RPS3,RPS2,RPS11,RPS27A,RPS10,RPS13,RPS12,RPS9,RPS7,RPS8,RPS5,RPS6,RPSA,RPS3A,TUFM,RPS25,RPS28,RPS27,RPS29,RPS20,UBA52,RPS24,RPS23",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "rRNA Modification In Nucleus And Cytosol R-HSA-6790901",
+            "p-value": 4.24466900313037e-05,
+            "overlapping genes": "RPS14,RPS9,RPS7,RPS6,RPS2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PERK Regulates Gene Expression R-HSA-381042",
+            "p-value": 5.1636576041169624e-05,
+            "overlapping genes": "EXOSC6,EIF2S3,EXOSC8,EIF2S1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Protein Methylation R-HSA-8876725",
+            "p-value": 0.0001668485927461891,
+            "overlapping genes": "EEF1A1,RPS2,EEF2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chaperone Mediated Autophagy R-HSA-9613829",
+            "p-value": 0.000275787437045545,
+            "overlapping genes": "EEF1A1,RPS27A,UBA52",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Unfolded Protein Response (UPR) R-HSA-381119",
+            "p-value": 0.0002779170388537564,
+            "overlapping genes": "EXOSC6,EIF2S3,EXOSC8,SRPRB,EIF2S1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deadenylation-dependent mRNA Decay R-HSA-429914",
+            "p-value": 0.0004680113939211533,
+            "overlapping genes": "EIF4A2,EIF4A1,EXOSC6,EXOSC8",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Glycogen Metabolism R-HSA-8982491",
+            "p-value": 0.00048050264464090945,
+            "overlapping genes": "AGL,RPS27A,UBA52",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ABC-family Proteins Mediated Transport R-HSA-382556",
+            "p-value": 0.00052172143631438,
+            "overlapping genes": "EIF2S3,RPS27A,UBA52,EIF2S1,ABCF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "FLT3 Signaling By CBL Mutants R-HSA-9706377",
+            "p-value": 0.0008487235488554866,
+            "overlapping genes": "RPS27A,UBA52",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Modulation By Mtb Of Host Immune System R-HSA-9637628",
+            "p-value": 0.0008487235488554866,
+            "overlapping genes": "RPS27A,UBA52",
+            "database": "Reactome_2022"
+        }
+    ],
+    "SNRNP70,PRPF19,CNBP,HNRNPM,HNRNPA1,DHX9,RAN,ZRANB2,C1QBP,GEMIN6,ERH,CLNS1A,PRPF31,PTBP1,EWSR1,IGF2BP1,SRRM2,DDX20,ZC3HAV1,SF1,SNRPN,PHF5A,LUC7L2,TMPO,IGF2BP3,TNPO1,GEMIN4,DDX39A,SF3B1,SNRPF,NKAP,HNRNPC,RAVER1,YBX1,THRAP3,SF3B6,DDX39B,TARDBP,DDX3X,DDX1,FUBP1,GIGYF2,KHSRP,EIF4A3,PABPC1,DDX5,SFPQ,HNRNPU,STRAP,UBAP2L,SNRPD2,HNRNPH1,YBX3,EIF4G1,LSM14A,DDX17,DDX41,PABPC4,SNRPE,SNRPG,POLDIP3,C14orf166,KPNB1,NCL,SMN1,SNRPD1,QKI,ILF3,LARP1,HNRNPD,SNRPB,MOV10,SARNP,RANBP1,HNRNPF,SF3B3,DIS3,GEMIN5,RBM39,IGF2BP2,RTCB,SMN2,PCBP1,ILF2,FXR1,SYNCRIP,FUS,HNRNPA1L2,STAU1,HNRNPAB,PCBP2,NONO,PTMA,GEMIN8,XPO1,ALYREF,GEMIN2,HNRNPK,PRMT8,RBM10,SNRPD3,TPR,LUC7L3,CSE1L,CHERP,UPF1,PRMT5,EDC4,EIF4G2,KPNA2,G3BP1,PRMT1,GEMIN7,WDR77,TAF15,DHX15,HNRNPA2B1,SSB,SF3B2,EIF4B": [
+        {
+            "term": "Metabolism Of RNA R-HSA-8953854",
+            "p-value": 7.550950162787535e-69,
+            "overlapping genes": "GEMIN2,RTCB,EIF4A3,HNRNPU,YBX1,PRPF19,EDC4,PTBP1,XPO1,SNRPD2,SNRNP70,KHSRP,DHX15,SNRPD3,TNPO1,SRRM2,UPF1,PRMT5,SNRPN,DIS3,WDR77,DDX39A,DDX39B,HNRNPH1,CLNS1A,SARNP,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,PABPC1,GEMIN8,SNRPB,SF1,SF3B2,DDX5,SF3B3,DHX9,POLDIP3,SF3B6,DDX1,DDX20,PCBP1,TPR,PCBP2,IGF2BP1,IGF2BP3,SMN1,IGF2BP2,HNRNPA1,SF3B1,EIF4B,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPF,HNRNPA2B1,HNRNPD,PRPF31,HNRNPC,RAN,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Processing Of Capped Intron-Containing Pre-mRNA R-HSA-72203",
+            "p-value": 1.3834682086637142e-50,
+            "overlapping genes": "SF3B2,DDX5,SF3B3,DHX9,POLDIP3,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,TPR,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,DDX39A,HNRNPK,DDX39B,HNRNPH1,SARNP,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Splicing - Major Pathway R-HSA-72163",
+            "p-value": 3.360057560271198e-47,
+            "overlapping genes": "SF3B2,DDX5,SF3B3,DHX9,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPH1,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Splicing R-HSA-72172",
+            "p-value": 1.9289530934540237e-46,
+            "overlapping genes": "SF3B2,DDX5,SF3B3,DHX9,SF3B6,EIF4A3,HNRNPU,YBX1,PRPF19,PTBP1,SNRPD2,SNRNP70,PCBP1,PCBP2,DHX15,SNRPD3,HNRNPA1,SF3B1,SRRM2,SNRPN,FUS,ALYREF,CHERP,HNRNPM,PHF5A,HNRNPK,HNRNPH1,HNRNPF,HNRNPA2B1,SNRPG,HNRNPD,SNRPE,PRPF31,SNRPF,HNRNPC,SNRPB,SF1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Metabolism Of Non-Coding RNA R-HSA-194441",
+            "p-value": 9.659869451340985e-28,
+            "overlapping genes": "PRMT5,GEMIN2,DDX20,WDR77,SNRPD2,CLNS1A,TPR,GEMIN4,SNRPG,GEMIN5,GEMIN6,SNRPE,SNRPD3,GEMIN7,SNRPF,SMN1,GEMIN8,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Modulates Host Translation Machinery R-HSA-9754678",
+            "p-value": 1.0366810113023018e-20,
+            "overlapping genes": "GEMIN2,DDX20,SNRPD2,GEMIN4,SNRPG,GEMIN5,GEMIN6,SNRPE,SMN1,SNRPD3,GEMIN7,SNRPF,GEMIN8,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2-host Interactions R-HSA-9705683",
+            "p-value": 6.9193140150025405e-18,
+            "overlapping genes": "CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Infection R-HSA-9694516",
+            "p-value": 2.784176088553453e-17,
+            "overlapping genes": "DDX5,PRMT1,CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA Splicing - Minor Pathway R-HSA-72165",
+            "p-value": 5.460365140579497e-15,
+            "overlapping genes": "SF3B2,SF3B3,SNRPD2,SF3B6,SNRPG,SNRPE,YBX1,SNRPD3,SNRPF,SF3B1,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV Infections R-HSA-9679506",
+            "p-value": 5.809951956105302e-15,
+            "overlapping genes": "DDX5,PRMT1,CNBP,GEMIN2,DDX20,LARP1,SNRPD2,TPR,G3BP1,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,SNRPD3,GEMIN7,SMN1,KPNA2,GEMIN8,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription Termination R-HSA-73856",
+            "p-value": 2.2007582930039424e-13,
+            "overlapping genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Infectious Disease R-HSA-5663205",
+            "p-value": 1.3070314511312059e-11,
+            "overlapping genes": "DDX5,GEMIN2,DDX20,LARP1,XPO1,SNRPD2,TPR,G3BP1,SNRPD3,SMN1,KPNA2,RANBP1,TAF15,PRMT1,CNBP,HNRNPK,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,GEMIN8,RAN,KPNB1,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SLBP Independent Processing Of Histone Pre-mRNAs R-HSA-111367",
+            "p-value": 1.7587606655106196e-09,
+            "overlapping genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SLBP Dependent Processing Of Replication-Dependent Histone Pre-mRNAs R-HSA-77588",
+            "p-value": 3.20898408351868e-09,
+            "overlapping genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Disease R-HSA-1643685",
+            "p-value": 2.2454993038740937e-08,
+            "overlapping genes": "DDX5,GEMIN2,DDX20,ZC3HAV1,FXR1,LARP1,XPO1,SNRPD2,C1QBP,TPR,G3BP1,SNRPD3,SMN1,KPNA2,RANBP1,TAF15,PRMT1,CNBP,QKI,HNRNPK,SNRPG,GEMIN4,GEMIN5,SNRPE,GEMIN6,SNRPF,GEMIN7,GEMIN8,RAN,KPNB1,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transport Of Mature mRNA Derived From An Intron-Containing Transcript R-HSA-159236",
+            "p-value": 3.0278865343283485e-07,
+            "overlapping genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,TPR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "FGFR2 Alternative Splicing R-HSA-6803529",
+            "p-value": 4.2520174998399374e-07,
+            "overlapping genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transport Of Mature Transcript To Cytoplasm R-HSA-72202",
+            "p-value": 6.681834553123957e-07,
+            "overlapping genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3,TPR",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Processing Of Capped Intronless Pre-mRNA R-HSA-75067",
+            "p-value": 7.566764576450105e-07,
+            "overlapping genes": "SNRPG,SNRPE,SNRPD3,SNRPF,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of mRNA Stability By Proteins That Bind AU-rich Elements R-HSA-450531",
+            "p-value": 9.967248875795843e-07,
+            "overlapping genes": "XPO1,DIS3,KHSRP,HNRNPD,PABPC1,TNPO1,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deadenylation-dependent mRNA Decay R-HSA-429914",
+            "p-value": 1.0454242940225283e-06,
+            "overlapping genes": "EDC4,DIS3,EIF4A3,PABPC1,EIF4B,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "mRNA 3-End Processing R-HSA-72187",
+            "p-value": 1.2905682268618996e-06,
+            "overlapping genes": "DDX39A,DDX39B,POLDIP3,SARNP,ALYREF,EIF4A3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Interactions Of Rev With Host Cellular Proteins R-HSA-177243",
+            "p-value": 2.6730160817929315e-06,
+            "overlapping genes": "RANBP1,XPO1,TPR,KPNB1,RAN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ISG15 Antiviral Mechanism R-HSA-1169408",
+            "p-value": 5.9092834270018555e-06,
+            "overlapping genes": "EIF4A3,TPR,KPNA2,KPNB1,EIF4G2,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Insulin-like Growth Factor-2 mRNA Binding Proteins (IGF2BPs/IMPs/VICKZs) Bind RNA R-HSA-428359",
+            "p-value": 7.244148321901253e-06,
+            "overlapping genes": "IGF2BP1,IGF2BP3,IGF2BP2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Antiviral Mechanism By IFN-stimulated Genes R-HSA-1169410",
+            "p-value": 1.0653142509164713e-05,
+            "overlapping genes": "EIF4A3,TPR,KPNA2,KPNB1,EIF4G2,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deadenylation Of mRNA R-HSA-429947",
+            "p-value": 1.4142017608381144e-05,
+            "overlapping genes": "EIF4A3,PABPC1,EIF4B,EIF4G1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Rev-mediated Nuclear Export Of HIV RNA R-HSA-165054",
+            "p-value": 5.5886180869093865e-05,
+            "overlapping genes": "RANBP1,XPO1,TPR,RAN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By FGFR2 R-HSA-5654738",
+            "p-value": 7.258129347295269e-05,
+            "overlapping genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Signaling By FGFR R-HSA-190236",
+            "p-value": 0.0001689954624609183,
+            "overlapping genes": "PTBP1,HNRNPM,HNRNPH1,HNRNPF,HNRNPA1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 0.00037880598844621574,
+            "overlapping genes": "PRMT5,SSB,TAF15,PRMT1,POLDIP3,ALYREF,EIF4A3,YBX1,MOV10,DDX39A,DDX39B,SARNP,TPR,SNRPG,SNRPE,SNRPF,SNRPD3,SF3B1,RAN,SNRPB",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "tRNA Processing In Nucleus R-HSA-6784531",
+            "p-value": 0.0003808606141677249,
+            "overlapping genes": "DDX1,RTCB,TPR,RAN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Postmitotic Nuclear Pore Complex (NPC) Reformation R-HSA-9615933",
+            "p-value": 0.0005546203099077218,
+            "overlapping genes": "TNPO1,KPNB1,RAN",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SARS-CoV-2 Activates/Modulates Innate And Adaptive Immune Responses R-HSA-9705671",
+            "p-value": 0.000816737857137821,
+            "overlapping genes": "LARP1,CNBP,TPR,G3BP1,KPNA2",
+            "database": "Reactome_2022"
+        }
+    ],
+    "HIST1H3A,HIST1H4A,YY1,NPM1,MCM3,CBX3,ANP32B,SMC4,H3F3C,BOLA2,SUPT16H,MTDH,HIST2H2BF,CDK1,MCM5,MCM6,H3F3B,ANP32A,HIST2H3A,LRRC59,SET,HIST1H2BC,TRIM28,CSNK2A3,SUB1,NAP1L1,CDKN2B,HIST1H2BN,HDAC1,CSNK2B,HIST1H1C,MCM7,H1FX,HIST1H2BL,NTPCR,SPIN1,ILKAP,CARM1,HIST1H2BK,C11orf84,MAGED2,YY2,SETSIP,CSNK2A1,H2BFS,MMS19,HDAC2,DCTPP1,PCNA,SMC1A,RBBP4,DDB1,HIST1H2BD,RFC2,HIST1H2BH,HIST3H3,RUVBL1,PARP1,NAP1L4,XRCC5,H3F3A,HIST2H3PS2,KCTD12,XRCC6,TOP1,CDKN2A,PRKDC,HMGB1,HIST1H2BM,RFC3,E2F7,MAGED1": [
+        {
+            "term": "Cell Cycle R-HSA-1640170",
+            "p-value": 1.1552391010258783e-11,
+            "overlapping genes": "RFC3,NPM1,CDKN2B,PCNA,SET,MCM7,RFC2,CDKN2A,HDAC1,SMC1A,SMC4,RBBP4,RUVBL1,CSNK2B,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Strand Elongation R-HSA-69190",
+            "p-value": 1.4255243169621328e-11,
+            "overlapping genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle, Mitotic R-HSA-69278",
+            "p-value": 4.0626650771767e-11,
+            "overlapping genes": "RFC3,CDKN2B,PCNA,SET,MCM7,RFC2,CDKN2A,HDAC1,SMC1A,SMC4,RBBP4,CSNK2B,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Mitotic G1 Phase And G1/S Transition R-HSA-453279",
+            "p-value": 1.227222484538395e-10,
+            "overlapping genes": "CDKN2B,PCNA,MCM7,RBBP4,CDKN2A,HDAC1,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Regulation By TP53 R-HSA-3700989",
+            "p-value": 3.7186280805627477e-10,
+            "overlapping genes": "SUPT16H,RFC3,NPM1,HDAC2,PCNA,RFC2,CDKN2A,HDAC1,RBBP4,CARM1,CSNK2B,CDK1,E2F7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of ATR In Response To Replication Stress R-HSA-176187",
+            "p-value": 3.1464595832076845e-09,
+            "overlapping genes": "RFC3,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of TP53 Activity R-HSA-5633007",
+            "p-value": 5.0155630723913025e-09,
+            "overlapping genes": "SUPT16H,RFC3,HDAC2,RBBP4,RFC2,CDKN2A,HDAC1,CSNK2B,CDK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "S Phase R-HSA-69242",
+            "p-value": 6.255727375261227e-09,
+            "overlapping genes": "RFC3,PCNA,MCM7,RBBP4,RFC2,MCM3,MCM5,MCM6,SMC1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SUMO E3 Ligases SUMOylate Target Proteins R-HSA-3108232",
+            "p-value": 9.081699220991334e-09,
+            "overlapping genes": "NPM1,HDAC2,PCNA,PARP1,TRIM28,CDKN2A,HDAC1,TOP1,SMC1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "SUMOylation R-HSA-2990846",
+            "p-value": 1.2337552217124846e-08,
+            "overlapping genes": "NPM1,HDAC2,PCNA,PARP1,TRIM28,CDKN2A,HDAC1,TOP1,SMC1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Global Genome Nucleotide Excision Repair (GG-NER) R-HSA-5696399",
+            "p-value": 1.7825552517074124e-08,
+            "overlapping genes": "YY1,DDB1,RFC3,PCNA,PARP1,RFC2,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1/S Transition R-HSA-69206",
+            "p-value": 2.0375437318748685e-08,
+            "overlapping genes": "PCNA,MCM7,RBBP4,HDAC1,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Unwinding Of DNA R-HSA-176974",
+            "p-value": 4.997161234271476e-08,
+            "overlapping genes": "MCM7,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nucleotide Excision Repair R-HSA-5696398",
+            "p-value": 1.2140964119112342e-07,
+            "overlapping genes": "YY1,DDB1,RFC3,PCNA,PARP1,RFC2,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Generic Transcription Pathway R-HSA-212436",
+            "p-value": 1.4789082640863923e-07,
+            "overlapping genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Repair R-HSA-73894",
+            "p-value": 1.587958725022263e-07,
+            "overlapping genes": "YY1,DDB1,RFC3,XRCC6,PCNA,PARP1,RFC2,XRCC5,PRKDC,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Synthesis Of DNA R-HSA-69239",
+            "p-value": 2.363915934693574e-07,
+            "overlapping genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Dual Incision In GG-NER R-HSA-5696400",
+            "p-value": 3.5570556915052794e-07,
+            "overlapping genes": "DDB1,RFC3,PCNA,PARP1,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase II Transcription R-HSA-73857",
+            "p-value": 6.244955204722051e-07,
+            "overlapping genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TP53 Regulates Transcription Of Cell Cycle Genes R-HSA-6791312",
+            "p-value": 8.851303967813062e-07,
+            "overlapping genes": "NPM1,PCNA,CARM1,CDK1,E2F7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G2/M Checkpoints R-HSA-69481",
+            "p-value": 1.0382612566558853e-06,
+            "overlapping genes": "RFC3,MCM7,RFC2,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Double-Strand Break Repair R-HSA-5693532",
+            "p-value": 1.0863458858018429e-06,
+            "overlapping genes": "RFC3,XRCC6,PCNA,PARP1,RFC2,XRCC5,PRKDC",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Replication R-HSA-69306",
+            "p-value": 1.4158156898834256e-06,
+            "overlapping genes": "RFC3,PCNA,MCM7,RFC2,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Resolution Of AP Sites Via Multiple-Nucleotide Patch Replacement Pathway R-HSA-110373",
+            "p-value": 1.8440581926266149e-06,
+            "overlapping genes": "RFC3,PCNA,PARP1,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G0 And Early G1 R-HSA-1538133",
+            "p-value": 2.5444879121183306e-06,
+            "overlapping genes": "PCNA,RBBP4,HDAC1,CDK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gene Expression (Transcription) R-HSA-74160",
+            "p-value": 2.605153736110042e-06,
+            "overlapping genes": "SUPT16H,RFC3,NPM1,CDKN2B,HDAC2,PCNA,PARP1,RFC2,CBX3,CDKN2A,HDAC1,YY1,RBBP4,TRIM28,CARM1,CSNK2B,CDK1,E2F7",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "G1/S-Specific Transcription R-HSA-69205",
+            "p-value": 3.4248734222466708e-06,
+            "overlapping genes": "PCNA,RBBP4,HDAC1,CDK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Recognition Of DNA Damage By PCNA-containing Replication Complex R-HSA-110314",
+            "p-value": 3.941052184734237e-06,
+            "overlapping genes": "DDB1,RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Chromosome Maintenance R-HSA-73886",
+            "p-value": 4.221022359231595e-06,
+            "overlapping genes": "RFC3,NPM1,PCNA,RBBP4,RFC2,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Activation Of Pre-Replicative Complex R-HSA-68962",
+            "p-value": 5.143298572401034e-06,
+            "overlapping genes": "MCM7,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Condensation Of Prometaphase Chromosomes R-HSA-2514853",
+            "p-value": 5.2715714896058275e-06,
+            "overlapping genes": "CSNK2B,CDK1,SMC4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Cell Cycle Checkpoints R-HSA-69620",
+            "p-value": 5.795041505861663e-06,
+            "overlapping genes": "RFC3,MCM7,RFC2,CDKN2A,CDK1,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Damage Recognition In GG-NER R-HSA-5696394",
+            "p-value": 9.318848727685972e-06,
+            "overlapping genes": "YY1,DDB1,PARP1,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Resolution Of Abasic Sites (AP Sites) R-HSA-73933",
+            "p-value": 1.0386929733959175e-05,
+            "overlapping genes": "RFC3,PCNA,PARP1,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "IRF3-mediated Induction Of Type I IFN R-HSA-3270619",
+            "p-value": 1.2466844253637381e-05,
+            "overlapping genes": "XRCC6,PRKDC,XRCC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Leading Strand Synthesis R-HSA-69109",
+            "p-value": 1.5825925432177543e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "ERCC6 (CSB) And EHMT2 (G9a) Positively Regulate rRNA Expression R-HSA-427389",
+            "p-value": 2.057112535198096e-05,
+            "overlapping genes": "HDAC2,RBBP4,HDAC1,CBX3",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcription Of E2F Targets Under Negative Control By P107 (RBL1) And P130 (RBL2) In Complex With HDAC1 R-HSA-1362300",
+            "p-value": 2.4222021168103504e-05,
+            "overlapping genes": "RBBP4,HDAC1,CDK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By REV1 R-HSA-110312",
+            "p-value": 2.4222021168103504e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "STING Mediated Induction Of Host Immune Responses R-HSA-1834941",
+            "p-value": 2.4222021168103504e-05,
+            "overlapping genes": "XRCC6,PRKDC,XRCC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "DNA Damage Bypass R-HSA-73893",
+            "p-value": 2.664693810315134e-05,
+            "overlapping genes": "DDB1,RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By POLI R-HSA-5656121",
+            "p-value": 2.9336526015324558e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By POLK R-HSA-5655862",
+            "p-value": 2.9336526015324558e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Extension Of Telomeres R-HSA-180786",
+            "p-value": 3.136788842550243e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "TP53 Regulates Transcription Of Genes Involved In G2 Cell Cycle Arrest R-HSA-6804114",
+            "p-value": 3.511295954409851e-05,
+            "overlapping genes": "PCNA,CARM1,CDK1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcription Of E2F Targets Under Negative Control By DREAM Complex R-HSA-1362277",
+            "p-value": 4.158901702481721e-05,
+            "overlapping genes": "PCNA,RBBP4,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By POLH R-HSA-110320",
+            "p-value": 4.158901702481721e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Lagging Strand Synthesis R-HSA-69186",
+            "p-value": 4.880197900504531e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "PCNA-Dependent Long Patch Base Excision Repair R-HSA-5651801",
+            "p-value": 5.678871416682245e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gap-filling DNA Repair Synthesis And Ligation In TC-NER R-HSA-6782210",
+            "p-value": 8.331572537841455e-05,
+            "overlapping genes": "DDB1,RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Dual Incision In TC-NER R-HSA-6782135",
+            "p-value": 8.85386526402198e-05,
+            "overlapping genes": "DDB1,RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Gap-filling DNA Repair Synthesis And Ligation In GG-NER R-HSA-5696397",
+            "p-value": 9.719650524080561e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Polymerase Switching On C-strand Of Telomere R-HSA-174411",
+            "p-value": 9.719650524080561e-05,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Orc1 Removal From Chromatin R-HSA-68949",
+            "p-value": 0.00011183418482004311,
+            "overlapping genes": "MCM7,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Base Excision Repair R-HSA-73884",
+            "p-value": 0.00013200932188790678,
+            "overlapping genes": "RFC3,PCNA,PARP1,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Positive Epigenetic Regulation Of rRNA Expression R-HSA-5250913",
+            "p-value": 0.00014684472483192742,
+            "overlapping genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of TP53 Activity Thru Acetylation R-HSA-6804758",
+            "p-value": 0.00015282901097287156,
+            "overlapping genes": "HDAC2,RBBP4,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcription-Coupled Nucleotide Excision Repair (TC-NER) R-HSA-6781827",
+            "p-value": 0.0001713090640444865,
+            "overlapping genes": "DDB1,RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase I Promoter Clearance R-HSA-73854",
+            "p-value": 0.0001800805365951758,
+            "overlapping genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase I Transcription R-HSA-73864",
+            "p-value": 0.00018917173389800318,
+            "overlapping genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "p75NTR Negatively Regulates Cell Cycle Via SC1 R-HSA-193670",
+            "p-value": 0.00018992034263440923,
+            "overlapping genes": "HDAC2,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Termination Of Translesion DNA Synthesis R-HSA-5656169",
+            "p-value": 0.00020585251794275807,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Telomere C-strand (Lagging Strand) Synthesis R-HSA-174417",
+            "p-value": 0.00022585422985745818,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Switching Of Origins To A Post-Replicative State R-HSA-69052",
+            "p-value": 0.00031227030826117664,
+            "overlapping genes": "MCM7,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Regulation Of TP53 Activity Thru Phosphorylation R-HSA-6804756",
+            "p-value": 0.00031227030826117664,
+            "overlapping genes": "SUPT16H,RFC3,RFC2,CSNK2B",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Telomere Maintenance R-HSA-157579",
+            "p-value": 0.00033963117035689993,
+            "overlapping genes": "RFC3,PCNA,RFC2,RUVBL1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "2-LTR Circle Formation R-HSA-164843",
+            "p-value": 0.0003528689058087801,
+            "overlapping genes": "XRCC6,XRCC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Post-translational Protein Modification R-HSA-597592",
+            "p-value": 0.00036038009294883004,
+            "overlapping genes": "NPM1,HDAC2,PCNA,PARP1,CDKN2A,HDAC1,PRKDC,SMC1A,YY1,DDB1,TRIM28,RUVBL1,CDK1,TOP1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Translesion Synthesis By Y Family DNA Polymerases Bypasses Lesions On DNA Template R-HSA-110313",
+            "p-value": 0.00037250464522740033,
+            "overlapping genes": "RFC3,PCNA,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Condensation Of Prophase Chromosomes R-HSA-2299718",
+            "p-value": 0.0004978582504294336,
+            "overlapping genes": "SET,CDK1,SMC4",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "HuR (ELAVL1) Binds And Stabilizes mRNA R-HSA-450520",
+            "p-value": 0.0005644733393963211,
+            "overlapping genes": "SET,ANP32A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Integration Of Provirus R-HSA-162592",
+            "p-value": 0.0005644733393963211,
+            "overlapping genes": "XRCC6,XRCC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "STAT3 Nuclear Events Downstream Of ALK Signaling R-HSA-9701898",
+            "p-value": 0.0005644733393963211,
+            "overlapping genes": "HDAC2,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "RNA Polymerase I Transcription Initiation R-HSA-73762",
+            "p-value": 0.0006076736992417111,
+            "overlapping genes": "HDAC2,RBBP4,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Assembly Of Pre-Replicative Complex R-HSA-68867",
+            "p-value": 0.0006683982067482463,
+            "overlapping genes": "MCM7,MCM3,MCM5,MCM6",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Epigenetic Regulation Of Gene Expression R-HSA-212165",
+            "p-value": 0.000815659191885656,
+            "overlapping genes": "HDAC2,RBBP4,CBX3,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Transcriptional Activity Of SMAD2/SMAD3:SMAD4 Heterotrimer R-HSA-2173793",
+            "p-value": 0.0008229855387419517,
+            "overlapping genes": "CDKN2B,PARP1,HDAC1",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Nonhomologous End-Joining (NHEJ) R-HSA-5693571",
+            "p-value": 0.0008229855387419517,
+            "overlapping genes": "XRCC6,PRKDC,XRCC5",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Homology Directed Repair R-HSA-5693538",
+            "p-value": 0.0008972722731289748,
+            "overlapping genes": "RFC3,PCNA,PARP1,RFC2",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Estrogen-dependent Gene Expression R-HSA-9018519",
+            "p-value": 0.0008972722731289748,
+            "overlapping genes": "YY1,HDAC1,CARM1,SMC1A",
+            "database": "Reactome_2022"
+        },
+        {
+            "term": "Deposition Of New CENPA-containing Nucleosomes At Centromere R-HSA-606279",
+            "p-value": 0.0009210215770968808,
+            "overlapping genes": "NPM1,RBBP4,RUVBL1",
+            "database": "Reactome_2022"
+        }
+    ],
+    "KCTD17,KCTD5,KCTD2": []
+}

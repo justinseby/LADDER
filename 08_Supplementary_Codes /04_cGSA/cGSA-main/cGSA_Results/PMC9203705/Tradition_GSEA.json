@@ -1,0 +1,395 @@
+{
+    "DAPK1,CHRNA3,SLC4A8,ADCY1,DNAH11,NPR3,GRIP1,PTGDR,AKAP12,PLCB4,TMPRSS15,PCDH10,CA8,MEGF11,SPON1,PPP1R9A,SHANK1,APBA1,RAB34,MDGA1": [
+        {
+            "term": "Asymmetric Synapse (GO:0032279)",
+            "p-value": 8.336957436974452e-06,
+            "overlapping genes": "SLC4A8,CHRNA3,PPP1R9A,SHANK1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Dendrite (GO:0030425)",
+            "p-value": 0.00013271940370276195,
+            "overlapping genes": "SLC4A8,CHRNA3,PPP1R9A,SHANK1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Postsynaptic Density (GO:0014069)",
+            "p-value": 0.00043765908821382775,
+            "overlapping genes": "CHRNA3,PPP1R9A,SHANK1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Regulation Of Neurotransmitter Receptor Activity (GO:0099601)",
+            "p-value": 0.0007985794740225155,
+            "overlapping genes": "DAPK1,SHANK1",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "SPRY2,NPNT,IL12RB2,PTPRK,PDGFC,KIAA1549,CD9,LIMCH1,FCGR2B,KCNK3,CLEC4A,PTPRG,FLT4": [
+        {
+            "term": "Positive Regulation Of ERK1 And ERK2 Cascade (GO:0070374)",
+            "p-value": 4.164939621321493e-06,
+            "overlapping genes": "FLT4,PDGFC,SPRY2,NPNT",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Cell Migration (GO:0030334)",
+            "p-value": 5.2413884829249615e-06,
+            "overlapping genes": "LIMCH1,FLT4,PDGFC,SPRY2,PTPRK",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Multicellular Organismal Process (GO:0051241)",
+            "p-value": 1.1423215061624681e-05,
+            "overlapping genes": "CLEC4A,SPRY2,FCGR2B,PTPRG",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of ERK1 And ERK2 Cascade (GO:0070372)",
+            "p-value": 1.4173002056299785e-05,
+            "overlapping genes": "FLT4,PDGFC,SPRY2,NPNT",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of MAPK Cascade (GO:0043410)",
+            "p-value": 3.6245095878875724e-05,
+            "overlapping genes": "FLT4,PDGFC,SPRY2,NPNT",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Transmembrane Receptor Protein Phosphatase Activity (GO:0019198)",
+            "p-value": 4.6560429993752554e-05,
+            "overlapping genes": "PTPRK,PTPRG",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Transmembrane Receptor Protein Tyrosine Phosphatase Activity (GO:0005001)",
+            "p-value": 4.6560429993752554e-05,
+            "overlapping genes": "PTPRK,PTPRG",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Protein Phosphorylation (GO:0001934)",
+            "p-value": 7.76428966565283e-05,
+            "overlapping genes": "LIMCH1,FLT4,PDGFC,SPRY2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cell Migration (GO:0030336)",
+            "p-value": 0.00014313831782552627,
+            "overlapping genes": "LIMCH1,PTPRK,PTPRG",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Antigen Processing And Presentation Of Exogenous Peptide Antigen (GO:0002478)",
+            "p-value": 0.00017943408999380463,
+            "overlapping genes": "CLEC4A,FCGR2B",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cellular Response To Vascular Endothelial Growth Factor Stimulus (GO:0035924)",
+            "p-value": 0.00021624086857684936,
+            "overlapping genes": "FLT4,SPRY2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Motility (GO:2000147)",
+            "p-value": 0.00035076348983937704,
+            "overlapping genes": "FLT4,PDGFC,SPRY2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cellular Process (GO:0048522)",
+            "p-value": 0.0004446869586770305,
+            "overlapping genes": "FLT4,PDGFC,FCGR2B,IL12RB2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Migration (GO:0030335)",
+            "p-value": 0.0006431631234909324,
+            "overlapping genes": "FLT4,PDGFC,SPRY2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Transmembrane Receptor Protein Tyrosine Kinase Signaling Pathway (GO:0007169)",
+            "p-value": 0.000729139595043312,
+            "overlapping genes": "FLT4,PDGFC,PTPRG",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "SEMA6A,PTK7,FAT1,SDK1,CDH13,PREX2,CDH4,SLIT2,DENND3,CDH7,PCDH17,PLXNA2": [
+        {
+            "term": "Cell-Cell Adhesion Via Plasma-Membrane Adhesion Molecules (GO:0098742)",
+            "p-value": 3.347164894012519e-08,
+            "overlapping genes": "SDK1,CDH4,PTK7,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Homophilic Cell Adhesion Via Plasma Membrane Adhesion Molecules (GO:0007156)",
+            "p-value": 3.5568786061203686e-08,
+            "overlapping genes": "SDK1,CDH4,PTK7,CDH13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell Junction Assembly (GO:0034329)",
+            "p-value": 2.2962633913708165e-07,
+            "overlapping genes": "SDK1,CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Adhesion Mediated By Cadherin (GO:0044331)",
+            "p-value": 4.25701138923619e-07,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Junction (GO:0005911)",
+            "p-value": 5.248816416022101e-07,
+            "overlapping genes": "CDH4,PTK7,FAT1,CDH13,CDH7",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Catenin Complex (GO:0016342)",
+            "p-value": 5.360229398850312e-07,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Adherens Junction Organization (GO:0034332)",
+            "p-value": 1.0683813221015497e-06,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium-Dependent Cell-Cell Adhesion Via Plasma Membrane Cell Adhesion Molecules (GO:0016339)",
+            "p-value": 1.375670762550261e-06,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Junction Organization (GO:0045216)",
+            "p-value": 8.090234011912252e-06,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cell-Cell Junction Assembly (GO:0007043)",
+            "p-value": 9.21720330437406e-06,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cell Adhesion (GO:0007162)",
+            "p-value": 9.61470532018019e-06,
+            "overlapping genes": "SEMA6A,PLXNA2,CDH13",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Calcium Ion Binding (GO:0005509)",
+            "p-value": 3.904500695501109e-05,
+            "overlapping genes": "CDH4,CDH13,SLIT2,CDH7",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Cell Projection Organization (GO:0031346)",
+            "p-value": 4.23666591829457e-05,
+            "overlapping genes": "PTK7,PLXNA2,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Axon Guidance (GO:0007411)",
+            "p-value": 8.486154784068585e-05,
+            "overlapping genes": "SEMA6A,PLXNA2,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Adherens Junction (GO:0005912)",
+            "p-value": 8.656412784288105e-05,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Negative Chemotaxis (GO:0050919)",
+            "p-value": 0.00015197544040944393,
+            "overlapping genes": "SEMA6A,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Chemotaxis (GO:0050922)",
+            "p-value": 0.00015197544040944393,
+            "overlapping genes": "SEMA6A,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Semaphorin-Plexin Signaling Pathway (GO:0071526)",
+            "p-value": 0.0001831680104570772,
+            "overlapping genes": "SEMA6A,PLXNA2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Metal Ion Binding (GO:0046872)",
+            "p-value": 0.00019078208326294208,
+            "overlapping genes": "CDH4,CDH13,SLIT2,CDH7",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Axonogenesis (GO:0050772)",
+            "p-value": 0.00022922592789026422,
+            "overlapping genes": "PLXNA2,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Axonogenesis (GO:0050770)",
+            "p-value": 0.0002803710227625998,
+            "overlapping genes": "PLXNA2,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Sprouting Angiogenesis (GO:0002040)",
+            "p-value": 0.00043035527752799174,
+            "overlapping genes": "CDH13,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Cadherin Binding (GO:0045296)",
+            "p-value": 0.0007947052805300012,
+            "overlapping genes": "CDH4,CDH13,CDH7",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Positive Regulation Of Neurogenesis (GO:0050769)",
+            "p-value": 0.0008937564748422882,
+            "overlapping genes": "PLXNA2,SLIT2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "MEIS1,DPF3,TSPYL5,SETBP1,CDX2,PYGO1,LRRN1,MECOM,BEND7,POU4F1": [
+        {
+            "term": "Histone H3 Methyltransferase Activity (GO:0140938)",
+            "p-value": 0.00014047193487328206,
+            "overlapping genes": "SETBP1,MECOM",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Protein-Lysine N-methyltransferase Activity (GO:0016279)",
+            "p-value": 0.0003175455329863666,
+            "overlapping genes": "SETBP1,MECOM",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Negative Regulation Of Cell Death (GO:0060548)",
+            "p-value": 0.00044616894757922194,
+            "overlapping genes": "MECOM,POU4F1",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "DNA-binding Transcription Activator Activity, RNA Polymerase II-specific (GO:0001228)",
+            "p-value": 0.0005723161692788994,
+            "overlapping genes": "MEIS1,MECOM,POU4F1",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "COL24A1,THSD7A,COL27A1,CDH2,HMGA2,RGMB,EYA4,FST": [
+        {
+            "term": "Endoplasmic Reticulum Lumen (GO:0005788)",
+            "p-value": 0.00015049599811336607,
+            "overlapping genes": "COL27A1,CDH2,COL24A1",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Collagen-Containing Extracellular Matrix (GO:0062023)",
+            "p-value": 0.0003361131679747986,
+            "overlapping genes": "COL27A1,CDH2,COL24A1",
+            "database": "GO_Cellular_Component_2023"
+        }
+    ],
+    "TP73,UCHL1,RBM24,LGR5,IGF2BP3,IGF2BP2,PHYH,CYB5R2": [
+        {
+            "term": "mRNA Stabilization (GO:0048255)",
+            "p-value": 9.747595795382015e-07,
+            "overlapping genes": "IGF2BP3,IGF2BP2,RBM24",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "mRNA 3'-UTR Binding (GO:0003730)",
+            "p-value": 5.359264144098651e-06,
+            "overlapping genes": "IGF2BP3,IGF2BP2,RBM24",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "CRD-mediated mRNA Stabilization (GO:0070934)",
+            "p-value": 6.2898093131455335e-06,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "N6-methyladenosine-containing RNA Binding (GO:1990247)",
+            "p-value": 6.2898093131455335e-06,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Negative Regulation Of Translation (GO:0017148)",
+            "p-value": 8.175807826931e-06,
+            "overlapping genes": "IGF2BP3,IGF2BP2,RBM24",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Regulation Of Macromolecule Metabolic Process (GO:0060255)",
+            "p-value": 2.8354523320950613e-05,
+            "overlapping genes": "IGF2BP3,IGF2BP2,TP73",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "mRNA 5'-UTR Binding (GO:0048027)",
+            "p-value": 3.847032196562326e-05,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "mRNA Binding (GO:0003729)",
+            "p-value": 0.0001473834120655313,
+            "overlapping genes": "IGF2BP3,IGF2BP2,RBM24",
+            "database": "GO_Molecular_Function_2023"
+        },
+        {
+            "term": "Cytoplasmic Stress Granule (GO:0010494)",
+            "p-value": 0.0003931424461075261,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "P-body (GO:0000932)",
+            "p-value": 0.00046876897992289884,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Cellular_Component_2023"
+        },
+        {
+            "term": "Negative Regulation Of Amide Metabolic Process (GO:0034249)",
+            "p-value": 0.0005881237389662702,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Negative Regulation Of Macromolecule Biosynthetic Process (GO:0010558)",
+            "p-value": 0.0006527714849626119,
+            "overlapping genes": "IGF2BP3,IGF2BP2",
+            "database": "GO_Biological_Process_2023"
+        }
+    ],
+    "TFPI,TUSC3": [
+        {
+            "term": "Negative Regulation Of Hemostasis (GO:1900047)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "TFPI",
+            "database": "GO_Biological_Process_2023"
+        },
+        {
+            "term": "Magnesium Ion Transmembrane Transporter Activity (GO:0015095)",
+            "p-value": 0.0009997522177478497,
+            "overlapping genes": "TUSC3",
+            "database": "GO_Molecular_Function_2023"
+        }
+    ],
+    "IGLL1": []
+}

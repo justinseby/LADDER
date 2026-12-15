@@ -1,0 +1,16 @@
+{
+    "PMC11285963-1": [
+        {
+            "Phenotype": "Cellular Response to Cytokine Stimulus",
+            "Genes": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Candidate": "CCL19,CCL21,CXCL12,CXCL13,CXCL17",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cellular Response To Cytokine Stimulus ",
+                    "Enriched Genes": "CXCL12,CCL21,CCL19",
+                    "Database": "GO_Biological_Process_2023"
+                }
+            ]
+        }
+    ]
+}

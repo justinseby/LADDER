@@ -1,0 +1,121 @@
+{
+    "PMC11500312-8": [
+        {
+            "Phenotype": "Rap1 signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ANGPT1,ANXA1,BMP7,BMPER,CD44,CTSB,DYSF,EYA4,FES,FGFR2,LGALS3,LGALS3BP,PLXNA2,RGMA,RND2,RRAS,SIX2,SPRY2,SPRY3",
+            "Candidate": "ANGPT1,ANXA1,BMP7,BMPER,CD44,CTSB,DYSF,EYA4,FES,FGFR2,LGALS3,LGALS3BP,PLXNA2,RGMA,RND2,RRAS,SIX2,SPRY2,SPRY3",
+            "Analysis": "The Rap1 signaling pathway is involved in a variety of cellular processes, including cell adhesion, cell-cell junction formation, and cell polarity, which are critical in cancer progression and metastasis. In the context of prostate cancer, particularly in the study of ERG fusion-negative pathways (path A) and path B, the pathway's relevance is moderate. While the pathway includes genes such as FGFR2 and CD44, which are known to play roles in cancer biology, there is no direct evidence linking the Rap1 signaling pathway specifically to the mechanisms of ERG fusion-negative prostate cancer. However, the pathway's general involvement in processes like cell migration and invasion suggests an indirect relevance to the background topic. Without specific PubMed articles to provide stronger evidence, the pathway's relevance is assessed as moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Rap1 signaling pathway ",
+                    "Enriched Genes": "ANGPT1,RRAS,FGFR2",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Wnt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "APBB1,AXIN2,DMKN,DTX4,ETS2,FREM2,HOXA7,LGR6,LRP4,NOTCH1,NRG1,PROM1,RBM24,RBM38,RSPO2,RSPO3,SMARCD3,TCF7",
+            "Candidate": "APBB1,AXIN2,DMKN,DTX4,ETS2,FREM2,HOXA7,LGR6,LRP4,NOTCH1,NRG1,PROM1,RBM24,RBM38,RSPO2,RSPO3,SMARCD3,TCF7",
+            "Analysis": "The Wnt signaling pathway is a critical regulator of cellular processes such as proliferation, differentiation, and apoptosis, which are highly relevant to cancer biology, including prostate cancer. Dysregulation of Wnt signaling has been implicated in tumorigenesis and progression in various cancers, including prostate cancer. However, the pathway's direct involvement in ERG fusion-negative prostate cancer remains less well-characterized. While some genes in the pathway, such as AXIN2 and TCF7, are known to play roles in Wnt signaling and cancer progression, there is no strong evidence directly linking the pathway or its specific genes to the ERG fusion-negative subtype of prostate cancer. Therefore, the pathway's relevance to the background topic is considered moderate, reflecting indirect associations with prostate cancer mechanisms.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Wnt signaling pathway ",
+                    "Enriched Genes": "TCF7,RSPO2,RSPO3,AXIN2,LGR6",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "PI3K-Akt signaling pathway",
+            "Significant": 6.0,
+            "Genes": "COL4A6,FERMT1,FHL2,FZD10,ITGA2,ITGA3,ITGB4,ITGB8,LAMB2,PDLIM4,ROR2,SCUBE3,TRIP10,TRIP6,VANGL2,ZNF185,ZNF660",
+            "Candidate": "COL4A6,FERMT1,FHL2,FZD10,ITGA2,ITGA3,ITGB4,ITGB8,LAMB2,PDLIM4,ROR2,SCUBE3,TRIP10,TRIP6,VANGL2,ZNF185,ZNF660",
+            "Analysis": "The PI3K-Akt signaling pathway is a critical regulator of various cellular processes, including cell growth, survival, metabolism, and proliferation. In the context of prostate cancer, this pathway has been implicated in tumor progression and resistance to therapy, particularly in ERG fusion-negative cases. The genes listed in the pathway, such as ITGA2, ITGA3, ITGB4, and LAMB2, are involved in cell adhesion and extracellular matrix interactions, which are essential for cancer cell invasion and metastasis. Additionally, components like FERMT1 and FHL2 are known to play roles in cytoskeletal remodeling and signaling, which are relevant to cancer progression. However, without specific PubMed articles to provide direct evidence linking these genes and the pathway to the background topic, the relevance remains moderate. The indirect association of the pathway with prostate cancer mechanisms justifies a confidence score of 6.00.",
+            "Pathway": [
+                {
+                    "Enriched Term": "PI3K-Akt signaling pathway ",
+                    "Enriched Genes": "ITGA3,ITGB4,LAMB2,ITGA2,COL4A6,ITGB8",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Insulin signaling pathway",
+            "Significant": 6.0,
+            "Genes": "ARHGEF4,CCNJL,CKM,CKMT2,ERC2,FBXO32,GCK,GNAZ,GSTP1,IRS1,LDHB,MAP1A,NDRG2,PDK2,PDK4,PGM5,PLEKHG5,PPARGC1A,PPP1R3C,PRKCQ,PYGM,RBP1,RHOB,RIMS3,SLC2A4,SOCS3,STAT6",
+            "Candidate": "ARHGEF4,CCNJL,CKM,CKMT2,FBXO32,GCK,GNAZ,GSTP1,IRS1,LDHB,MAP1A,MYL9,NDRG2,NTRK3,PDK2,PDK4,PGM5,PLEKHG5,PPARGC1A,PPP1R3C,PRKCQ,PYGM,RBP1,RHOB,SLC2A4,SOCS3,STAT6",
+            "Analysis": "The Insulin signaling pathway plays a critical role in regulating glucose metabolism, cell growth, and survival, which are processes that can be indirectly linked to cancer biology, including prostate cancer. Dysregulation of insulin signaling has been implicated in cancer progression through mechanisms such as altered energy metabolism, increased cell proliferation, and resistance to apoptosis. However, the direct relevance of this pathway to the specific context of ERG fusion-negative prostate cancer is not strongly established. While some genes in the pathway, such as IRS1 and PPARGC1A, are known to influence metabolic and growth-related processes, their specific roles in the context of prostate cancer remain unclear. Without direct evidence or strong associations from the literature, the pathway's relevance to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "PPP1R3C,PYGM,SLC2A4,PPARGC1A",
+                    "Enriched Term": "Insulin resistance "
+                },
+                {
+                    "Database": "KEGG_2016",
+                    "Enriched Genes": "SOCS3,IRS1,GCK",
+                    "Enriched Term": "Insulin signaling pathway "
+                }
+            ]
+        },
+        {
+            "Phenotype": "cAMP signaling pathway",
+            "Significant": 6.0,
+            "Genes": "DRD1,GRIA3,GRIN2A,L1CAM,MPP2,NRXN1,PARD6G,PCSK2,PLP1,RASD2,SNAP25,STXBP5L,SYT10,ZDHHC15,ZNF711",
+            "Candidate": "DRD1,GRIA3,GRIN2A,L1CAM,MPP2,NRXN1,PARD6G,PCSK2,PLP1,RASD2,SNAP25,STXBP5L,SYT10,ZDHHC15,ZNF711",
+            "Analysis": "The cAMP signaling pathway is a critical signaling cascade involved in various cellular processes, including cell proliferation, differentiation, and apoptosis. While the background topic focuses on KEGG pathways enriched in gene module 1 identified from ERG fusion-negative and path B in prostate cancer, there is no direct evidence provided to link the cAMP signaling pathway to prostate cancer in this context. However, cAMP signaling has been implicated in cancer biology broadly, as it can influence tumor progression and metastasis through its role in regulating cell signaling and gene expression.",
+            "Pathway": [
+                {
+                    "Enriched Term": "cAMP signaling pathway ",
+                    "Enriched Genes": "GRIN2A,DRD1,GRIA3",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Cholesterol metabolic process",
+            "Significant": 6.0,
+            "Genes": "ACOX2,ACSBG1,ATP1A2,ATP1B1,CYP27A1,FABP3,LCAT,LIPE,NUDT7,PCYT1B,PIPOX,PLIN2,PLN",
+            "Candidate": "ACOX2,ACSBG1,ATP1A2,ATP1B1,CYP27A1,FABP3,LCAT,LIPE,NUDT7,PCYT1B,PIPOX,PLIN2,PLN",
+            "Analysis": "The \"Cholesterol metabolic process\" pathway involves genes that regulate cholesterol metabolism, which is critical for maintaining cellular membrane integrity, hormone synthesis, and lipid signaling. In the context of prostate cancer, cholesterol metabolism has been implicated in tumor progression and androgen receptor signaling, particularly in ERG fusion-negative prostate cancer. Dysregulated cholesterol homeostasis can influence cancer cell proliferation, survival, and metastasis. However, while cholesterol metabolism is broadly relevant to cancer biology, there is no direct evidence provided here to link the specific genes in this pathway to the KEGG pathways enriched in gene module 1 or the ERG fusion-negative prostate cancer subtype. Therefore, the relevance of this pathway to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Cholesterol metabolism ",
+                    "Enriched Genes": "CYP27A1,LCAT",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Calcium signaling pathway",
+            "Significant": 6.0,
+            "Genes": "P2RX1,P2RX2",
+            "Candidate": "P2RX1,P2RX2",
+            "Analysis": "The Calcium signaling pathway plays a critical role in various cellular processes, including cell proliferation, apoptosis, and signal transduction. In the context of prostate cancer, calcium signaling has been implicated in tumor progression and metastasis, as calcium ions are essential for the regulation of cellular motility and invasion. However, the specific genes in this pathway, P2RX1 and P2RX2, are not directly known to be associated with prostate cancer or the ERG fusion-negative subtype. While calcium signaling may have an indirect role in the mechanisms underlying prostate cancer, the lack of direct evidence or strong associations with the provided gene set limits the confidence in its relevance to the background topic. Therefore, the pathway is assigned a moderate relevance score.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Calcium signaling pathway ",
+                    "Enriched Genes": "P2RX2,P2RX1",
+                    "Database": "KEGG_2016"
+                }
+            ]
+        },
+        {
+            "Phenotype": "Chemical Carcinogenesis",
+            "Significant": 6.0,
+            "Genes": "GSTM4,GSTM5",
+            "Candidate": "GSTM4,GSTM5",
+            "Analysis": "The pathway \"Chemical Carcinogenesis\" involves genes GSTM4 and GSTM5, which are part of the glutathione S-transferase (GST) family. GST enzymes play a critical role in detoxifying carcinogenic compounds by conjugating them with glutathione, thereby reducing their potential to cause DNA damage and mutations. Prostate cancer, particularly ERG fusion-negative subtypes, is influenced by various environmental and genetic factors, including exposure to carcinogens. While the pathway itself does not directly address prostate cancer mechanisms, its indirect relevance lies in the detoxification of chemical carcinogens, which could contribute to reducing the risk of cancer initiation or progression. However, no strong evidence or direct association between GSTM4/GSTM5 and prostate cancer has been identified in the provided context, and no PubMed articles are available to support a stronger connection. Therefore, the pathway's relevance to the background topic is considered moderate.",
+            "Pathway": [
+                {
+                    "Enriched Term": "Chemical Carcinogenesis ",
+                    "Enriched Genes": "GSTM4,GSTM5",
+                    "Database": "KEGG_2019_Mouse"
+                }
+            ]
+        }
+    ]
+}
