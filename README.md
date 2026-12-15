@@ -16,18 +16,18 @@ for Gene Sets* (in preparation).
 
 | Resource           | Website / Package                                              | GitHub Repository                                                        |
 | ------------------ | -------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| **LADDER**         | [LADDER Website](https://ladder-app.streamlit.app/)            | [Website Repository](https://github.com/justinseby/LADDER-Streamlit-App) |
+| **LADDER**         | [LADDER Website](https://ladder-gsea.streamlit.app/)            | [Website Repository](https://github.com/justinseby/LADDER-Streamlit-App) |
 | **Python package** | [`ladder-gsea` on PyPI](https://pypi.org/project/ladder-gsea/) | [Package Repository](https://github.com/justinseby/ladder-gsea)          |
 
 <table>
   <tr>
     <td align="center" width="50%">
       <strong>LADDER Website</strong><br><br>
-      <img src="docs/figs/ladder_website.png" width="100%" alt="LADDER website" />
+      <img src="09_Figs/LADDER website.pdf" width="100%" alt="LADDER website" />
     </td>
     <td align="center" width="50%">
       <strong>ladder-gsea Python Package</strong><br><br>
-      <img src="docs/figs/ladder_gsea_package.png" width="100%" alt="ladder-gsea package" />
+      <img src="09_Figs/Python Package.png" width="100%" alt="ladder-gsea package" />
     </td>
   </tr>
 </table>
