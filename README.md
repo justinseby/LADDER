@@ -23,12 +23,13 @@ for Gene Sets* (in preparation).
   <tr>
     <td align="center" width="50%">
       <strong>LADDER Website</strong><br><br>
-      <iframe
-  src="09_Figs/LADDER website.pdf"
+      <object
+  data="09_Figs/LADDER website.pdf"
+  type="application/pdf"
   width="100%"
-  height="400px"
-  style="border: none;">
-</iframe>
+  height="400px">
+  <a href="09_Figs/LADDER website.pdf">View PDF</a>
+</object>
     </td>
     <td align="center" width="50%">
       <strong>ladder-gsea Python Package</strong><br><br>
